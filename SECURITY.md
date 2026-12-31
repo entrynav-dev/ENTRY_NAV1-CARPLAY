@@ -1,0 +1,39 @@
+# Security and data handling
+
+This repository exists to share the CarPlay engineering work without
+publishing firmware, credentials or vehicle-specific data.
+
+## Never publish
+
+- Firmware images, extracted file systems, stock BMW software, libraries,
+  applications, or patched derivatives of stock binaries.
+- MFi certificates or private keys, pairing records, tokens, API keys,
+  passwords, password hashes or root credentials.
+- VINs, phone identifiers, UDIDs, serial numbers, IP or MAC addresses from a
+  real car or phone, personal names or emails, home directory paths, raw
+  session logs, state dumps or diagnostic evidence.
+- Anything whose license is unclear or incompatible with GPL-3.0-only.
+
+The sanitized installer source reads credentials only from the environment
+(`ENTRYNAV_ROOT_PASSWORD`, `ENTRYNAV_ROOT_HASH`,
+`ENTRYNAV_DLT_TEMP_PASSWORD`, `ENTRYNAV_DLT_TEMP_HASH`) or from the operator
+at runtime. Coding keys are loaded from the operator's own file
+(`F31_CODING_KEYS`). Keep those values out of Git, shell history, issues and
+logs.
+
+## Working with the car
+
+The code can write vehicle coding, install services and change network
+configuration. Use it only on hardware you own or are explicitly authorized
+to service. Keep a charger connected, take backups, and have a recovery path
+before running the installer. The software-decoder chain stages files under
+`/tmp` and is not persistent; the watchdog is a test cleanup aid, not a
+recovery product.
+
+## Reporting
+
+If you find credentials, personal data, firmware or other excluded material
+in this repository, do not open a public issue with the contents. Report it
+privately to the repository maintainers (for example, through a GitHub
+security advisory) with the path and a short description, and allow time for
+removal before any public disclosure.

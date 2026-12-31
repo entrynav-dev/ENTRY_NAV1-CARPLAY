@@ -1,0 +1,65 @@
+# Build output
+build/
+dist/
+*.o
+*.a
+*.so
+*.so.*
+*.elf
+*.bin
+*.img
+*.ubi
+*.ubifs
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.exe
+*.pyc
+__pycache__/
+*.py[cod]
+
+# Local test and media artefacts
+*.h264
+*.mp4
+*.wav
+*.log
+*.pcap
+*.pcapng
+*.png
+*.jpg
+*.webp
+
+# Firmware, extracted trees and local research material
+/extract/
+/references/
+/local/
+/private/
+*.ncd
+*.svt
+*.fafp
+
+# Credentials, keys and host data
+*.pem
+*.key
+*.ppk
+coding_keys.json
+ssh_host_*
+known_hosts
+.env
+credentials.*
+
+# Installer payload / generated bundles
+/installer/payload/en1_carplay
+/installer/payload/manifest.json
+/installer/payload/ssh_host_rsa_key.pub
+/installer/windows/*.exe
+/installer/windows/vendor/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.venv/
+venv/

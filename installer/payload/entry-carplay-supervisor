@@ -1,0 +1,232 @@
+#!/bin/sh
+# EntryNav1 CarPlay supervisor (fork of upstream entry-carplay-supervisor, GPL-3.0-only).
+# BusyBox sh only: no udev, no iptables, no awk/sed/tail/wc/checksum applets.
+# Waits for an Apple USB device (05ac), runs en1_carplay until it ends, gives the
+# iPhone back to the unit and repeats.
+#
+# Environment (from entry-carplay.service):
+#   EN1_BIN_DIR      dir with en1_carplay (default /var/local/data/EntryCarPlay)
+#   EN1_STAGE=1      copy the binary to /tmp/entry-carplay (noexec data fs); default 1
+#   EN1_DATA         data dir (default /var/local/data/EntryCarPlay)
+#   EN1_STOP_CECONN=1  stop factory ceconn per session (off by default; see report)
+# Config files in $V (absent = defaults):
+#   oem (bmw|mini), screen-coding, no-audio, alsa-out, alsa-mic, no-knob,
+#   car-audio (opt-in; EntryEvo vMOST routes), acp-bus, acp-addr,
+#   touch-panel ("W H"), off (no automatic sessions), stop-ceconn.
+# EntryNav1 specifics vs stock: ALSA names dev_a4a_multimedia/dev_mic, no
+# udev guard, no iptables, no --udev-hold, no 99-ipod.rules; --car-audio opt-in.
+# --ui $R keeps the optional iDrive plugin's state/control files working.
+
+D=${EN1_BIN_DIR:-/var/local/data/EntryCarPlay}
+V=${EN1_DATA:-/var/local/data/EntryCarPlay}
+R=/tmp/entry-carplay
+S=$R/en1_carplay
+STAGE=${EN1_STAGE:-1}
+CECONN=${EN1_STOP_CECONN:-0}
+child=
+CID=
+
+mkdir -p $R 2>/dev/null
+
+log() {
+    read up rest </proc/uptime 2>/dev/null || up=?
+    echo "$up $*" >>$R/supervisor.log
+}
+
+idle() {
+    echo idle > $R/state.new 2>/dev/null && mv -f $R/state.new $R/state 2>/dev/null
+}
+
+iphone() {
+    for d in /sys/bus/usb/devices/*; do
+        [ -r "$d/idVendor" ] || continue
+        [ "$(cat "$d/idVendor" 2>/dev/null)" = 05ac ] && { echo "$d"; return 0; }
+    done
+    return 1
+}
+
+cleanup() {   # restart ceconn, re-enumerate the iPhone, clear markers
+    idle
+    [ -f "$V/entry-carplay-cleanup" ] && /bin/sh "$V/entry-carplay-cleanup"
+}
+
+stop_ceconn() {
+    [ "$CECONN" = 1 ] || [ -f "$V/stop-ceconn" ] || return 0
+    [ -f "$V/.ceconn-stopped" ] && return 0
+    /bin/systemctl is-active --quiet ceconn 2>/dev/null || return 0
+    if /bin/systemctl stop ceconn >/dev/null 2>&1; then
+        echo 1 > "$V/.ceconn-stopped"
+        log "ceconn stopped for the session"
+    fi
+}
+
+keep_log() {   # at most 3 session logs, 2 MB each, on the flash
+    set -- $(ls -l "$1" 2>/dev/null)
+    [ -n "$5" ] && [ "$5" -le 2097152 ] || return 0
+    if [ -f $V/logs-one ]; then
+        rm -f $V/logs/session-2.log $V/logs/session-3.log
+    else
+        mv -f $V/logs/session-2.log $V/logs/session-3.log 2>/dev/null
+        mv -f $V/logs/session-1.log $V/logs/session-2.log 2>/dev/null
+    fi
+    cp -f "$1" $V/logs/session-1.log 2>/dev/null
+}
+
+screen_coding() {
+    CID=
+    c=
+    [ -f $V/screen-coding ] && { read -r c <$V/screen-coding || true; }
+    case "$c" in
+    size=[0-4]\ res=[0-5]\ ar=0\ mini=[01]\ full=[01] | size=[0-4]\ res=[0-5]\ ar=15\ mini=[01]\ full=[01] | \
+        size=[0-4]\ res=[0-5]\ ar=22\ mini=[01]\ full=[01])
+        CID=$c ;;
+    esac
+    return 0
+}
+
+stop() {
+    log "stopping"
+    [ -n "$child" ] && kill "$child" 2>/dev/null
+    i=0
+    while [ -n "$child" ] && [ -d /proc/$child ] && [ $i -lt 15 ]; do
+        sleep 1
+        i=$((i + 1))
+    done
+    child=
+    cleanup
+    log "stopped"
+    exit 0
+}
+
+trap stop TERM INT HUP
+
+# Up 60 s before anything of ours runs (same as the EntryEvo).
+while :; do
+    read up rest </proc/uptime
+    [ "${up%%.*}" -ge 60 ] && break
+    sleep 2
+done
+# /var carries the payload and state; wait for the mount (systemd may be late).
+i=0
+while ! grep -q ' /var ' /proc/mounts 2>/dev/null && [ $i -lt 120 ]; do
+    sleep 2
+    i=$((i + 2))
+done
+mkdir -p $V/state $V/logs
+
+# The display helper needs the X server (:0.0). Wait up to 120 s; a missing X
+# only costs the picture, the session goes on.
+i=0
+while [ $i -lt 120 ]; do
+    [ -S /tmp/.X11-unix/X0 ] && break
+    sleep 2
+    i=$((i + 2))
+done
+[ $i -ge 120 ] && log "X socket not seen after 120 s, continuing"
+[ -e /run/vmost_sockstream ] || log "no /run/vmost_sockstream: --knob logs and skips"
+
+# Stale markers from a killed supervisor (ExecStartPre usually already cleaned).
+if [ -f "$V/.ceconn-stopped" ] || [ -f "$V/.usb-active" ]; then
+    cleanup
+fi
+
+if [ "$STAGE" = 1 ]; then
+    mkdir -p $R
+    if cp -f "$D/en1_carplay" "$S" && chmod 755 "$S"; then
+        BIN=$S
+    else
+        log "cannot stage $D/en1_carplay in $S"
+        exit 1
+    fi
+else
+    BIN=$D/en1_carplay
+fi
+[ -x "$BIN" ] || { log "$BIN not executable"; exit 1; }
+log "started (binary $BIN, data $V)"
+
+rm -f $R/stopped
+idle
+fails=0
+n=0
+for f in $R/session-*.log; do
+    [ -f "$f" ] || continue
+    x=${f##*session-}
+    x=${x%.log}
+    [ "$x" -gt "$n" ] 2>/dev/null && n=$x
+done
+
+gone=0
+while :; do
+    # out for 3 s in a row = unplugged; a re-enumerated iPhone returns in < 1 s
+    if ! iphone >/dev/null; then
+        gone=$((gone + 1))
+        if [ $gone -ge 3 ]; then
+            fails=0
+            if [ -f $R/stopped ]; then
+                rm -f $R/stopped
+                log "iPhone out: the menu stop is over"
+            fi
+        fi
+        sleep 1
+        continue
+    fi
+    gone=0
+    if [ -f $R/stopped ]; then
+        sleep 1
+        continue
+    fi
+    if [ $fails -ge 3 ] || [ -f $V/off ]; then
+        sleep 2
+        continue
+    fi
+    OEM=bmw
+    [ "$(cat $V/oem 2>/dev/null)" = mini ] && OEM=mini
+    screen_coding
+    n=$((n + 1))
+    L=$R/session-$n.log
+    rm -f $R/session-$((n - 3)).log
+    log "iPhone in: CarPlay session $n"
+    stop_ceconn
+    echo 1 > "$V/.usb-active"
+    # EntryNav1: --display (gst-launch-0.10), --touch (evdev), --knob (vMOST).
+    # No --udev-hold, no udev guard, no firewall rules.
+    set -- --display --touch --oem "$OEM" --state "$V/state" --ui "$R"
+    [ -f "$V/no-knob" ] || set -- "$@" --knob
+    [ -n "$CID" ] && set -- "$@" --cid "$CID"
+    if [ -f "$V/no-audio" ]; then
+        set -- "$@" --no-audio
+    else
+        out=$(cat "$V/alsa-out" 2>/dev/null)
+        [ -n "$out" ] || out=dev_a4a_multimedia
+        mic=$(cat "$V/alsa-mic" 2>/dev/null)
+        [ -n "$mic" ] || mic=dev_mic
+        [ "$out" = none ] || set -- "$@" --alsa-out "$out"
+        [ "$mic" = none ] || set -- "$@" --alsa-mic "$mic"
+    fi
+    [ -f "$V/car-audio" ] && set -- "$@" --car-audio
+    [ -f "$V/acp-bus" ] && set -- "$@" --acp-bus "$(cat $V/acp-bus)"
+    [ -f "$V/acp-addr" ] && set -- "$@" --acp-addr "$(cat $V/acp-addr)"
+    if [ -f "$V/touch-panel" ]; then
+        read tw th < "$V/touch-panel" || true
+        [ -n "$th" ] && set -- "$@" --touch-panel "$tw" "$th"
+    fi
+    "$BIN" "$@" >$L 2>&1 &
+    child=$!
+    wait $child
+    rc=$?
+    child=
+    present=0
+    iphone >/dev/null && present=1
+    cleanup                 # ceconn start, iPhone re-enumerate if still in
+    keep_log $L
+    if [ -f $R/stopped ]; then
+        log "session $n stopped from the menu (exit $rc): iPhone left to the unit until unplugged or Open"
+    elif [ $present = 1 ]; then
+        fails=$((fails + 1))
+        log "session $n ended with the iPhone still in (exit $rc, failure $fails of 3)"
+        sleep 5
+    else
+        fails=0
+        log "session $n ended: iPhone out (exit $rc)"
+    fi
+done

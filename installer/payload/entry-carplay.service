@@ -1,0 +1,19 @@
+[Unit]
+Description=EntryNav1 CarPlay (wired CarPlay, EN1)
+After=local-fs.target
+
+[Service]
+Type=simple
+Environment=EN1_BIN_DIR=/var/local/data/EntryCarPlay
+Environment=EN1_DATA=/var/local/data/EntryCarPlay
+Environment=EN1_STAGE=1
+Environment=EN1_STOP_CECONN=0
+Environment=PATH=/bin:/sbin:/usr/bin:/usr/sbin:/usr/local/bin:/usr/local/sbin
+ExecStartPre=-/bin/sh /var/local/data/EntryCarPlay/entry-carplay-cleanup
+ExecStart=/bin/sh /var/local/data/EntryCarPlay/entry-carplay-supervisor
+Restart=no
+KillMode=control-group
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

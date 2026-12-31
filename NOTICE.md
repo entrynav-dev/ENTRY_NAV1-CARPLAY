@@ -1,0 +1,96 @@
+# Notices and license scope
+
+This repository is distributed under **GPL-3.0-only**; the full license text
+is in [LICENSE](LICENSE). The entry-carplay code it builds on is also
+GPL-3.0-only, which is why the combined work uses that license rather than
+MIT.
+
+## Upstream entry-carplay
+
+- Project: `entry-carplay`, wired Apple CarPlay for the BMW/MINI EntryNav2
+  (EntryEvo) head unit, <https://github.com/deathwalker80/entry-carplay>.
+- License: GNU General Public License version 3 only
+  (`SPDX-License-Identifier: GPL-3.0-only`).
+- Origin: a port of `nbt_carplay` by Valentin Radu
+  (<https://github.com/JayJay3071/nbt-android-auto>, commit
+  `6c06f9e320107a43d0cafb19fa23b89ce36d6959`), with the EntryEvo port by
+  DeathWalkeR.
+- Portions included here:
+  - `carplay-en1/Makefile` and the EntryNav1 HAL files in `carplay-en1/src/`
+    were written for this project to replace the EntryEvo HAL named in the
+    Makefile. `carplay-en1/src/cp_knob_evo.c` is a copy of the upstream file
+    with an EntryNav1 socket path added; its header keeps the upstream
+    copyright notice (Copyright (C) 2026 DeathWalkeR) and
+    `SPDX-License-Identifier: GPL-3.0-only`.
+  - `installer/payload/entry-carplay-supervisor` and
+    `installer/payload/entry-carplay-cleanup` are modified forks of the
+    upstream supervisor/cleanup scripts (GPL-3.0-only), adapted for
+    EntryNav1. `installer/payload/entry-carplay.service` is the matching
+    service unit for that route.
+- The upstream core (`src/`, `deps/`, build system) is **not** vendored.
+  Fetch it from the project URL above if you want to rebuild `carplay-en1`.
+- The upstream `hmiapp/` (iDrive menu plugin) is under PolyForm
+  Noncommercial 1.0.0 and is **not** included here; no code from it was
+  copied. The 130 HMI plugin binary mentioned in the documentation is a
+  separate third-party binary and is also not included.
+
+## Installer source
+
+`installer/f31_carplay_installer.py`, `core.py`, `coding.py`, `dlt.py`,
+`flic.py`, `hutr.py`, `obd.py`, `web/` and `windows/askpass.c` were written
+for this project. No third-party Python packages are vendored. The original
+release bundle additionally contained portable Python, Win32-OpenSSH and
+FLIC exploit assets; none of those are in this repository.
+
+The project documentation states that the installer was written for this
+work and that the supervisor, cleanup and HAL parts derive from
+`entry-carplay` (GPL-3.0-only). No separate license file was found for the
+installer Python files; they are published here under the repository's
+GPL-3.0-only license. If you are a rights holder and disagree with that,
+open an issue before reusing the code.
+
+## Web UI assets (installer/web/index.html)
+
+- The embedded 3D car scene is a modified version of "2014 BMW 3 Series
+  (F31)" by DisneyCars (https://sketchfab.com/3d-models/2014-bmw-3-series-f31-71746440f98d48ca9ea41ceeaa3504c7),
+  licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes:
+  materials, light, badge, plate, armrest and all added parts. The attribution
+  is also preserved in the HTML header comment.
+- The embedded fonts are Roboto (Copyright 2011 The Roboto Project Authors)
+  and Inter (Copyright 2020 The Inter Project Authors), both under the SIL
+  Open Font License 1.1. The license text is in
+  [third_party/OFL-1.1.txt](third_party/OFL-1.1.txt); see
+  [third_party/README.md](third_party/README.md).
+
+## Software decoder and tools
+
+`decoder/src/*` and `decoder/tools/*` were written for this project. They
+build against external dependencies that are not included:
+
+- FFmpeg 7.1.1 (libavcodec, libavutil), used as static libraries for the
+  ARMv7 soft-float helper. FFmpeg is LGPL-2.1-or-later by default and
+  GPL-2.0-or-later when built with `--enable-gpl`; check the configuration of
+  the FFmpeg build you link. No FFmpeg source is in this repository.
+- Zig, used through the `zig-cc-arm*` wrappers as the compiler. No Zig code
+  is in this repository.
+
+`h264sb` links against FFmpeg when built. Distributing a compiled `h264sb`
+requires complying with the license of the FFmpeg build used (and with
+GPL-3.0-only for the project code). This repository ships sources only.
+
+## Not included (explicitly)
+
+- Firmware images, extracted root filesystems, stock or patched BMW
+  binaries, stock libraries, the modified 130 CarPlay daemon, the 130 HMI
+  plugin, the NVIDIA OMX/TVMR libraries, the native `en1_carplay` binary and
+  MFi libraries or certificates.
+- MFi certificates/private keys, pairing records, tokens, API keys,
+  passwords, password hashes, root credentials, VINs, phone identifiers,
+  UDIDs, serial numbers, personal names/emails and raw session logs.
+- Third-party material with unclear or noncommercial licensing.
+
+## Trademarks
+
+Apple, CarPlay and iPhone are trademarks of Apple Inc. BMW and MINI are
+trademarks of BMW AG. This project is not affiliated with or endorsed by
+Apple Inc. or BMW AG.
