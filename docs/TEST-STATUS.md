@@ -37,6 +37,20 @@ Decode speed benchmark (FFmpeg CLI, not the full session): 42.4 fps
 41.0 fps on `testsrc2`. This does not demonstrate acceptable end-to-end
 latency.
 
+### Publication-time rebuild and SSH-tool checks (2026-12-31)
+
+- The FFmpeg 7.1.1 ARMv7/musl cross-build script and `build_h264sb.sh`
+  rebuilt `h264sb` byte-identically (SHA-256
+  `1a9c2d7c22f78a4cb6a83482f48c3354ecdb499191eff308f88d5b6a2a73e398`).
+- A fresh `libnvomx.so` rebuild differed from the tested binary only in debug
+  information: all allocated, executable and writable ELF sections were
+  byte-identical. Use `--allow-unverified-decoder` to accept a local rebuild.
+- `ssh-install/carplay130.py` was exercised end-to-end against a simulated
+  SSH remote (upload, patching, start, session wait, plugin install, status,
+  cleanup) and its remote scripts passed `sh -n`. It has **not** yet been run
+  end-to-end against a real head unit as this packaged script; the underlying
+  command sequence is the one tested on the car on 2026-12-31.
+
 ### Native `carplay-en1` route (not the working chain)
 
 The native `en1_carplay` build replaces the EntryEvo HAL of upstream

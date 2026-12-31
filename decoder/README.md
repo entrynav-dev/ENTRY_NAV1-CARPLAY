@@ -25,12 +25,30 @@ the tools used around it. No binaries, clips, logs or firmware are included.
 
 ## Build
 
-Set `ZIG_BIN` and `FFMPEG_MUSL_PREFIX` (FFmpeg 7.1.1 ARMv7/musl static
-install with headers) and run from `src/`:
+One command from the repository root builds FFmpeg 7.1.1 for ARMv7/musl (if
+the static prefix is missing) and then all decoder binaries:
+
+```sh
+export ZIG_BIN=/path/to/zig
+./decoder/build-all.sh
+```
+
+`build-all.sh` calls `src/build_ffmpeg_arm_musl.sh` unless
+`FFMPEG_MUSL_PREFIX` already contains `libavcodec/libavcodec.a`. The FFmpeg
+script needs `curl` and `tar`, downloads the FFmpeg 7.1.1 release tarball
+(SHA-256 `733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1`),
+verifies it, and configures with the flags used for the tested build:
+Cortex-A9, musl, soft-float, no asm/NEON, static, only H.264/HEVC decode,
+H.264 parser/demuxer, file protocol and the ffmpeg CLI. Pass
+`FFMPEG_TARBALL=/path/to/ffmpeg-7.1.1.tar.xz` to avoid the download, or
+`FFMPEG_MUSL_PREFIX` / `FFMPEG_SRC_DIR` to choose build locations.
+
+Manual variant (if you already have an FFmpeg 7.1.1 ARMv7/musl prefix):
 
 ```sh
 export ZIG_BIN=/path/to/zig
 export FFMPEG_MUSL_PREFIX=/path/to/ffmpeg-7.1.1-musl
+cd decoder/src
 ./build_h264sb.sh
 ./build_swomx.sh
 ./build_omx_test.sh

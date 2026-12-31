@@ -1,0 +1,5 @@
+#!/bin/bash
+# Ranlib wrapper for the static ARMv7/musl FFmpeg and helper builds.
+set -euo pipefail
+ZIG_BIN="${ZIG_BIN:?set ZIG_BIN to a zig executable}"
+exec "$ZIG_BIN" ranlib "$@"

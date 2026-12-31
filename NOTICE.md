@@ -69,8 +69,11 @@ build against external dependencies that are not included:
 
 - FFmpeg 7.1.1 (libavcodec, libavutil), used as static libraries for the
   ARMv7 soft-float helper. FFmpeg is LGPL-2.1-or-later by default and
-  GPL-2.0-or-later when built with `--enable-gpl`; check the configuration of
-  the FFmpeg build you link. No FFmpeg source is in this repository.
+  GPL-2.0-or-later when built with `--enable-gpl`; the build script in
+  `decoder/src/build_ffmpeg_arm_musl.sh` does not enable GPL and produces an
+  LGPL-2.1-or-later build. No FFmpeg source is in this repository; the script
+  downloads the release tarball from ffmpeg.org and verifies SHA-256
+  `733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1`.
 - Zig, used through the `zig-cc-arm*` wrappers as the compiler. No Zig code
   is in this repository.
 
@@ -112,6 +115,13 @@ are reproduced unmodified. No copyright holder is named in those files. The
 Apache License 2.0 text is in
 [third_party/Apache-2.0.txt](third_party/Apache-2.0.txt). The rest of that
 bundle (binaries, manifest, XML, systemd units, docs) is not included.
+
+## SSH installer
+
+`ssh-install/carplay130.py` and its README were written for this project and
+are published under GPL-3.0-only. The script contains no bundle binaries and
+does not redistribute the third-party native CarPlay bundle; it expects the
+operator to supply it.
 
 ## Not included (explicitly)
 

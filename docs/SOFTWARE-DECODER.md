@@ -109,13 +109,35 @@ Requirements:
 
 - Zig (set `ZIG_BIN`).
 - FFmpeg 7.1.1 static libraries and headers for ARMv7/musl/soft-float
-  (libavcodec, libavutil; set `FFMPEG_MUSL_PREFIX`).
-- A host that can run the wrappers in `src/`.
+  (libavcodec, libavutil). `build-all.sh` builds them if missing; otherwise
+  set `FFMPEG_MUSL_PREFIX`.
+- `curl`, `tar`, `make` and a host that can run the wrappers in `src/`.
+
+One command from the repository root:
+
+```sh
+export ZIG_BIN=/path/to/zig
+./decoder/build-all.sh
+```
+
+`decoder/build-all.sh` calls `decoder/src/build_ffmpeg_arm_musl.sh` when the
+FFmpeg prefix has no `libavcodec.a`. That script downloads the FFmpeg 7.1.1
+release tarball from ffmpeg.org, verifies SHA-256
+`733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1`, and
+builds it static with the tested flags: `--target-os=linux --arch=arm
+--cpu=cortex-a9 --enable-cross-compile`, Zig `arm-linux-musleabi`
+soft-float, `--disable-asm --disable-neon --disable-vfp --disable-everything`,
+H.264 and HEVC decoders, H.264 parser/demuxer, file protocol, null muxer and
+the ffmpeg CLI. A local tarball can be passed with `FFMPEG_TARBALL`; the
+prefix and build directory default to `decoder/build/ffmpeg-7.1.1-musl` and
+`decoder/build/ffmpeg-7.1.1-src`.
+
+Manual variant with an existing FFmpeg prefix:
 
 ```sh
 export ZIG_BIN=/path/to/zig
 export FFMPEG_MUSL_PREFIX=/path/to/ffmpeg-7.1.1-musl
-cd src
+cd decoder/src
 ./build_h264sb.sh        # ../build/h264sb
 ./build_swomx.sh         # ../build/libnvomx.so
 ./build_omx_test.sh      # ../build/omx_test, omx_test_musl, omx_flush_test
@@ -127,10 +149,13 @@ class CPU with VFPv3-D16 only, and a NEON build crashed with `undefined
 instruction` in `mbedtls_ctr_drbg_seed` on the earlier native route. The
 helper is musl soft-float because it only needs integer/libavcodec code;
 the shim is hard-float glibc 2.15 because daemon and head-unit runtime are.
-`h264sb` was byte-identical reproducible; for the shim and test client the
-executable and writable ELF sections were identical across rebuilds, with
-differences only in debug information and the resulting ELF header/table
-offsets.
+A rebuild with this repository's scripts was verified during publication:
+`h264sb` came out byte-identical (SHA-256
+`1a9c2d7c22f78a4cb6a83482f48c3354ecdb499191eff308f88d5b6a2a73e398`), and a
+fresh `libnvomx.so` had byte-identical executable/writable/allocated sections
+compared with the tested binary, with differences only in debug information
+and resulting ELF header/table offsets. Use your own rebuilt shim with
+`--allow-unverified-decoder`.
 
 Build products go to `build/` and are not tracked in Git.
 

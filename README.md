@@ -46,6 +46,7 @@ Tested and untested items are listed separately in
 | Path | Contents |
 |---|---|
 | [`decoder/`](decoder/) | Sources for the working software-decode path: `h264sb` H.264 helper, `libnvomx.so` OMX shim, OMX test clients, vMOST controller bridge, RHMI diagnostic proxy, JACK audio meter, safety watchdog, build wrappers. |
+| [`ssh-install/`](ssh-install/) | One-command root-SSH installer/stager (`carplay130.py`): validates your bundle and decoder, patches the daemon, stages, starts, waits for the phone, installs the HMI plugin, reports status and cleans up. |
 | [`daemon-patch/`](daemon-patch/) | Reproducible binary patches for the third-party 130.026.001 CarPlay daemon (OMX ABI, input buffer count, 4 MB output buffer). No daemon binary included. |
 | [`exploit/`](exploit/) | Experimental FLIC / HUTR=0 stock-path exploit sources and the installer's USB payload builder. No stock ELF, evidence or tests included; never validated on real hardware. |
 | [`bundle/`](bundle/) | Four Apache-2.0 deployment scripts from the third-party native CarPlay bundle (reference only; the bundle binaries are not included). |
@@ -62,7 +63,8 @@ the 130 CarPlay daemon binary (the third-party native daemon, patched with
 [`daemon-patch/`](daemon-patch/)), the 130 HMI plugin
 (`libEntryNavCarPlay.so`), stock head-unit libraries, the stock multimedia
 stack and the phone. These are **not** included. This repository is therefore
-not a complete, one-command reproduction of the test car.
+not a complete reproduction on its own; with your own copy of the bundle,
+[`ssh-install/`](ssh-install/) automates the whole route over root SSH.
 
 Deliberately excluded: firmware images and extracted root filesystems, stock
 and patched BMW binaries/libraries, MFi libraries and certificates, pairing
@@ -107,6 +109,20 @@ so it loads the shim, pair the phone and install the HMI plugin. The
 daemon/plugin hashes and staged layout are in that guide. The third-party
 bundle binaries are your responsibility to obtain.
 
+If you already have **root SSH** and the bundle, [`ssh-install/carplay130.py`](ssh-install/)
+does all of that in one command:
+
+```sh
+export ENTRYNAV_ROOT_PASSWORD='...'
+python3 ssh-install/carplay130.py all \
+  --host 169.254.x.x \
+  --bundle /path/to/entrynav-carplay-130_026_001-armv7 \
+  --decoder-dir decoder/build --yes
+```
+
+See [ssh-install/README.md](ssh-install/README.md) for validation, separate
+steps, status and cleanup.
+
 ## Building the software decoder
 
 Requirements: Zig, FFmpeg 7.1.1 built as ARMv7/musl/soft-float static
@@ -116,17 +132,24 @@ test unit has VFPv3-D16 but no NEON.
 
 ```sh
 export ZIG_BIN=/path/to/zig
-export FFMPEG_MUSL_PREFIX=/path/to/ffmpeg-7.1.1-musl
-cd decoder/src
-./build_h264sb.sh        # decoder/build/h264sb
-./build_swomx.sh         # decoder/build/libnvomx.so
-./build_omx_test.sh      # decoder/build/omx_test, omx_test_musl, omx_flush_test
-./build_vmost_bridge.sh  # decoder/build/vmost_bridge
+./decoder/build-all.sh
 ```
+
+`build-all.sh` builds FFmpeg 7.1.1 for ARMv7/musl (static, no asm/NEON)
+if the prefix is missing, then `h264sb`, `libnvomx.so`, the OMX test
+clients and `vmost_bridge` into `decoder/build/`. Pass
+`FFMPEG_TARBALL=/path/to/ffmpeg-7.1.1.tar.xz` to avoid the download, or run
+the scripts in `decoder/src/` manually with your own
+`FFMPEG_MUSL_PREFIX` (see [docs/SOFTWARE-DECODER.md](docs/SOFTWARE-DECODER.md)
+and [decoder/README.md](decoder/README.md)).
 
 `h264sb` is built static, soft-float, musl; the shim is hard-float glibc
 2.15, matching the head unit's runtime. Build outputs land in `decoder/build/`
-and are not tracked.
+and are not tracked. `h264sb` is byte-identical reproducible; a fresh
+`libnvomx.so` normally differs from the tested file only in debug sections
+(executable and writable sections were verified identical), so pass
+`--allow-unverified-decoder` to `ssh-install/carplay130.py` with your own
+build.
 
 On the head unit, both files were staged in `/tmp/carplay130-sw`; the shim
 looks for `/tmp/carplay130-sw/h264sb` by default. `CARPLAY_SWDEC_HELPER` and

@@ -5,6 +5,12 @@ visible CarPlay video on the test car: F31 LCI 2018, EntryNav1
 (`HU_ENTRYNAV`), SW `130.026.001`, 800x480, root SSH. It is not a supported
 product and has not been validated on other cars, phones or software versions.
 
+> **Automated route for root-SSH units:** `ssh-install/carplay130.py` performs
+> this whole sequence over SSH (validation, daemon patch, stage, firewall,
+> daemon start, wait for the phone, plugin install, status and cleanup). See
+> [../ssh-install/README.md](../ssh-install/README.md). The manual steps below
+> remain the reference and the fallback.
+
 Read the top-level [README](../README.md) Known Issues first. The result is
 **video with artifacts, no audio, high latency and frequent session
 resets/crashes**; sometimes the head unit rebooted during audio experiments.
