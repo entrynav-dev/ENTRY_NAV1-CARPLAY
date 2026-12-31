@@ -42,10 +42,29 @@ From the firmware analysis:
   `[handle u16 LE][source u16 LE]`.
 - A direct Evo call can switch the physical source, but it does **not**
   establish the volume binding. Volume is bound through the AudioProcess /
-  HMI A4A focus path (DSI). A standalone DSI focus client has not been built;
-  DSI serialization, component IDs and the numeric A4A source/sink IDs are
-  still open. Which path will work on the car is unresolved; the exact
-  volume statement follows the audio-route work.
+  HMI A4A focus path (DSI).
+
+## Focus/volume: final assessment (2026-12-31)
+
+- **No offline-proven, live-capable focus trigger** exists. No focus helper
+  was built, and no head-unit change was made.
+- What is identified from the analysis: the AudioProcess-DSI interface
+  `AudioManagement.DMMAudioManagement`; in the NavEntryController proxy the
+  method IDs 2 = RequestFocus, 4 = MakeAudible, 3 = ReleaseFocus with payload
+  `[source:i32][sink:i32]`; candidate enum values `eSRC_A4A_ENT1=90 (0x5a)`
+  and `eSNK_SPEAKERS=3`. The candidate IDs come from enum tables and are
+  **not live-validated**.
+- Still open: DSI/HB transport, component/service IDs, serialization,
+  meaning of the import parameters, the ConnectionIdTable entry, and whether
+  RequestFocus/MakeAudible alone reach the A4A source service.
+- The HMI contains the A4A framework, but there is **no audio API for
+  plugins**; `applicationType="Multimedia"` alone does not trigger A4A focus.
+  vMOST CreateConnection/Bind/Volume without AudioProcess is not proven.
+- The direct Evo bridge remains a physical diagnostic path. Automatic test
+  order: explicit Evo, then check sound and the volume knob; if no binding
+  appears, passive DSI traffic tracing with the existing focus caller, then
+  a mock DSI client. No guessed DSI IDs in code.
+- **No claim is made that the volume solution is finished.**
 
 ## `vmost_bridge` audio options (diagnostic, gated)
 

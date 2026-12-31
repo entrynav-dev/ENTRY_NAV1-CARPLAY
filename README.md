@@ -34,8 +34,23 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   that is not transparent. The ALSA tee capture (correct S16_LE
   interpretation) shows RMS about 9240 and 0.0034 % full-scale samples.
   Volume binding through AudioProcess / HMI A4A focus (DSI) is still open;
-  the direct Evo path is a physical diagnostic path only. The exact volume
-  statement awaits completion of the audio-route work.
+  see the focus bullet below.
+- **Audio focus/volume: unresolved, no helper built.** There is no
+  offline-proven, live-capable focus trigger; no focus helper was built and
+  no head-unit change was made. Identified: AudioProcess-DSI interface
+  `AudioManagement.DMMAudioManagement`; in the NavEntryController proxy the
+  method IDs are 2=RequestFocus, 4=MakeAudible, 3=ReleaseFocus with payload
+  `[source:i32][sink:i32]`; candidate enum values `eSRC_A4A_ENT1=90 (0x5a)`
+  and `eSNK_SPEAKERS=3`, not live-validated. Open: DSI/HB transport,
+  component/service IDs, serialization, meaning of the import parameters,
+  ConnectionIdTable entry, and whether RequestFocus/MakeAudible alone reach
+  the A4A source service. HMI has the A4A framework but no audio API for
+  plugins; `applicationType="Multimedia"` alone does not trigger A4A focus.
+  vMOST CreateConnection/Bind/Volume without AudioProcess is not proven. The
+  direct Evo bridge remains a physical diagnostic path: explicit Evo, then
+  check sound and the volume knob; if binding fails, passive DSI traffic
+  tracing with the existing focus caller, then a mock DSI client. No guessed
+  DSI IDs in code. The volume solution is not finished.
 - **Open shim/helper residual risks (not fixed):** helper auto-restart;
   callback on Stop/Idle; 5-second timeout recovery; missing multi-AU
   splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after

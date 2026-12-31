@@ -59,8 +59,10 @@ or the HMI/GLES load. Logs and evidence remain private.
 - **Live test of the new decoder pair** on the F31 HU (including real iPhone
   H.264 stream, glibc dynamic loading, HMI/GLES load, latency and stability).
 - **Audio and volume:** no working CarPlay audio. Source rate, channel count,
-  resampling behaviour and physical volume binding must be measured live;
-  volume binding through AudioProcess/A4A focus (DSI) is not implemented.
+  resampling behaviour and physical volume binding must be measured live.
+  For focus/volume there is no offline-proven, live-capable trigger, no
+  focus helper and no head-unit change; the AudioProcess-DSI candidates and
+  open items are listed in [AUDIO.md](AUDIO.md).
 - **Open shim/helper residual risks (not fixed):** helper auto-restart;
   callbacks on Stop/Idle; 5-second timeout recovery; missing multi-AU
   splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after
