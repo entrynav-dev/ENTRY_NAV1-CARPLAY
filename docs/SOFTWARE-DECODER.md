@@ -71,6 +71,13 @@ output buffers, 4 MB output buffers, I420 (`0x13`), 800x480.
   reader/feeder buffers, collects waiting buffers, sends the FLUSH record,
   returns every buffer at most once through its callback, and then
   continues. The helper is **not** stopped or restarted.
+- P0 flush-race fix: only inputs submitted before the generation increment
+  belong to the flush. Inputs enqueued while the flush waits (they already
+  carry the new generation) remain in the queue for the next helper stream
+  and are counted as `kept_in`. The host flush-race test checks `kept_in=1`
+  and a frame from generation 1.
+- Feeder null-buffer balancing is handled in the worker loop, and the
+  FLUSH-marker write blocks SIGPIPE.
 - The reader reads the frame header first and only then asks for an output
   buffer, so old-generation payloads can be dropped without a buffer.
 - The FLUSH marker is written with SIGPIPE temporarily blocked, so a dead
@@ -106,7 +113,7 @@ with `sub r2, r3, #15; cmp r2, #45; bhi error`, accepting every integer from
 | Check | Result |
 |---|---|
 | `h264sb` host test groups | **9/9 PASS** |
-| Shim host self-test with deterministic fake helper | **3/3 PASS** |
+| Shim host self-test with deterministic fake helper | **4/4 PASS** (flush-race included: input submitted during flush stays queued, `kept_in=1`, frame gen=1) |
 | Shim + `h264sb`, QEMU, 800x480, 60 frames | **60/60**, all FNV hashes identical to the validated baseline |
 | QEMU flush / mid-GOP test | one helper process; 24/24 inputs returned; 10 zero-length outputs; 10 frames before flush; P-frames continue mid-GOP; IDR restart after a second flush with identical hash |
 | maxFPS parser, QEMU ARM | 15/20/25/30/60 accepted; 10/14/61 rejected |
@@ -121,7 +128,7 @@ Logs and evidence are private and not in this repository.
 
 | Artifact | SHA-256 |
 |---|---|
-| `libnvomx.so` | `3230330223b0d50038ef780d27e7b3016e64df1440369a64ace4dbc6ed1bd7b7` |
+| `libnvomx.so` | `879bcc399db0676fc543a716e17009f4deac6470827a50f977714562a0c92b35` |
 | `h264sb` | `651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7` |
 | maxFPS daemon | `0de528afa8045b44db60e25ad1c06a5f64285763bff576231102f90631052553` |
 | `vmost_bridge` | `d89a737011047233e46db431d68b99d38650724e8148ebceb035f9253981b11b` |
@@ -158,14 +165,26 @@ Optional FFmpeg variables: `FFMPEG_MUSL_PREFIX`, `FFMPEG_TARBALL`,
 ## Known limitations
 
 1. **Live test pending** with the new helper/shim pair on the F31 HU.
-2. **No helper auto-restart** on unexpected helper exit.
-3. **No audio**: see [AUDIO.md](AUDIO.md); volume binding is open.
-4. **No runtime mode change**: fixed 800x480 and I420; a mid-stream format
+2. **No audio**: see [AUDIO.md](AUDIO.md); volume binding is open. Source
+   rate must be captured live; 48 kHz -> 44.1 kHz uses linear 16-bit
+   interpolation with saturation, no antialias/dither (not transparent).
+3. **No runtime mode change**: fixed 800x480 and I420; a mid-stream format
    change needs a daemon restart.
-5. **No dropped-frame accounting.**
-6. **No hardware-decoder fallback.**
-7. **vMOST auto reboot risk** remains on the daemon's vMOST auto path; the
+4. **No dropped-frame accounting.**
+5. **No hardware-decoder fallback.**
+6. **vMOST auto reboot risk** remains on the daemon's vMOST auto path; the
    explicit bridge modes exist to avoid it.
+
+Open residual risks in the shim/helper (not fixed, not claimed as resolved):
+
+- helper auto-restart after unexpected exit;
+- callbacks on Stop/Idle;
+- 5-second timeout recovery;
+- missing multi-AU splitting;
+- 0-byte ENDOFFRAME records;
+- SPS/PPS staging edge cases;
+- non-IDR sync after flush;
+- missing command mutex.
 
 ## Evidence
 

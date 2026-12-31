@@ -19,7 +19,7 @@ new decoder generation described below.
 | Check | Result |
 |---|---|
 | `h264sb` host test groups (protocol, fragmentation, flush/generation, errors, threads, EOF, config staging, protocol errors) | **9/9 PASS** |
-| Shim host self-test with deterministic fake helper | **3/3 PASS**: input dedupe, output dedupe, flush keeps helper and discards old generations |
+| Shim host self-test with deterministic fake helper | **4/4 PASS**: input dedupe, output dedupe, flush keeps helper and discards old generations, flush-race (input submitted during flush stays queued, `kept_in=1`, frame gen=1) |
 | Shim + `h264sb`, QEMU (Cortex-A15, 800x480, 60 frames) | **60/60 frames**, all 60 FNV hashes identical to the validated baseline |
 | QEMU flush / mid-GOP test | one helper process; 24/24 inputs returned; 10 zero-length outputs; 10 frames before flush; P-frames mid-GOP continue after flush; IDR restart after a second flush with identical hash |
 | maxFPS parser, QEMU (ARM Linux) | 15/20/25/30/60 -> exit 0; 10/14/61 -> `invalid --max-fps (expected 15 to 60)`, exit 2 |
@@ -44,7 +44,7 @@ or the HMI/GLES load. Logs and evidence remain private.
 - FFmpeg 7.1.1 ARMv7/musl build script plus `build_h264sb.sh` rebuilds
   `h264sb` byte-identically (`651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7`).
 - A fresh `libnvomx.so` rebuild differs from the tested binary
-  (`3230330223...`) only in debug information; all allocated, executable and
+  (`879bcc399d...`) only in debug information; all allocated, executable and
   writable ELF sections were byte-identical. Use
   `--allow-unverified-decoder` for a local rebuild.
 - `ssh-install/carplay130.py` was exercised end-to-end against a simulated
@@ -61,7 +61,10 @@ or the HMI/GLES load. Logs and evidence remain private.
 - **Audio and volume:** no working CarPlay audio. Source rate, channel count,
   resampling behaviour and physical volume binding must be measured live;
   volume binding through AudioProcess/A4A focus (DSI) is not implemented.
-- **Helper auto-restart** after unexpected helper exit.
+- **Open shim/helper residual risks (not fixed):** helper auto-restart;
+  callbacks on Stop/Idle; 5-second timeout recovery; missing multi-AU
+  splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after
+  flush; missing command mutex.
 - **Session stability and latency:** the earlier resets/crashes (Blitzer
   correlation) and high latency remain to be re-evaluated.
 - **Head-unit reboot risk** with the daemon's vMOST auto mode remains.

@@ -8,7 +8,9 @@ new decoder generation is offline-tested only; the live F31 test is pending.
   record, 32-byte output record; AU/FLUSH; generation/PTS).
 - `src/swomx.c` -> `libnvomx.so`: legacy OMX IL shim for
   `OMX.Nvidia.h264.decode`; starts `h264sb`, sends framed AUs, handles
-  buffer ownership/dedupe, FLUSH generations and SIGPIPE protection, and
+  buffer ownership/dedupe, FLUSH generations (including the P0 flush-race
+  fix: inputs submitted during a flush for the next generation stay queued,
+  `kept_in`), feeder null-buffer balancing and SIGPIPE protection, and
   returns I420 frames through `FillBufferDone`.
 - `src/h264sb.c` -> `h264sb`: static ARMv7 soft-float FFmpeg/libavcodec
   helper. Reads framed access units/FLUSH from stdin, holds SPS/PPS for the
@@ -63,7 +65,7 @@ Outputs go to `build/`: `h264sb`, `libnvomx.so`, `omx_test`,
 Rebuild checks: `h264sb` is byte-identical
 (`651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7`);
 the tested `libnvomx.so` is
-`3230330223b0d50038ef780d27e7b3016e64df1440369a64ace4dbc6ed1bd7b7`. A
+`879bcc399db0676fc543a716e17009f4deac6470827a50f977714562a0c92b35`. A
 fresh shim differs only in debug sections (allocated/executable/writable
 sections verified identical); use `--allow-unverified-decoder` with
 `ssh-install/carplay130.py`.
@@ -110,8 +112,9 @@ optionally followed by `--audio-alloc SOURCE EDSP HANDLE` or
 ## Offline validation
 
 - `h264sb` host tests: 9/9 pass.
-- Shim host self-test: 3/3 pass (input/output dedupe, flush keeps helper and
-  discards old generations).
+- Shim host self-test: 4/4 pass (input/output dedupe, flush keeps helper and
+  discards old generations; flush-race keeps an input submitted during the
+  flush, `kept_in=1`, frame gen=1).
 - QEMU shim + helper: 60/60 frames, hashes identical to the validated
   baseline.
 - QEMU flush/mid-GOP: one helper; 24/24 inputs returned; inline P-frames
@@ -122,5 +125,8 @@ optionally followed by `--audio-alloc SOURCE EDSP HANDLE` or
 See [../docs/SOFTWARE-DECODER.md](../docs/SOFTWARE-DECODER.md),
 [../docs/AUDIO.md](../docs/AUDIO.md) and
 [../docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md). Known issues: live test
-pending, no helper auto-restart, no audio/volume binding, vMOST auto reboot
-risk unchanged, maxFPS range 15..60 only.
+pending; open residual risks (helper auto-restart, callback on Stop/Idle,
+5-second timeout recovery, missing multi-AU splitting, 0-byte ENDOFFRAME,
+SPS/PPS staging, non-IDR sync after flush, missing command mutex); no
+audio/volume binding; vMOST auto reboot risk unchanged; maxFPS range 15..60
+only.

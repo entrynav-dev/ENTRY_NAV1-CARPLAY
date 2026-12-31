@@ -28,11 +28,20 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   vMOST auto mode remains; use the explicit bridge modes instead.
 - **No audio / volume not solved.** CarPlay sessions have no working audio.
   The path carries 16-bit stereo LPCM (no AAC/Opus); the current JACK/ALSA
-  sink runs at 44.1 kHz. The source rate and volume binding still have to be
-  verified live. The direct Evo path is a physical diagnostic path; volume
-  binding through AudioProcess / HMI A4A focus (DSI) is not implemented.
-- **Helper auto-restart is missing.** The shim keeps the helper alive across
-  FLUSH, but if `h264sb` exits unexpectedly there is no automatic restart.
+  sink runs at 44.1 kHz. The source rate still has to be captured live. If
+  the phone sends 48 kHz, the daemon resamples to 44.1 kHz using linear
+  16-bit interpolation with saturation, without antialiasing or dithering;
+  that is not transparent. The ALSA tee capture (correct S16_LE
+  interpretation) shows RMS about 9240 and 0.0034 % full-scale samples.
+  Volume binding through AudioProcess / HMI A4A focus (DSI) is still open;
+  the direct Evo path is a physical diagnostic path only. The exact volume
+  statement awaits completion of the audio-route work.
+- **Open shim/helper residual risks (not fixed):** helper auto-restart;
+  callback on Stop/Idle; 5-second timeout recovery; missing multi-AU
+  splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after
+  flush; missing command mutex. The new P0 flush-race fix keeps inputs
+  submitted during a FLUSH for the next generation (`kept_in`), but these
+  listed risks remain open and are not claimed as fixed.
 - **Not persistent and not installer-integrated.** The working chain is
   staged under `/tmp/carplay130-sw` and is lost on reboot. The 0.10.0
   installer in [`installer/`](installer/) is an earlier route; it has not
@@ -53,7 +62,7 @@ Current details are in [docs/TEST-STATUS.md](docs/TEST-STATUS.md) and
 | Check | Result |
 |---|---|
 | `h264sb` host test groups (protocol, fragmentation, flush/generation, errors, threads, EOF, config staging, protocol errors) | **9/9 PASS** |
-| Shim host self-test with deterministic fake helper | **3/3 PASS** (input dedupe, output dedupe, flush keeps helper and discards old generations) |
+| Shim host self-test with deterministic fake helper | **4/4 PASS** (input dedupe, output dedupe, flush keeps helper and discards old generations, flush-race: input submitted during flush stays queued, `kept_in=1`, frame gen=1) |
 | Shim + `h264sb`, QEMU (800x480, 60 frames) | **60/60 frames**, all 60 FNV hashes identical to the validated baseline |
 | QEMU flush / mid-GOP test | one helper process; 24/24 inputs returned; 10 zero-length outputs; 10 pre-flush frames; P-frames mid-GOP continue after flush; IDR restart after a second flush with identical hash |
 | maxFPS parser, QEMU (ARM Linux) | 15/20/25/30/60 accepted (exit 0); 10/14/61 rejected with `invalid --max-fps (expected 15 to 60)` (exit 2) |
@@ -66,7 +75,7 @@ Final offline-validated hashes:
 
 | Artifact | SHA-256 |
 |---|---|
-| `libnvomx.so` (shim) | `3230330223b0d50038ef780d27e7b3016e64df1440369a64ace4dbc6ed1bd7b7` |
+| `libnvomx.so` (shim) | `879bcc399db0676fc543a716e17009f4deac6470827a50f977714562a0c92b35` |
 | `h264sb` | `651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7` |
 | maxFPS-patched daemon | `0de528afa8045b44db60e25ad1c06a5f64285763bff576231102f90631052553` |
 | `vmost_bridge` | `d89a737011047233e46db431d68b99d38650724e8148ebceb035f9253981b11b` |
@@ -113,8 +122,9 @@ Details and paths are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
    `bridgeproto.h`) to `h264sb` over a pipe; the helper returns framed I420
    frames (32-byte header) through the daemon's `FillBufferDone` path.
 3. On FLUSH the helper is kept alive, its decoder reference state is kept,
-   the shim increments the generation and discards late frames; binary
-   ownership and duplicate OMX calls are tracked.
+   the shim increments the generation and discards late frames; inputs
+   submitted during the flush for the next generation remain queued
+   (`kept_in`). Binary ownership and duplicate OMX calls are tracked.
 4. `vmost_bridge` converts iDrive controller events into RHMI `term_key`
    lines. Its optional `--audio-alloc` / `--audio-dealloc` modes send explicit
    FBlock 0xF4 Evo/dealloc messages; the legacy `audio` argument is inert.

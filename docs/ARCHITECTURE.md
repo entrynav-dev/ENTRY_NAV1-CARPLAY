@@ -70,7 +70,9 @@ The tested daemon uses the old 96-byte `OMX_PARAM_PORTDEFINITIONTYPE` of the
   flag. Duplicate `EmptyThisBuffer`/`FillThisBuffer` calls are ignored.
 - FLUSH increments the generation, keeps the helper alive and its decoder
   reference state intact, and returns each buffer at most once. Late
-  old-generation frames are discarded. FLUSH writes block SIGPIPE.
+  old-generation frames are discarded. Inputs submitted during FLUSH for the
+  next generation stay queued (`kept_in`); the flush-race test expects
+  `kept_in=1` and a generation-1 frame. FLUSH writes block SIGPIPE.
 - Unexpected helper exit currently ends the reader; there is no automatic
   helper restart.
 
@@ -82,8 +84,8 @@ writes exactly that layout.
 
 The framed-protocol generation is currently verified offline:
 
-1. **Host tests**: `h264sb` 9/9 groups; shim 3/3 self-tests; audio bridge
-   26/26 checks.
+1. **Host tests**: `h264sb` 9/9 groups; shim 4/4 self-tests including
+   flush-race; audio bridge 26/26 checks.
 2. **QEMU**: shim + helper 60/60 frames with hashes identical to the
    validated baseline; flush/mid-GOP test with one helper process, P-frames
    continuing after flush and an IDR restart after a second flush.
@@ -167,7 +169,10 @@ warning and sends nothing. Only one audio action per invocation.
   risk remains.
 - No audio in CarPlay sessions. Direct Evo allocation is a physical
   diagnostic; AudioProcess/HMI A4A volume focus (DSI) is not implemented.
-- Helper auto-restart after unexpected exit is missing.
+- Open residual risks (not fixed): helper auto-restart after unexpected
+  exit; callbacks on Stop/Idle; 5-second timeout recovery; missing multi-AU
+  splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after
+  flush; missing command mutex.
 - Earlier live decoder showed visible H.264 artifacts and high latency;
   re-measure with the new generation.
 

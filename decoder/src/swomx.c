@@ -757,8 +757,9 @@ static void deadline_in(struct timespec *ts, long seconds)
 static int flush_worker(Shim *s)
 {
     Node *in_left = NULL, *out_left = NULL, *n;
+    Node *in_left_tail = NULL, *keep_in_head = NULL, *keep_in_tail = NULL;
     uint32_t gen;
-    int returned_in = 0, returned_out = 0;
+    int returned_in = 0, returned_out = 0, kept_in = 0;
     int timed_out = 0;
     int rc;
 
@@ -776,14 +777,34 @@ static int flush_worker(Shim *s)
             }
         }
     }
-    in_left = s->in_head;
-    s->in_head = s->in_tail = NULL;
+    /*
+     * Only inputs submitted before generation++ belong to this flush.
+     * Inputs can be enqueued while we wait for worker-owned buffers (the
+     * feeder is paused by s->flushing); those carry the new generation and
+     * must stay queued for the next helper stream, especially an SPS/PPS+IDR.
+     */
+    while (s->in_head) {
+        Node *cur = s->in_head;
+        BufRec *r;
+        s->in_head = cur->next;
+        cur->next = NULL;
+        r = find_rec_locked(s, cur->hdr);
+        if (r && r->gen >= gen) {
+            if (keep_in_tail) keep_in_tail->next = cur;
+            else keep_in_head = cur;
+            keep_in_tail = cur;
+            kept_in++;
+        } else {
+            if (r) r->state = BUF_STATE_CLIENT;
+            if (in_left_tail) in_left_tail->next = cur;
+            else in_left = cur;
+            in_left_tail = cur;
+        }
+    }
+    s->in_head = keep_in_head;
+    s->in_tail = keep_in_tail;
     out_left = s->out_head;
     s->out_head = s->out_tail = NULL;
-    for (n = in_left; n; n = n->next) {
-        BufRec *r = find_rec_locked(s, n->hdr);
-        if (r) r->state = BUF_STATE_CLIENT;
-    }
     for (n = out_left; n; n = n->next) {
         BufRec *r = find_rec_locked(s, n->hdr);
         if (r) r->state = BUF_STATE_CLIENT;
@@ -814,8 +835,8 @@ static int flush_worker(Shim *s)
     s->flushing = 0;
     pthread_cond_broadcast(&s->cv);
     pthread_mutex_unlock(&s->lock);
-    shim_log("flush: kept helper, gen=%u marker_rc=%d returned in=%d out=%d timed_out=%d",
-             (unsigned)gen, rc, returned_in, returned_out, timed_out);
+    shim_log("flush: kept helper, gen=%u marker_rc=%d returned in=%d out=%d kept_in=%d timed_out=%d",
+             (unsigned)gen, rc, returned_in, returned_out, kept_in, timed_out);
     return 0;
 }
 

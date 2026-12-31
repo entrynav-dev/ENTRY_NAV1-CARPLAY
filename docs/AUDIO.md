@@ -12,14 +12,19 @@ Status: 2026-12-31, offline analysis. No live car result is claimed here.
   `JACKS_USE_CMDLINE='jackd ... -r44100 -p512 -n4'`. The A4A client outputs
   are 16-bit signed mono.
 - The AirPlay setup decoder can accept several audio format masks (for
-  example 44.1 kHz stereo by default and 48 kHz stereo for mask 0x4000). If
-  the iPhone negotiates a rate other than 44.1 kHz, the daemon resamples to
-  the 44.1 kHz sink. The rate the iPhone actually negotiates in a live session
-  is not yet captured; verify it during the next car test.
-- A previous capture from the ALSA `tee` path contained non-silent stereo
-  PCM. Earlier RMS figures in the project notes were computed from a
-  byte-swapped interpretation of the S16_LE data and are wrong; do not use
-  them. Correct values and capture details remain in the private analysis.
+  example 44.1 kHz stereo by default and 48 kHz stereo for mask 0x4000). The
+  rate the iPhone actually negotiates in a live session is not yet captured;
+  capture it during the next car test.
+- If the input rate differs from the 44.1 kHz sink (for example a 48 kHz
+  source), the daemon resamples with linear 16-bit interpolation and
+  saturation, without antialiasing or dithering. That is not a transparent
+  conversion; verify it with a known test signal once routing works.
+- The ALSA `tee` capture, correctly interpreted as S16_LE stereo at 44.1 kHz,
+  contains non-silent audio with RMS about 9240 (~-11 dBFS) and 0.0034 %
+  full-scale samples. That indicates rare full-scale peaks rather than
+  pervasive clipping, but it does not establish the iPhone source rate or
+  resampler transparency. Earlier RMS figures computed from a byte-swapped
+  interpretation are wrong and must not be used.
 
 ## Routing: direct Evo path vs AudioProcess focus
 
@@ -39,7 +44,8 @@ From the firmware analysis:
   establish the volume binding. Volume is bound through the AudioProcess /
   HMI A4A focus path (DSI). A standalone DSI focus client has not been built;
   DSI serialization, component IDs and the numeric A4A source/sink IDs are
-  still open. Which path will work on the car is unresolved.
+  still open. Which path will work on the car is unresolved; the exact
+  volume statement follows the audio-route work.
 
 ## `vmost_bridge` audio options (diagnostic, gated)
 
@@ -74,7 +80,8 @@ safe live parameters.
 1. Capture the negotiated audio sample rate and channel count from the
    iPhone's AirPlay SETUP exchange.
 2. Verify whether the direct Evo allocation reaches the speakers; if not,
-   build the AudioProcess/A4A focus path.
+   build the AudioProcess/A4A focus path. The volume-focus question is still
+   open and is not settled by the bridge tests.
 3. Verify the physical volume control and the vehicle volume UI during
    CarPlay. If they do not react, focus/remote-app integration is still
    missing.

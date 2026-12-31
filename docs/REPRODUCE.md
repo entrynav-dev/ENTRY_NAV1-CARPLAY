@@ -32,7 +32,7 @@ Do not run this on a car you cannot recover.
 3. `libnvomx.so` and `h264sb` built from `decoder/` (see
    [SOFTWARE-DECODER.md](SOFTWARE-DECODER.md)). The final offline-validated
    binaries have SHA-256:
-   - `libnvomx.so`: `3230330223b0d50038ef780d27e7b3016e64df1440369a64ace4dbc6ed1bd7b7`
+   - `libnvomx.so`: `879bcc399db0676fc543a716e17009f4deac6470827a50f977714562a0c92b35`
    - `h264sb`: `651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7`
    The decoder generation is offline-tested only; the live test with this
    pair is pending.
