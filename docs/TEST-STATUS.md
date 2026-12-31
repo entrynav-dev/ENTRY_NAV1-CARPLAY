@@ -2,115 +2,73 @@
 
 Status date: 2026-12-31 (CET). Test vehicle: BMW F31 LCI 2018, EntryNav1
 (`HU_ENTRYNAV`), SW `130.026.001`, 800x480 display, root SSH. Only this one
-vehicle was used.
+vehicle was used for live tests.
 
-## Verified on hardware or in emulation
+## Live status (older decoder build)
 
-### Daemon patches
+The earlier live test used an older software decoder. It produced visible
+CarPlay video with the 130 HMI plugin, but with visible H.264 artifacts, no
+audio, high latency and frequent session resets/crashes. Resets were often
+correlated with the Blitzer speed-camera app auto-starting over CarPlay; the
+cause is not isolated. Occasional head-unit reboots were observed during
+audio experiments. None of these live symptoms has been re-tested with the
+new decoder generation described below.
 
-- The original 130.026.001 bundle daemon hashes to
-  `43546736dfa797323bab3082f38487b52a093b50cd77cf75ae879308be561fbe`.
-  `daemon-patch/patch_130_daemon.py` reproduces the v2 hash
-  `0d96b2c800e4f4d5519126868325e3cda2e192f8b9f1d6004c2795bc5dce2695`,
-  and `patch_130_daemon_alloc4m.py` reproduces
-  `d3a67768538dfbb63db68d506ff0ce322035efe5747710488d9b1dbc90107f26`,
-  the daemon used in the 2026-12-31 tests. Both scripts check the input and
-  output hashes.
-- The two scripts were validated against the bundle daemon. The daemon
-  binaries themselves are not distributed here.
+## Offline verification (new decoder generation, 2026-12-31)
 
-### Software-decoder chain
+| Check | Result |
+|---|---|
+| `h264sb` host test groups (protocol, fragmentation, flush/generation, errors, threads, EOF, config staging, protocol errors) | **9/9 PASS** |
+| Shim host self-test with deterministic fake helper | **3/3 PASS**: input dedupe, output dedupe, flush keeps helper and discards old generations |
+| Shim + `h264sb`, QEMU (Cortex-A15, 800x480, 60 frames) | **60/60 frames**, all 60 FNV hashes identical to the validated baseline |
+| QEMU flush / mid-GOP test | one helper process; 24/24 inputs returned; 10 zero-length outputs; 10 frames before flush; P-frames mid-GOP continue after flush; IDR restart after a second flush with identical hash |
+| maxFPS parser, QEMU (ARM Linux) | 15/20/25/30/60 -> exit 0; 10/14/61 -> `invalid --max-fps (expected 15 to 60)`, exit 2 |
+| Audio bridge, host | **26/26 PASS**: exact Evo/dealloc bytes, F4 server model, reply parsing, CLI validation, legacy `audio` mode sends nothing |
+| Audio bridge, ARM | cross-build succeeds (hash `d89a737011047233e46db431d68b99d38650724e8148ebceb035f9253981b11b`) |
 
-| Item | Evidence level | Result |
-|---|---|---|
-| `h264sb` on a 60-frame 800x480 High Profile CABAC/8x8 clip | head unit | 60 frames, exactly 34,560,000 bytes, exit 0 |
-| Same helper under QEMU ARM | emulation | same output size, exit 0 |
-| Shim + helper under QEMU with a static musl direct-link client | emulation | 60/60 frames, clean Idle/Loaded teardown |
-| Shim + helper on the head unit with `omx_test` | head unit | 60/60 frames, 576,000 bytes each, hashes identical to QEMU |
-| Visual content of decoded frames 0 and 30 | head unit | real test picture, not black |
-| 130 daemon loads the shim and starts the helper | head unit, no phone | shim mapped, 10 input + 10 output buffers, `video: backend=1 ready (800x480)` |
-| OMX flush test (`omx_flush_test`) | test client | exercised flushes while buffers were held; decoding worked afterwards |
-| Real phone session with 130 daemon, 130 HMI plugin and shim | head unit | video became visible |
+The QEMU runs use an Alpine ARMv7 kernel, `qemu-system-arm -M virt -cpu
+cortex-a15` and a static direct link of shim and client. They do not replace
+a test of the dynamically loaded glibc `libnvomx.so`, the real iPhone stream
+or the HMI/GLES load. Logs and evidence remain private.
 
-Decode speed benchmark (FFmpeg CLI, not the full session): 42.4 fps
-(1 thread) and 61.2 fps (2 threads) on a low-motion 800x480 clip; 25.7 and
-41.0 fps on `testsrc2`. This does not demonstrate acceptable end-to-end
-latency.
+## Daemon patches
 
-### Publication-time rebuild and SSH-tool checks (2026-12-31)
+- Original bundle daemon `43546736...` -> v2 `0d96b2c8...` ->
+  alloc4m `d3a67768...` -> maxFPS `0de528afa8045b44db60e25ad1c06a5f64285763bff576231102f90631052553`.
+- Each script verifies its input and output hashes and never modifies the
+  input. The maxFPS step was tested in QEMU for the accepted and rejected
+  boundary values.
 
-- The FFmpeg 7.1.1 ARMv7/musl cross-build script and `build_h264sb.sh`
-  rebuilt `h264sb` byte-identically (SHA-256
-  `1a9c2d7c22f78a4cb6a83482f48c3354ecdb499191eff308f88d5b6a2a73e398`).
-- A fresh `libnvomx.so` rebuild differed from the tested binary only in debug
-  information: all allocated, executable and writable ELF sections were
-  byte-identical. Use `--allow-unverified-decoder` to accept a local rebuild.
+## Publication-time checks (this repository)
+
+- FFmpeg 7.1.1 ARMv7/musl build script plus `build_h264sb.sh` rebuilds
+  `h264sb` byte-identically (`651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7`).
+- A fresh `libnvomx.so` rebuild differs from the tested binary
+  (`3230330223...`) only in debug information; all allocated, executable and
+  writable ELF sections were byte-identical. Use
+  `--allow-unverified-decoder` for a local rebuild.
 - `ssh-install/carplay130.py` was exercised end-to-end against a simulated
-  SSH remote (upload, patching, start, session wait, plugin install, status,
-  cleanup) and its remote scripts passed `sh -n`. It has **not** yet been run
-  end-to-end against a real head unit as this packaged script; the underlying
-  command sequence is the one tested on the car on 2026-12-31.
-
-### Native `carplay-en1` route (not the working chain)
-
-The native `en1_carplay` build replaces the EntryEvo HAL of upstream
-`entry-carplay` with EntryNav1 display/touch/knob code. Reported in the
-project log on 2026-12-30:
-
-- The shipped payload had been built with NEON and crashed on the test
-  unit's Cortex-A9 with `undefined instruction`; a NEON-free build passed
-  the Apple authentication coprocessor probe (chip version 0x03, protocol
-  2.0, 908-byte certificate).
-- The display pipeline reached EOS with a test clip after adding complete
-  H.264 caps and a smaller source blocksize. Physical visibility of that
-  clip was not established (display backlight was off during the tests), and
-  the EntryNav2 HMI plugin is not a drop-in EntryNav1 fix.
-
-It is included for completeness. It is not the chain that produced the
-visible CarPlay video reported in the README.
-
-### Installer 0.10.0
-
-- The release was field-tested once on a different, unsupported vehicle
-  reporting software `130.008.003`. CarPlay was not installed there; the
-  vehicle was left with HUTR `01` written and no restore lock. That run is
-  not evidence for a supported `130.026.001` or `130.016.001` car.
-- The source tree includes unit and mock tests that cover state-machine,
-  coding and error paths, but those tests are not published here and mock
-  tests do not prove a vehicle.
-- The installer's release binaries, coding keys, exploit assets and the
-  current software-decoder chain are not part of this repository.
+  SSH remote (upload, three-stage daemon patch, start with `--maxfps`,
+  session wait, plugin install, status, cleanup) and its remote scripts
+  passed `sh -n`. **It has not been run end-to-end against a real head unit
+  as this packaged script**; the underlying command sequence comes from the
+  2026-12-31 project automation and the offline commands above.
 
 ## Not verified / open
 
-- **Audio:** no working CarPlay audio. Routing experiments with JACK, ALSA
-  and vMOST have not produced a verified end-to-end result. Microphone,
-  calls and Siri are untested.
-- **Stability:** frequent/repeated session resets and crashes. A correlation
-  with the Blitzer speed-camera app auto-starting over CarPlay was observed
-  but the cause is not isolated.
-- **Head-unit reboots:** occasional reboots during audio experiments; cause
-  not fully isolated.
-- **Latency:** high; no measurement that would predict usability.
-- **Persistence:** the working chain is staged in `/tmp` and disappears on
-  reboot. No persistent install, service unit, HMI plugin deployment or
-  narrow permanent firewall rule has been implemented for it.
-- **Display formats:** only 800x480 I420 was tested. Other resolutions,
-  colour formats and mid-stream format changes are untested.
-- **Other phones and software:** other phone models, iOS versions, other
-  EntryNav1 software versions and other screen variants are untested.
-- **Long sessions and edge cases:** calls, Siri, reverse camera, app
-  switching, long-duration sessions and repeated reconnect are untested.
-- **Installer on a supported car:** automatic coding, readback
-  verification, restore/rollback, the second service test, the one-port
-  cable swap, the OBD2 reset, the DLT boot race and the FLIC path on a
-  supported `130.026.001` car remain unproven. The FLIC path was never run on
-  real hardware.
-- **Native `carplay-en1` on hardware:** not run end-to-end on a head unit.
-
-## Evidence handling
-
-Logs, frame dumps, test clips and device output from the project tests are
-kept privately and are not published. They contain device-specific data
-(session identifiers, network addresses and phone details). Only sanitized
-findings and sources are in this repository.
+- **Live test of the new decoder pair** on the F31 HU (including real iPhone
+  H.264 stream, glibc dynamic loading, HMI/GLES load, latency and stability).
+- **Audio and volume:** no working CarPlay audio. Source rate, channel count,
+  resampling behaviour and physical volume binding must be measured live;
+  volume binding through AudioProcess/A4A focus (DSI) is not implemented.
+- **Helper auto-restart** after unexpected helper exit.
+- **Session stability and latency:** the earlier resets/crashes (Blitzer
+  correlation) and high latency remain to be re-evaluated.
+- **Head-unit reboot risk** with the daemon's vMOST auto mode remains.
+- **Persistence:** the chain lives in `/tmp`; no service unit or permanent
+  firewall rule is installed.
+- **Display formats:** only 800x480 I420; no runtime format change.
+- **Other phones / SW versions / screen sizes / long sessions:** untested.
+- **Installer 0.10.0 and FLIC/HUTR=0 routes:** still unproven on a supported
+  car and never run on real hardware respectively.
+- **Native `carplay-en1` route:** not run end-to-end on a head unit.

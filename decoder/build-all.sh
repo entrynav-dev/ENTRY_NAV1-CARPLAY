@@ -23,8 +23,8 @@ echo
 echo "Decoder binaries are in $here/build:"
 ls -l "$here/build/h264sb" "$here/build/libnvomx.so" "$here/build/omx_test" \
       "$here/build/omx_test_musl" "$here/build/omx_flush_test" "$here/build/vmost_bridge"
-expected_h264sb=1a9c2d7c22f78a4cb6a83482f48c3354ecdb499191eff308f88d5b6a2a73e398
-expected_libnvomx=2c28cebd8f4fe50e2249d4ad0516058902d0a09c54cd438c7a9f25e88e4154c6
+expected_h264sb=651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7
+expected_libnvomx=3230330223b0d50038ef780d27e7b3016e64df1440369a64ace4dbc6ed1bd7b7
 if command -v sha256sum >/dev/null 2>&1; then
     got_h=$(sha256sum "$here/build/h264sb" | awk '{print $1}')
     got_l=$(sha256sum "$here/build/libnvomx.so" | awk '{print $1}')

@@ -207,6 +207,80 @@ static int send_state(uint32_t state, const char *name, int timeout_s)
     return waited;
 }
 
+#define MAX_NALS 2048
+
+typedef struct {
+    size_t start;
+    int type;
+} NalSpan;
+
+typedef struct {
+    size_t off;
+    size_t len;
+    uint32_t flags;
+} AuSpan;
+
+/* The testsrc clip is single-slice: one VCL NAL per picture.  Non-VCL NALs
+   between two pictures are attached to the following picture, matching the
+   daemon's one-complete-access-unit-per-input-buffer mode. */
+static int split_aus(const uint8_t *d, size_t n, AuSpan **out, int *out_count)
+{
+    NalSpan nals[MAX_NALS];
+    int vcl[MAX_NALS];
+    int nn = 0, nv = 0, v;
+    size_t i = 0;
+    AuSpan *aus;
+
+    while (i + 3 < n) {
+        size_t sc_len, hdr;
+        if (d[i] == 0 && d[i + 1] == 0 && d[i + 2] == 1) {
+            sc_len = 3;
+        } else if (i + 3 < n && d[i] == 0 && d[i + 1] == 0 &&
+                   d[i + 2] == 0 && d[i + 3] == 1) {
+            sc_len = 4;
+        } else {
+            i++;
+            continue;
+        }
+        hdr = i + sc_len;
+        if (hdr >= n)
+            break;
+        if (nn >= MAX_NALS)
+            return -1;
+        nals[nn].start = i;
+        nals[nn].type = d[hdr] & 0x1f;
+        if (nals[nn].type >= 1 && nals[nn].type <= 5)
+            vcl[nv++] = nn;
+        nn++;
+        i = hdr + 1;
+    }
+    if (nv == 0)
+        return -1;
+    aus = calloc((size_t)nv, sizeof(*aus));
+    if (!aus)
+        return -1;
+    for (v = 0; v < nv; v++) {
+        int cur = vcl[v];
+        size_t start;
+        if (v == 0) {
+            start = nals[0].start;
+        } else {
+            int prev = vcl[v - 1];
+            int k = prev + 1;
+            while (k < cur && !(nals[k].type >= 1 && nals[k].type <= 5))
+                k++;
+            start = (k < cur) ? nals[k].start : nals[cur].start;
+            aus[v - 1].len = start - aus[v - 1].off;
+        }
+        aus[v].off = start;
+        aus[v].flags = (nals[cur].type == 5) ? 0x30u : 0x10u;
+    }
+    aus[nv - 1].len = n - aus[nv - 1].off;
+    *out = aus;
+    *out_count = nv;
+    return 0;
+}
+
 int main(int argc, char **argv)
 {
     void *lib = NULL;
@@ -217,6 +291,8 @@ int main(int argc, char **argv)
     FILE *fc;
     BufHdr *in[10], *out[10];
     int i, rc;
+    AuSpan *aus = NULL;
+    int naus = 0, pass, ai, feed_abort = 0;
     int expect;
     Callbacks cbs;
     struct timespec deadline;
@@ -343,23 +419,16 @@ int main(int argc, char **argv)
     clip_len = ftell(fc);
     fseek(fc, 0, SEEK_SET);
     if (clip_len <= 0) return 8;
-    clip = malloc((size_t)clip_len * 2 + 16);
+    clip = malloc((size_t)clip_len);
     if (!clip) return 8;
     if (fread(clip, 1, (size_t)clip_len, fc) != (size_t)clip_len) return 8;
     fclose(fc);
-    /* Two copies let the streaming decoder flush the last frames without EOF.
-       The AUD NAL is a valid boundary and does not change picture content. */
-    memcpy(clip + clip_len, clip, (size_t)clip_len);
-    {
-        static const uint8_t aud[6] = {0, 0, 0, 1, 0x09, 0xf0};
-        memcpy(clip + (size_t)clip_len * 2, aud, sizeof(aud));
+    if (split_aus(clip, (size_t)clip_len, &aus, &naus) != 0) {
+        fprintf(stderr, "[test] could not split clip into access units\n");
+        return 8;
     }
-    memcpy(in[0]->pBuffer, clip, (size_t)clip_len * 2 + 6);
-    in[0]->nFilledLen = (uint32_t)((size_t)clip_len * 2 + 6);
-    in[0]->nOffset = 0;
-    in[0]->nFlags = 0x30;            /* keyframe */
-    fprintf(stderr, "[test] feeding %u bytes (%ld bytes clip x2 + AUD)\n",
-            (unsigned)in[0]->nFilledLen, clip_len);
+    fprintf(stderr, "[test] clip %ld bytes split into %d single-slice AUs\n",
+            clip_len, naus);
 
     pthread_mutex_lock(&g_mu);
     g_expect = (unsigned)expect;
@@ -372,8 +441,56 @@ int main(int argc, char **argv)
         snprintf(hp, sizeof(hp), "%s/hashes.txt", g_outdir);
         g_hashes = fopen(hp, "w");
     }
-    rc = g_m->EmptyThisBuffer(g_h, in[0]);
-    fprintf(stderr, "[test] EmptyThisBuffer -> 0x%x\n", (unsigned)rc);
+    for (pass = 0; pass < 2 && !feed_abort; pass++) {
+        for (ai = 0; ai < naus; ai++) {
+            unsigned before_empty;
+            int done;
+            struct timespec fts;
+            pthread_mutex_lock(&g_mu);
+            if (g_fill_count >= (unsigned)expect) {
+                pthread_mutex_unlock(&g_mu);
+                break;
+            }
+            before_empty = g_empty_done;
+            pthread_mutex_unlock(&g_mu);
+            if (aus[ai].len > in[0]->nAllocLen) {
+                fprintf(stderr, "[test] AU %d too large: %zu\n", ai, aus[ai].len);
+                feed_abort = 1;
+                break;
+            }
+            memcpy(in[0]->pBuffer, clip + aus[ai].off, aus[ai].len);
+            in[0]->nFilledLen = (uint32_t)aus[ai].len;
+            in[0]->nOffset = 0;
+            in[0]->nFlags = aus[ai].flags;
+            rc = g_m->EmptyThisBuffer(g_h, in[0]);
+            if (rc != 0) {
+                fprintf(stderr, "[test] EmptyThisBuffer -> 0x%x\n", (unsigned)rc);
+                feed_abort = 1;
+                break;
+            }
+            clock_gettime(CLOCK_REALTIME, &fts);
+            fts.tv_sec += 20;
+            pthread_mutex_lock(&g_mu);
+            while (g_empty_done == before_empty &&
+                   g_fill_count < (unsigned)expect) {
+                if (pthread_cond_timedwait(&g_cv, &g_mu, &fts) == ETIMEDOUT) {
+                    fprintf(stderr,
+                            "[test] TIMEOUT waiting EmptyBufferDone after pass %d AU %d\n",
+                            pass, ai);
+                    break;
+                }
+            }
+            done = (g_empty_done != before_empty) ||
+                   (g_fill_count >= (unsigned)expect);
+            pthread_mutex_unlock(&g_mu);
+            if (!done) {
+                feed_abort = 1;
+                break;
+            }
+        }
+    }
+    fprintf(stderr, "[test] AU feed finished (pass=%d abort=%d)\n",
+            pass, feed_abort);
 
     clock_gettime(CLOCK_REALTIME, &deadline);
     deadline.tv_sec += 40;
@@ -405,5 +522,6 @@ int main(int argc, char **argv)
     fprintf(stderr, "[test] OMX_Deinit -> 0x%x\n", (unsigned)p_OMX_Deinit());
     (void)stat(g_outdir, &st);
     free(clip);
+    free(aus);
     return (g_fill_count >= (unsigned)expect && g_fill_error == 0) ? 0 : 9;
 }

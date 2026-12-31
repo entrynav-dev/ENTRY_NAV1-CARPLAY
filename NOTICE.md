@@ -83,8 +83,9 @@ GPL-3.0-only for the project code). This repository ships sources only.
 
 ## Daemon patch scripts
 
-`daemon-patch/patch_130_daemon.py` and
-`daemon-patch/patch_130_daemon_alloc4m.py` were written for this project.
+`daemon-patch/patch_130_daemon.py`,
+`daemon-patch/patch_130_daemon_alloc4m.py` and
+`daemon-patch/patch_130_daemon_maxfps.py` were written for this project.
 They contain only addresses, expected bytes, replacement bytes and SHA-256
 hashes, not BMW code or binaries. The original 130.026.001 daemon and the
 patched output are not distributed here.
@@ -97,6 +98,10 @@ patched output are not distributed here.
 `exploit/flic_stock/root_stage_car26.sh` are project-local code, published
 under GPL-3.0-only. The stock `vmostAuxInUSB` ELF they analyse is not
 included; users must supply their own copy from their own unit.
+
+The offline host tests under `decoder/offline-tests/audio/` are project-local
+code (GPL-3.0-only). They build a mock `libvmostclient` at test time; no mock
+binary is committed.
 
 Vendored under `exploit/flic_stock/_vendor/`:
 

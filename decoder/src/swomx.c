@@ -22,6 +22,8 @@
 #include <time.h>
 #include <unistd.h>
 
+#include "bridgeproto.h"
+
 #define E_NONE          0
 #define E_BADPARAM      0x80001005
 #define E_INSUFFICIENT  0x80001000
@@ -38,6 +40,10 @@
 #define CMD_FLUSH 1
 #define CMD_PORT_DISABLE 2
 #define CMD_PORT_ENABLE 3
+
+#define BUF_STATE_CLIENT 0
+#define BUF_STATE_QUEUED 1
+#define BUF_STATE_WORKER 2
 
 #define VIDX_H264DISABLEDPB  0x7f000001u
 #define VIDX_VDECFULLFRAMEDATA 0x7f000002u
@@ -64,7 +70,9 @@ typedef struct {
     uint32_t _reserved;
 } BufHdr;
 
+#if defined(__arm__)
 _Static_assert(sizeof(BufHdr) == 0x50, "BufHdr size");
+#endif
 
 typedef struct {
     int (*EventHandler)(void *h, void *app, int event, uint32_t data1, uint32_t data2);
@@ -82,6 +90,9 @@ typedef struct BufRec BufRec;
 struct BufRec {
     BufHdr *hdr;
     uint32_t port;
+    int state;
+    int owned;
+    uint32_t gen;
     BufRec *next;
 };
 
@@ -139,6 +150,13 @@ struct Shim {
     uint64_t in_buffers;
     uint64_t in_bytes;
     double last_fps_t;
+    pthread_mutex_t write_lock;
+    uint32_t generation;
+    uint32_t in_seq;
+    int flushing;
+    int in_worker;
+    int out_worker;
+    int helper_error;
 };
 
 static int start_worker(Shim *s);
@@ -261,11 +279,18 @@ static int write_full(int fd, const uint8_t *p, size_t n)
 
 static void drain_sigpipe(void)
 {
+#if defined(__APPLE__)
+    sigset_t pending;
+    int sig;
+    if (sigpending(&pending) == 0 && sigismember(&pending, SIGPIPE) == 1)
+        sigwait(&pending, &sig);
+#else
     sigset_t set;
     struct timespec ts = {0, 0};
     sigemptyset(&set);
     sigaddset(&set, SIGPIPE);
     while (sigtimedwait(&set, NULL, &ts) == SIGPIPE) { }
+#endif
 }
 
 static void enqueue_locked(Node **head, Node **tail, BufHdr *hdr)
@@ -305,6 +330,16 @@ static void free_queue_nodes(Node **head, Node **tail)
     *head = *tail = NULL;
 }
 
+static BufRec *find_rec_locked(Shim *s, BufHdr *hdr)
+{
+    BufRec *r;
+    for (r = s->bufs; r; r = r->next) {
+        if (r->hdr == hdr)
+            return r;
+    }
+    return NULL;
+}
+
 static void *feeder_main(void *arg)
 {
     Shim *s = (Shim *)arg;
@@ -315,37 +350,96 @@ static void *feeder_main(void *arg)
 
     for (;;) {
         BufHdr *h;
+        BufRec *rec;
+        uint32_t gen;
+        uint32_t seq;
+        int helper_error;
+        int failed = 0;
+
         pthread_mutex_lock(&s->lock);
-        while (!s->stop && !s->in_head)
+        while (!s->stop && (s->flushing || !s->in_head))
             pthread_cond_wait(&s->cv, &s->lock);
         if (s->stop) {
             pthread_mutex_unlock(&s->lock);
             break;
         }
         h = dequeue_locked(&s->in_head, &s->in_tail);
+        rec = find_rec_locked(s, h);
+        if (rec)
+            rec->state = BUF_STATE_WORKER;
+        gen = rec ? rec->gen : s->generation;
+        seq = ++s->in_seq;
+        helper_error = s->helper_error;
+        s->in_worker++;
         pthread_mutex_unlock(&s->lock);
-        if (!h) continue;
+        if (!h) {
+            pthread_mutex_lock(&s->lock);
+            s->in_worker--;
+            pthread_cond_broadcast(&s->cv);
+            pthread_mutex_unlock(&s->lock);
+            continue;
+        }
 
-        if (h->pBuffer && h->nFilledLen) {
+        if (!helper_error && h->pBuffer && h->nFilledLen) {
+            BridgeInHdr ih;
             const uint8_t *p = h->pBuffer + h->nOffset;
-            if (write_full(s->helper_in, p, h->nFilledLen) < 0) {
-                if (errno == EPIPE) drain_sigpipe();
-                shim_log("helper stdin write failed: %s", strerror(errno));
+            ih.magic = BRIDGE_IN_MAGIC;
+            ih.type = BRIDGE_IN_AU;
+            ih.gen = gen;
+            ih.flags = h->nFlags;
+            ih.len = h->nFilledLen;
+            ih.seq = seq;
+            pthread_mutex_lock(&s->write_lock);
+            if (write_full(s->helper_in, (const uint8_t *)&ih, sizeof(ih)) < 0)
+                failed = 1;
+            if (!failed && write_full(s->helper_in, p, h->nFilledLen) < 0)
+                failed = 1;
+            pthread_mutex_unlock(&s->write_lock);
+            if (failed) {
+                int e = errno;
+                int stopping;
+                if (e == EPIPE) drain_sigpipe();
+                pthread_mutex_lock(&s->lock);
+                s->helper_error = 1;
+                stopping = s->stop;
+                pthread_mutex_unlock(&s->lock);
+                if (!stopping)
+                    shim_log("helper stdin write failed: %s", strerror(e));
             } else {
                 pthread_mutex_lock(&s->lock);
                 s->in_buffers++;
                 s->in_bytes += h->nFilledLen;
                 pthread_mutex_unlock(&s->lock);
                 if (s->trace)
-                    shim_log("TRACE WRITE t=%.3f hdr=%p len=%u flags=0x%x",
-                             mono_sec(), (void *)h, (unsigned)h->nFilledLen,
-                             (unsigned)h->nFlags);
+                    shim_log("TRACE WRITE t=%.3f hdr=%p gen=%u seq=%u len=%u flags=0x%x",
+                             mono_sec(), (void *)h, (unsigned)gen, (unsigned)seq,
+                             (unsigned)h->nFilledLen, (unsigned)h->nFlags);
             }
         }
+        pthread_mutex_lock(&s->lock);
+        if (rec)
+            rec->state = BUF_STATE_CLIENT;
+        pthread_mutex_unlock(&s->lock);
         if (s->have_cbs && s->cbs.EmptyBufferDone)
             s->cbs.EmptyBufferDone((void *)s, s->app_data, h);
+        pthread_mutex_lock(&s->lock);
+        s->in_worker--;
+        pthread_cond_broadcast(&s->cv);
+        pthread_mutex_unlock(&s->lock);
     }
     return NULL;
+}
+
+static int read_discard(int fd, uint32_t n)
+{
+    uint8_t buf[8192];
+    while (n) {
+        size_t want = n < sizeof(buf) ? n : sizeof(buf);
+        if (read_full(fd, buf, want) < 0)
+            return -1;
+        n -= (uint32_t)want;
+    }
+    return 0;
 }
 
 static void *reader_main(void *arg)
@@ -353,52 +447,133 @@ static void *reader_main(void *arg)
     Shim *s = (Shim *)arg;
     size_t frame_bytes = (size_t)s->width * (size_t)s->height * 3u / 2u;
     for (;;) {
-        BufHdr *h;
-        pthread_mutex_lock(&s->lock);
-        while (!s->stop && !s->out_head)
-            pthread_cond_wait(&s->cv, &s->lock);
-        if (s->stop) {
-            pthread_mutex_unlock(&s->lock);
+        BridgeOutHdr oh;
+        BufHdr *h = NULL;
+        BufRec *rec = NULL;
+        int take = 0;
+        int deliver = 0;
+        int stopping;
+
+        if (read_full(s->helper_out, (uint8_t *)&oh, sizeof(oh)) < 0) {
+            if (!s->stop) {
+                shim_log("helper output header EOF/error: %s", strerror(errno));
+                pthread_mutex_lock(&s->lock);
+                s->helper_error = 1;
+                pthread_mutex_unlock(&s->lock);
+            }
             break;
         }
-        h = dequeue_locked(&s->out_head, &s->out_tail);
-        pthread_mutex_unlock(&s->lock);
-        if (!h) continue;
-        if (read_full(s->helper_out, h->pBuffer, frame_bytes) < 0) {
+        if (oh.magic != BRIDGE_OUT_MAGIC || oh.size == 0 || oh.size > 64u * 1024u * 1024u) {
+            shim_log("bad helper output header magic=0x%x size=%u",
+                     (unsigned)oh.magic, (unsigned)oh.size);
             pthread_mutex_lock(&s->lock);
-            enqueue_locked(&s->out_head, &s->out_tail, h);
+            s->helper_error = 1;
             pthread_mutex_unlock(&s->lock);
-            shim_log("helper stdout read failed/EOF: %s", strerror(errno));
             break;
         }
-        h->nFilledLen = (uint32_t)frame_bytes;
+        pthread_mutex_lock(&s->lock);
+        if (oh.gen == s->generation && oh.size == frame_bytes &&
+            !s->flushing && !s->stop) {
+            while (!s->stop && !s->flushing && oh.gen == s->generation &&
+                   !s->out_head)
+                pthread_cond_wait(&s->cv, &s->lock);
+            if (!s->stop && !s->flushing && oh.gen == s->generation) {
+                h = dequeue_locked(&s->out_head, &s->out_tail);
+                if (h) {
+                    rec = find_rec_locked(s, h);
+                    if (rec)
+                        rec->state = BUF_STATE_WORKER;
+                    s->out_worker++;
+                    take = 1;
+                }
+            }
+        }
+        pthread_mutex_unlock(&s->lock);
+        if (!take) {
+            if (s->trace)
+                shim_log("TRACE DROP t=%.3f gen=%u current=%u size=%u",
+                         mono_sec(), (unsigned)oh.gen, (unsigned)s->generation,
+                         (unsigned)oh.size);
+            if (read_discard(s->helper_out, oh.size) < 0) {
+                if (!s->stop) {
+                    shim_log("helper output payload EOF/error: %s", strerror(errno));
+                    pthread_mutex_lock(&s->lock);
+                    s->helper_error = 1;
+                    pthread_mutex_unlock(&s->lock);
+                }
+                break;
+            }
+            continue;
+        }
+        if (read_full(s->helper_out, h->pBuffer, oh.size) < 0) {
+            int e = errno;
+            pthread_mutex_lock(&s->lock);
+            s->helper_error = 1;
+            stopping = s->stop;
+            if (!stopping)
+                shim_log("helper output payload read failed: %s", strerror(e));
+            if (rec)
+                rec->state = BUF_STATE_CLIENT;
+            h->nFilledLen = 0;
+            h->nOffset = 0;
+            h->nFlags = 0;
+            pthread_mutex_unlock(&s->lock);
+            if (!stopping && s->have_cbs && s->cbs.FillBufferDone)
+                s->cbs.FillBufferDone((void *)s, s->app_data, h);
+            pthread_mutex_lock(&s->lock);
+            s->out_worker--;
+            pthread_cond_broadcast(&s->cv);
+            pthread_mutex_unlock(&s->lock);
+            break;
+        }
+        pthread_mutex_lock(&s->lock);
+        deliver = (oh.gen == s->generation && !s->flushing && !s->stop);
+        stopping = s->stop;
+        if (rec)
+            rec->state = BUF_STATE_CLIENT;
         h->nOffset = 0;
         h->nFlags = 0;
         h->nTimeStamp = 0;
-        s->frames_out++;
-        if (s->trace) {
-            uint64_t ib;
-            uint64_t ibytes;
-            double now = mono_sec();
-            shim_log("TRACE OUT t=%.3f frame=%llu hdr=%p",
-                     now, (unsigned long long)s->frames_out, (void *)h);
-            if (s->frames_out % 30 == 0) {
-                pthread_mutex_lock(&s->lock);
-                ib = s->in_buffers;
-                ibytes = s->in_bytes;
-                pthread_mutex_unlock(&s->lock);
-                shim_log("TRACE FPS t=%.3f frames=%llu fps=%.1f in_bufs=%llu in_bytes=%llu",
-                         now, (unsigned long long)s->frames_out,
-                         (s->last_fps_t > 0.0 && now > s->last_fps_t) ?
-                         30.0 / (now - s->last_fps_t) : 0.0,
-                         (unsigned long long)ib, (unsigned long long)ibytes);
-                s->last_fps_t = now;
-            }
+        if (deliver) {
+            h->nFilledLen = (uint32_t)frame_bytes;
+            s->frames_out++;
+        } else {
+            h->nFilledLen = 0;
         }
-        if (s->frames_out % 300 == 0)
-            shim_log("frames %llu", (unsigned long long)s->frames_out);
-        if (s->have_cbs && s->cbs.FillBufferDone)
+        uint64_t fnum = s->frames_out;
+        pthread_mutex_unlock(&s->lock);
+        if (deliver) {
+            if (s->trace) {
+                uint64_t ib;
+                uint64_t ibytes;
+                double now = mono_sec();
+                shim_log("TRACE OUT t=%.3f frame=%llu gen=%u hdr=%p",
+                         now, (unsigned long long)fnum, (unsigned)oh.gen, (void *)h);
+                if (fnum % 30 == 0) {
+                    pthread_mutex_lock(&s->lock);
+                    ib = s->in_buffers;
+                    ibytes = s->in_bytes;
+                    pthread_mutex_unlock(&s->lock);
+                    shim_log("TRACE FPS t=%.3f frames=%llu fps=%.1f in_bufs=%llu in_bytes=%llu",
+                             now, (unsigned long long)fnum,
+                             (s->last_fps_t > 0.0 && now > s->last_fps_t) ?
+                             30.0 / (now - s->last_fps_t) : 0.0,
+                             (unsigned long long)ib, (unsigned long long)ibytes);
+                    s->last_fps_t = now;
+                }
+            }
+            if (fnum % 300 == 0)
+                shim_log("frames %llu", (unsigned long long)fnum);
+        } else if (s->trace) {
+            shim_log("TRACE CANCEL t=%.3f gen=%u current=%u hdr=%p",
+                     mono_sec(), (unsigned)oh.gen, (unsigned)s->generation, (void *)h);
+        }
+        if (!stopping && s->have_cbs && s->cbs.FillBufferDone)
             s->cbs.FillBufferDone((void *)s, s->app_data, h);
+        pthread_mutex_lock(&s->lock);
+        s->out_worker--;
+        pthread_cond_broadcast(&s->cv);
+        pthread_mutex_unlock(&s->lock);
     }
     return NULL;
 }
@@ -407,12 +582,14 @@ static int spawn_helper(Shim *s)
 {
     const char *path = getenv("CARPLAY_SWDEC_HELPER");
     const char *logpath = getenv("CARPLAY_SWDEC_HELPER_LOG");
+    const char *threads = getenv("CARPLAY_SWDEC_THREADS");
     int inpipe[2], outpipe[2];
     pid_t pid;
     char ws[16], hs[16];
 
     if (!path || !*path) path = "/tmp/carplay130-sw/h264sb";
     if (!logpath || !*logpath) logpath = "/tmp/carplay130-sw/helper.log";
+    if (!threads || !*threads) threads = "2";
     if (access(path, X_OK) != 0) {
         shim_log("helper %s not executable: %s", path, strerror(errno));
         return -1;
@@ -446,7 +623,7 @@ static int spawn_helper(Shim *s)
             args[0] = (char *)path;
             args[1] = ws;
             args[2] = hs;
-            args[3] = "2";
+            args[3] = (char *)threads;
             args[4] = NULL;
             execv(path, args);
         }
@@ -457,7 +634,7 @@ static int spawn_helper(Shim *s)
     s->helper_pid = pid;
     s->helper_in = inpipe[1];
     s->helper_out = outpipe[0];
-    shim_log("helper started pid=%d %sx%s", (int)pid, ws, hs);
+    shim_log("helper started pid=%d %sx%s threads=%s", (int)pid, ws, hs, threads);
     return 0;
 }
 
@@ -501,14 +678,27 @@ static void shutdown_worker(Shim *s, Node **left_in, Node **left_out)
         *left_in = s->in_head;
         s->in_head = s->in_tail = NULL;
     } else {
+        Node *n;
+        for (n = s->in_head; n; n = n->next) {
+            BufRec *r = find_rec_locked(s, n->hdr);
+            if (r) r->state = BUF_STATE_CLIENT;
+        }
         free_queue_nodes(&s->in_head, &s->in_tail);
     }
     if (left_out) {
         *left_out = s->out_head;
         s->out_head = s->out_tail = NULL;
     } else {
+        Node *n;
+        for (n = s->out_head; n; n = n->next) {
+            BufRec *r = find_rec_locked(s, n->hdr);
+            if (r) r->state = BUF_STATE_CLIENT;
+        }
         free_queue_nodes(&s->out_head, &s->out_tail);
     }
+    s->in_worker = 0;
+    s->out_worker = 0;
+    s->flushing = 0;
     pthread_mutex_unlock(&s->lock);
 }
 
@@ -518,16 +708,89 @@ static void stop_worker(Shim *s)
     shim_log("worker stopped, frames=%llu", (unsigned long long)s->frames_out);
 }
 
+static int send_flush_marker(Shim *s, uint32_t gen)
+{
+    BridgeInHdr ih;
+    int rc = 0;
+    int write_failed = 0;
+    int write_errno = 0;
+    sigset_t set, oldmask;
+    if (s->helper_in < 0 || s->helper_error)
+        return -1;
+    ih.magic = BRIDGE_IN_MAGIC;
+    ih.type = BRIDGE_IN_FLUSH;
+    ih.gen = gen;
+    ih.flags = 0;
+    ih.len = 0;
+    ih.seq = 0;
+    sigemptyset(&set);
+    sigaddset(&set, SIGPIPE);
+    if (pthread_sigmask(SIG_BLOCK, &set, &oldmask) != 0) {
+        shim_log("flush marker: cannot block SIGPIPE");
+        return -1;
+    }
+    pthread_mutex_lock(&s->write_lock);
+    if (write_full(s->helper_in, (const uint8_t *)&ih, sizeof(ih)) < 0) {
+        write_failed = 1;
+        write_errno = errno;
+        if (write_errno == EPIPE)
+            drain_sigpipe();
+    }
+    pthread_mutex_unlock(&s->write_lock);
+    pthread_sigmask(SIG_SETMASK, &oldmask, NULL);
+    if (write_failed) {
+        shim_log("flush marker write failed: %s", strerror(write_errno));
+        pthread_mutex_lock(&s->lock);
+        s->helper_error = 1;
+        pthread_mutex_unlock(&s->lock);
+        rc = -1;
+    }
+    return rc;
+}
+
+static void deadline_in(struct timespec *ts, long seconds)
+{
+    clock_gettime(CLOCK_REALTIME, ts);
+    ts->tv_sec += seconds;
+}
+
 static int flush_worker(Shim *s)
 {
     Node *in_left = NULL, *out_left = NULL, *n;
+    uint32_t gen;
     int returned_in = 0, returned_out = 0;
+    int timed_out = 0;
+    int rc;
 
-    shutdown_worker(s, &in_left, &out_left);
-    if (start_worker(s) < 0) {
-        shim_log("flush: helper restart failed");
-        /* Still return every buffer so the daemon's pools do not leak. */
+    pthread_mutex_lock(&s->lock);
+    gen = ++s->generation;
+    s->flushing = 1;
+    pthread_cond_broadcast(&s->cv);
+    {
+        struct timespec deadline;
+        deadline_in(&deadline, 5);
+        while (!s->stop && (s->in_worker > 0 || s->out_worker > 0)) {
+            if (pthread_cond_timedwait(&s->cv, &s->lock, &deadline) == ETIMEDOUT) {
+                timed_out = 1;
+                break;
+            }
+        }
     }
+    in_left = s->in_head;
+    s->in_head = s->in_tail = NULL;
+    out_left = s->out_head;
+    s->out_head = s->out_tail = NULL;
+    for (n = in_left; n; n = n->next) {
+        BufRec *r = find_rec_locked(s, n->hdr);
+        if (r) r->state = BUF_STATE_CLIENT;
+    }
+    for (n = out_left; n; n = n->next) {
+        BufRec *r = find_rec_locked(s, n->hdr);
+        if (r) r->state = BUF_STATE_CLIENT;
+    }
+    pthread_mutex_unlock(&s->lock);
+
+    rc = send_flush_marker(s, gen);
     while ((n = in_left) != NULL) {
         in_left = n->next;
         n->hdr->nOffset = 0;
@@ -547,8 +810,12 @@ static int flush_worker(Shim *s)
         free(n);
         returned_out++;
     }
-    shim_log("flush: fresh helper, returned in=%d out=%d",
-             returned_in, returned_out);
+    pthread_mutex_lock(&s->lock);
+    s->flushing = 0;
+    pthread_cond_broadcast(&s->cv);
+    pthread_mutex_unlock(&s->lock);
+    shim_log("flush: kept helper, gen=%u marker_rc=%d returned in=%d out=%d timed_out=%d",
+             (unsigned)gen, rc, returned_in, returned_out, timed_out);
     return 0;
 }
 
@@ -556,6 +823,11 @@ static int start_worker(Shim *s)
 {
     pthread_mutex_lock(&s->lock);
     s->stop = 0;
+    s->flushing = 0;
+    s->in_worker = 0;
+    s->out_worker = 0;
+    s->helper_error = 0;
+    s->in_seq = 0;
     pthread_mutex_unlock(&s->lock);
     s->helper_in = -1;
     s->helper_out = -1;
@@ -753,6 +1025,9 @@ static int comp_allocate_buffer(void *h, BufHdr **pp, uint32_t port, void *app,
         pthread_mutex_lock(&s->lock);
         r->hdr = hdr;
         r->port = port;
+        r->state = BUF_STATE_CLIENT;
+        r->owned = 1;
+        r->gen = 0;
         r->next = s->bufs;
         s->bufs = r;
         pthread_mutex_unlock(&s->lock);
@@ -786,11 +1061,16 @@ static int comp_use_buffer(void *h, BufHdr **pp, uint32_t port, void *app,
         pthread_mutex_lock(&s->lock);
         r->hdr = hdr;
         r->port = port;
+        r->state = BUF_STATE_CLIENT;
+        r->owned = 0;
+        r->gen = 0;
         r->next = s->bufs;
         s->bufs = r;
         pthread_mutex_unlock(&s->lock);
     }
     *pp = hdr;
+    shim_log("UseBuffer port=%u size=%u hdr=%p", (unsigned)port, (unsigned)size,
+             (void *)hdr);
     return E_NONE;
 }
 
@@ -799,19 +1079,30 @@ static int comp_free_buffer(void *h, uint32_t port, BufHdr *buf)
     Shim *s = handle_to_shim(h);
     BufRec **pp;
     BufRec *r;
+    int owned = 0;
     (void)port;
     if (!buf) return E_BADPARAM;
     pthread_mutex_lock(&s->lock);
     pp = &s->bufs;
     while (*pp && (*pp)->hdr != buf) pp = &(*pp)->next;
     r = *pp;
-    if (r) *pp = r->next;
+    if (r) {
+        if (r->state != BUF_STATE_CLIENT) {
+            pthread_mutex_unlock(&s->lock);
+            shim_log("FreeBuffer of busy buffer %p state=%d", (void *)buf,
+                     r ? r->state : -1);
+            return E_BADPARAM;
+        }
+        *pp = r->next;
+        owned = r->owned;
+    }
     pthread_mutex_unlock(&s->lock);
     if (!r) {
         shim_log("FreeBuffer unknown %p", (void *)buf);
         return E_BADPARAM;
     }
-    free(buf->pBuffer);
+    if (owned)
+        free(buf->pBuffer);
     free(buf);
     free(r);
     return E_NONE;
@@ -820,12 +1111,24 @@ static int comp_free_buffer(void *h, uint32_t port, BufHdr *buf)
 static int comp_empty_this_buffer(void *h, BufHdr *buf)
 {
     Shim *s = handle_to_shim(h);
+    BufRec *rec;
     if (!buf) return E_BADPARAM;
     if (s->trace)
         shim_log("TRACE IN t=%.3f hdr=%p len=%u flags=0x%x",
                  mono_sec(), (void *)buf, (unsigned)buf->nFilledLen,
                  (unsigned)buf->nFlags);
     pthread_mutex_lock(&s->lock);
+    rec = find_rec_locked(s, buf);
+    if (rec) {
+        if (rec->state != BUF_STATE_CLIENT) {
+            pthread_mutex_unlock(&s->lock);
+            shim_log("duplicate EmptyThisBuffer %p state=%d ignored",
+                     (void *)buf, rec->state);
+            return E_NONE;
+        }
+        rec->state = BUF_STATE_QUEUED;
+        rec->gen = s->generation;
+    }
     enqueue_locked(&s->in_head, &s->in_tail, buf);
     pthread_cond_broadcast(&s->cv);
     pthread_mutex_unlock(&s->lock);
@@ -835,8 +1138,19 @@ static int comp_empty_this_buffer(void *h, BufHdr *buf)
 static int comp_fill_this_buffer(void *h, BufHdr *buf)
 {
     Shim *s = handle_to_shim(h);
+    BufRec *rec;
     if (!buf) return E_BADPARAM;
     pthread_mutex_lock(&s->lock);
+    rec = find_rec_locked(s, buf);
+    if (rec) {
+        if (rec->state != BUF_STATE_CLIENT) {
+            pthread_mutex_unlock(&s->lock);
+            shim_log("duplicate FillThisBuffer %p state=%d ignored",
+                     (void *)buf, rec->state);
+            return E_NONE;
+        }
+        rec->state = BUF_STATE_QUEUED;
+    }
     enqueue_locked(&s->out_head, &s->out_tail, buf);
     pthread_cond_broadcast(&s->cv);
     pthread_mutex_unlock(&s->lock);
@@ -893,6 +1207,7 @@ int OMX_GetHandle(void **pHandle, char *name, void *app, Callbacks *cbs)
     s->app_data = app;
     pthread_mutex_init(&s->lock, NULL);
     pthread_cond_init(&s->cv, NULL);
+    pthread_mutex_init(&s->write_lock, NULL);
     s->state = OMX_StateLoaded;
     s->width = 800;
     s->height = 480;
@@ -920,7 +1235,8 @@ int OMX_FreeHandle(void *h)
     r = s->bufs;
     while (r) {
         BufRec *next = r->next;
-        free(r->hdr->pBuffer);
+        if (r->owned)
+            free(r->hdr->pBuffer);
         free(r->hdr);
         free(r);
         r = next;
@@ -931,6 +1247,7 @@ int OMX_FreeHandle(void *h)
     pthread_mutex_unlock(&s->lock);
     pthread_cond_destroy(&s->cv);
     pthread_mutex_destroy(&s->lock);
+    pthread_mutex_destroy(&s->write_lock);
     free(s);
     return E_NONE;
 }

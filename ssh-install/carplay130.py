@@ -53,9 +53,10 @@ EXPECTED = {
     "daemon_original": "43546736dfa797323bab3082f38487b52a093b50cd77cf75ae879308be561fbe",
     "daemon_v2": "0d96b2c800e4f4d5519126868325e3cda2e192f8b9f1d6004c2795bc5dce2695",
     "daemon_alloc4m": "d3a67768538dfbb63db68d506ff0ce322035efe5747710488d9b1dbc90107f26",
+    "daemon_maxfps": "0de528afa8045b44db60e25ad1c06a5f64285763bff576231102f90631052553",
     "plugin": "4ea712edaf4d1f43e024f465e58b9522997663811417c6170752aacd8b5402ec",
-    "libnvomx": "2c28cebd8f4fe50e2249d4ad0516058902d0a09c54cd438c7a9f25e88e4154c6",
-    "h264sb": "1a9c2d7c22f78a4cb6a83482f48c3354ecdb499191eff308f88d5b6a2a73e398",
+    "libnvomx": "3230330223b0d50038ef780d27e7b3016e64df1440369a64ace4dbc6ed1bd7b7",
+    "h264sb": "651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7",
 }
 
 BUNDLE_FILES = (
@@ -246,45 +247,49 @@ def rewrite_manifest(manifest: str, remote_dir: str) -> bytes:
     return new_text.encode("utf-8")
 
 
-def prepare_daemon(bundle_daemon: Path, out_dir: Path) -> Path:
-    """Apply the two daemon patches to the bundle daemon in a local temp dir."""
-    data = bundle_daemon.read_bytes()
-    digest = sha256_bytes(data)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    if digest == EXPECTED["daemon_alloc4m"]:
-        target = out_dir / REMOTE_DAEMON
-        target.write_bytes(data)
-        target.chmod(0o755)
-        return target
-    if digest not in (EXPECTED["daemon_original"], EXPECTED["daemon_v2"]):
-        raise InstallerError(
-            "unexpected daemon SHA-256 %s; expected the 130.026.001 bundle daemon %s"
-            % (digest, EXPECTED["daemon_original"]))
-    v2 = out_dir / "entrynav_carplayd_entrynav.v2"
-    target = out_dir / REMOTE_DAEMON
-    if digest == EXPECTED["daemon_original"]:
-        result = subprocess.run(
-            [sys.executable, str(REPO / "daemon-patch" / "patch_130_daemon.py"),
-             str(bundle_daemon), str(v2)],
-            stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=60)
-        if result.returncode != 0:
-            raise InstallerError("daemon patch 1 failed: %s" % (
-                (result.stderr or result.stdout).decode("utf-8", "replace").strip()[:400]))
-        source = v2
-    else:
-        source = bundle_daemon
+def _run_patch(script: str, source: Path, target: Path, label: str) -> None:
     result = subprocess.run(
-        [sys.executable, str(REPO / "daemon-patch" / "patch_130_daemon_alloc4m.py"),
+        [sys.executable, str(REPO / "daemon-patch" / script),
          str(source), str(target)],
         stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=60)
     if result.returncode != 0:
-        raise InstallerError("daemon patch 2 failed: %s" % (
+        raise InstallerError("%s failed: %s" % (
+            label,
             (result.stderr or result.stdout).decode("utf-8", "replace").strip()[:400]))
-    if sha256_file(target) != EXPECTED["daemon_alloc4m"]:
-        raise InstallerError("patched daemon hash does not match the tested daemon")
-    target.chmod(0o755)
-    return target
 
+
+def prepare_daemon(bundle_daemon: Path, out_dir: Path) -> Path:
+    """Apply the daemon patch chain (v2, alloc4m, maxfps) in a temp dir."""
+    data = bundle_daemon.read_bytes()
+    digest = sha256_bytes(data)
+    stages = [EXPECTED["daemon_original"], EXPECTED["daemon_v2"],
+              EXPECTED["daemon_alloc4m"], EXPECTED["daemon_maxfps"]]
+    if digest not in stages:
+        raise InstallerError(
+            "unexpected daemon SHA-256 %s; expected the 130.026.001 bundle daemon %s"
+            % (digest, EXPECTED["daemon_original"]))
+    out_dir.mkdir(parents=True, exist_ok=True)
+    current = out_dir / "daemon.input"
+    current.write_bytes(data)
+    index = stages.index(digest)
+    steps = [
+        ("patch_130_daemon.py", EXPECTED["daemon_v2"], "daemon patch 1"),
+        ("patch_130_daemon_alloc4m.py", EXPECTED["daemon_alloc4m"], "daemon patch 2"),
+        ("patch_130_daemon_maxfps.py", EXPECTED["daemon_maxfps"], "daemon patch 3 (maxfps)"),
+    ]
+    for step in steps[index:]:
+        script, expected, label = step
+        target = out_dir / ("stage-" + expected[:8])
+        _run_patch(script, current, target, label)
+        if sha256_file(target) != expected:
+            raise InstallerError("%s output hash does not match %s" % (label, expected))
+        current = target
+    final = out_dir / REMOTE_DAEMON
+    final.write_bytes(current.read_bytes())
+    final.chmod(0o755)
+    if sha256_file(final) != EXPECTED["daemon_maxfps"]:
+        raise InstallerError("patched daemon hash does not match the tested maxfps daemon")
+    return final
 
 def load_decoder(paths: list[Path], names: list[str], allow_unverified: bool) -> dict[str, bytes]:
     files: dict[str, bytes] = {}
@@ -370,7 +375,7 @@ nohup ./%DAEMON% --mode usb \
   --state-dir %REMOTE%/state --rhmi-sock %SOCK% \
   --acp-i2c /dev/i2c-0 --width 800 --height 480 --video-backend tegra \
   --audio-backend null --audio-main dev_a4a --audio-alt dev_a4a_mix \
-  --audio-mic dev_mic --vmost-mode none < /dev/null >> daemon.log 2>&1 &
+  --audio-mic dev_mic --vmost-mode none --max-fps %MAXFPS% < /dev/null >> daemon.log 2>&1 &
 echo $! > daemon.pid
 sleep 3
 P=$(cat daemon.pid 2>/dev/null)
@@ -496,11 +501,13 @@ fi
 
 
 def remote_script(template: str, remote_dir: str, plugin_dir: str = PLUGIN_DIR,
-                  sock: str = REMOTE_SOCK, daemon: str = REMOTE_DAEMON) -> str:
+                  sock: str = REMOTE_SOCK, daemon: str = REMOTE_DAEMON,
+                  maxfps: int = 30) -> str:
     return (template.replace("%REMOTE%", remote_dir)
             .replace("%PLUGIN%", plugin_dir)
             .replace("%SOCK%", sock)
-            .replace("%DAEMON%", daemon))
+            .replace("%DAEMON%", daemon)
+            .replace("%MAXFPS%", str(maxfps)))
 
 
 # --------------------------------------------------------------------------- #
@@ -522,7 +529,7 @@ def make_ssh(args: argparse.Namespace) -> Ssh:
     if password is None:
         password = os.environ.get("ENTRYNAV_ROOT_PASSWORD") or None
     if password is None and args.password_stdin:
-        password = sys.stdin.readline().rstrip("\n")
+        password = sys.stdin.readline().rstrip("\r\n")
     if password == "":
         password = None
     return Ssh(args.host, args.port, args.user, password,
@@ -532,7 +539,7 @@ def make_ssh(args: argparse.Namespace) -> Ssh:
 
 def action_check(args: argparse.Namespace, state: dict[str, object]) -> int:
     files = state["files"]
-    say("bundle + decoder validated; patched daemon is %s" % EXPECTED["daemon_alloc4m"])
+    say("bundle + decoder validated; patched daemon is %s" % EXPECTED["daemon_maxfps"])
     for name in ("entrynav_carplayd_entrynav.alloc4m", "libEntryNavCarPlay.so",
                  "libnvomx.so", "h264sb", "EntryNavCarPlay.manifest", "CarPlay.xml"):
         say("  %-38s %s" % (name, sha256_bytes(files[name])))
@@ -588,7 +595,8 @@ def action_start(args: argparse.Namespace, state: dict[str, object]) -> None:
     if "FAILED" in fw.out or "failed" in fw.out:
         raise InstallerError("could not add the temporary IPv6 usb0 firewall rules")
     result = ssh.must("sh -s", "daemon start",
-                      input_bytes=remote_script(START, remote).encode("utf-8"), timeout=60)
+                      input_bytes=remote_script(START, remote, maxfps=args.maxfps).encode("utf-8"),
+                      timeout=60)
     say(result.out.strip())
     if "DAEMON_ALIVE=1" not in result.out or "READY=1" not in result.out:
         raise InstallerError("daemon did not become ready; inspect %s/daemon.log" % remote)
@@ -736,6 +744,8 @@ def build_parser() -> argparse.ArgumentParser:
                         help="staging directory on the head unit (default /tmp/carplay130-sw)")
     parser.add_argument("--session-timeout", type=int, default=300,
                         help="seconds to wait for CarPlayStartSession (default 300)")
+    parser.add_argument("--maxfps", type=int, default=30,
+                        help="AirPlay maxFPS advertised to the phone, 15..60 (default 30)")
     parser.add_argument("--force", action="store_true",
                         help="install the plugin even if CarPlayStartSession is not in the log")
     parser.add_argument("--purge", action="store_true",
@@ -754,6 +764,8 @@ def main(argv: Optional[list[str]] = None) -> int:
         parser.error("--remote-dir must be an absolute path under /tmp")
     if args.password is None and args.password_stdin:
         args.password = sys.stdin.readline().rstrip("\r\n")
+    if not 15 <= args.maxfps <= 60:
+        parser.error("--maxfps must be between 15 and 60")
     need_local = args.action in ("check", "stage", "start", "install-plugin", "all")
     if need_local and not args.bundle:
         parser.error("--bundle is required for %s" % args.action)
@@ -785,10 +797,13 @@ def main(argv: Optional[list[str]] = None) -> int:
             action_wait_session(args, None)
             action_install_plugin(args, state)
             say("")
-            say("Done. Video should now be visible in CarPlay on the head unit.")
-            say("Known issues: no audio, visible H.264 artifacts, high latency and "
-                "frequent session resets/crashes; the Blitzer speed-camera app "
-                "auto-starting over CarPlay was often correlated with resets.")
+            say("Done. The daemon is running with the software-decoder shim; "
+                "open CarPlay in iDrive.")
+            say("The newest decoder generation is offline-tested only; its live "
+                "F31 head-unit test is still pending.")
+            say("Known issues: no working audio/volume, helper auto-restart missing, "
+                "vMOST auto reboot risk. Earlier live runs showed H.264 artifacts, "
+                "high latency and session resets (often with the Blitzer app).")
             say("Run 'cleanup' when finished. Staged files live in %s." % args.remote_dir)
         return 0
     except InstallerError as exc:

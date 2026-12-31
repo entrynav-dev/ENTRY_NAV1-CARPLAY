@@ -1,9 +1,11 @@
 # Reproducing the working software-decoder video path
 
-Status: 2026-12-31. This guide reconstructs the sequence that produced
-visible CarPlay video on the test car: F31 LCI 2018, EntryNav1
-(`HU_ENTRYNAV`), SW `130.026.001`, 800x480, root SSH. It is not a supported
-product and has not been validated on other cars, phones or software versions.
+Status: 2026-12-31. This guide reconstructs the sequence from the tests on
+the F31 LCI 2018, EntryNav1 (`HU_ENTRYNAV`), SW `130.026.001`, 800x480, root
+SSH. The newest decoder generation is offline-validated and its live test is
+still pending; the earlier live run produced visible video with the issues
+listed below. It is not a supported product and has not been validated on
+other cars, phones or software versions.
 
 > **Automated route for root-SSH units:** `ssh-install/carplay130.py` performs
 > this whole sequence over SSH (validation, daemon patch, stage, firewall,
@@ -28,10 +30,12 @@ Do not run this on a car you cannot recover.
    These binaries are **not** in this repository. Obtain the bundle from its
    author; verify the hashes before use.
 3. `libnvomx.so` and `h264sb` built from `decoder/` (see
-   [SOFTWARE-DECODER.md](SOFTWARE-DECODER.md)). The binaries used in the
-   tested run had SHA-256:
-   - `libnvomx.so`: `2c28cebd8f4fe50e2249d4ad0516058902d0a09c54cd438c7a9f25e88e4154c6`
-   - `h264sb`: `1a9c2d7c22f78a4cb6a83482f48c3354ecdb499191eff308f88d5b6a2a73e398`
+   [SOFTWARE-DECODER.md](SOFTWARE-DECODER.md)). The final offline-validated
+   binaries have SHA-256:
+   - `libnvomx.so`: `3230330223b0d50038ef780d27e7b3016e64df1440369a64ace4dbc6ed1bd7b7`
+   - `h264sb`: `651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7`
+   The decoder generation is offline-tested only; the live test with this
+   pair is pending.
 4. An iPhone with a wired CarPlay-capable cable.
 5. A charged car battery / charger and a parked car.
 
@@ -51,11 +55,17 @@ python3 daemon-patch/patch_130_daemon.py \
 python3 daemon-patch/patch_130_daemon_alloc4m.py \
   /tmp/carplay130-sw/entrynav_carplayd.v2 \
   /tmp/carplay130-sw/entrynav_carplayd_entrynav.alloc4m
+
+python3 daemon-patch/patch_130_daemon_maxfps.py \
+  /tmp/carplay130-sw/entrynav_carplayd_entrynav.alloc4m \
+  /tmp/carplay130-sw/entrynav_carplayd.alloc4m.maxfps
 ```
 
-Expected final SHA-256:
-`d3a67768538dfbb63db68d506ff0ce322035efe5747710488d9b1dbc90107f26`.
-The scripts refuse unexpected inputs.
+Stage the maxfps output under the name
+`entrynav_carplayd_entrynav.alloc4m` on the head unit. Expected final SHA-256:
+`0de528afa8045b44db60e25ad1c06a5f64285763bff576231102f90631052553`.
+All patches refuse unexpected inputs. The maxFPS option accepts 15..60; use
+`--max-fps 30` for the default or another value in that range.
 
 ## 2. Build the decoder
 
@@ -124,7 +134,7 @@ nohup ./entrynav_carplayd_entrynav.alloc4m --mode usb \
   --acp-i2c /dev/i2c-0 --width 800 --height 480 \
   --video-backend tegra --audio-backend null \
   --audio-main dev_a4a --audio-alt dev_a4a_mix --audio-mic dev_mic \
-  --vmost-mode none < /dev/null >> daemon.log 2>&1 &
+  --vmost-mode none --max-fps 30 < /dev/null >> daemon.log 2>&1 &
 
 echo $! > daemon.pid
 ```

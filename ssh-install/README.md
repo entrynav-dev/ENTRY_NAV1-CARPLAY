@@ -38,10 +38,10 @@ change coding, install a persistent service, or touch `/aufs`.
    repository root, `ZIG_BIN=/path/to/zig ./decoder/build-all.sh` builds
    FFmpeg 7.1.1 and both binaries into `decoder/build/`. By default the tool
    looks there; pass `--decoder-dir`, `--libnvomx` or `--h264sb` to use other
-   locations. The tested builds hashed to
-   `2c28cebd8f4fe50e2249d4ad0516058902d0a09c54cd438c7a9f25e88e4154c6`
+   locations. The final offline-validated builds hashed to
+   `3230330223b0d50038ef780d27e7b3016e64df1440369a64ace4dbc6ed1bd7b7`
    (`libnvomx.so`) and
-   `1a9c2d7c22f78a4cb6a83482f48c3354ecdb499191eff308f88d5b6a2a73e398`
+   `651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7`
    (`h264sb`). `h264sb` rebuilds byte-identically with the documented
    toolchain. A freshly built `libnvomx.so` normally has a different file hash
    because its debug sections contain the new source paths; in a verified
@@ -69,11 +69,16 @@ python3 ssh-install/carplay130.py all \
   --host 169.254.x.x \
   --bundle /path/to/entrynav-carplay-130_026_001-armv7 \
   --decoder-dir /path/to/decoder/build \
-  --yes
+  --maxfps 30 --yes
 
 # When finished:
 python3 ssh-install/carplay130.py cleanup --host 169.254.x.x --yes --purge
 ```
+
+`--maxfps` accepts 15..60 (default 30) and is passed to the daemon as
+`--max-fps`; the value is advertised to the iPhone as `maxFPS` in the AirPlay
+`/info` display record. The daemon is patched through all three stages
+(v2, alloc4m, maxfps); `check` reports the final maxfps daemon hash.
 
 Connect and unlock the iPhone when the tool waits for `CarPlayStartSession`.
 The plugin is installed only after that, so the stock iDrive stays visible
@@ -89,9 +94,9 @@ public key; otherwise the first connection is accepted and stored in
 
 | Command | What it does |
 |---|---|
-| `check` | Local only: validate bundle/decoder, patch the daemon, rewrite the plugin manifest, print hashes. No SSH. |
-| `stage` | Upload patched daemon, plugin, shim, helper, manifest and XML to `/tmp/carplay130-sw` and verify checksums. |
-| `start` | Refuse if a daemon/plugin exists; add temporary `usb0` IPv6 rules; start the daemon; require `ready mode=usb` and the shim mapped. |
+| `check` | Local only: validate bundle/decoder, patch the daemon through the maxFPS stage, rewrite the plugin manifest, print hashes. No SSH. |
+| `stage` | Upload the final maxfps-patched daemon (staged as `entrynav_carplayd_entrynav.alloc4m`), plugin, shim, helper, manifest and XML to `/tmp/carplay130-sw` and verify checksums. |
+| `start` | Refuse if a daemon/plugin exists; add temporary `usb0` IPv6 rules; start the daemon with `--max-fps <--maxfps>`; require `ready mode=usb` and the shim mapped. |
 | `wait-session` | Wait for `CarPlayStartSession` in the daemon log (default 300 s). |
 | `install-plugin` | Require a running daemon and a started session (or `--force`); copy manifest/XML to the HMI plugin directory; restart HMI; require the plugin mapped. |
 | `status` | Read-only summary: daemon, shim, helper, HMI/ceconn, plugin directory, iPhone USB presence, firewall rules, log milestones. |
@@ -117,12 +122,14 @@ non-interactive shell the tool refuses to continue without `--yes`.
 
 ## Known issues of the result
 
-The automation reproduces the tested path, not a finished product: **video
-works with visible H.264 artifacts, there is no audio, latency is high, and
-sessions frequently reset/crash** (often correlated with the Blitzer
-speed-camera app auto-starting over CarPlay); occasional head-unit reboots
-were observed during audio experiments. The result is not persistent across a
-reboot. Read the top-level [README](../README.md) before running it.
+The automation reproduces the tested command sequence, not a finished
+product. The new decoder generation is offline-validated only; its live test
+is pending. In the earlier live run video worked with visible H.264
+artifacts, there was no audio, latency was high and sessions frequently
+reset/crashed (often correlated with the Blitzer speed-camera app
+auto-starting over CarPlay); occasional head-unit reboots were observed
+during audio experiments. The result is not persistent across a reboot.
+Read the top-level [README](../README.md) before running it.
 
 ## Verification status of this script
 

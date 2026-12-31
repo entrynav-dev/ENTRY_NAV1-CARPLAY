@@ -8,12 +8,22 @@
  * the controller's function status and sends Get requests for the E5
  * functions it subscribes to.
  *
- * The optional third argument "audio" activates the A4A audio sources
- * 30/31 (FBlock 0xF4, instance 1, function 0x100) on startup and deactivates
- * them on MENU or SIGTERM.  This replaces the daemon's vMOST mode, which
- * rebooted the EntryNav1 under test when it was started.
+ * Audio routing is an explicit, gated one-shot action.  The legacy "audio"
+ * third argument is rejected (ignored with a warning) because it sent the
+ * obsolete PhysicalAllocate function 0x0100 with the wrong op type and
+ * payload.  A caller must pass every value:
  *
- * usage: vmost_bridge [inject-fifo|-] [exit-request-file|-] [audio]
+ *   --audio-alloc <source> <edsp-cmd> <handle>
+ *       PhysicalAllocateEvo: FBlock 0xF4, instance 1, function 0x0107,
+ *       op 6 (StartResultAck), 5-byte payload [handle u16][source u16][cmd u8]
+ *   --audio-dealloc <source> <handle>
+ *       PhysicalDeallocate: FBlock 0xF4, instance 1, function 0x0101,
+ *       op 6, 4-byte payload [handle u16][source u16]
+ *
+ * No audio message is sent at startup unless one of these options is given.
+ *
+ * usage: vmost_bridge [inject-fifo|-] [exit-request-file|-]
+ *                     [--audio-alloc SOURCE EDSP HNDL | --audio-dealloc SOURCE HNDL]
  *
  * MENU writes the exit-request file; the supervisor/watchdog then restores
  * the stock HMI.  All other decoded keys become {"ev":"term_key",...} lines
@@ -34,8 +44,22 @@
 
 #define FB_CONTROLLER 0xe5u
 #define FB_AUDIO_ROUTE 0xf4u
-#define AUDIO_SOURCE_MAIN 0x1eu
-#define AUDIO_SOURCE_MIX 0x1fu
+#define F4_ALLOC_EVO 0x0107u
+#define F4_DEALLOCATE 0x0101u
+#define VM_OP_STARTRESULT_ACK 0x06u
+#define VM_OP_ERROR_ACK 0x09u
+#define VM_OP_PROCESSING_ACK 0x0au
+#define VM_OP_RESULT 0x0cu
+#define VM_OP_RESULT_ACK 0x0du
+#define F4_EDSP_CMD_MAX 0x83u
+
+struct audio_action {
+    int set;
+    int is_alloc;
+    uint16_t source;
+    uint8_t edsp_cmd;
+    uint16_t handle;
+};
 
 struct vmost_out {
     uint16_t addr;
@@ -65,12 +89,19 @@ static unsigned char g_old_keys[7];
 static unsigned long g_events;
 static unsigned long g_injected;
 static unsigned long g_raw;
-static int g_audio_route;
-static int g_audio_attempted;
-static int g_audio_active;
+static unsigned long g_f4_replies;
+static struct audio_action g_audio_action;
 static volatile sig_atomic_t g_terminate;
 
-static void audio_set(int active);
+static void usage(FILE *out, const char *name)
+{
+    fprintf(out,
+            "usage: %s [inject-fifo|-] [exit-request-file|-]\n"
+            "       %s ... --audio-alloc <source> <edsp-cmd> <handle>\n"
+            "       %s ... --audio-dealloc <source> <handle>\n"
+            "No audio action is sent unless an option is given.  Numbers may be decimal or 0x-prefixed.\n",
+            name, name, name);
+}
 
 static void handle_term(int sig)
 {
@@ -93,6 +124,49 @@ static uint16_t le16(const uint8_t *p)
 static uint32_t le32(const uint8_t *p)
 {
     return (uint32_t)p[0] | ((uint32_t)p[1] << 8) | ((uint32_t)p[2] << 16) | ((uint32_t)p[3] << 24);
+}
+
+static const char *op_name(uint32_t op)
+{
+    switch (op) {
+    case VM_OP_ERROR_ACK: return "ErrorAck";
+    case VM_OP_PROCESSING_ACK: return "ProcessingAck";
+    case VM_OP_RESULT: return "Result";
+    case VM_OP_RESULT_ACK: return "ResultAck";
+    default: return "unknown";
+    }
+}
+
+static void log_f4_message(uint8_t inst, uint16_t fkt, uint32_t op,
+                           const uint8_t *data, uint16_t len)
+{
+    char hex[3 * 64 + 4];
+    size_t off = 0;
+    unsigned i, show = len < 64 ? len : 64;
+
+    hex[0] = '\0';
+    for (i = 0; i < show; i++) {
+        int n = snprintf(hex + off, sizeof(hex) - off, "%s%02x", i ? " " : "", data[i]);
+        if (n < 0 || (size_t)n >= sizeof(hex) - off)
+            break;
+        off += (size_t)n;
+    }
+    if (len > show)
+        snprintf(hex + off, sizeof(hex) - off, " ...");
+    g_f4_replies++;
+    fprintf(stderr,
+            "vmost_bridge: F4.%02x.%03x reply op=0x%02x(%s) len=%u data=[%s]",
+            inst, (unsigned)fkt, (unsigned)op, op_name(op), (unsigned)len, hex);
+    if (op == VM_OP_ERROR_ACK && len >= 3) {
+        fprintf(stderr, " handle=0x%04x error=0x%02x",
+                (unsigned)le16(data), (unsigned)data[2]);
+    } else if (op == VM_OP_PROCESSING_ACK && len >= 2) {
+        fprintf(stderr, " handle=0x%04x", (unsigned)le16(data));
+    } else if (op == VM_OP_RESULT_ACK && len >= 4) {
+        fprintf(stderr, " handle=0x%04x value=0x%04x",
+                (unsigned)le16(data), (unsigned)le16(data + 2));
+    }
+    fputc('\n', stderr);
 }
 
 static void emit_key(unsigned code, const char *why)
@@ -138,7 +212,6 @@ static void request_exit(const char *why)
     if (g_exit_requested) return;
     g_exit_requested = 1;
     fprintf(stderr, "vmost_bridge: t=%lld EXIT REQUEST (%s)\n", now_ms(), why);
-    audio_set(0);
     if (strcmp(g_exit_file, "-") == 0) return;
     fd = open(g_exit_file, O_WRONLY | O_CREAT | O_TRUNC | O_CLOEXEC, 0644);
     if (fd < 0) {
@@ -251,8 +324,12 @@ static void on_message(void *msg, void *user)
     op = le32(b + 8);
     len = le16(b + 12);
     memcpy(&data, b + 16, sizeof(data));
-    if (fblock != FB_CONTROLLER) return;
     if (len > 4096 || (len && !data)) return;
+    if (fblock == FB_AUDIO_ROUTE) {
+        log_f4_message(inst, fkt, op, data, len);
+        return;
+    }
+    if (fblock != FB_CONTROLLER) return;
     if (op != 0x0c) return;   /* Status */
     if (inst == 0x01 && fkt == 0xc20) {
         handle_older_c20(data, len);
@@ -281,40 +358,69 @@ static void send_get(uint8_t inst, uint16_t fkt)
             rc ? "refused/error" : "sent");
 }
 
-static int send_audio_source(uint8_t source, int active)
+static int send_audio_alloc_evo(uint16_t source, uint8_t edsp_cmd, uint16_t handle)
 {
-    uint8_t data[1];
+    uint8_t data[5];
     struct vmost_out m;
     int rc;
-    data[0] = source;
+    data[0] = (uint8_t)(handle & 0xff);
+    data[1] = (uint8_t)(handle >> 8);
+    data[2] = (uint8_t)(source & 0xff);
+    data[3] = (uint8_t)(source >> 8);
+    data[4] = edsp_cmd;
     memset(&m, 0, sizeof(m));
     m.addr = 0;
     m.fblock = FB_AUDIO_ROUTE;
     m.inst = 0x01;
-    m.fkt = active ? 0x0100 : 0x0101;
-    m.op = 0;
-    m.len = 1;
+    m.fkt = F4_ALLOC_EVO;
+    m.op = VM_OP_STARTRESULT_ACK;
+    m.len = sizeof(data);
     m.data = data;
     rc = vm_send ? vm_send(&m) : -1;
-    fprintf(stderr, "vmost_bridge: audio source 0x%02x %s -> %s\n", source,
-            active ? "activate" : "deactivate", rc ? "refused/error" : "sent");
+    fprintf(stderr,
+            "vmost_bridge: F4.01.%03x PhysicalAllocateEvo op=6 source=0x%04x edsp=0x%02x handle=0x%04x -> %s\n",
+            (unsigned)F4_ALLOC_EVO, (unsigned)source, (unsigned)edsp_cmd,
+            (unsigned)handle, rc ? "refused/error" : "sent");
     return rc;
 }
 
-static void audio_set(int active)
+static int send_audio_deallocate(uint16_t source, uint16_t handle)
 {
-    if (!g_audio_route)
-        return;
-    if (active) {
-        g_audio_attempted = 1;
-        send_audio_source(AUDIO_SOURCE_MAIN, 1);
-        send_audio_source(AUDIO_SOURCE_MIX, 1);
-        g_audio_active = 1;
-    } else if (g_audio_attempted) {
-        send_audio_source(AUDIO_SOURCE_MIX, 0);
-        send_audio_source(AUDIO_SOURCE_MAIN, 0);
-        g_audio_active = 0;
-    }
+    uint8_t data[4];
+    struct vmost_out m;
+    int rc;
+    data[0] = (uint8_t)(handle & 0xff);
+    data[1] = (uint8_t)(handle >> 8);
+    data[2] = (uint8_t)(source & 0xff);
+    data[3] = (uint8_t)(source >> 8);
+    memset(&m, 0, sizeof(m));
+    m.addr = 0;
+    m.fblock = FB_AUDIO_ROUTE;
+    m.inst = 0x01;
+    m.fkt = F4_DEALLOCATE;
+    m.op = VM_OP_STARTRESULT_ACK;
+    m.len = sizeof(data);
+    m.data = data;
+    rc = vm_send ? vm_send(&m) : -1;
+    fprintf(stderr,
+            "vmost_bridge: F4.01.%03x PhysicalDeallocate op=6 source=0x%04x handle=0x%04x -> %s\n",
+            (unsigned)F4_DEALLOCATE, (unsigned)source, (unsigned)handle,
+            rc ? "refused/error" : "sent");
+    return rc;
+}
+
+static int parse_number(const char *s, unsigned long max, unsigned long *out)
+{
+    char *end = NULL;
+    unsigned long v;
+    if (!s || !*s || *s == '-')
+        return -1;
+    errno = 0;
+    v = strtoul(s, &end, 0);
+    if (errno != 0 || end == s || *end != '\0' || v > max)
+        return -1;
+    *out = v;
+    return 0;
 }
 
 static int load_vmost(void)
@@ -351,13 +457,65 @@ int main(int argc, char **argv)
     static const uint8_t insts[] = {0x01, 0x03, 0x05};
     int fd = -1, rc;
     unsigned registered = 0, i;
+    unsigned long value;
+    int argi;
 
     signal(SIGPIPE, SIG_IGN);
     signal(SIGTERM, handle_term);
     signal(SIGINT, handle_term);
     if (argc >= 2) g_fifo = argv[1];
     if (argc >= 3) g_exit_file = argv[2];
-    if (argc >= 4 && strcmp(argv[3], "audio") == 0) g_audio_route = 1;
+    for (argi = 3; argi < argc; argi++) {
+        if (strcmp(argv[argi], "audio") == 0) {
+            fprintf(stderr,
+                    "vmost_bridge: legacy 'audio' argument ignored; no audio action is sent. "
+                    "Use --audio-alloc/--audio-dealloc with explicit parameters.\n");
+        } else if (strcmp(argv[argi], "--audio-alloc") == 0) {
+            if (g_audio_action.set || argi + 3 >= argc) {
+                usage(stderr, argv[0]);
+                return 64;
+            }
+            if (parse_number(argv[argi + 1], 0xffffUL, &value) != 0)
+                goto bad_audio_arg;
+            g_audio_action.source = (uint16_t)value;
+            if (parse_number(argv[argi + 2], F4_EDSP_CMD_MAX, &value) != 0)
+                goto bad_audio_arg;
+            g_audio_action.edsp_cmd = (uint8_t)value;
+            if (parse_number(argv[argi + 3], 0xffffUL, &value) != 0)
+                goto bad_audio_arg;
+            g_audio_action.handle = (uint16_t)value;
+            g_audio_action.set = 1;
+            g_audio_action.is_alloc = 1;
+            argi += 3;
+        } else if (strcmp(argv[argi], "--audio-dealloc") == 0) {
+            if (g_audio_action.set || argi + 2 >= argc) {
+                usage(stderr, argv[0]);
+                return 64;
+            }
+            if (parse_number(argv[argi + 1], 0xffffUL, &value) != 0)
+                goto bad_audio_arg;
+            g_audio_action.source = (uint16_t)value;
+            if (parse_number(argv[argi + 2], 0xffffUL, &value) != 0)
+                goto bad_audio_arg;
+            g_audio_action.handle = (uint16_t)value;
+            g_audio_action.set = 1;
+            g_audio_action.is_alloc = 0;
+            argi += 2;
+        } else if (strcmp(argv[argi], "--help") == 0 || strcmp(argv[argi], "-h") == 0) {
+            usage(stdout, argv[0]);
+            return 0;
+        } else {
+            fprintf(stderr, "vmost_bridge: unknown argument: %s\n", argv[argi]);
+            usage(stderr, argv[0]);
+            return 64;
+        }
+    }
+    if (0) {
+bad_audio_arg:
+        fprintf(stderr, "vmost_bridge: invalid audio parameter (source/handle 0..0xffff, edsp-cmd 0..0x83)\n");
+        usage(stderr, argv[0]);
+        return 64;
+    }
     if (load_vmost() != 0) return 2;
     memset(&g_old_keys, 0, sizeof(g_old_keys));
     g_old_pos = -1;
@@ -385,7 +543,13 @@ int main(int argc, char **argv)
     send_get(0x03, 0xc47);
     send_get(0x03, 0xc4f);
     fprintf(stderr, "vmost_bridge: READY t=%lld\n", now_ms());
-    audio_set(1);
+    if (g_audio_action.set) {
+        if (g_audio_action.is_alloc)
+            send_audio_alloc_evo(g_audio_action.source, g_audio_action.edsp_cmd,
+                                 g_audio_action.handle);
+        else
+            send_audio_deallocate(g_audio_action.source, g_audio_action.handle);
+    }
 
     while (!g_exit_requested && !g_terminate) {
         struct pollfd pfd;
@@ -409,9 +573,7 @@ int main(int argc, char **argv)
             }
         }
     }
-    if (g_audio_active)
-        audio_set(0);
-    fprintf(stderr, "vmost_bridge: stopped raw=%lu events=%lu injected=%lu\n",
-            g_raw, g_events, g_injected);
+    fprintf(stderr, "vmost_bridge: stopped raw=%lu events=%lu injected=%lu f4_replies=%lu\n",
+            g_raw, g_events, g_injected, g_f4_replies);
     return 0;
 }

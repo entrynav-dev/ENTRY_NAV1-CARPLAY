@@ -1,9 +1,10 @@
 # Architecture of the working software-decoder chain
 
 Status: 2026-12-31. Target: BMW F31 LCI 2018, EntryNav1 (`HU_ENTRYNAV`),
-SW `130.026.001`, 800x480. This document describes the chain that produced
-visible video on the test car. It also records which parts are **not** in
-this repository.
+SW `130.026.001`, 800x480. This document describes the software-decoder
+chain, including the framed-protocol generation that is offline-tested but
+not yet live-tested. It also records which parts are **not** in this
+repository.
 
 ## Components
 
@@ -12,8 +13,9 @@ this repository.
 | 130 CarPlay daemon (`entrynav_carplayd_entrynav`) | No (patches in [`daemon-patch/`](../daemon-patch/)) | Handles USB/NCM, Apple authentication, iAP2, AirPlay, screen-data, OMX video integration, GLES output and the RHMI Unix stream. The tested daemon is the third-party native daemon after the binary patches in `daemon-patch/`. |
 | 130 HMI plugin (`libEntryNavCarPlay.so`) | No | Third-party HMI plugin that gives CarPlay a screen surface and route. Installed below `/var/opt/hmi/data/rw/Plugins/EntryNavCarPlay`; HMI must be restarted for it to load/unload. |
 | `libnvomx.so` (source: `decoder/src/swomx.c`) | Yes | Minimal OMX IL replacement for `OMX.Nvidia.h264.decode`. The daemon loads it through `LD_LIBRARY_PATH` instead of the stock library. |
-| `h264sb` (source: `decoder/src/h264sb.c`) | Yes | Static ARMv7 helper; decodes Annex-B H.264 from stdin to raw I420 on stdout using libavcodec. |
-| `vmost_bridge` (source: `decoder/tools/vmost_bridge.c`) | Yes | Reads iDrive-controller messages (vMOST FBlock `0xE5`) through `libvmostclient.so.1` and turns them into RHMI `term_key` lines. Optional `audio` argument toggles A4A sources 30/31 (FBlock `0xF4`, instance 1, function `0x100`); that route is experimental. |
+| `h264sb` (source: `decoder/src/h264sb.c`) | Yes | Static ARMv7 helper; reads framed access units (24-byte `BridgeInHdr`, `bridgeproto.h`) from stdin and writes framed I420 frames (32-byte `BridgeOutHdr`) on stdout using libavcodec without a parser. |
+| `bridgeproto.h` (`decoder/src/`) | Yes | Shared wire format between shim and helper: AU/FLUSH input records, generation/PTS output records, compile-time size asserts. |
+| `vmost_bridge` (source: `decoder/tools/vmost_bridge.c`) | Yes | Reads iDrive-controller messages (vMOST FBlock `0xE5`) through `libvmostclient.so.1` and turns them into RHMI `term_key` lines. Explicit, gated one-shot audio diagnostics: `--audio-alloc` sends PhysicalAllocateEvo (FBlock 0xF4, function 0x0107, op 6, 5-byte payload) and `--audio-dealloc` sends PhysicalDeallocate (0x0101, op 6, 4 bytes). The old `audio` argument is inert. Diagnostic only; volume/focus binding is open. |
 | `rhmi_proxy` (source: `decoder/tools/rhmi_proxy.c`) | Yes | Diagnostic man-in-the-middle between HMI plugin and daemon RHMI socket. Logs both directions and forwards lines from an injection FIFO to the daemon. |
 | `jack_meter` (source: `decoder/tools/jack_meter.c`) | Yes | Connects to two JACK source ports for a few seconds and reports peak/RMS. Used while investigating the missing audio. |
 | `watchdog.sh` (source: `decoder/tools/watchdog.sh`) | Yes | Bounded auto-restore after a test run: stops only the test daemon/proxy/helper, removes only the test plugin directory, restarts HMI, removes only firewall rules marked by the test runner. |
@@ -34,9 +36,10 @@ iPhone (wired USB CarPlay)
    |                         ^
    | LD_LIBRARY_PATH         | narrow ip6tables ACCEPT rule for usb0
    v
-libnvomx.so (swomx)  --stdin (Annex-B)-->  h264sb
+libnvomx.so (swomx)  --framed AU/FLUSH-->  h264sb
    ^                                          |
-   |  OMX FillBufferDone (I420, 800x480)      |
+   |  32-byte BridgeOutHdr + I420, 800x480    |
+   |  OMX FillBufferDone                      |
    +------------------------------------------+
    |
    v
@@ -60,9 +63,16 @@ The tested daemon uses the old 96-byte `OMX_PARAM_PORTDEFINITIONTYPE` of the
   `EmptyThisBuffer`, `FillThisBuffer`, `SetCallbacks`.
 - Vendor index queries for `OMX.Nvidia.index.param.h264disabledpb` and
   `OMX.Nvidia.index.param.vdecfullframedata`.
-- `StateSet` transitions Idle/Executing/Loaded; the helper and its two
-  threads start on Executing and stop when Executing is left. Callbacks are
-  never invoked while the internal shim lock is held.
+- `StateSet` transitions Idle/Executing/Loaded; the helper and its threads
+  start on Executing and stop when Executing is left. Callbacks are never
+  invoked while the internal shim lock is held.
+- Input/output buffers have an owner state, a generation and an `owned`
+  flag. Duplicate `EmptyThisBuffer`/`FillThisBuffer` calls are ignored.
+- FLUSH increments the generation, keeps the helper alive and its decoder
+  reference state intact, and returns each buffer at most once. Late
+  old-generation frames are discarded. FLUSH writes block SIGPIPE.
+- Unexpected helper exit currently ends the reader; there is no automatic
+  helper restart.
 
 The renderer uses its planar I420 path when `eColorFormat != 0x15`:
 Y at offset 0, U at `stride*sliceHeight`, V after the U plane. `h264sb`
@@ -70,16 +80,25 @@ writes exactly that layout.
 
 ### Integration test stages
 
-1. **QEMU** with a static musl direct-link client: 60/60 frames of a
-   High Profile CABAC/8x8 clip, 576,000 bytes each, clean teardown.
-2. **Standalone on the head unit** with the hard-float shim and
-   `omx_test`: 60/60 frames, frame hashes identical to QEMU, frames 0/30
-   visually inspected.
-3. **Daemon-only preload**: the unmodified 130 daemon loaded the shim,
-   allocated 10 input and 10 output buffers, started `h264sb` and logged
-   `video: backend=1 ready (800x480)`.
-4. **Real phone session** with the HMI plugin: video became visible, with
-   the issues listed in the top-level README.
+The framed-protocol generation is currently verified offline:
+
+1. **Host tests**: `h264sb` 9/9 groups; shim 3/3 self-tests; audio bridge
+   26/26 checks.
+2. **QEMU**: shim + helper 60/60 frames with hashes identical to the
+   validated baseline; flush/mid-GOP test with one helper process, P-frames
+   continuing after flush and an IDR restart after a second flush.
+3. **maxFPS parser in QEMU**: 15/20/25/30/60 accepted, 10/14/61 rejected.
+
+The earlier generation was run on the head unit (standalone client, daemon
+preload, real phone session with the HMI plugin). Its live symptoms are
+listed in the top-level README; the new generation's live test is pending.
+
+### maxFPS
+
+The daemon's `--max-fps` option accepts 15..60 after
+`daemon-patch/patch_130_daemon_maxfps.py` and is exported to the iPhone as
+`maxFPS` in the AirPlay `/info` display record. Default 30. The SSH installer
+passes `--max-fps` from its `--maxfps` argument.
 
 ## Head-unit paths and state
 
@@ -122,25 +141,35 @@ installed by a production installer.
 | `LD_LIBRARY_PATH` | daemon | Must point at the directory containing the shim `libnvomx.so`. |
 | `CARPLAY_SWDEC_HELPER` | shim | Helper executable path; default `/tmp/carplay130-sw/h264sb`. |
 | `CARPLAY_SWDEC_HELPER_LOG` | shim | Helper stderr log; default `/tmp/carplay130-sw/helper.log`. |
+| `CARPLAY_SWDEC_THREADS` | shim | Helper decode threads: 1 or 2 (default 2). One thread sets low-delay mode but has less throughput. |
 | `SWOMX_TRACE` | shim | If set, enables shim tracing. |
 | `EN1_GIVE_BACK` | cleanup script | Set to `uevent` to prefer uevent re-enumeration over the default authorized toggle. |
 | `EN1_BIN_DIR`, `EN1_DATA`, `EN1_STAGE`, `EN1_STOP_CECONN` | supervisor | Paths and staging behavior of the earlier native-app service. |
 
-`vmost_bridge` usage: `vmost_bridge [inject-fifo|-] [exit-request-file|-] [audio]`.
+`vmost_bridge` usage: `vmost_bridge [inject-fifo|-] [exit-request-file|-]`
+followed optionally by `--audio-alloc SOURCE EDSP HANDLE` or
+`--audio-dealloc SOURCE HANDLE`. No audio message is sent without one of
+these explicit options; the legacy `audio` positional argument prints a
+warning and sends nothing. Only one audio action per invocation.
 `rhmi_proxy` usage: `rhmi_proxy <listen_path> <daemon_path> <inject_fifo>`.
 `jack_meter` usage: `jack_meter SECONDS SOURCE_PORT_L SOURCE_PORT_R`.
 `watchdog.sh` takes a timeout in seconds; write
 `/tmp/carplay130-sw/watchdog.cancel` to disarm it.
 
-## Failure modes seen
+## Failure modes and open risks
 
-- Repeated session resets/crashes, often when the Blitzer speed-camera app
-  auto-starts over CarPlay. Root cause not isolated.
+- From the earlier live build: repeated session resets/crashes, often when
+  the Blitzer speed-camera app auto-starts over CarPlay; root cause not
+  isolated. Whether the new decoder changes this is untested live.
 - Occasional head-unit reboots during audio experiments; not isolated.
-- No audio in CarPlay sessions.
-- Visible H.264 artifacts and high latency with the software decoder.
-- `vmost_bridge` exists because the daemon's own vMOST mode rebooted the
-  EntryNav1 under test when started; the bridge replaces that mode.
+- The daemon's vMOST auto mode rebooted the EntryNav1 under test when
+  started; the explicit bridge exists to avoid it, and the vMOST auto reboot
+  risk remains.
+- No audio in CarPlay sessions. Direct Evo allocation is a physical
+  diagnostic; AudioProcess/HMI A4A volume focus (DSI) is not implemented.
+- Helper auto-restart after unexpected exit is missing.
+- Earlier live decoder showed visible H.264 artifacts and high latency;
+  re-measure with the new generation.
 
 ## Operational safety
 

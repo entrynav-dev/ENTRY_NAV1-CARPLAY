@@ -1,27 +1,41 @@
 # Software decoder and diagnostic tools
 
-Sources for the working software-H.264 path on EntryNav1 SW 130.026.001 and
-the tools used around it. No binaries, clips, logs or firmware are included.
+Sources for the framed software-H.264 path on EntryNav1 SW 130.026.001 and
+the tools around it. No binaries, clips, logs or firmware are included. The
+new decoder generation is offline-tested only; the live F31 test is pending.
 
+- `src/bridgeproto.h`: wire format shared by shim and helper (24-byte input
+  record, 32-byte output record; AU/FLUSH; generation/PTS).
 - `src/swomx.c` -> `libnvomx.so`: legacy OMX IL shim for
-  `OMX.Nvidia.h264.decode`; starts `h264sb`, passes input buffers, returns
-  I420 frames through `FillBufferDone`.
-- `src/h264sb.c` -> `h264sb`: static ARMv7 soft-float FFmpeg/libavcodec H.264
-  decoder, Annex-B stdin to raw I420 stdout.
+  `OMX.Nvidia.h264.decode`; starts `h264sb`, sends framed AUs, handles
+  buffer ownership/dedupe, FLUSH generations and SIGPIPE protection, and
+  returns I420 frames through `FillBufferDone`.
+- `src/h264sb.c` -> `h264sb`: static ARMv7 soft-float FFmpeg/libavcodec
+  helper. Reads framed access units/FLUSH from stdin, holds SPS/PPS for the
+  next VCL AU, keeps decoder state across FLUSH, drops frames from old
+  generations, and writes framed I420 frames to stdout. No `av_parser`.
 - `src/omx_test.c` -> `omx_test`, `omx_test_musl`: standalone OMX client
-  mirroring the 130 daemon's call order.
-- `src/omx_flush_test.c` -> `omx_flush_test`: flush tests for the shim.
+  mirroring the daemon's call order.
+- `src/omx_flush_test.c` -> `omx_flush_test`, `omx_flush_test_musl`:
+  AU-based flush/mid-GOP test client (flushes while buffers are held,
+  continues with P-frames, verifies IDR restart).
 - `src/qemu_init_omxtest.c`: init wrapper for the QEMU test client.
-- `tools/vmost_bridge.c` -> `vmost_bridge`: iDrive controller (vMOST FBlock
-  `0xE5`) to RHMI `term_key` bridge; development workaround for the test
-  vehicle.
+- `tools/vmost_bridge.c` -> `vmost_bridge`: iDrive-controller (vMOST FBlock
+  `0xE5`) to RHMI `term_key` bridge, plus explicit gated audio diagnostics
+  (`--audio-alloc`, `--audio-dealloc`, see [../docs/AUDIO.md](../docs/AUDIO.md)).
+  The legacy `audio` argument is inert. This is a diagnostic tool; volume
+  binding through AudioProcess/HMI A4A focus is still open.
 - `tools/rhmi_proxy.c` -> `rhmi_proxy`: diagnostic RHMI stream proxy with an
   injection FIFO.
 - `tools/jack_meter.c` -> `jack_meter`: peak/RMS meter for two JACK source
   ports (audio diagnosis).
 - `tools/watchdog.sh`: bounded restore of the stock HMI after a test run.
-- `src/zig-cc-arm`, `src/zig-cc-arm-musl`: compiler wrappers (NEON disabled,
-  hard-float glibc 2.15 and soft-float musl targets).
+- `src/zig-cc-arm`, `src/zig-cc-arm-musl`, `src/zig-ar`, `src/zig-ranlib`:
+  compiler/archiver wrappers (NEON disabled; hard-float glibc 2.15 and
+  soft-float musl targets).
+- `offline-tests/audio/`: host tests for the F4 audio bridge
+  (`mock_vmostclient.c`, `f4_server_model.py`, `test_bridge.py`,
+  `build_host.sh`). Source only; the build directory is not tracked.
 
 ## Build
 
@@ -34,37 +48,47 @@ export ZIG_BIN=/path/to/zig
 ```
 
 `build-all.sh` calls `src/build_ffmpeg_arm_musl.sh` unless
-`FFMPEG_MUSL_PREFIX` already contains `libavcodec/libavcodec.a`. The FFmpeg
-script needs `curl` and `tar`, downloads the FFmpeg 7.1.1 release tarball
-(SHA-256 `733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1`),
-verifies it, and configures with the flags used for the tested build:
-Cortex-A9, musl, soft-float, no asm/NEON, static, only H.264/HEVC decode,
-H.264 parser/demuxer, file protocol and the ffmpeg CLI. Pass
-`FFMPEG_TARBALL=/path/to/ffmpeg-7.1.1.tar.xz` to avoid the download, or
-`FFMPEG_MUSL_PREFIX` / `FFMPEG_SRC_DIR` to choose build locations.
+`FFMPEG_MUSL_PREFIX` already contains `libavcodec/libavcodec.a` (in-tree) or
+`lib/libavcodec.a` (installed prefix). The FFmpeg script needs `curl` and
+`tar`, downloads the FFmpeg 7.1.1 tarball (SHA-256
+`733984395e0dbbe5c046abda2dc49a5544e7e0e1e2366bba849222ae9e3a03b1`),
+verifies it, and configures Cortex-A9, musl, soft-float, no asm/NEON,
+static, H.264/HEVC decode, H.264 parser/demuxer, file protocol and ffmpeg CLI.
+Pass `FFMPEG_TARBALL=/path/to/ffmpeg-7.1.1.tar.xz` to avoid the download.
 
-Manual variant (if you already have an FFmpeg 7.1.1 ARMv7/musl prefix):
+Outputs go to `build/`: `h264sb`, `libnvomx.so`, `omx_test`,
+`omx_test_musl`, `omx_flush_test`, `omx_flush_test_musl`, `vmost_bridge`.
+`bridgeproto.h` lives beside the sources and is included from there.
+
+Rebuild checks: `h264sb` is byte-identical
+(`651da229abc346699988da7201eeb352c87190f0fa9e3a21559db37ec0a61de7`);
+the tested `libnvomx.so` is
+`3230330223b0d50038ef780d27e7b3016e64df1440369a64ace4dbc6ed1bd7b7`. A
+fresh shim differs only in debug sections (allocated/executable/writable
+sections verified identical); use `--allow-unverified-decoder` with
+`ssh-install/carplay130.py`.
+
+The wrappers target a Cortex-A9 without NEON: the unit has VFPv3-D16 but no
+NEON.
+
+## Offline audio-bridge tests
 
 ```sh
-export ZIG_BIN=/path/to/zig
-export FFMPEG_MUSL_PREFIX=/path/to/ffmpeg-7.1.1-musl
-cd decoder/src
-./build_h264sb.sh
-./build_swomx.sh
-./build_omx_test.sh
-./build_vmost_bridge.sh
+cd decoder/offline-tests/audio
+./build_host.sh
+python3 test_bridge.py      # 26 checks, writes build/test-results.txt
 ```
 
-Outputs go to `../build/`. The wrappers target a Cortex-A9 without NEON:
-the test unit has VFPv3-D16 but no NEON. `build_omx_test.sh` also needs a
-C compiler/headers for the host-side pieces if you change the targets.
+The host build compiles `tools/vmost_bridge.c` against the mock
+`libvmostclient`; no vmostd, head unit or live vMOST access is involved.
 
-## Run on the head unit
+## Run on the head unit (offline-validated pair)
 
-Files are normally staged in `/tmp/carplay130-sw`. The shim looks for
+Files are staged in `/tmp/carplay130-sw`. The shim looks for
 `/tmp/carplay130-sw/h264sb` (override with `CARPLAY_SWDEC_HELPER`), logs the
 helper to `/tmp/carplay130-sw/helper.log` (override with
-`CARPLAY_SWDEC_HELPER_LOG`), and enables tracing with `SWOMX_TRACE=1`.
+`CARPLAY_SWDEC_HELPER_LOG`), selects 1 or 2 helper threads with
+`CARPLAY_SWDEC_THREADS`, and enables tracing with `SWOMX_TRACE=1`.
 
 ```sh
 LD_LIBRARY_PATH=/tmp/carplay130-sw:/opt/system/lib:/opt/media/lib:/usr/lib:/lib \
@@ -73,27 +97,30 @@ LD_LIBRARY_PATH=/tmp/carplay130-sw:/opt/system/lib:/opt/media/lib:/usr/lib:/lib 
   /tmp/carplay130-sw/test.h264 60 /tmp/carplay130-sw/test-out
 ```
 
-The daemon must be started with `LD_LIBRARY_PATH` pointing at the shim
-directory. See [../docs/SOFTWARE-DECODER.md](../docs/SOFTWARE-DECODER.md) and
-[../docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md) for the contract, tests,
-limits and current known issues.
+The test clip must be raw Annex-B H.264 for `omx_test` (the test client
+converts it into the framed protocol). The daemon must be started with
+`LD_LIBRARY_PATH` pointing at the shim directory.
 
-`vmost_bridge [inject-fifo|-] [exit-request-file|-] [audio]`,
-`rhmi_proxy <listen_path> <daemon_path> <inject_fifo>`,
-`jack_meter SECONDS SOURCE_PORT_L SOURCE_PORT_R`, and
+`vmost_bridge [inject-fifo|-] [exit-request-file|-]`
+optionally followed by `--audio-alloc SOURCE EDSP HANDLE` or
+`--audio-dealloc SOURCE HANDLE`; `rhmi_proxy <listen_path> <daemon_path>
+<inject_fifo>`; `jack_meter SECONDS SOURCE_PORT_L SOURCE_PORT_R`;
 `watchdog.sh SECONDS`.
 
-Default helper log and watchdog paths are under `/tmp/carplay130-sw`; the
-watchdog only removes the plugin directory if it was installed by the test
-runner. It is a test cleanup aid, not a recovery product.
+## Offline validation
 
-## Status
+- `h264sb` host tests: 9/9 pass.
+- Shim host self-test: 3/3 pass (input/output dedupe, flush keeps helper and
+  discards old generations).
+- QEMU shim + helper: 60/60 frames, hashes identical to the validated
+  baseline.
+- QEMU flush/mid-GOP: one helper; 24/24 inputs returned; inline P-frames
+  after flush; IDR restart after a second flush.
+- maxFPS parser QEMU: 15/20/25/30/60 accepted; 10/14/61 rejected.
+- Audio bridge host: 26/26 pass; ARM cross-build succeeds.
 
-The shim and helper are validated under QEMU and on the test head unit with
-a test clip, and with the real 130 daemon preloaded. The real phone session
-produced visible video but has the problems listed in the top-level
-[README](../README.md): no audio, visible H.264 artifacts, frequent session
-resets/crashes (often correlated with the Blitzer speed-camera app
-auto-starting over CarPlay), occasional head-unit reboots during audio
-experiments, and high latency. Build scripts and sources are provided as
-they were used; there are no compiled artifacts here.
+See [../docs/SOFTWARE-DECODER.md](../docs/SOFTWARE-DECODER.md),
+[../docs/AUDIO.md](../docs/AUDIO.md) and
+[../docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md). Known issues: live test
+pending, no helper auto-restart, no audio/volume binding, vMOST auto reboot
+risk unchanged, maxFPS range 15..60 only.
