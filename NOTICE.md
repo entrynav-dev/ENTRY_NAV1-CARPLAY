@@ -78,6 +78,41 @@ build against external dependencies that are not included:
 requires complying with the license of the FFmpeg build used (and with
 GPL-3.0-only for the project code). This repository ships sources only.
 
+## Daemon patch scripts
+
+`daemon-patch/patch_130_daemon.py` and
+`daemon-patch/patch_130_daemon_alloc4m.py` were written for this project.
+They contain only addresses, expected bytes, replacement bytes and SHA-256
+hashes, not BMW code or binaries. The original 130.026.001 daemon and the
+patched output are not distributed here.
+
+## FLIC stock-path builder
+
+`exploit/flic_poc.py`, `exploit/flic_stock/flic_stock.py`,
+`exploit/flic_stock/build_usb_payload.py`,
+`exploit/flic_stock/bootstrap.sh`, `exploit/flic_stock/root_stage.sh` and
+`exploit/flic_stock/root_stage_car26.sh` are project-local code, published
+under GPL-3.0-only. The stock `vmostAuxInUSB` ELF they analyse is not
+included; users must supply their own copy from their own unit.
+
+Vendored under `exploit/flic_stock/_vendor/`:
+
+- pyelftools 0.33 (public domain; the bundled `construct` parser notices are
+  in `LICENSE-pyelftools.txt`), from https://github.com/eliben/pyelftools.
+- typing_extensions 4.16.0 (PSF-2.0, `LICENSE-typing_extensions.txt`).
+
+No FLIC test harness, evidence or recovery private key is included.
+
+## Bundle scripts (Apache-2.0)
+
+`bundle/install.sh`, `bundle/carplay-start.sh`, `bundle/uninstall.sh` and
+`bundle/preflight-check.sh` come from the third-party EntryNav1 native CarPlay
+deployment bundle. Each carries `SPDX-License-Identifier: Apache-2.0`; they
+are reproduced unmodified. No copyright holder is named in those files. The
+Apache License 2.0 text is in
+[third_party/Apache-2.0.txt](third_party/Apache-2.0.txt). The rest of that
+bundle (binaries, manifest, XML, systemd units, docs) is not included.
+
 ## Not included (explicitly)
 
 - Firmware images, extracted root filesystems, stock or patched BMW

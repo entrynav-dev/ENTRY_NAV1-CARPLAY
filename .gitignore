@@ -63,3 +63,10 @@ Thumbs.db
 .vscode/
 .venv/
 venv/
+
+# FLIC builder working inputs/outputs (stock ELF, tests, evidence, keys)
+/exploit/flic_stock/vmostAuxInUSB
+/exploit/flic_stock/bin/
+/exploit/flic_stock/recovery/
+/exploit/flic_stock/evidence/
+/exploit/flic_stock/tests/

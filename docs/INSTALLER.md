@@ -73,9 +73,14 @@ on a supported `130.026.001` vehicle.
   password and hash used during the DLT injection. Both are removed. The DLT
   path now requires `ENTRYNAV_DLT_TEMP_PASSWORD` and
   `ENTRYNAV_DLT_TEMP_HASH`; without them it refuses to start.
-- FLIC exploit assets (`exploit/flic_stock/*`, `exploit/flic_poc.py`) and the
-  builder. `flic.py` looks for a builder under `exploit/flic_stock/` or via
-  `F31_FLIC_BUILDER`; none is included.
+- The stock target ELF for the FLIC builder (`vmostAuxInUSB`). The builder
+  and FLIC sources are in `exploit/` (including vendored pyelftools and
+  typing_extensions); `flic.py` finds
+  `../exploit/flic_stock/build_usb_payload.py`, but a payload build still
+  needs `vmostAuxInUSB` from your own unit. Pass it with
+  `F31_FLIC_BUILDER_ARGS="--main /path/to/vmostAuxInUSB"`.
+- FLIC test harnesses, evidence and the recovery public key from the original
+  package.
 - Bundled Windows runtimes (portable Python embeddable, Win32-OpenSSH ZIP)
   and the compiled `askpass.exe`. Only `windows/askpass.c` is included.
 - Unit tests, the release bundle builder (`build_bundle.py`), the project
@@ -96,9 +101,9 @@ Keep the default localhost binding unless you understand the risk of exposing
 a root-capable installer on a network.
 
 `--demo` runs the UI flow without touching a car. Without the payload,
-manifest, coding keys, FLIC builder or credentials, the real install, coding
-and FLIC actions cannot complete. That is expected in this sanitized source
-tree.
+manifest, coding keys, operator-supplied credentials or the stock
+`vmostAuxInUSB` ELF, the real install, coding and FLIC actions cannot
+complete. That is expected in this sanitized source tree.
 
 ## Environment variables for operator-supplied material
 

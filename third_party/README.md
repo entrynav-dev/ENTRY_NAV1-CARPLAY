@@ -31,3 +31,9 @@ The full SIL Open Font License 1.1 text is in
 The remaining artwork and generated textures embedded in the HTML are the
 project's own UI assets. No separate third-party attribution is recorded for
 them in the file.
+
+## Other license texts in this directory
+
+- `Apache-2.0.txt`: Apache License 2.0, used by the deployment scripts under
+  `bundle/` (see [../bundle/README.md](../bundle/README.md) and
+  [../NOTICE.md](../NOTICE.md)).

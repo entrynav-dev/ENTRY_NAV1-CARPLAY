@@ -9,7 +9,7 @@ this repository.
 
 | Component | In repo | Role |
 |---|---|---|
-| 130 CarPlay daemon (`entrynav_carplayd_entrynav`) | No | Handles USB/NCM, Apple authentication, iAP2, AirPlay, screen-data, OMX video integration, GLES output and the RHMI Unix stream. The tested daemon is a patched derivative of a stock binary. |
+| 130 CarPlay daemon (`entrynav_carplayd_entrynav`) | No (patches in [`daemon-patch/`](../daemon-patch/)) | Handles USB/NCM, Apple authentication, iAP2, AirPlay, screen-data, OMX video integration, GLES output and the RHMI Unix stream. The tested daemon is the third-party native daemon after the binary patches in `daemon-patch/`. |
 | 130 HMI plugin (`libEntryNavCarPlay.so`) | No | Third-party HMI plugin that gives CarPlay a screen surface and route. Installed below `/var/opt/hmi/data/rw/Plugins/EntryNavCarPlay`; HMI must be restarted for it to load/unload. |
 | `libnvomx.so` (source: `decoder/src/swomx.c`) | Yes | Minimal OMX IL replacement for `OMX.Nvidia.h264.decode`. The daemon loads it through `LD_LIBRARY_PATH` instead of the stock library. |
 | `h264sb` (source: `decoder/src/h264sb.c`) | Yes | Static ARMv7 helper; decodes Annex-B H.264 from stdin to raw I420 on stdout using libavcodec. |

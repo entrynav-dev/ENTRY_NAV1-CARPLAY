@@ -46,25 +46,29 @@ Tested and untested items are listed separately in
 | Path | Contents |
 |---|---|
 | [`decoder/`](decoder/) | Sources for the working software-decode path: `h264sb` H.264 helper, `libnvomx.so` OMX shim, OMX test clients, vMOST controller bridge, RHMI diagnostic proxy, JACK audio meter, safety watchdog, build wrappers. |
+| [`daemon-patch/`](daemon-patch/) | Reproducible binary patches for the third-party 130.026.001 CarPlay daemon (OMX ABI, input buffer count, 4 MB output buffer). No daemon binary included. |
+| [`exploit/`](exploit/) | Experimental FLIC / HUTR=0 stock-path exploit sources and the installer's USB payload builder. No stock ELF, evidence or tests included; never validated on real hardware. |
+| [`bundle/`](bundle/) | Four Apache-2.0 deployment scripts from the third-party native CarPlay bundle (reference only; the bundle binaries are not included). |
 | [`installer/`](installer/) | EntryNav1 CarPlay installer 0.10.0 source (Python, web UI), launchers, service/cleanup/supervisor scripts and the Windows askpass helper source. |
 | [`carplay-en1/`](carplay-en1/) | EntryNav1 hardware layer (display, touch, iDrive knob) for the upstream `entry-carplay` core, with its Makefile and host test. Upstream core is not vendored. |
-| [`docs/`](docs/) | Architecture, software-decoder notes, installer notes and test status. |
+| [`docs/`](docs/) | Architecture, reproduction guide, software-decoder notes, installer notes and test status. |
 | [`NOTICE.md`](NOTICE.md) | Third-party provenance and what was deliberately excluded. |
 | [`SECURITY.md`](SECURITY.md) | What must never be published and how to report a leak. |
 
 ## What is NOT in this repository
 
 The working video chain also needs components that cannot be published here:
-the modified 130 CarPlay daemon (a derivative of a stock BMW binary), the
-130 HMI plugin (`libEntryNavCarPlay.so`), stock head-unit libraries, the
-stock multimedia stack and the phone. These are **not** included. This repository is
-therefore not a complete, one-command reproduction of the test car.
+the 130 CarPlay daemon binary (the third-party native daemon, patched with
+[`daemon-patch/`](daemon-patch/)), the 130 HMI plugin
+(`libEntryNavCarPlay.so`), stock head-unit libraries, the stock multimedia
+stack and the phone. These are **not** included. This repository is therefore
+not a complete, one-command reproduction of the test car.
 
 Deliberately excluded: firmware images and extracted root filesystems, stock
 and patched BMW binaries/libraries, MFi libraries and certificates, pairing
 records, credentials and password hashes, VINs, phone identifiers, UDIDs,
 serial numbers, IP/MAC addresses from real sessions, raw logs/evidence, the
-project knowledge base, third-party bundles with unclear licensing and the
+project knowledge base, third-party files with unclear licensing and the
 upstream HMI application (PolyForm Noncommercial). See
 [NOTICE.md](NOTICE.md) for the full list.
 
@@ -83,14 +87,25 @@ The short version (details and paths in
    to the daemon over the RHMI Unix stream.
 4. `vmost_bridge` converts iDrive controller events (vMOST FBlock `0xE5`)
    into RHMI `term_key` lines; `rhmi_proxy` forwards and can inject them.
-5. A narrow IPv6 `usb0` rule lets the phone reach the AirPlay port; `watchdog.sh`
-   restores the stock HMI after a test run.
+5. Temporary IPv6 `usb0` rules let the phone reach the AirPlay port (a narrow
+   port rule is recommended but the tested run used broad ACCEPT rules);
+   `watchdog.sh` restores the stock HMI after a test run.
 6. Tests run from `/tmp/carplay130-sw`; HMI, USB mode and firewall were
    restored after each run.
 
 The software-decoder contract (96-byte legacy OMX port definition, 10 input
 and 10 output buffers of 4 MB, I420, 800x480) is documented in
 [docs/SOFTWARE-DECODER.md](docs/SOFTWARE-DECODER.md).
+
+## Reproducing the working chain
+
+[docs/REPRODUCE.md](docs/REPRODUCE.md) reconstructs the tested sequence:
+patch the daemon ([daemon-patch/](daemon-patch/)), build the shim and helper
+from `decoder/`, stage them with your own copy of the 130 native CarPlay
+bundle, open the IPv6 path on `usb0`, start the daemon with `LD_LIBRARY_PATH`
+so it loads the shim, pair the phone and install the HMI plugin. The
+daemon/plugin hashes and staged layout are in that guide. The third-party
+bundle binaries are your responsibility to obtain.
 
 ## Building the software decoder
 
@@ -137,8 +152,9 @@ python3 installer/f31_carplay_installer.py
 
 `installer/` is the sanitized 0.10.0 source. It needs Python 3.9+ and only
 the standard library, but it does **not** include the payload binary,
-Windows runtimes, direct-coding keys, credentials or FLIC exploit assets.
-Root access must be supplied by the operator. Its status and limitations are
+Windows runtimes, direct-coding keys or credentials. The FLIC builder source
+is under [`exploit/`](exploit/) but still needs the stock `vmostAuxInUSB` from
+your own unit. Root access must be supplied by the operator. Its status and limitations are
 in [docs/INSTALLER.md](docs/INSTALLER.md); the short version is that 0.10.0
 was field-tested on an unsupported vehicle, did not install CarPlay there,
 and still has no supported-car acceptance run. The current working

@@ -6,6 +6,19 @@ vehicle was used.
 
 ## Verified on hardware or in emulation
 
+### Daemon patches
+
+- The original 130.026.001 bundle daemon hashes to
+  `43546736dfa797323bab3082f38487b52a093b50cd77cf75ae879308be561fbe`.
+  `daemon-patch/patch_130_daemon.py` reproduces the v2 hash
+  `0d96b2c800e4f4d5519126868325e3cda2e192f8b9f1d6004c2795bc5dce2695`,
+  and `patch_130_daemon_alloc4m.py` reproduces
+  `d3a67768538dfbb63db68d506ff0ce322035efe5747710488d9b1dbc90107f26`,
+  the daemon used in the 2026-12-31 tests. Both scripts check the input and
+  output hashes.
+- The two scripts were validated against the bundle daemon. The daemon
+  binaries themselves are not distributed here.
+
 ### Software-decoder chain
 
 | Item | Evidence level | Result |

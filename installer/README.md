@@ -17,9 +17,12 @@ exercises the flow without touching a car. Keep the default localhost
 binding; `--lan` exposes the UI with a token.
 
 The release EXEs, the compiled `en1_carplay` payload, `payload/manifest.json`,
-the head-unit host public key, bundled Windows runtimes, direct coding keys,
-FLIC exploit assets and unit tests are not included. Without them the real
-install, automatic coding and FLIC actions cannot complete.
+the head-unit host public key, bundled Windows runtimes, direct coding keys
+and unit tests are not included. The FLIC builder source is in
+`../exploit/`; a payload build still needs the stock `vmostAuxInUSB` from your
+own unit, passed with `F31_FLIC_BUILDER_ARGS="--main /path/to/vmostAuxInUSB"`.
+Without the installer payload and manifest the real install still cannot
+complete.
 
 ## Credentials and operator-supplied material
 
@@ -47,7 +50,7 @@ Without the DLT variables the DLT path refuses to run. Without
 | `core.py` | Network, access, preflight, backup, upload, service and rollback. |
 | `coding.py` | Direct HUTR coding and signature handling; keys are external. |
 | `dlt.py` | DLT injection path; temporary credentials are external. |
-| `flic.py` | FLIC fallback preparation; builder is external. |
+| `flic.py` | FLIC fallback preparation; builder source is in `../exploit/`, the stock target ELF is external. |
 | `hutr.py` | Local NCD edit for HUTR `00` -> `01`. |
 | `obd.py` | OBD2/ENET discovery and read helpers. |
 | `web/` | Single-file web UI and development notes. |

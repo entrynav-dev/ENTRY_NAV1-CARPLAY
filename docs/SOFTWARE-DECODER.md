@@ -10,7 +10,9 @@ stock TVMR path of the 130 head unit decodes only Baseline and Main/CAVLC
 for this stream: the picture stays black (Y=0, UV=127). The software path
 replaces the decoder behind the daemon's unchanged OMX calls:
 
-- `h264sb` is a static ARMv7 soft-float helper (musl, FFmpeg 7.1.1,
+- The daemon first needs the two binary patches in
+[`daemon-patch/`](../daemon-patch/) and the software decoder needs the shim
+described here. `h264sb` is a static ARMv7 soft-float helper (musl, FFmpeg 7.1.1,
   libavcodec + parser, two decode threads). Input: Annex-B H.264 on stdin.
   Output: raw I420 frames, 800x480 = 576,000 bytes per frame.
 - `libnvomx.so` is a minimal OpenMAX IL replacement for
