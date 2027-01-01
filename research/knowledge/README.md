@@ -1,8 +1,18 @@
 # Knowledge pack
 
-Stand 30.12.2026. Dieses Verzeichnis sammelt den gesamten technischen Wissensstand
+Stand 01.01.2027. Dieses Verzeichnis sammelt den gesamten technischen Wissensstand
 in bereinigter Form (ohne Foren-Handles, Personennamen oder private Kontodaten):
 
+- [LIVE-CARPLAY-2027-01-01.md](LIVE-CARPLAY-2027-01-01.md) - erster Live-Test
+  des finalen Decoderpaars am F31 (HU_ENTRYNAV 130.026.001). Video und
+  HMI-Plugin laufen; einzige brauchbare Einstellung ist 20 fps/2 Threads
+  (sauberes Bild, aber nicht fluessig). 1 Thread: massive Referenzfehler;
+  3 Threads: initial kein Bild; 25 fps/2: Artefakte und Rueckstau; 30 fps/2:
+  Rueckstau bis 19 Frames. Audio bleibt stumm: direkter F4-Evo mit
+  `addr=0xffff` und F4-Schatten liefert `ErrorAck 0x09`; auch der
+  Legacy-Diagnosecall ergibt 0x09, d. h. die A4A-Quelle ist im
+  AudioRoutingManager nicht registriert. Details, Messwerte, Ursachen und
+  offene Punkte in der Notiz.
 - [ENTRYNAV-CARPLAY-AUDIO-ROUTING-ISSUE-2026-12-31.md](ENTRYNAV-CARPLAY-AUDIO-ROUTING-ISSUE-2026-12-31.md) -
   Issue #1 des Repos `entrynav-dev/ENTRY_NAV1-CARPLAY` (XanderSDK33, 31.12.2026):
   zwei Audio-Routing-Bypaesse. Route 1: lokaler BlueZ-A2DP-Source -> OEM-BT-Radio

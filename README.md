@@ -6,18 +6,24 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
 
 - Target / test vehicle: BMW F31 LCI 2018, EntryNav1 (`HU_ENTRYNAV`),
   SW `130.026.001`, 800x480 display, root SSH available.
-- Status date: 2026-12-31 (CET).
+- Status date: 2027-01-01 (CET).
 - Repository state: final source plus a curated, sanitized knowledge archive.
   No firmware, stock or patched binaries, MFi material, credentials, VINs or
   raw logs are published here.
 
 ## Known Issues / Problems
 
-- **The new decoder generation is offline-tested only.** The framed-helper
-  fixes (FLUSH keeps `h264sb`, buffer ownership/dedupe, parser bypass,
-  SIGPIPE protection, generation handling, maxFPS range) are implemented and
-  passed host/QEMU tests. **The live test on the F31 head unit with the new
-  pair is still pending**; no live success is claimed for it.
+- **New decoder generation: live-tested on 2027-01-01, with limits.** The
+  framed-helper build (P0 flush-race fix included) brought up MFi/AirPlay,
+  `CarPlayStartSession`, the HMI plugin and live video on the F31. The only
+  usable video setting was maxFPS 20 with 2 decoder threads: clean picture
+  and working input, but animations were not fluid. 1 thread produced severe
+  reference-frame artifacts; 3 frame threads produced no initial picture;
+  25 fps/2 showed artifacts and backlog; 30 fps/2 built up to 19 frames of
+  decoder backlog. In this single ~45 minute session no head-unit reboot and
+  no session reset was observed; the Blitzer trigger was not deliberately
+  re-tested. Audio remained silent. Details and metrics:
+  [research/knowledge/LIVE-CARPLAY-2027-01-01.md](research/knowledge/LIVE-CARPLAY-2027-01-01.md).
 - **Earlier live run, older build.** On the previous build, CarPlay video was
   visible with the 130 HMI plugin and the software-decoder path, with visible
   H.264 artifacts, no audio and high latency. Sessions frequently reset or
@@ -34,6 +40,13 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   16-bit interpolation with saturation, without antialiasing or dithering;
   that is not transparent. The ALSA tee capture (correct S16_LE
   interpretation) shows RMS about 9240 and 0.0034 % full-scale samples.
+  On 2027-01-01 a direct F4 `PhysicalAllocateEvo` call reached the
+  AudioRoutingManager after the bridge address was corrected to `0xffff`
+  and F4 shadows were registered, but returned `ErrorAck 0x09`; a legacy
+  `PhysicalAllocate` probe also returned `0x09`. No JACK connection from
+  `J_a4aP` to `system:playback_*` was created. This indicates the A4A source
+  is not registered in the routing manager, so the direct Evo call is not a
+  complete audio or volume path.
   Volume binding through AudioProcess / HMI A4A focus (DSI) is still open;
   see the focus bullet below.
 - **Audio focus/volume: unresolved, no helper built.** There is no
@@ -48,10 +61,12 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   the A4A source service. HMI has the A4A framework but no audio API for
   plugins; `applicationType="Multimedia"` alone does not trigger A4A focus.
   vMOST CreateConnection/Bind/Volume without AudioProcess is not proven. The
-  direct Evo bridge remains a physical diagnostic path: explicit Evo, then
-  check sound and the volume knob; if binding fails, passive DSI traffic
-  tracing with the existing focus caller, then a mock DSI client. No guessed
-  DSI IDs in code. The volume solution is not finished.
+  direct Evo bridge is not a working path: with the corrected F4 address it
+  reached the service but returned `ErrorAck 0x09`, and no JACK connection
+  was made (2027-01-01 live test). The next steps are A4A source registration
+  or the DSI focus path; passive DSI traffic tracing with an existing focus
+  caller, then a mock DSI client, is the planned order. No guessed DSI IDs in
+  code. The volume solution is not finished.
 - **Open shim/helper residual risks (not fixed):** helper auto-restart;
   callback on Stop/Idle; 5-second timeout recovery; missing multi-AU
   splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after
@@ -69,7 +84,8 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
 - **Narrow test coverage.** Only one vehicle; other phones, software
   versions, screen sizes and long sessions are untested.
 
-Current details are in [docs/TEST-STATUS.md](docs/TEST-STATUS.md) and
+Current details are in [docs/TEST-STATUS.md](docs/TEST-STATUS.md),
+[research/knowledge/LIVE-CARPLAY-2027-01-01.md](research/knowledge/LIVE-CARPLAY-2027-01-01.md) and
 [docs/SOFTWARE-DECODER.md](docs/SOFTWARE-DECODER.md); audio facts are in
 [docs/AUDIO.md](docs/AUDIO.md).
 

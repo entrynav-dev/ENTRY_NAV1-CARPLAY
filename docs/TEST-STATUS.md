@@ -1,18 +1,52 @@
 # Test status: what is verified and what is not
 
-Status date: 2026-12-31 (CET). Test vehicle: BMW F31 LCI 2018, EntryNav1
+Status date: 2027-01-01 (CET). Test vehicle: BMW F31 LCI 2018, EntryNav1
 (`HU_ENTRYNAV`), SW `130.026.001`, 800x480 display, root SSH. Only this one
 vehicle was used for live tests.
 
-## Live status (older decoder build)
+## Live status (new decoder generation, 2027-01-01)
+
+The final framed helper, including the P0 flush-race fix, was tested live on
+the F31 for about 45 minutes in several sessions. MFi/AirPlay,
+`CarPlayStartSession`, the HMI plugin and live video worked; pairing state
+survived daemon restarts in that boot. The input workaround (`rhmi_proxy`
+plus `vmost_bridge`, because `vmost-mode none` was used) was required: without
+it the picture was visible but the iDrive controls did not reach the daemon.
+
+| Setting | Result |
+|---|---|
+| maxFPS 20, 2 threads, audio null | clean picture and working input; not fluid enough for animations; only usable video setting |
+| maxFPS 25, 2 threads | user-visible artifacts, stuttering/backlog up to 17 frames |
+| maxFPS 30, 2 threads | clean picture but decoder backlog up to 19 frames (~0.6 s at 30 fps) |
+| maxFPS 30, 3 threads | no initial picture; helper produced no outputs at first |
+| maxFPS 20, 1 thread | severe reference-picture errors and artifacts |
+
+No head-unit reboot and no session reset were observed during this single
+session; the Blitzer speed-camera trigger and long-term stability were not
+re-tested. The protocol/display latency was not measured end-to-end; trace
+backlog and order-latency values are shim-level approximations.
+
+Audio remained silent. ALSA/JACK started (backend 3) with `J_a4aP` ports, but
+a direct F4 `PhysicalAllocateEvo` returned `ErrorAck 0x09` (also for source
+31); a legacy `PhysicalAllocate` probe returned `0x09` as well, and no
+`J_a4aP` -> `system:playback_*` JACK connection appeared. This points to the
+A4A source not being registered in the AudioRoutingManager; the direct F4
+path is not sufficient. Volume binding and the source rate were therefore
+not tested (the video runs used audio backend `null`).
+
+Full results and evidence pointers:
+[research/knowledge/LIVE-CARPLAY-2027-01-01.md](../research/knowledge/LIVE-CARPLAY-2027-01-01.md).
+
+## Earlier live run, older decoder build
 
 The earlier live test used an older software decoder. It produced visible
 CarPlay video with the 130 HMI plugin, but with visible H.264 artifacts, no
 audio, high latency and frequent session resets/crashes. Resets were often
 correlated with the Blitzer speed-camera app auto-starting over CarPlay; the
 cause is not isolated. Occasional head-unit reboots were observed during
-audio experiments. None of these live symptoms has been re-tested with the
-new decoder generation described below.
+audio experiments. The 2027-01-01 session above is the first live re-test of
+the new decoder generation; the Blitzer correlation was not deliberately
+re-tested there.
 
 ## Offline verification (new decoder generation, 2026-12-31)
 
@@ -56,19 +90,26 @@ or the HMI/GLES load. Logs and evidence remain private.
 
 ## Not verified / open
 
-- **Live test of the new decoder pair** on the F31 HU (including real iPhone
-  H.264 stream, glibc dynamic loading, HMI/GLES load, latency and stability).
-- **Audio and volume:** no working CarPlay audio. Source rate, channel count,
-  resampling behaviour and physical volume binding must be measured live.
-  For focus/volume there is no offline-proven, live-capable trigger, no
-  focus helper and no head-unit change; the AudioProcess-DSI candidates and
-  open items are listed in [AUDIO.md](AUDIO.md).
+- **Live performance and stability:** the new decoder pair has now run live
+  (2027-01-01) at 20 fps/2 threads, but not fluently. No stable 25/30 fps
+  setting exists; the P0 fix's effect on long-term reset behaviour and the
+  Blitzer trigger have not been re-tested, and end-to-end display latency is
+  still unmeasured.
+- **Audio and volume:** still no working CarPlay audio. On 2027-01-01 ALSA/JACK
+  started but direct F4 Evo/legacy allocation attempts returned `ErrorAck
+  0x09` and produced no JACK connection; the A4A source appears unregistered
+  in the AudioRoutingManager. Source rate, channel count, resampling
+  behaviour and physical volume binding remain unmeasured live. For
+  focus/volume there is no offline-proven, live-capable trigger, no focus
+  helper and no head-unit change; the AudioProcess-DSI candidates and open
+  items are listed in [AUDIO.md](AUDIO.md).
 - **Open shim/helper residual risks (not fixed):** helper auto-restart;
   callbacks on Stop/Idle; 5-second timeout recovery; missing multi-AU
   splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after
   flush; missing command mutex.
-- **Session stability and latency:** the earlier resets/crashes (Blitzer
-  correlation) and high latency remain to be re-evaluated.
+- **Session stability and latency:** one 45-minute live session with the new
+  decoder showed no reset/reboot, but latency and animation smoothness are
+  still unsatisfactory and long-term stability is unproven.
 - **Head-unit reboot risk** with the daemon's vMOST auto mode remains.
 - **Persistence:** the chain lives in `/tmp`; no service unit or permanent
   firewall rule is installed.
