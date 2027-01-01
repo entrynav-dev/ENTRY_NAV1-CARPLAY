@@ -26,16 +26,26 @@ session; the Blitzer speed-camera trigger and long-term stability were not
 re-tested. The protocol/display latency was not measured end-to-end; trace
 backlog and order-latency values are shim-level approximations.
 
-Audio remained silent. ALSA/JACK started (backend 3) with `J_a4aP` ports, but
-a direct F4 `PhysicalAllocateEvo` returned `ErrorAck 0x09` (also for source
-31); a legacy `PhysicalAllocate` probe returned `0x09` as well, and no
-`J_a4aP` -> `system:playback_*` JACK connection appeared. This points to the
-A4A source not being registered in the AudioRoutingManager; the direct F4
-path is not sufficient. Volume binding and the source rate were therefore
-not tested (the video runs used audio backend `null`).
+A follow-up evening audio test established that the F4 service payloads are
+big-endian. The earlier `ErrorAck 0x09` came from a little-endian test payload
+(source 30 encoded as `0x1e00`), not from a missing source. With BE bytes,
+legacy `PhysicalAllocate` returned ErrorAck `0x02` (source 30 known, JACK
+connected); `PhysicalAllocateEvo` returned `ResultAck` and the manager
+allocated source 30. With `--audio-alt null` and the HMI plugin active (so the
+JACK client was active), the AudioRoutingManager connected
+`J_a4aP.out_000 -> system:playback_2` and `out_001 -> system:playback_1`.
+No sound was audible and the volume knob did not respond. ConnectionMaster
+builds for the HMI-table A4A connections `0x0088`/`0x008C`/`0x008D` returned
+ErrorAck `0x07` (info `02 e8 20`); the connection table stayed
+`0x0084`/`0x0085`. Audio and volume therefore remain unsolved. With the ALSA
+audio backend active and the HMI plugin installed, the tester also reported
+severe video artifacts at 20 fps/2 and 15 fps/2; the clean 20 fps/2 result was
+with audio backend `null`.
 
-Full results and evidence pointers:
-[research/knowledge/LIVE-CARPLAY-2027-01-01.md](../research/knowledge/LIVE-CARPLAY-2027-01-01.md).
+Audio and connection details:
+[research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](../research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md);
+external research:
+[research/knowledge/AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md](../research/knowledge/AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md).
 
 ## Earlier live run, older decoder build
 
@@ -63,7 +73,11 @@ re-tested there.
 The QEMU runs use an Alpine ARMv7 kernel, `qemu-system-arm -M virt -cpu
 cortex-a15` and a static direct link of shim and client. They do not replace
 a test of the dynamically loaded glibc `libnvomx.so`, the real iPhone stream
-or the HMI/GLES load. Logs and evidence remain private.
+or the HMI/GLES load. Logs and evidence remain private. Note: the offline
+audio-bridge model and the repository's `decoder/tools/vmost_bridge.c` still
+use the earlier little-endian F4 layout (address 0); the 2027-01-01 live test
+shows big-endian payloads, address 0xffff and an F4.01 shadow are required.
+The host model and tool need that correction.
 
 ## Daemon patches
 
@@ -95,14 +109,14 @@ or the HMI/GLES load. Logs and evidence remain private.
   setting exists; the P0 fix's effect on long-term reset behaviour and the
   Blitzer trigger have not been re-tested, and end-to-end display latency is
   still unmeasured.
-- **Audio and volume:** still no working CarPlay audio. On 2027-01-01 ALSA/JACK
-  started but direct F4 Evo/legacy allocation attempts returned `ErrorAck
-  0x09` and produced no JACK connection; the A4A source appears unregistered
-  in the AudioRoutingManager. Source rate, channel count, resampling
-  behaviour and physical volume binding remain unmeasured live. For
-  focus/volume there is no offline-proven, live-capable trigger, no focus
+- **Audio and volume:** still no working CarPlay audio. Evo and JACK links now
+  work live with the BE-corrected protocol, but no sound or volume response
+  was obtained; ConnectionMaster builds for A4A connections
+  `0x0088`/`0x008C`/`0x008D` return Error `0x07`. Source rate, channel count,
+  resampling behaviour and physical volume binding remain unmeasured live.
+  For focus/volume there is no offline-proven, live-capable trigger, no focus
   helper and no head-unit change; the AudioProcess-DSI candidates and open
-  items are listed in [AUDIO.md](AUDIO.md).
+  items are listed in [AUDIO.md](AUDIO.md) and the audio test note.
 - **Open shim/helper residual risks (not fixed):** helper auto-restart;
   callbacks on Stop/Idle; 5-second timeout recovery; missing multi-AU
   splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after

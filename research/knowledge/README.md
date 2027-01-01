@@ -3,16 +3,21 @@
 Stand 01.01.2027. Dieses Verzeichnis sammelt den gesamten technischen Wissensstand
 in bereinigter Form (ohne Foren-Handles, Personennamen oder private Kontodaten):
 
+- [LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md) -
+  Audio-Tests vom Abend: Big-Endian-Korrektur (0x09 war ein Testartefakt),
+  Evo-ResultAck, JACK-Verbindungen J_a4aP.out_000 -> system:playback_2 und
+  out_001 -> system:playback_1, aber kein Ton; ConnectionMaster-Build fuer
+  0x0088/0x008C/0x008D mit Error 7 abgelehnt. Dazu Hinweise zu Artefakten mit
+  aktivem Audio-Backend und den offenen Punkten.
+- [AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md](AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md) -
+  Externe und eigene Recherche: CIC-Nachruestungen nutzen AUX/BT-Hardware;
+  EntryNav2 loest Audio per ConnectionMaster (0x03) mit AuxiliaryInput-Quelle
+  (0x24.70) und 0x315/0x31A; NBT-Nutzung desselben FBlock-03-Protokolls; BlueZ-
+  A2DP ist auf unserer HU ohne Zusatzhardware nicht machbar.
 - [LIVE-CARPLAY-2027-01-01.md](LIVE-CARPLAY-2027-01-01.md) - erster Live-Test
-  des finalen Decoderpaars am F31 (HU_ENTRYNAV 130.026.001). Video und
-  HMI-Plugin laufen; einzige brauchbare Einstellung ist 20 fps/2 Threads
-  (sauberes Bild, aber nicht fluessig). 1 Thread: massive Referenzfehler;
-  3 Threads: initial kein Bild; 25 fps/2: Artefakte und Rueckstau; 30 fps/2:
-  Rueckstau bis 19 Frames. Audio bleibt stumm: direkter F4-Evo mit
-  `addr=0xffff` und F4-Schatten liefert `ErrorAck 0x09`; auch der
-  Legacy-Diagnosecall ergibt 0x09, d. h. die A4A-Quelle ist im
-  AudioRoutingManager nicht registriert. Details, Messwerte, Ursachen und
-  offene Punkte in der Notiz.
+  des finalen Decoderpaars am F31 (HU_ENTRYNAV 130.026.001): Video/Performance.
+  Die Audio-Aussagen zu ErrorAck 0x09 sind durch die Big-Endian-Korrektur
+  ueberholt; Details in der Audio-Test-Notiz.
 - [ENTRYNAV-CARPLAY-AUDIO-ROUTING-ISSUE-2026-12-31.md](ENTRYNAV-CARPLAY-AUDIO-ROUTING-ISSUE-2026-12-31.md) -
   Issue #1 des Repos `entrynav-dev/ENTRY_NAV1-CARPLAY` (XanderSDK33, 31.12.2026):
   zwei Audio-Routing-Bypaesse. Route 1: lokaler BlueZ-A2DP-Source -> OEM-BT-Radio

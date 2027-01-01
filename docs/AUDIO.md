@@ -1,6 +1,30 @@
 # Audio: what is known, what is open
 
-Status: 2026-12-31, offline analysis. No live car result is claimed here.
+Status: 2026-12-31 offline analysis, extended by the 2027-01-01 live test.
+The section below records the pre-live offline model; see the live update
+immediately after it and the detailed audio test note.
+
+## Live update 2027-01-01 (evening)
+
+- F4 service payloads are **big-endian**. The older little-endian bridge
+  payloads produced `ErrorAck 0x09` only because source 30 was encoded as
+  `0x1e00`; this is not evidence of a missing source. The offline model and
+  the repository's `decoder/tools/vmost_bridge.c` still use the old
+  little-endian layout and address 0; they need correction before live use.
+- With BE bytes, legacy `PhysicalAllocate` returned ErrorAck `0x02` (source 30
+  known, JACK connected), and `PhysicalAllocateEvo` returned `ResultAck`; the
+  AudioRoutingManager allocated source 30 (`A4A_1_Ent_MultiMedia`).
+- `J_a4a_mixP` must not be opened alongside `J_a4aP` during this test: the
+  manager reported "found more than 2 ports for J_a4a" and aborted. With
+  `--audio-alt null`, and once the HMI plugin made the JACK client active, it
+  connected `J_a4aP.out_000 -> system:playback_2` and
+  `out_001 -> system:playback_1`.
+- No sound was audible and the volume knob did not respond. ConnectionMaster
+  (`FBlock 0x03`) BuildHighSyncConnection for the HMI-table A4A connections
+  `0x0088`/`0x008C`/`0x008D` returned ErrorAck `0x07` with info `02 e8 20`;
+  the connection table stayed `0x0084`/`0x0085`. The detailed log and open
+  questions are in
+  [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](../research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
 
 ## Format and sink
 
@@ -32,17 +56,21 @@ From the firmware analysis:
 
 - AudioRoutingManager (FBlock 0xF4, instance 1) accepts
   `PhysicalAllocateEvo` as function `0x0107`, op 6, length 5:
-  `[handle u16 LE][source u16 LE][edsp command u8]`.
-  The old call used function `0x0100`, op 0, length 1 and is rejected
-  (ErrorAck 0x0b or 0x02 "METHOD NO MORE SUPPORTED").
+  `[handle u16 BE][source u16 BE][edsp command u8]` (live-validated
+  2027-01-01; earlier drafts incorrectly said little-endian).
+  The old method `0x0100` with op 0, length 1 is rejected; with op 6 and
+  length 4, legacy `PhysicalAllocate` returns ErrorAck `0x02`
+  ("METHOD NO MORE SUPPORTED") after the source and JACK checks.
 - The A4A source service `vmostAuxInUSB` sends eDSP `0x1a` for source 30
   (`A4A_1_Ent_MultiMedia`) and eDSP `0x1c` for source 31
   (`A4A_1_Int_Mix` / `A4A_1_Int_Abs`).
 - Deactivation is function `0x0101`, op 6, length 4:
-  `[handle u16 LE][source u16 LE]`.
-- A direct Evo call can switch the physical source, but it does **not**
-  establish the volume binding. Volume is bound through the AudioProcess /
-  HMI A4A focus path (DSI).
+  `[handle u16 BE][source u16 BE]`.
+- A direct Evo call switches the physical source: live it allocated source 30
+  and, after the JACK client was active, connected the two JACK ports. It did
+  **not** yet produce audible sound or a working volume knob. Volume is
+  expected to require either a valid active high-sync route or the AudioProcess
+  / HMI A4A focus path (DSI); this is not finally resolved.
 
 ## Focus/volume: final assessment (2026-12-31)
 
@@ -67,6 +95,13 @@ From the firmware analysis:
 - **No claim is made that the volume solution is finished.**
 
 ## `vmost_bridge` audio options (diagnostic, gated)
+
+**Warning:** the repository's offline-tested tool (`decoder/tools/vmost_bridge.c`)
+still writes the earlier little-endian layout with F4 address 0 and does not
+register an F4.01 shadow. On the HU this produced no response / wrong source
+values. The live-validated layout is big-endian, address `0xffff`, and needs
+the F4.01 shadow; see the live update above. Do not use the old tool for live
+F4 calls until it is corrected.
 
 The bridge sends no audio message at startup and no longer has a default
 audio action. The old positional `audio` argument is accepted only to print
@@ -98,9 +133,12 @@ safe live parameters.
 
 1. Capture the negotiated audio sample rate and channel count from the
    iPhone's AirPlay SETUP exchange.
-2. Verify whether the direct Evo allocation reaches the speakers; if not,
-   build the AudioProcess/A4A focus path. The volume-focus question is still
-   open and is not settled by the bridge tests.
+2. Evo allocation and JACK links are now live-verified, but no sound is
+   audible. Decode ConnectionMaster Error 0x07/info `02 e8 20` for connection
+   IDs `0x0088`/`0x008C`/`0x008D`, clarify the A4A-app/LUM prerequisites,
+   consider SourceActivity on the existing AuxIn instance `24.0D`, and check
+   non-invasively whether PCM reaches `J_a4aP`. Then finish the AudioProcess /
+   A4A focus path if needed.
 3. Verify the physical volume control and the vehicle volume UI during
    CarPlay. If they do not react, focus/remote-app integration is still
    missing.

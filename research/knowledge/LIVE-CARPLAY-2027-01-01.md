@@ -1,5 +1,15 @@
 # Live-Test 2027-01-01: Video, Performance und Audio am F31
 
+> **Korrektur vom 2027-01-01 (Abend):** Die in diesem Dokument beschriebenen
+> F4-`ErrorAck 0x09`-Befunde beruhten auf einem Little-Endian-Fehler unserer
+> Testbridge. Die Service-Payloads sind Big-Endian; korrigierte Aufrufe
+> bestaetigen Quelle 30 als bekannt und JACK als verbunden. Evo lieferte
+> `ResultAck`, der AudioRoutingManager verband `J_a4aP` mit
+> `system:playback_*`. Ton und Lautstaerke blieben trotzdem aus
+> (ConnectionMaster-Build mit Error 7 abgelehnt). Aktueller Stand:
+> [LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
+> Die Audio-Aussagen unten sind insoweit ueberholt.
+
 Durchgefuehrt an der eigenen F31-HU (HU_ENTRYNAV, SW 130.026.001, 800x480)
 mit Test-iPhone per USB. Kein Flash, kein HU-Tausch, kein `vmost-mode auto`,
 keine manuellen JACK-Verbindungen. Testdauer ca. 45 Minuten; danach wurde die

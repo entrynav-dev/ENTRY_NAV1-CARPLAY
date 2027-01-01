@@ -22,8 +22,19 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   25 fps/2 showed artifacts and backlog; 30 fps/2 built up to 19 frames of
   decoder backlog. In this single ~45 minute session no head-unit reboot and
   no session reset was observed; the Blitzer trigger was not deliberately
-  re-tested. Audio remained silent. Details and metrics:
+  re-tested. In an evening follow-up, audio tests established that the F4
+  service payloads are big-endian; the earlier `ErrorAck 0x09` was a test
+  error from little-endian encoding, not a missing source. Evo then returned
+  `ResultAck` and the AudioRoutingManager connected `J_a4aP` to
+  `system:playback_2`/`playback_1`, but no sound was heard and the volume
+  knob did not respond; ConnectionMaster builds for the A4A connections
+  0x0088/0x008C/0x008D failed with Error 0x07. With the ALSA audio backend
+  active the tester also reported severe video artifacts at 20 fps/2 and
+  15 fps/2 (the clean 20 fps/2 result above was with audio backend `null`).
+  Video details:
   [research/knowledge/LIVE-CARPLAY-2027-01-01.md](research/knowledge/LIVE-CARPLAY-2027-01-01.md).
+  Audio details:
+  [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
 - **Earlier live run, older build.** On the previous build, CarPlay video was
   visible with the 130 HMI plugin and the software-decoder path, with visible
   H.264 artifacts, no audio and high latency. Sessions frequently reset or
@@ -40,15 +51,20 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   16-bit interpolation with saturation, without antialiasing or dithering;
   that is not transparent. The ALSA tee capture (correct S16_LE
   interpretation) shows RMS about 9240 and 0.0034 % full-scale samples.
-  On 2027-01-01 a direct F4 `PhysicalAllocateEvo` call reached the
-  AudioRoutingManager after the bridge address was corrected to `0xffff`
-  and F4 shadows were registered, but returned `ErrorAck 0x09`; a legacy
-  `PhysicalAllocate` probe also returned `0x09`. No JACK connection from
-  `J_a4aP` to `system:playback_*` was created. This indicates the A4A source
-  is not registered in the routing manager, so the direct Evo call is not a
-  complete audio or volume path.
-  Volume binding through AudioProcess / HMI A4A focus (DSI) is still open;
-  see the focus bullet below.
+  A 2027-01-01 evening live test showed that the F4 service payloads are
+  **big-endian**: the earlier little-endian Evo attempt encoded source 30
+  as `0x1e00` and therefore produced the misleading `ErrorAck 0x09`. With
+  BE bytes, legacy `PhysicalAllocate` returned ErrorAck `0x02` (source 30
+  known, JACK connected), Evo returned `ResultAck` and allocated source 30,
+  and after the HMI plugin activated the JACK client the manager connected
+  `J_a4aP.out_000 -> system:playback_2` and `out_001 -> system:playback_1`.
+  No sound was audible and the volume knob did not respond. Direct
+  ConnectionMaster attempts for A4A connections `0x0088`/`0x008C`/`0x008D`
+  returned `ErrorAck 0x07` (parameters not available); the details and DLT
+  evidence are in
+  [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
+  Volume binding through AudioProcess / HMI A4A focus (DSI) or an active
+  high-sync route is still open; see the focus bullet below.
 - **Audio focus/volume: unresolved, no helper built.** There is no
   offline-proven, live-capable focus trigger; no focus helper was built and
   no head-unit change was made. Identified: AudioProcess-DSI interface
@@ -61,12 +77,15 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   the A4A source service. HMI has the A4A framework but no audio API for
   plugins; `applicationType="Multimedia"` alone does not trigger A4A focus.
   vMOST CreateConnection/Bind/Volume without AudioProcess is not proven. The
-  direct Evo bridge is not a working path: with the corrected F4 address it
-  reached the service but returned `ErrorAck 0x09`, and no JACK connection
-  was made (2027-01-01 live test). The next steps are A4A source registration
-  or the DSI focus path; passive DSI traffic tracing with an existing focus
-  caller, then a mock DSI client, is the planned order. No guessed DSI IDs in
-  code. The volume solution is not finished.
+  direct Evo path with BE payload now allocates source 30 and connects
+  `J_a4aP` to `system:playback_*`, but the 2027-01-01 live test still had no
+  audible sound and no volume response; ConnectionMaster builds for the
+  HMI-table A4A connections `0x0088`/`0x008C`/`0x008D` returned Error 0x07.
+  Next steps: decode that error and its prerequisites (including possible
+  A4A-app/LUM state), optional SourceActivity on the existing AuxIn `24.0D`
+  instance, and a non-invasive check of whether PCM reaches `J_a4aP`; the DSI
+  focus path remains an alternative. No guessed DSI IDs in code. The volume
+  solution is not finished.
 - **Open shim/helper residual risks (not fixed):** helper auto-restart;
   callback on Stop/Idle; 5-second timeout recovery; missing multi-AU
   splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after
@@ -85,7 +104,9 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   versions, screen sizes and long sessions are untested.
 
 Current details are in [docs/TEST-STATUS.md](docs/TEST-STATUS.md),
-[research/knowledge/LIVE-CARPLAY-2027-01-01.md](research/knowledge/LIVE-CARPLAY-2027-01-01.md) and
+[research/knowledge/LIVE-CARPLAY-2027-01-01.md](research/knowledge/LIVE-CARPLAY-2027-01-01.md),
+[research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md),
+[research/knowledge/AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md](research/knowledge/AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md) and
 [docs/SOFTWARE-DECODER.md](docs/SOFTWARE-DECODER.md); audio facts are in
 [docs/AUDIO.md](docs/AUDIO.md).
 
@@ -181,11 +202,14 @@ Key entry points:
   [`decoder/`](decoder/), [`decoder/README.md`](decoder/README.md),
   [`docs/SOFTWARE-DECODER.md`](docs/SOFTWARE-DECODER.md),
   [`docs/TEST-STATUS.md`](docs/TEST-STATUS.md).
-- Audio focus/volume status: [`docs/AUDIO.md`](docs/AUDIO.md). As of
-  2026-12-31 there is no offline-proven live focus trigger and no focus helper;
-  the AudioProcess DSI interface and candidate method IDs are documented, but
-  transport, service IDs, serialization and ConnectionIdTable remain open and
-  the volume solution is not finished.
+- Audio focus/volume status: [`docs/AUDIO.md`](docs/AUDIO.md) and
+  [`research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md`](research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
+  The live test reached Evo/JACK but no audible sound or volume control; the
+  ConnectionMaster build returns Error 0x07 for the HMI-table A4A IDs. There
+  is no offline-proven live focus trigger and no focus helper; the AudioProcess
+  DSI interface and candidate method IDs are documented, but transport,
+  service IDs, serialization and ConnectionIdTable remain open and the volume
+  solution is not finished.
 - Offline validation:
   [`2026-12-31-offline-validation/README.md`](research/evidence/automotive-job-2026-12-30_f31-car26-bootstrap/2026-12-31-offline-validation/README.md),
   [`audio-quality/REPORT.md`](research/evidence/automotive-job-2026-12-30_f31-car26-bootstrap/2026-12-31-offline-validation/audio-quality/REPORT.md).
@@ -208,7 +232,10 @@ Details and paths are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 4. `vmost_bridge` converts iDrive controller events into RHMI `term_key`
    lines. Its optional `--audio-alloc` / `--audio-dealloc` modes send explicit
    FBlock 0xF4 Evo/dealloc messages; the legacy `audio` argument is inert.
-   The volume binding through AudioProcess/HMI A4A focus is still open.
+   The live-validated F4 layout is big-endian (target address 0xffff, F4.01
+   shadow); the offline-tested tool in this repository still writes the
+   earlier little-endian layout with address 0 and needs that correction
+   before live use. The volume binding is still open; see the audio test note.
 5. Temporary IPv6 `usb0` rules let the phone reach the AirPlay port.
    `watchdog.sh` restores the stock HMI after a test run.
 6. The daemon's `--max-fps` value is passed to the iPhone as `maxFPS` in the
