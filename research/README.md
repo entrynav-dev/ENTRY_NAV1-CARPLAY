@@ -97,7 +97,7 @@ and the final `docs/AUDIO.md` above.
   files plus 113 selected automotive-job files.
 - The paths under `research/` are mirrored from the source repository, so
   relative links between imported docs mostly keep working. A Markdown link
-  check found 1,491 resolving links and 29 links in 12 files that needed
+  check found 1,490 resolving links and 29 links in 12 files that needed
   rewriting to their new archive or root-code target. Of the remaining 97
   unresolved link targets, all point to material deliberately outside this
   archive (40 binary/image captures, 32 foreign-source/doc files, 17 foreign
