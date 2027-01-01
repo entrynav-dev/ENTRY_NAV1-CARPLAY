@@ -136,8 +136,9 @@ and [research/EXCLUSIONS.md](research/EXCLUSIONS.md) for the exact scope.
 ## Knowledge base
 
 [`research/`](research/README.md) contains the curated knowledge archive from
-the active working repository (snapshot 2026-12-31; 1,066 imported files,
-12.83 MB, plus manifest and notes). It includes the findings database, the
+the active working repository (snapshot 2026-12-31, plus one late-arriving
+2026-12-31 audio-routing note imported on 2027-01-01; 1,067 imported files,
+12.84 MB, plus manifest and notes). It includes the findings database, the
 complete report corpus, historical docs, research sources, selected
 offline-validation evidence, reference notes and the import manifest. The
 source repository was read only; firmware, secrets, keys, device identifiers,
@@ -150,7 +151,7 @@ Index:
 | Path | Contents |
 |---|---|
 | [`research/docs/`](research/docs/) | 120 historical working documents. |
-| [`research/knowledge/`](research/knowledge/) | Findings DB (MD/JSON), full knowledge snapshot, CAFD/HUTR trace, sanitizer (the byte-identical master prompt is mapped into `research/docs/`). |
+| [`research/knowledge/`](research/knowledge/) | Findings DB (MD/JSON), full knowledge snapshot, CAFD/HUTR trace, sanitizer, the late 2026-12-31 audio-routing issue note (the byte-identical master prompt is mapped into `research/docs/`). |
 | [`research/reports/`](research/reports/) | All 61 reports, including the 2026-12-31 software-decoder work. |
 | [`research/research/`](research/research/) | Notes, decompilation output, helper sources, tests and patch scripts. |
 | [`research/scripts/`](research/scripts/), [`research/installer/`](research/installer/), [`research/exploit/`](research/exploit/), [`research/repro/`](research/repro/), [`research/tools/`](research/tools/) | Historical sources/notes; final current code is in the root directories. |

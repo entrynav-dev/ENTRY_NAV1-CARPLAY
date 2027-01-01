@@ -7,7 +7,7 @@ reproduced in this document.
 
 ## Redactions applied before writing
 
-Counts are replacement occurrences across all 1,066 imported files. A file can
+Counts are replacement occurrences across all 1,067 imported files. A file can
 contain several categories.
 
 | Category | Occurrences | Replacement |

@@ -3,6 +3,17 @@
 Stand 30.12.2026. Dieses Verzeichnis sammelt den gesamten technischen Wissensstand
 in bereinigter Form (ohne Foren-Handles, Personennamen oder private Kontodaten):
 
+- [ENTRYNAV-CARPLAY-AUDIO-ROUTING-ISSUE-2026-12-31.md](ENTRYNAV-CARPLAY-AUDIO-ROUTING-ISSUE-2026-12-31.md) -
+  Issue #1 des Repos `entrynav-dev/ENTRY_NAV1-CARPLAY` (XanderSDK33, 31.12.2026):
+  zwei Audio-Routing-Bypaesse. Route 1: lokaler BlueZ-A2DP-Source -> OEM-BT-Radio
+  (Andream-MMI-Muster; ~50-150 ms Zusatzlatenz, doppelter Codec, mono; Fallback).
+  Route 2: vom Audio-Manager annoncierte D-Bus-"register source"-Methode, die
+  BMW-Navi fuer TTS/Systemklaenge nutzt; Methodenname/Signatur noch live zu
+  isolieren (Root, gdb, Mitschnitt eines OEM-Navi-Routenstart). Autoren-These:
+  `vmostFblockRegister` scheitere an einer Boot-Reihenfolge-State-Machine, nicht
+  an Krypto. Unser Abgleich: stuetzt unseren A4A-Fokus-/Volume-Befund; die
+  D-Bus-Schnittstelle ist in unserer Extraktion nicht belegt (dort DSI
+  `AudioManagement.DMMAudioManagement`), Route 2 bleibt Live-Hypothese.
 - [FINDINGS-DB-2026-12-28.md](FINDINGS-DB-2026-12-28.md) - kompakte Uebersicht der
   strukturierten Findings-Datenbank; Datenbasis:
   [FINDINGS-DB-2026-12-28.json](FINDINGS-DB-2026-12-28.json). Enthaelt 93 Findings,

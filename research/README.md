@@ -69,7 +69,7 @@ and the final `docs/AUDIO.md` above.
 | Path | Contents |
 |---|---|
 | `docs/` | 120 historical working documents from `docs/` (the binary PDF duplicate of the dossier is not included). |
-| `knowledge/` | 6 stored top-level files: findings DB (Markdown + JSON), full snapshot, CAFD/HUTR trace, sanitization script and README. The seventh selected file (master prompt) is byte-identical to `docs/contact-deepseek-master-prompt-2026-12-23.md` and is mapped there. The older `knowledge/clean/` copies were omitted as superseded duplicates. |
+| `knowledge/` | 7 stored top-level files: findings DB (Markdown + JSON), full snapshot, CAFD/HUTR trace, sanitization script, README and the late-arriving 2026-12-31 audio-routing issue note. The eighth selected file (master prompt) is byte-identical to `docs/contact-deepseek-master-prompt-2026-12-23.md` and is mapped there. The older `knowledge/clean/` copies were omitted as superseded duplicates. |
 | `reports/` | All 61 reports from `reports/`, including archive reports. |
 | `research/` | 269 stored files from source `research/` (294 selected; 22 were already present identically at root and 3 are duplicates mapped to kept copies): notes, decompilation output, helper sources, tests, logs and patch scripts. |
 | `scripts/` | 37 shell/Python/Markdown sources from source `scripts/`. |
@@ -86,18 +86,18 @@ and the final `docs/AUDIO.md` above.
 
 ## Counts and integrity
 
-- Curated archive payload: **1,066 imported files, 12,832,465 bytes**
-  (12.83 MB), plus this README, `SANITIZATION.md`, `EXCLUSIONS.md` and
-  `MANIFEST.tsv` (1070 files, 13.13 MB in total). The stored files are UTF-8
+- Curated archive payload: **1,067 imported files, 12,837,082 bytes**
+  (12.84 MB), plus this README, `SANITIZATION.md`, `EXCLUSIONS.md` and
+  `MANIFEST.tsv` (1,071 files, 13.25 MB in total). The stored files are UTF-8
   text; no firmware, binaries, certificates, private keys or build artifacts
   were imported.
-- Manifest rows: **1,122** = 1,066 imported + 39 already present identically
+- Manifest rows: **1,123** = 1,067 imported + 39 already present identically
   in the org repository (mapped to their root paths) + 17 duplicates of
-  another imported file (mapped to the kept copy). 1,009 selected source-repo
+  another imported file (mapped to the kept copy). 1,010 selected source-repo
   files plus 113 selected automotive-job files.
 - The paths under `research/` are mirrored from the source repository, so
   relative links between imported docs mostly keep working. A Markdown link
-  check found 1,490 resolving links and 29 links in 12 files that needed
+  check found 1,491 resolving links and 29 links in 12 files that needed
   rewriting to their new archive or root-code target. Of the remaining 97
   unresolved link targets, all point to material deliberately outside this
   archive (40 binary/image captures, 32 foreign-source/doc files, 17 foreign

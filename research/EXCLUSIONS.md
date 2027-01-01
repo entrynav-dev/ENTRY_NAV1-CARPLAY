@@ -11,7 +11,7 @@ represented in [MANIFEST.tsv](MANIFEST.tsv).
 | Source folder | Files total | Selected | Imported | Dedup to org | Dedup internal | Excluded | Main exclusion reasons |
 |---|---:|---:|---:|---:|---:|---:|---|
 | `docs/` | 121 | 120 | 120 | 0 | 0 | 1 | binary PDF duplicate of the Markdown dossier |
-| `knowledge/` | 50 | 7 | 6 | 0 | 1 | 43 | superseded `clean/` copies from 2026-12-24, no unique current knowledge |
+| `knowledge/` | 51 | 8 | 7 | 0 | 1 | 43 | superseded `clean/` copies from 2026-12-24, no unique current knowledge |
 | `reports/` | 61 | 61 | 61 | 0 | 0 | 0 | - |
 | `research/` | 375 | 294 | 269 | 22 | 3 | 81 | 58 binary captures/builds/research artifacts; 15 raw files >400 kB; 3 pycache; 2 large raw disassembly dumps; 2 non-UTF-8 binaries; 1 runtime `.addr` |
 | `scripts/` | 44 | 37 | 37 | 0 | 0 | 7 | 6 bytecode files; 1 personal PSdZData/torrent secret-stack restore helper |
@@ -27,7 +27,7 @@ represented in [MANIFEST.tsv](MANIFEST.tsv).
 | `dist/` | 3 | 0 | 0 | 0 | 0 | 3 | release build artifacts (76.3 MB) |
 | `carplay-en1/` | 13 | 0 | 0 | 0 | 0 | 13 | older source snapshot; current final `carplay-en1/` is already at repo root |
 | `.local/` | 6 | 0 | 0 | 0 | 0 | 6 | local runtime/tool state |
-| **Total** | **17,854** | **1,009** | **964** | **39** | **6** | **16,845** | |
+| **Total** | **17,855** | **1,010** | **965** | **39** | **6** | **16,846** | |
 
 In addition, the automotive job contributed a separate selected set:
 
