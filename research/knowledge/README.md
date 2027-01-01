@@ -6,9 +6,12 @@ in bereinigter Form (ohne Foren-Handles, Personennamen oder private Kontodaten):
 - [LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md) -
   Audio-Tests vom Abend: Big-Endian-Korrektur (0x09 war ein Testartefakt),
   Evo-ResultAck, JACK-Verbindungen J_a4aP.out_000 -> system:playback_2 und
-  out_001 -> system:playback_1, aber kein Ton; ConnectionMaster-Build fuer
-  0x0088/0x008C/0x008D mit Error 7 abgelehnt. Dazu Hinweise zu Artefakten mit
-  aktivem Audio-Backend und den offenen Punkten.
+  out_001 -> system:playback_1, aber kein Ton. Die HMI-Verbindungen
+  0x0088/0x008C/0x008D sind RSE_USB; echte A4A-IDs sind 0x0100 ff. Der
+  CM-Build 0x0100 scheitert am Allocate an AuxIn 24.0C (kein bereites Geraet,
+  DLT: "Allocate received before device ready"), Error 0x20. Die Stock-Quelle
+  nutzt F4.01.103 CreateConnection und F4.01.107 Evo; die Ersatzquelle ist in
+  Arbeit. Dazu Artefakte mit aktivem Audio-Backend und offene Punkte.
 - [AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md](AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md) -
   Externe und eigene Recherche: CIC-Nachruestungen nutzen AUX/BT-Hardware;
   EntryNav2 loest Audio per ConnectionMaster (0x03) mit AuxiliaryInput-Quelle
@@ -243,7 +246,7 @@ in bereinigter Form (ohne Foren-Handles, Personennamen oder private Kontodaten):
   eigene ENET-Live-Messung am F31 (22.12.2026), Root-/SSH-Kette, F028/Gate,
   F101-Listen, ENET/HSFZ, USB-Ethernet, Maintenance, UART/Partitionen,
   Apple-Auth/HAL, Updates, offene Punkte, Kommandos, Quellen.
-- [MASTER-PROMPT-DEEPSEEK-2026-12-23.txt](../docs/contact-deepseek-master-prompt-2026-12-23.md) -
+- [MASTER-PROMPT-DEEPSEEK-2026-12-23.txt](MASTER-PROMPT-DEEPSEEK-2026-12-23.txt) -
   grosser englischer Fragen-/Dateikatalog fuer den Kontakt-Agenten.
 - `clean/` - anonymisierte Kopien von README, docs, reports, exploit-Runbook und
   scripts-README (Stand 23.12.2026 mittags). Die abends ergaenzten Rohdokumente

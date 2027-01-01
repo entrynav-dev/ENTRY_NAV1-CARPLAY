@@ -1,6 +1,6 @@
 # Audio: what is known, what is open
 
-Status: 2026-12-31 offline analysis, extended by the 2027-01-01 live test.
+Status: 2026-12-31 offline analysis, extended by the 2027-01-01 live tests.
 The section below records the pre-live offline model; see the live update
 immediately after it and the detailed audio test note.
 
@@ -19,11 +19,21 @@ immediately after it and the detailed audio test note.
   `--audio-alt null`, and once the HMI plugin made the JACK client active, it
   connected `J_a4aP.out_000 -> system:playback_2` and
   `out_001 -> system:playback_1`.
-- No sound was audible and the volume knob did not respond. ConnectionMaster
-  (`FBlock 0x03`) BuildHighSyncConnection for the HMI-table A4A connections
-  `0x0088`/`0x008C`/`0x008D` returned ErrorAck `0x07` with info `02 e8 20`;
-  the connection table stayed `0x0084`/`0x0085`. The detailed log and open
-  questions are in
+- No sound was audible and the volume knob did not respond. The first
+  ConnectionMaster (`FBlock 0x03`) probes targeted `0x0088`/`0x008C`/`0x008D`;
+  those are RSE_USB connections and returned ErrorAck `0x07`. The true A4A
+  connection `0x0100` is accepted and processed for about 11 s, then returns
+  ErrorAck `0x20` (info `0xC3`); the table stays `0x0084`/`0x0085`. DLT shows
+  AuxIn `24.0C` (`vmostAuxInUSB`) logging "Allocate received before device
+  ready"; the same happens without a prior Evo allocation.
+- Stock `vmostAuxInUSB`, on a CM Allocate for source 3, sends F4.01.103
+  CreateConnection and forwards the returned channel stream to the CM; on CM
+  SourceActivity it sends F4.01.107 PhysicalAllocateEvo. Its device state
+  requires a ready Apple or AndroidA4A USB device; the iPhone in CarPlay mode
+  is not classified as Apple. A replacement source reproducing the AuxIn/F4
+  sequence is in development and is not yet live-tested. DSI focus is a
+  fallback if sound or volume still fail after that chain. The detailed log
+  and open questions are in
   [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](../research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
 
 ## Format and sink
@@ -133,14 +143,13 @@ safe live parameters.
 
 1. Capture the negotiated audio sample rate and channel count from the
    iPhone's AirPlay SETUP exchange.
-2. Evo allocation and JACK links are now live-verified, but no sound is
-   audible. Decode ConnectionMaster Error 0x07/info `02 e8 20` for connection
-   IDs `0x0088`/`0x008C`/`0x008D`, clarify the A4A-app/LUM prerequisites,
-   consider SourceActivity on the existing AuxIn instance `24.0D`, and check
-   non-invasively whether PCM reaches `J_a4aP`. Then finish the AudioProcess /
-   A4A focus path if needed.
-3. Verify the physical volume control and the vehicle volume UI during
-   CarPlay. If they do not react, focus/remote-app integration is still
-   missing.
+2. Evo allocation and JACK links are live-verified, but no sound is audible.
+   The CM A4A build `0x0100` fails at AuxIn `24.0C` because no ready USB/A4A
+   device is reported. Replace that source and reproduce the stock F4.01.103
+   CreateConnection plus F4.01.107 Evo chain, using the real F4 channel stream
+   rather than dummy channels. This helper is not yet live-tested.
+3. After a successful CM grant and F4 chain, check JACK and PCM flow, then
+   verify the physical volume control and vehicle volume UI. If sound or
+   volume still fail, examine the AudioProcess/DSI focus path.
 4. Only after routing works, capture output again with a known test signal
    and verify level, channel balance, clipping and resampler transparency.

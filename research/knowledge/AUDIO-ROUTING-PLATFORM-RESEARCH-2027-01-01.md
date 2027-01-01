@@ -102,24 +102,56 @@ Auf unserem EntryNav1 nicht machbar:
   `0x00`) mit `0x053`/`0x054` und der Tabellenabfrage `0x0C03`; unser
   Read-only-Test liefert `0x0084`/`0x0085`.
 - Der EntryNav1 hat ebenfalls einen AuxiliaryInput-FBlock `0x24` mit
-  mehreren Instanzen; `vmostAuxInUSB` registriert `24.0C` (HMI "KuZu") und
-  `24.0D` (HMI "SIA"). Die EntryNav2-Funktion `0xCE5 RequestConnection`
-  fehlt dort; EntryNav1 nutzt `0x101`/`0x102`/`0x103`. Das Protokoll ist
-  also verwandt, aber nicht 1:1 kopierbar.
-- Die HMI-Tabelle auf EntryNav1 ordnet EAudioSource 30 (A4A-Medien) den
-  Connection-IDs `0x0088`/`0x008C`/`0x008D` zu. Ein Live-Build mit diesen
-  IDs wurde vom ConnectionMaster jedoch mit `ErrorAck 0x07` abgelehnt
-  (Details in der Audio-Test-Notiz). Die genaue Voraussetzung ist offen.
-- F4-`PhysicalAllocateEvo` an den AudioRoutingManager funktioniert mit
-  Big-Endian-Payload und fuehrt (nach Aktivierung des JACK-Clients) zu
-  JACK-Verbindungen `J_a4aP.out_000 -> system:playback_2` und
-  `out_001 -> system:playback_1`. Trotzdem war kein Ton zu hoeren; ob die
-  fehlende HighSync-Route, fehlendes PCM oder eine weitere
-  A4A-/AudioProcess-Voraussetzung die Ursache ist, wird gerade untersucht.
-- **Naechste Schritte:** ConnectionMaster-Fehler 7/Info `02 e8 20` und
-  A4A-/LUM-/AudioService-Voraussetzungen klaeren; SourceActivity auf
-  `24.0D` pruefen; PCM-Fluss nicht-invasiv verifizieren; erst danach die
-  CIC-/Bluetooth-Fallbacks als nicht anwendbar stehen lassen.
+  mehreren Instanzen; `vmostAuxInUSB -i 12` registriert `24.0C` (HMI
+  "KuZu") und `-i 13` `24.0D` (HMI "SIA"). Die EntryNav2-Funktion `0xCE5
+  RequestConnection` fehlt auf EntryNav1; dort werden `0x101`/`0x102`/
+  `0x103` verwendet. Das Protokoll ist verwandt, aber nicht 1:1 kopierbar.
+- **EntryNav2 als Live-Benchmark:** Auf einem FSC-losen EntryNav2 genuegten
+  eine eigene AuxIn-Quelle `24.70` und der CM-Grant fuer `0x315`/`0x31A`,
+  um Ton ueber die OEM-Lautsprecher zu hoeren und den Lautstaerkeknopf zu
+  benutzen; ein DSI-/AudioProcess-Fokus ist im verwendeten
+  Source-/Audio-Helfer nicht enthalten ([Issue #13, Kommentar
+  7750928066](https://github.com/oguzkarcan/EntryNav2-CarPlay/issues/13#issuecomment-7750928066),
+  [v0.4.0-Bericht](https://github.com/oguzkarcan/EntryNav2-CarPlay/issues/13#issuecomment-7769110225);
+  [deathwalker80/entry-carplay](https://github.com/deathwalker80/entry-carplay)
+  nutzt denselben Weg). Das ist ein starkes, aber kein EntryNav1-Live-Beweis.
+- **A4A-Zuordnung korrigiert:** Die HMI-Verbindungen `0x0088`/`0x008C`/
+  `0x008D` gehoeren zu RSE_USB, nicht zu A4A. Die echten A4A-IDs sind
+  `0x0100` (A4A_1_Ent_MultiMedia), `0x0110`, `0x0103`, `0x0106`, `0x0109`
+  und `0x0119`; die Radio-Verbindungen sind `0x0124` bis `0x012D`.
+  Live-Builds mit `0x0088` ff. ergaben sofort Error 7; `0x0100` wird
+  dagegen angenommen und etwa 11 s verarbeitet.
+- **Live-Beleg der Ursache:** Der CM-Build `0x0100` scheitert am Allocate an
+  `24.0C`. DLT: `ubSourceNr = 3 (A4A_1_Ent_MultiMedia) - sender = 256`,
+  danach `error: Allocate received before device ready`. Der CM endet mit
+  Error `0x20`/Info `0xC3`, Tabelle unveraendert. Die AuxIn-Quelle prueft
+  `hasDevice`/`isReady` und fuer Quelle 3 zusaetzlich den Geraetetyp
+  (Apple oder AndroidA4A). Das iPhone im CarPlay-Modus (USB-Konfiguration
+  5) wird nicht als Apple erkannt; USB-Stick/MTP fallen am A4A-Gate durch;
+  D-Bus-Injektion ist nicht vorgesehen. Ein Android-Geraet im AOAP-Modus
+  waere die einzige physische Alternative, loest CarPlay aber nicht.
+- **EntryNav1-spezifische Stock-Kette:** Auf CM-Allocate sendet
+  `vmostAuxInUSB` selbst F4.01.103 CreateConnection und uebernimmt den
+  Kanal-Stream aus dem F4-ResultAck in die CM-Antwort. Erst bei
+  CM-SourceActivity (`0x103`) folgt F4.01.107 PhysicalAllocateEvo fuer
+  Quelle 30. Der CM ruft letzteres nicht selbst auf. Ein Ersatz fuer
+  `24.0C` muss daher die F4.01.103/Evo-Kette nachbilden; Dummy-Kanaele
+  `01 02` waeren nur ein Grant-Diagnosebehelf, kein vollstaendiger
+  Audiopfad. Die exakte ResultAck-Bytefolge und die Abbau-Calls werden
+  derzeit aus den Binaries verifiziert.
+- **Was live bereits steht:** F4 `PhysicalAllocateEvo` mit korrektem
+  Big-Endian-Payload und F4 `PhysicalDeallocate` funktionieren;
+  AudioRoutingManager und JACK verbinden `J_a4aP.out_000/001` mit
+  `system:playback_2/1`, sobald der HMI-Plugin-Client aktiv ist. Der
+  bisherige manuelle Evo-Pfad war also nur die halbe Kette. Nach externer
+  Evidenz ist ein DSI-Fokus erst zu untersuchen, wenn nach vollstaendiger
+  AuxIn-/F4-Kette und CM-Grant Ton oder Lautstaerke fehlen.
+- **Naechste Schritte:** Ersatzquelle mit F4.01.103/Evo und sauberem
+  Teardown fertigstellen und offline pruefen; danach mit ausdruecklicher
+  Freigabe ein kurzer Live-Test: CM-Grant, echte F4-Kanaele, SourceActivity,
+  Evo, JACK, Ton und Lautstaerkeknopf. Parallel bleibt der PCM-Nachweis
+  (nicht-invasives Tee) offen. Die CIC-/Bluetooth-Fallbacks sind fuer
+  diesen Weg nicht erforderlich.
 
 ## Quellen
 
@@ -129,6 +161,9 @@ Auf unserem EntryNav1 nicht machbar:
 - [EntryNav2-CarPlay audio_route.hpp](https://github.com/oguzkarcan/EntryNav2-CarPlay/blob/main/include/carplay/platform/audio_route.hpp)
 - [EntryNav2-CarPlay carplay_audio_source.hpp](https://github.com/oguzkarcan/EntryNav2-CarPlay/blob/main/include/carplay/platform/carplay_audio_source.hpp)
 - [deathwalker80/entry-carplay README](https://github.com/deathwalker80/entry-carplay)
+- [salihsavuran/EntryNav-Research: vmostAuxInUSB AOAP/MirrorLink symbols](https://github.com/salihsavuran/EntryNav-Research/blob/main/firmware-research/aoap-symbols-vmostauxinusb.md)
+- [JayJay3071/nbt-android-auto Issue #68: wired CarPlay on first-generation HU_ENTRYNAV](https://github.com/JayJay3071/nbt-android-auto/issues/68)
+- [CallMeLewis/AA-EntryNav: A4A media source notes](https://github.com/CallMeLewis/AA-EntryNav/blob/main/docs/aa-media-source-re.md)
 - [CallMeLewis/AA-EntryNav audio_route.hpp](https://github.com/CallMeLewis/AA-EntryNav/blob/main/platform/audio_route.hpp)
 - [JayJay3071/nbt-android-auto AA-AUDIO-PLAN.md](https://github.com/JayJay3071/nbt-android-auto/blob/main/docs/AA-AUDIO-PLAN.md)
 - [SirNumb/entrynav1-android-auto](https://github.com/SirNumb/entrynav1-android-auto)

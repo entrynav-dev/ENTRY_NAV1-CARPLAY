@@ -105,27 +105,54 @@ abgefragt:
   SourceOfChannels, `0x0C30` AdditionalSinkList, `0x0C33`
   AdditionalSink_Control (die letzten nicht alle live geprueft).
 - Build/Remove-Payload: `[SenderHandle u16 BE][ConnID u16 BE]`, op 6.
-- HMI-Tabelle in `HmiMain3D` (`getConnIDForAudioSource`, Basis `0x11f7d0c`,
-  147 Zeilen x 20 Byte): EAudioSource 30 (A4A_1_Ent_MultiMedia) ->
-  ConnIDs `0x0088`/`0x008C`/`0x008D` (Modi 0/1/2); Quelle 31
-  (A4A_1_Int_Mix) -> `0x0088`/`0x008A`/`0x008B`.
-- Die live aktiven `0x0084`/`0x0085` gehoeren zu EAudioSource 123/124,
-  nicht zu A4A.
+- **Korrektur der A4A-Zuordnung:** Die in der HMI-Tabelle vorhandenen
+  Verbindungen `0x0088`/`0x008C`/`0x008D` gehoeren zu `RSE_USB`, nicht zu
+  A4A. Die HMI-Quellen 30/31 sind `CDevExternalUSBFond`; ihre Nummern sind
+  unabhaengig von den gleichlautenden F4-Quellen 30/31. Die live aktiven
+  `0x0084`/`0x0085` sind ebenfalls keine A4A-Verbindungen.
+- Echte EntryNav1-A4A-Verbindungen (AudioProcess-`ConnectionIdTable`
+  VA `0xf5fa8` ff. plus HMI-Tabelle): `0x0100` A4A_1_Ent_MultiMedia,
+  `0x0110` A4A_2_Ent_MultiMedia, `0x0103` A4A_1_Int_Mix, `0x0106`
+  A4A_1_Int_Abs, `0x0109` Already_Mixed, `0x0119` A4A_2_Mixed; die
+  Radio-Verbindungen sind `0x0124`/`0x0127`/`0x012A`/`0x012D`.
 
 ### Live-Ergebnis der Build-Versuche
 
 | Anfrage (op 6, addr `0xffff`) | Antwort |
 |---|---|
-| fkt `0x0053`, `[a5 c1 00 88]` (Handle 0xA5C1, ConnID 0x0088) | `op=0x09` ErrorAck, `[a5 c1 07 02 e8 20]` |
-| fkt `0x0053`, `[a5 c2 00 8c]` (Handle 0xA5C2, ConnID 0x008C) | `op=0x09` ErrorAck, `[a5 c2 07 02 e8 20]` |
-| fkt `0x0053`, `[a5 c3 00 8d]` (Handle 0xA5C3, ConnID 0x008D) | `op=0x09` ErrorAck, `[a5 c3 07 02 e8 20]` |
+| fkt `0x0053`, `[a5 c1 00 88]` (Handle 0xA5C1, ConnID 0x0088, RSE_USB) | `op=0x09` ErrorAck, `[a5 c1 07 02 e8 20]` |
+| fkt `0x0053`, `[a5 c2 00 8c]` (Handle 0xA5C2, ConnID 0x008C, RSE_USB) | `op=0x09` ErrorAck, `[a5 c2 07 02 e8 20]` |
+| fkt `0x0053`, `[a5 c3 00 8d]` (Handle 0xA5C3, ConnID 0x008D, RSE_USB) | `op=0x09` ErrorAck, `[a5 c3 07 02 e8 20]` |
+| fkt `0x0053`, `[a5 04 01 00]` (Handle 0xA504, ConnID 0x0100) | nur ProcessingAcks (op 0x0A); Client nach 6 s beendet; Tabelle unveraendert |
+| fkt `0x0053`, `[a5 05 01 09]` (Handle 0xA505, ConnID 0x0109) | ProcessingAcks; HMI: `onBuildHighSyncConnectionError ... handle 0xa505 failed, error code: 32`; Tabelle unveraendert |
+| fkt `0x0053`, `[a5 06 01 00]` (Handle 0xA506, ConnID 0x0100) | 11x ProcessingAck, dann `op=0x09` ErrorAck `[a5 06 20 c3]` = Error `0x20`, Info `0xC3`; Tabelle unveraendert |
 
-Die HMI protokollierte jeweils `onBuildHighSyncConnectionError ... sender
-handle 0xa5cX failed, error code: 7`. Die HighSync-Tabelle blieb
-unveraendert `[0x0084,0x0085]`. ErrorCode 7 bedeutet nach der
-EntryNav2-Semantik "Parameter nicht verfuegbar"; die genaue Bedeutung der
-drei Info-Bytes `02 e8 20` und die Voraussetzung fuer einen akzeptierten
-Build auf EntryNav1 sind noch nicht geklaert.
+Fuer die zuerst getesteten RSE_USB-IDs protokollierte die HMI jeweils
+`onBuildHighSyncConnectionError ... sender handle 0xa5cX failed, error
+code: 7`. Die echten A4A-IDs werden dagegen angenommen und angestossen
+(`ProcessingAck`): `0x0109` endete mit HMI-Error 32, `0x0100` nach etwa
+11 s mit `ErrorAck 0x20`, Info `0xC3`. Die HighSync-Tabelle blieb in allen
+Faellen `[0x0084,0x0085]`.
+
+### Direkter Nachweis in Lauf 11 (ohne Evo-Vorallokation)
+
+Am 2027-01-01 gegen 16:25 UTC wurde der Build `0x0100` mit Handle `0xA507`
+wiederholt, nachdem Daemon und HMI-Plugin mit ALSA liefen, aber **keine**
+manuelle F4-Evo-Allokation fuer Quelle 30 gesendet worden war. Ergebnis
+identisch: 11x ProcessingAck, dann `ErrorAck` `[a5 07 20 c3]`; Tabelle
+unveraendert. Der volle DLT-Mitschnitt (`run11-no-prealloc/dlt-noevo.log`)
+zeigt an der AuxIn-Quelle:
+
+```
+USBC ... onAllocate_startResult @ 3476 - ubSourceNr = 3 (A4A_1_Ent_MultiMedia) - sender = 256
+USBC ... onAllocate_startResult @ 3485 error: Allocate received before device ready
+```
+
+Das kam viermal. Die vorherige Evo-Vorallokation war also **nicht** die
+Ursache. Der ConnectionMaster nimmt den Build fuer `0x0100` an; er scheitert
+an der AuxIn-Quelle `24.0C`, die kein bereites Geraet hat. Error `0x20` ist
+laut MOST-Liste "function specific"; `0xC3` ist der CM-Detailcode. Die
+fruehere Einordnung ueber Error 7 und eine falsche A4A-ID ist damit erledigt.
 
 Im selben Zeitraum zeigte DLT unter anderem:
 
@@ -145,37 +172,67 @@ isA4ABlockingSourceActive(0xC) = false
   DeAllocate und `0x103` SourceActivity. Die EntryNav2-Funktion `0xCE5`
   RequestConnection wurde in EntryNav1-`vmostAuxInUSB` nicht gefunden; das
   EntryNav2-Protokoll ist daher nicht 1:1 uebertragbar.
-- `CSimAuxiliaryInput::onSourceActivity_startResult` (`0xcef44`) verarbeitet
-  SourceActivity; die Zuordnung der Activity-/Local-Source-Werte zu den
-  F4-Quellen 30 (eDSP 0x1a) und 31 (eDSP 0x1c) ist aus dem Binary belegt.
-  Ein gezielter SourceActivity-Test auf EntryNav1 steht noch aus.
+- **Warum `24.0C` den Allocate ablehnt (statische Analyse):**
+  `CSimAuxiliaryInput::onAllocate_startResult` (`0xcdd00`) prueft
+  `hasDevice()` und `usbDevice()->isReady()`. Der Geraetezustand ist
+  prozesslokal und wird nur ueber CEConn-D-Bus-Ereignisse gesetzt; CEConn
+  hat keine AddDevice-/Simulate-Methode, und Signale anderer Absender
+  ignoriert `vmostAuxInUSB`. Fuer Quelle 3/5 muss `usbDevice()->type()`
+  zusaetzlich `1` (Apple) oder `9` (AndroidA4A) sein; USB-Stick/MTP fallen
+  durch, ein Hub wird nicht getrackt. Das iPhone im CarPlay-Modus (cfg 5)
+  hat keine HID-Schnittstelle und wird deshalb nicht als Apple erkannt;
+  cfg 2 waere der iPod-Modus, nicht CarPlay. Eine reine D-Bus-Injektion
+  scheidet damit aus.
+- **Stock-Allocate-Kette (statische Analyse, REPORT9):**
+  `onAllocate_startResult` sendet an den AudioRoutingManager selbst
+  F4.01.103 CreateConnection (Op 6, 6 Byte: eigener Handle BE, SourceId
+  `0x001E`, SourceNr `0x03`, Bandwidth 0) und wartet auf dessen ResultAck.
+  Der Kanal-Stream dieses ResultAcks wird in die CM-Antwort
+  `[03][delay/status][channels...]` kopiert. Die frueheren Dummy-Kanaele
+  `01 02` sind daher kein Stock-Verhalten. Erst
+  `onSourceActivity_startResult` (`0xcef44`) sendet fuer Quelle 30 die
+  F4.01.107 PhysicalAllocateEvo; der CM ruft das nicht von selbst auf.
+  Ein Ersatz muss daher auf den CM-eigenen `0x103`-SourceActivity-Befehl
+  warten und dann F4-Evo senden. Die exakte F4-ResultAck-Formatierung und
+  die Abbau-Calls werden derzeit aus den Binaries verifiziert.
+- **Ersatzquelle:** Das Hilfsprogramm liegt in
+  `automotive/jobs/2026-12-30_f31-car26-bootstrap/tools/auxin24c/`
+  (Host-Protokolltests gruen, ARM-Cross-Build erstellt). Es muss noch um
+  die F4.01.103/Evo-Kette und das F4-Result-Handling erweitert werden;
+  kein Live-Test bis zur ausdruecklichen Freigabe des Nutzers.
 - Der AudioRoutingManager verbindet die JACK-Ports selbst; ein separater
   manueller `jack_connect` ist nicht noetig und bleibt untersagt.
 
 ## Warum kein Ton?
 
-Mit den bisherigen Messpunkten sind mehrere Ursachen vereinbar; noch keine
-ist abschliessend bewiesen:
+Stand 2027-01-01 17:45 UTC:
 
-1. Die physische JACK-Verbindung steht, aber der AudioRoutingManager hat
-   keine aktive A4A-HighSync-Verbindung (`Build` mit 0x0088/0x8C/0x8D
-   scheitert mit Error 7). Die Verstaerker-/Quellenaktivierung und die
-   Lautstaerkebindung koennen daran haengen.
-2. Es ist noch nicht separat bewiesen, dass im laufenden ALSA-Lauf
-   tatsaechlich Nutz-PCM am `J_a4aP`-Port anliegt (die JACK-Verbindung
-   allein zeigt nur Ports, keinen Signalpegel). Ein PCM-Mitschnitt bzw.
-   eine Tee-Konfiguration oder eine andere nicht-invasive Messung steht
-   aus.
-3. Eine Rolle von HMI-A4A-/LUM-/Remote-App-Zustand oder AudioProcess-DSI
-   ist plausibel, aber nicht belegt.
+1. **Belegter Blocker:** Der CM-Build `0x0100` scheitert am Allocate an
+   `vmostAuxInUSB` `24.0C`, weil dort `hasDevice`/`isReady` false sind
+   ("Allocate received before device ready"). Es folgen 11 s Wartezeit und
+   Error `0x20`/Info `0xC3`; die HighSync-Tabelle bleibt `[0x0084,0x0085]`.
+   Ohne eine gueltige AuxIn-Quelle gibt es keine A4A-HighSync-Route.
+2. **Halbe Kette Live bewiesen:** Evo weist Quelle 30 dem
+   AudioRoutingManager zu und verbindet `J_a4aP` mit `system:playback_2/1`.
+   Das allein aktiviert aber keine CM-Route und keine Kanaele.
+3. **Vollstaendige Kette braucht:** AuxIn-Allocate mit echtem F4-Channel-
+   Stream (`F4.01.103 CreateConnection`), CM-ResultAck und Tabelleneintrag
+   `0x0100`, F4.01.107 Evo fuer Quelle 30 (im Stock durch CM-SourceActivity
+   ausgeloest), JACK-Links und schliesslich PCM am JACK-Port. Erst dann ist
+   mit Ton zu rechnen.
+4. **Lautstaerke:** Der CM-Grant/aktive A4A-Route sollte die Verstaerker-
+   und Lautstaerkebindung herstellen. EntryNav2- und entry-carplay-Logs
+   zeigen Ton und Lautstaerkeknopf mit eigener AuxIn-Quelle + CM-Grant ohne
+   DSI-Fokus. Fuer EntryNav1 ist das nicht live bewiesen; der DSI-Fokus
+   bleibt der naechste Untersuchungspunkt, falls Ton oder Lautstaerke nach
+   der vollstaendigen F4-Kette fehlen.
+5. **PCM-Nachweis offen:** Die JACK-Verbindung allein beweist kein
+   Nutzsignal. Ein nicht-invasiver Mitschnitt (z.B. ALSA-`tee` am Daemon)
+   steht fuer die neue Kette noch aus.
 
-Die naechsten Tests sollen diese Punkte trennen: (a) ConnectionMaster-
-Error 7 / Voraussetzungen analysieren, (b) optional SourceActivity auf
-`24.0D` senden, (c) PCM-Fluss bzw. Abgriff pruefen, (d) HMI-A4A-App-
-Registrierung/AudioService untersuchen. Die fruehere Behauptung, der
-direkte Evo-Weg sei insgesamt wirkungslos, ist durch die korrigierte
-Byte-Order ueberholt: Evo und JACK-Verbindung funktionieren; der Ton fehlt
-weiterhin.
+Die fruehere Behauptung, der direkte Evo-Weg sei insgesamt wirkungslos,
+ist durch die korrigierte Byte-Order ueberholt: Evo und JACK-Verbindung
+funktionieren. Die fehlende AuxIn-/F4-Kette ist die jetzt belegte Luecke.
 
 ## Artefakte mit aktivem Audio-Backend
 
@@ -190,9 +247,14 @@ Artefakte koennen nicht als reines 15/20-fps-Problem abgetan werden.
 
 - Der fruehere `ErrorAck 0x09` war ein Testartefakt, kein Beweis fuer eine
   fehlende Quelle.
-- Evo + JACK sind nun live nachgewiesen; Ton und Lautstaerke sind es nicht.
-- Die AudioProcess-/DSI-Fokusstrecke ist weiterhin nicht gebaut.
+- Evo + JACK sind live nachgewiesen; Ton und Lautstaerke sind es nicht.
+- Der CM-Timeout `0x20` ist auf die fehlende Geraetebereitschaft der
+  Stock-AuxIn-Quelle `24.0C` zurueckgefuehrt; die Ersatzquelle ist in Arbeit.
+- Die AudioProcess-/DSI-Fokusstrecke ist nicht gebaut. Nach externer
+  EntryNav2-Erfahrung ist sie fuer den ersten vollstaendigen CM-/F4-Test
+  voraussichtlich nicht noetig.
 - Die externe Recherche zu CIC, EntryNav2, NBT und BlueZ liegt in
   [AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md](AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md).
-- Rohlogs: `automotive/jobs/2026-12-30_f31-car26-bootstrap/evidence/2027-01-01-real-carplay-live/run9-audio-alsa-be/`
-  und `run10-audio-altnull/` (lokal; nicht Teil des oeffentlichen Repos).
+- Rohlogs: `automotive/jobs/2026-12-30_f31-car26-bootstrap/evidence/2027-01-01-real-carplay-live/run9-audio-alsa-be/`,
+  `run10-audio-altnull/` und `run11-no-prealloc/` (lokal; nicht Teil des
+  oeffentlichen Repos).

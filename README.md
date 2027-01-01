@@ -24,13 +24,20 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   no session reset was observed; the Blitzer trigger was not deliberately
   re-tested. In an evening follow-up, audio tests established that the F4
   service payloads are big-endian; the earlier `ErrorAck 0x09` was a test
-  error from little-endian encoding, not a missing source. Evo then returned
-  `ResultAck` and the AudioRoutingManager connected `J_a4aP` to
-  `system:playback_2`/`playback_1`, but no sound was heard and the volume
-  knob did not respond; ConnectionMaster builds for the A4A connections
-  0x0088/0x008C/0x008D failed with Error 0x07. With the ALSA audio backend
-  active the tester also reported severe video artifacts at 20 fps/2 and
-  15 fps/2 (the clean 20 fps/2 result above was with audio backend `null`).
+  error from little-endian encoding, not a missing source. Evo now returns
+  `ResultAck` and the AudioRoutingManager connects `J_a4aP` to
+  `system:playback_2`/`playback_1`, but no sound is heard and the volume
+  knob does not respond. The earlier ConnectionMaster attempts targeted
+  `0x0088` ff.; those are RSE_USB connections and fail with Error 0x07.
+  The real A4A connection `0x0100` is accepted and processed for about 11 s,
+  then fails with Error 0x20/Info 0xC3. DLT shows why: AuxIn source `24.0C`
+  reports `Allocate received before device ready`; the same happens without
+  a prior Evo allocation. The stock source then uses F4 CreateConnection for
+  the real channels and F4 PhysicalAllocateEvo on CM SourceActivity. An
+  offline replacement helper is under development and is not yet live-tested.
+  With the ALSA audio backend active the tester also reported severe video
+  artifacts at 20 fps/2 and 15 fps/2 (the clean 20 fps/2 result above was
+  with audio backend `null`).
   Video details:
   [research/knowledge/LIVE-CARPLAY-2027-01-01.md](research/knowledge/LIVE-CARPLAY-2027-01-01.md).
   Audio details:
@@ -58,14 +65,23 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   known, JACK connected), Evo returned `ResultAck` and allocated source 30,
   and after the HMI plugin activated the JACK client the manager connected
   `J_a4aP.out_000 -> system:playback_2` and `out_001 -> system:playback_1`.
-  No sound was audible and the volume knob did not respond. Direct
-  ConnectionMaster attempts for A4A connections `0x0088`/`0x008C`/`0x008D`
-  returned `ErrorAck 0x07` (parameters not available); the details and DLT
-  evidence are in
+  No sound was audible and the volume knob did not respond. Later tests with
+  the real A4A connection `0x0100` ended in Error `0x20` (Info `0xC3`); the
+  earlier `0x0088` attempts were RSE_USB, not A4A. Details and DLT evidence
+  are in
   [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
-  Volume binding through AudioProcess / HMI A4A focus (DSI) or an active
-  high-sync route is still open; see the focus bullet below.
-- **Audio focus/volume: unresolved, no helper built.** There is no
+  The F4 CreateConnection/Evo chain and the AuxIn source response are now
+  the primary work item.
+- **AuxIn 24.0C and the F4 chain: root cause found, replacement in work.**
+  On a CM Allocate for source 3 (`A4A_1_Ent_MultiMedia`), stock
+  `vmostAuxInUSB` checks that a ready Apple or AndroidA4A device is present,
+  sends F4.01.103 CreateConnection and forwards the returned channel stream
+  to the CM; on CM SourceActivity it sends F4.01.107 PhysicalAllocateEvo.
+  The phone in CarPlay mode is not classified as an Apple USB device, and
+  D-Bus injection is not provided by CEConn. The replacement source answers
+  those AuxIn requests and reproduces the F4 sequence; it is being built and
+  offline-tested, with no live claim yet.
+- **AudioProcess/DSI focus: fallback, no helper built.** There is no
   offline-proven, live-capable focus trigger; no focus helper was built and
   no head-unit change was made. Identified: AudioProcess-DSI interface
   `AudioManagement.DMMAudioManagement`; in the NavEntryController proxy the
@@ -75,16 +91,11 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   component/service IDs, serialization, meaning of the import parameters,
   ConnectionIdTable entry, and whether RequestFocus/MakeAudible alone reach
   the A4A source service. HMI has the A4A framework but no audio API for
-  plugins; `applicationType="Multimedia"` alone does not trigger A4A focus.
-  vMOST CreateConnection/Bind/Volume without AudioProcess is not proven. The
-  direct Evo path with BE payload now allocates source 30 and connects
-  `J_a4aP` to `system:playback_*`, but the 2027-01-01 live test still had no
-  audible sound and no volume response; ConnectionMaster builds for the
-  HMI-table A4A connections `0x0088`/`0x008C`/`0x008D` returned Error 0x07.
-  Next steps: decode that error and its prerequisites (including possible
-  A4A-app/LUM state), optional SourceActivity on the existing AuxIn `24.0D`
-  instance, and a non-invasive check of whether PCM reaches `J_a4aP`; the DSI
-  focus path remains an alternative. No guessed DSI IDs in code. The volume
+  plugins. EntryNav2 and entry-carplay report speakers and a working volume
+  knob with an own AuxIn source plus CM grant, without DSI focus. That is
+  not yet verified on EntryNav1; a complete AuxIn/F4/CM chain has not been
+  live-tested here. If sound or volume still fail after that chain, the DSI
+  path is the next investigation. No guessed DSI IDs in code. The volume
   solution is not finished.
 - **Open shim/helper residual risks (not fixed):** helper auto-restart;
   callback on Stop/Idle; 5-second timeout recovery; missing multi-AU
@@ -205,11 +216,13 @@ Key entry points:
 - Audio focus/volume status: [`docs/AUDIO.md`](docs/AUDIO.md) and
   [`research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md`](research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
   The live test reached Evo/JACK but no audible sound or volume control; the
-  ConnectionMaster build returns Error 0x07 for the HMI-table A4A IDs. There
-  is no offline-proven live focus trigger and no focus helper; the AudioProcess
-  DSI interface and candidate method IDs are documented, but transport,
-  service IDs, serialization and ConnectionIdTable remain open and the volume
-  solution is not finished.
+  real A4A build `0x0100` fails at AuxIn `24.0C` with "Allocate received
+  before device ready" (Error 0x20). A software replacement source and the
+  EntryNav1-specific F4 CreateConnection/Evo chain are under development and
+  not yet live-tested. There is no offline-proven live focus trigger and no
+  focus helper; the AudioProcess DSI details remain documented as a fallback.
+  Transport, service IDs, serialization and ConnectionIdTable remain open,
+  and the volume solution is not finished.
 - Offline validation:
   [`2026-12-31-offline-validation/README.md`](research/evidence/automotive-job-2026-12-30_f31-car26-bootstrap/2026-12-31-offline-validation/README.md),
   [`audio-quality/REPORT.md`](research/evidence/automotive-job-2026-12-30_f31-car26-bootstrap/2026-12-31-offline-validation/audio-quality/REPORT.md).

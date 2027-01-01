@@ -34,13 +34,19 @@ connected); `PhysicalAllocateEvo` returned `ResultAck` and the manager
 allocated source 30. With `--audio-alt null` and the HMI plugin active (so the
 JACK client was active), the AudioRoutingManager connected
 `J_a4aP.out_000 -> system:playback_2` and `out_001 -> system:playback_1`.
-No sound was audible and the volume knob did not respond. ConnectionMaster
-builds for the HMI-table A4A connections `0x0088`/`0x008C`/`0x008D` returned
-ErrorAck `0x07` (info `02 e8 20`); the connection table stayed
-`0x0084`/`0x0085`. Audio and volume therefore remain unsolved. With the ALSA
-audio backend active and the HMI plugin installed, the tester also reported
-severe video artifacts at 20 fps/2 and 15 fps/2; the clean 20 fps/2 result was
-with audio backend `null`.
+No sound was audible and the volume knob did not respond. The first
+ConnectionMaster probes used `0x0088` ff., which are RSE_USB connections and
+returned Error 0x07. The real A4A connection `0x0100` is accepted and
+processed for about 11 s, then ends with ErrorAck `0x20` (info `0xC3`); the
+table stays `0x0084`/`0x0085`. DLT shows the cause at AuxIn `24.0C`
+(`vmostAuxInUSB`): `Allocate received before device ready`. The same occurs
+without a prior Evo allocation. Stock then uses F4.01.103 CreateConnection
+for the real channels and F4.01.107 PhysicalAllocateEvo on CM SourceActivity.
+A replacement source is under development and has not been live-tested.
+Audio and volume therefore remain unsolved. With the ALSA audio backend
+active and the HMI plugin installed, the tester also reported severe video
+artifacts at 20 fps/2 and 15 fps/2; the clean 20 fps/2 result was with audio
+backend `null`.
 
 Audio and connection details:
 [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](../research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md);
@@ -111,12 +117,14 @@ The host model and tool need that correction.
   still unmeasured.
 - **Audio and volume:** still no working CarPlay audio. Evo and JACK links now
   work live with the BE-corrected protocol, but no sound or volume response
-  was obtained; ConnectionMaster builds for A4A connections
-  `0x0088`/`0x008C`/`0x008D` return Error `0x07`. Source rate, channel count,
-  resampling behaviour and physical volume binding remain unmeasured live.
-  For focus/volume there is no offline-proven, live-capable trigger, no focus
-  helper and no head-unit change; the AudioProcess-DSI candidates and open
-  items are listed in [AUDIO.md](AUDIO.md) and the audio test note.
+  was obtained. The CM A4A build `0x0100` currently fails at AuxIn `24.0C`
+  because no ready USB/A4A device is reported; stock then uses F4
+  CreateConnection and Evo. A replacement source is in development and is not
+  yet live-tested. Source rate, channel count, resampling behaviour and
+  physical volume binding remain unmeasured live. No focus helper exists; DSI
+  focus is a fallback if sound or volume still fail after the complete
+  AuxIn/F4/CM chain. The AudioProcess-DSI candidates and open items are listed
+  in [AUDIO.md](AUDIO.md) and the audio test note.
 - **Open shim/helper residual risks (not fixed):** helper auto-restart;
   callbacks on Stop/Idle; 5-second timeout recovery; missing multi-AU
   splitting; 0-byte ENDOFFRAME records; SPS/PPS staging; non-IDR sync after
