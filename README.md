@@ -80,9 +80,9 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   to the CM; on CM SourceActivity it sends F4.01.107 PhysicalAllocateEvo.
   The phone in CarPlay mode is not classified as an Apple USB device, and
   D-Bus injection is not provided by CEConn. The replacement source answers
-  those AuxIn requests and reproduces the F4 sequence. Its protocol and state
-  machine pass host tests and the ARM cross-build is done; there is no live
-  claim yet.
+  those AuxIn requests and reproduces the F4 sequence. Its protocol, state
+  machine and a mock-vMOST end-to-end host test pass; the ARM cross-build is
+  done, but there is no live claim yet.
 - **AudioProcess/DSI focus: fallback, no helper built.** There is no
   offline-proven, live-capable focus trigger; no focus helper was built and
   no head-unit change was made. Identified: AudioProcess-DSI interface

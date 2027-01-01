@@ -208,7 +208,9 @@ isA4ABlockingSourceActive(0xC) = false
   `automotive/jobs/2026-12-30_f31-car26-bootstrap/tools/auxin24c/`
   (`vmost_auxin_source.c` mit Protokollmodul). Die F4-Kette ist
   implementiert; Host-Protokolltest und Host-Zustandsmaschinentest sind
-  gruen, der ARM-Cross-Build ist erstellt. Der Orchestrator
+  gruen, zusaetzlich besteht ein End-to-End-Hosttest des gebauten Host-Helfers
+  gegen eine Mock-`libvmostclient` inklusive Duplikat- und Cleanup-Modus; der
+  ARM-Cross-Build ist erstellt. Der Orchestrator
   `test_auxin_24c.py` und ein Sicherheits-Timer sind vorbereitet. Es gab
   nach der Nutzerfreigabe-Anforderung keinen HU-Zugriff und keinen
   Live-Test; dieser wartet auf das ausdrueckliche Go.
