@@ -1,0 +1,315 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "CarTechnoloGY - NBT ssh access" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99166"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "CarTechnoloGY - NBT ssh access" url="https://cartechnology.co.uk/archive/index.php/thread-31757-3.html"
+        - [3] AXHeading expanded=false "CarTechnoloGY" = "1"
+          - [4] AXLink expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/index.php"
+            - [5] AXStaticText expanded=false = "CarTechnoloGY"
+        - [6] AXGroup expanded=false
+          - [7] AXLink expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/archive/index.php"
+            - [8] AXStaticText expanded=false = "CarTechnoloGY"
+          - [9] AXStaticText expanded=false = " > "
+          - [10] AXLink expanded=false "Discussions All about Software and Hardware" url="https://cartechnology.co.uk/archive/index.php/forum-310.html"
+            - [11] AXStaticText expanded=false = "Discussions All about Software and Hardware"
+          - [12] AXStaticText expanded=false = " > "
+          - [13] AXLink expanded=false "Automotive Help & Discussions / Software and Hardware" url="https://cartechnology.co.uk/archive/index.php/forum-40.html"
+            - [14] AXStaticText expanded=false = "Automotive Help & Discussions / Software and Hardware"
+          - [15] AXStaticText expanded=false = " > "
+          - [16] AXLink expanded=false "BMW - Mini - Rolls Royce" url="https://cartechnology.co.uk/archive/index.php/forum-61.html"
+            - [17] AXStaticText expanded=false = "BMW - Mini - Rolls Royce"
+          - [18] AXStaticText expanded=false = " > NBT ssh access"
+        - [19] AXGroup expanded=false
+          - [20] AXStaticText expanded=false = "Full Version:"
+          - [21] AXLink expanded=false "NBT ssh access" url="https://cartechnology.co.uk/showthread.php?tid=31757&page=3"
+            - [22] AXStaticText expanded=false = "NBT ssh access"
+        - [23] AXGroup expanded=false
+          - [24] AXStaticText expanded=false = "You\'re currently viewing a stripped down version of our content. "
+          - [25] AXLink expanded=false "View the full version" url="https://cartechnology.co.uk/showthread.php?tid=31757&page=3"
+            - [26] AXStaticText expanded=false = "View the full version"
+          - [27] AXStaticText expanded=false = " with proper formatting."
+        - [28] AXGroup expanded=false
+          - [29] AXStaticText expanded=false = "Pages:"
+          - [30] AXLink expanded=false "1" url="https://cartechnology.co.uk/archive/index.php/thread-31757-1.html"
+            - [31] AXStaticText expanded=false = "1"
+          - [32] AXLink expanded=false "2" url="https://cartechnology.co.uk/archive/index.php/thread-31757-2.html"
+            - [33] AXStaticText expanded=false = "2"
+          - [34] AXStaticText expanded=false = "3"
+        - [35] AXHeading expanded=false "jararak" = "2"
+          - [36] AXLink expanded=false "jararak" url="https://cartechnology.co.uk/member.php?action=profile&uid=54719"
+            - [37] AXStaticText expanded=false = "jararak"
+        - [38] AXGroup expanded=false
+          - [39] AXStaticText expanded=false = "12-05-2022, 17:31 PM"
+        - [40] AXGroup expanded=false
+          - [41] AXStaticText expanded=false = "if you have telnet connection, than possible with \"cp\" command, but need to be local there"
+          - [42] AXStaticText expanded=false = "usb is not active when hdd/dvdrom error"
+        - [43] AXHeading expanded=false "Matthew53" = "2"
+          - [44] AXLink expanded=false "Matthew53" url="https://cartechnology.co.uk/member.php?action=profile&uid=160833"
+            - [45] AXStaticText expanded=false = "Matthew53"
+        - [46] AXGroup expanded=false
+          - [47] AXStaticText expanded=false = "12-05-2022, 20:47 PM"
+        - [48] AXGroup expanded=false
+          - [49] AXGroup subrole=AXCiteStyleGroup expanded=false
+            - [50] AXStaticText expanded=false = "(12-05-2022, 17:31 PM)"
+            - [51] AXStaticText expanded=false = "jararak Wrote: "
+            - [52] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530039#pid530039"
+              - [53] AXStaticText expanded=false = "[ -> ]"
+          - [54] AXStaticText expanded=false = "if you have telnet connection, than possible with \"cp\" command, but need to be local there"
+          - [55] AXStaticText expanded=false = "usb is not active when hdd/dvdrom error"
+        - [56] AXStaticText expanded=false = "Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do"
+        - [57] AXHeading expanded=false "claw" = "2"
+          - [58] AXLink expanded=false "claw" url="https://cartechnology.co.uk/member.php?action=profile&uid=61456"
+            - [59] AXStaticText expanded=false = "claw"
+        - [60] AXGroup expanded=false
+          - [61] AXStaticText expanded=false = "12-05-2022, 20:58 PM"
+        - [62] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [63] AXStaticText expanded=false = "(12-05-2022, 20:47 PM)"
+          - [64] AXStaticText expanded=false = "Matthew53 Wrote: "
+          - [65] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530090#pid530090"
+            - [66] AXStaticText expanded=false = "[ -> ]"
+        - [67] AXGroup expanded=false
+          - [68] AXGroup subrole=AXCiteStyleGroup expanded=false
+            - [69] AXStaticText expanded=false = "(12-05-2022, 17:31 PM)"
+            - [70] AXStaticText expanded=false = "jararak Wrote: "
+            - [71] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530039#pid530039"
+              - [72] AXStaticText expanded=false = "[ -> ]"
+          - [73] AXStaticText expanded=false = "if you have telnet connection, than possible with \"cp\" command, but need to be local there"
+          - [74] AXStaticText expanded=false = "usb is not active when hdd/dvdrom error"
+        - [75] AXStaticText expanded=false = "Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do"
+        - [76] AXStaticText expanded=false = "Which ратсн did you use?"
+        - [77] AXHeading expanded=false "Matthew53" = "2"
+          - [78] AXLink expanded=false "Matthew53" url="https://cartechnology.co.uk/member.php?action=profile&uid=160833"
+            - [79] AXStaticText expanded=false = "Matthew53"
+        - [80] AXGroup expanded=false
+          - [81] AXStaticText expanded=false = "13-05-2022, 14:52 PM"
+        - [82] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [83] AXStaticText expanded=false = "(12-05-2022, 20:58 PM)"
+          - [84] AXStaticText expanded=false = "claw Wrote: "
+          - [85] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530092#pid530092"
+            - [86] AXStaticText expanded=false = "[ -> ]"
+        - [87] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [88] AXStaticText expanded=false = "(12-05-2022, 20:47 PM)"
+          - [89] AXStaticText expanded=false = "Matthew53 Wrote: "
+          - [90] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530090#pid530090"
+            - [91] AXStaticText expanded=false = "[ -> ]"
+        - [92] AXGroup expanded=false
+          - [93] AXGroup subrole=AXCiteStyleGroup expanded=false
+            - [94] AXStaticText expanded=false = "(12-05-2022, 17:31 PM)"
+            - [95] AXStaticText expanded=false = "jararak Wrote: "
+            - [96] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530039#pid530039"
+              - [97] AXStaticText expanded=false = "[ -> ]"
+          - [98] AXStaticText expanded=false = "if you have telnet connection, than possible with \"cp\" command, but need to be local there"
+          - [99] AXStaticText expanded=false = "usb is not active when hdd/dvdrom error"
+        - [100] AXStaticText expanded=false = "Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do"
+        - [101] AXStaticText expanded=false = "Which ратсн did you use?"
+        - [102] AXStaticText expanded=false = "The one generated from ёиgїиёёяїяg Tool"
+        - [103] AXHeading expanded=false "claw" = "2"
+          - [104] AXLink expanded=false "claw" url="https://cartechnology.co.uk/member.php?action=profile&uid=61456"
+            - [105] AXStaticText expanded=false = "claw"
+        - [106] AXGroup expanded=false
+          - [107] AXStaticText expanded=false = "13-05-2022, 21:55 PM"
+        - [108] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [109] AXStaticText expanded=false = "(13-05-2022, 14:52 PM)"
+          - [110] AXStaticText expanded=false = "Matthew53 Wrote: "
+          - [111] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530249#pid530249"
+            - [112] AXStaticText expanded=false = "[ -> ]"
+        - [113] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [114] AXStaticText expanded=false = "(12-05-2022, 20:58 PM)"
+          - [115] AXStaticText expanded=false = "claw Wrote: "
+          - [116] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530092#pid530092"
+            - [117] AXStaticText expanded=false = "[ -> ]"
+        - [118] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [119] AXStaticText expanded=false = "(12-05-2022, 20:47 PM)"
+          - [120] AXStaticText expanded=false = "Matthew53 Wrote: "
+          - [121] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530090#pid530090"
+            - [122] AXStaticText expanded=false = "[ -> ]"
+        - [123] AXGroup expanded=false
+          - [124] AXGroup subrole=AXCiteStyleGroup expanded=false
+            - [125] AXStaticText expanded=false = "(12-05-2022, 17:31 PM)"
+            - [126] AXStaticText expanded=false = "jararak Wrote: "
+            - [127] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530039#pid530039"
+              - [128] AXStaticText expanded=false = "[ -> ]"
+          - [129] AXStaticText expanded=false = "if you have telnet connection, than possible with \"cp\" command, but need to be local there"
+          - [130] AXStaticText expanded=false = "usb is not active when hdd/dvdrom error"
+        - [131] AXStaticText expanded=false = "Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do"
+        - [132] AXStaticText expanded=false = "Which ратсн did you use?"
+        - [133] AXStaticText expanded=false = "The one generated from ёиgїиёёяїяg Tool"
+        - [134] AXStaticText expanded=false = "That one should work fine on port 22."
+        - [135] AXStaticText expanded=false = "It\'s just that, no other steps are needed."
+        - [136] AXStaticText expanded=false = "Run a port scanner, see if other doors are open and running ssh. just in case"
+        - [137] AXHeading expanded=false "Matthew53" = "2"
+          - [138] AXLink expanded=false "Matthew53" url="https://cartechnology.co.uk/member.php?action=profile&uid=160833"
+            - [139] AXStaticText expanded=false = "Matthew53"
+        - [140] AXGroup expanded=false
+          - [141] AXStaticText expanded=false = "14-05-2022, 11:44 AM"
+        - [142] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [143] AXStaticText expanded=false = "(13-05-2022, 21:55 PM)"
+          - [144] AXStaticText expanded=false = "claw Wrote: "
+          - [145] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530355#pid530355"
+            - [146] AXStaticText expanded=false = "[ -> ]"
+        - [147] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [148] AXStaticText expanded=false = "(13-05-2022, 14:52 PM)"
+          - [149] AXStaticText expanded=false = "Matthew53 Wrote: "
+          - [150] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530249#pid530249"
+            - [151] AXStaticText expanded=false = "[ -> ]"
+        - [152] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [153] AXStaticText expanded=false = "(12-05-2022, 20:58 PM)"
+          - [154] AXStaticText expanded=false = "claw Wrote: "
+          - [155] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530092#pid530092"
+            - [156] AXStaticText expanded=false = "[ -> ]"
+        - [157] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [158] AXStaticText expanded=false = "(12-05-2022, 20:47 PM)"
+          - [159] AXStaticText expanded=false = "Matthew53 Wrote: "
+          - [160] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530090#pid530090"
+            - [161] AXStaticText expanded=false = "[ -> ]"
+        - [162] AXGroup expanded=false
+          - [163] AXGroup subrole=AXCiteStyleGroup expanded=false
+            - [164] AXStaticText expanded=false = "(12-05-2022, 17:31 PM)"
+            - [165] AXStaticText expanded=false = "jararak Wrote: "
+            - [166] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=530039#pid530039"
+              - [167] AXStaticText expanded=false = "[ -> ]"
+          - [168] AXStaticText expanded=false = "if you have telnet connection, than possible with \"cp\" command, but need to be local there"
+          - [169] AXStaticText expanded=false = "usb is not active when hdd/dvdrom error"
+        - [170] AXStaticText expanded=false = "Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do"
+        - [171] AXStaticText expanded=false = "Which ратсн did you use?"
+        - [172] AXStaticText expanded=false = "The one generated from ёиgїиёёяїяg Tool"
+        - [173] AXStaticText expanded=false = "That one should work fine on port 22."
+        - [174] AXStaticText expanded=false = "It\'s just that, no other steps are needed."
+        - [175] AXStaticText expanded=false = "Run a port scanner, see if other doors are open and running ssh.  just in case"
+        - [176] AXStaticText expanded=false = "So probably something wrong with HU. I scanned ports and 22 is always closed. I\'ll try on another NBT"
+        - [177] AXHeading expanded=false "RomeyRome" = "2"
+          - [178] AXLink expanded=false "RomeyRome" url="https://cartechnology.co.uk/member.php?action=profile&uid=171780"
+            - [179] AXStaticText expanded=false = "RomeyRome"
+        - [180] AXGroup expanded=false
+          - [181] AXStaticText expanded=false = "05-01-2023, 23:06 PM"
+        - [182] AXGroup expanded=false
+          - [183] AXStaticText expanded=false = "For anyone that lands here through search, and connected via SёяїдL to NBT (not evo):"
+          - [184] AXStaticText expanded=false = "1. #> sysetshell"
+          - [185] AXStaticText expanded=false = "2. syset:> connect"
+          - [186] AXStaticText expanded=false = "3. syset:> login Diagnose"
+          - [187] AXStaticText expanded=false = "4. syset:> setk SYS_DEBUG=0x01"
+          - [188] AXStaticText expanded=false = "5. syset:> store"
+          - [189] AXStaticText expanded=false = "Reboot."
+        - [190] AXHeading expanded=false "RomeyRome" = "2"
+          - [191] AXLink expanded=false "RomeyRome" url="https://cartechnology.co.uk/member.php?action=profile&uid=171780"
+            - [192] AXStaticText expanded=false = "RomeyRome"
+        - [193] AXGroup expanded=false
+          - [194] AXStaticText expanded=false = "07-01-2023, 20:31 PM"
+        - [195] AXGroup expanded=false
+          - [196] AXStaticText expanded=false = "For evo it\'s:"
+          - [197] AXStaticText expanded=false = "1. #> sysetshellevo"
+          - [198] AXStaticText expanded=false = "2. syset:> setk SYS_DEBUG=true"
+          - [199] AXStaticText expanded=false = "3. syset:> store"
+        - [200] AXHeading expanded=false "Airbus" = "2"
+          - [201] AXLink expanded=false "Airbus" url="https://cartechnology.co.uk/member.php?action=profile&uid=169986"
+            - [202] AXStaticText expanded=false = "Airbus"
+        - [203] AXGroup expanded=false
+          - [204] AXStaticText expanded=false = "06-10-2026, 20:14 PM"
+        - [205] AXGroup expanded=false
+          - [206] AXStaticText expanded=false = "any1 knows how to enable SSH on a old EntryNav (not evo!)?"
+        - [207] AXGroup expanded=false
+          - [208] AXStaticText expanded=false = "Pages:"
+          - [209] AXLink expanded=false "1" url="https://cartechnology.co.uk/archive/index.php/thread-31757-1.html"
+            - [210] AXStaticText expanded=false = "1"
+          - [211] AXLink expanded=false "2" url="https://cartechnology.co.uk/archive/index.php/thread-31757-2.html"
+            - [212] AXStaticText expanded=false = "2"
+          - [213] AXStaticText expanded=false = "3"
+        - [214] AXGroup expanded=false
+          - [215] AXLink expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/archive/index.php"
+            - [216] AXStaticText expanded=false = "CarTechnoloGY"
+          - [217] AXStaticText expanded=false = " > "
+          - [218] AXLink expanded=false "Discussions All about Software and Hardware" url="https://cartechnology.co.uk/archive/index.php/forum-310.html"
+            - [219] AXStaticText expanded=false = "Discussions All about Software and Hardware"
+          - [220] AXStaticText expanded=false = " > "
+          - [221] AXLink expanded=false "Automotive Help & Discussions / Software and Hardware" url="https://cartechnology.co.uk/archive/index.php/forum-40.html"
+            - [222] AXStaticText expanded=false = "Automotive Help & Discussions / Software and Hardware"
+          - [223] AXStaticText expanded=false = " > "
+          - [224] AXLink expanded=false "BMW - Mini - Rolls Royce" url="https://cartechnology.co.uk/archive/index.php/forum-61.html"
+            - [225] AXStaticText expanded=false = "BMW - Mini - Rolls Royce"
+          - [226] AXStaticText expanded=false = " > NBT ssh access"
+        - [227] AXGroup expanded=false
+          - [228] AXStaticText expanded=false = "Powered By "
+          - [229] AXLink expanded=false "MyBB" url="https://mybb.com/"
+            - [230] AXStaticText expanded=false = "MyBB"
+          - [231] AXStaticText expanded=false = ", © 2002-2026 "
+          - [232] AXLink expanded=false "MyBB Group" url="https://mybb.com/"
+            - [233] AXStaticText expanded=false = "MyBB Group"
+      - [234] AXScrollBar expanded=false = "0"
+  - [235] AXToolbar
+    - [236] AXButton "Seitenleiste einblenden"
+    - [237] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [238] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [239] AXButton "AdGuard for Safari"
+    - [240] AXButton "Seitenmenü"
+    - [241] AXButton "Seite zur Leseliste hinzufügen"
+    - [242] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://cartechnology.co.uk/archive/index.php/thread-31757-3.html" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [243] AXButton "Übersetzung verfügbar"
+    - [244] AXButton "Diese Seite neu laden"
+    - [245] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [246] AXButton "hinzufügen" help="Neuer Tab"
+    - [247] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [248] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [249] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [250] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [251] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [252] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [253] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [254] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [255] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [256] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [257] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [258] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [259] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [260] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [261] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [262] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [263] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [264] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [265] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [266] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [267] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [268] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [269] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [270] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [271] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [272] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [273] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [274] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [275] AXRadioButton subrole=AXTabButton valueWritable=false "CarTechnoloGY - NBT ssh access" = "1" actions=["Tab schließen"]
+      - [276] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [277] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [278] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [279] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [280] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [281] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [282] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [283] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [284] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [285] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [286] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [287] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

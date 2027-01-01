@@ -1,0 +1,25 @@
+=== UPD07041
+URL: https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07041.bin
+Downloaded (UTC): 2026-12-20 ~02:28 (curl -4 --http1.1 -fsSL --retry 3 --retry-delay 2 -m 240)
+Local bytes: 2775040
+Content-Type: application/octet-stream
+Content-Length: 2775040
+Last-Modified: Sun, 04 Jun 2023 08:36:16 GMT
+ETag: "2a5800-5fd49aded4000"
+=== UPD07044
+URL: https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07044.bin
+Downloaded (UTC): 2026-12-20 ~02:28 (curl -4 --http1.1 -fsSL --retry 3 --retry-delay 2 -m 240)
+Local bytes: 11100160
+Content-Type: application/octet-stream
+Content-Length: 11100160
+Last-Modified: Sun, 04 Jun 2023 08:36:18 GMT
+ETag: "a96000-5fd49ae0bc480"
+=== UPD07052
+URL: https://static.bmw.com/content/dam/bmw/staticContent/static_bmw_com/bluetooth/updates/bmw/bin/UPD07052.bin
+Downloaded (UTC): 2026-12-20 ~02:28 (curl -4 --http1.1 -fsSL --retry 3 --retry-delay 2 -m 240)
+Local bytes: 9164800
+Content-Type: application/octet-stream
+Content-Length: 9164800
+Last-Modified: Sun, 04 Jun 2023 08:36:20 GMT
+ETag: "8bd800-5fd49ae2a4900"
+Generated (UTC): 2026-12-20T02:31:06Z

@@ -1,0 +1,22 @@
+Input #0, h264, from '/tmp/entrynav-swbench-high-20s.h264':
+  Duration: N/A, bitrate: N/A
+  Stream #0:0: Video: h264 (High), yuv420p(progressive), 800x480 [SAR 1:1 DAR 5:3], 25 fps, 60 tbr, 1200k tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Press [q] to stop, [?] for help
+Output #0, null, to '/dev/null':
+  Metadata:
+    encoder         : Lavf61.7.100
+  Stream #0:0: Video: wrapped_avframe, yuv420p(progressive), 800x480 [SAR 1:1 DAR 5:3], q=2-31, 200 kb/s, 30 fps, 30 tbn
+      Metadata:
+        encoder         : Lavc61.19.101 wrapped_avframe
+frame=   13 fps=0.0 q=-0.0 size=N/A time=00:00:00.43 bitrate=N/A speed=0.865x    
+frame=   24 fps= 24 q=-0.0 size=N/A time=00:00:00.80 bitrate=N/A speed=0.799x    
+frame=   36 fps= 24 q=-0.0 size=N/A time=00:00:01.20 bitrate=N/A speed=0.799x    
+frame=   51 fps= 25 q=-0.0 size=N/A time=00:00:01.70 bitrate=N/A speed=0.849x    
+[out#0/null @ 0x2ab00510] video:19KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=   60 fps= 26 q=-0.0 Lsize=N/A time=00:00:02.00 bitrate=N/A speed=0.86x    
+bench: utime=1.690s stime=0.040s rtime=2.334s
+bench: maxrss=7832KiB
+
+===STDERR===

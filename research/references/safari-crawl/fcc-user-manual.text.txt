@@ -1,0 +1,224 @@
+Skip to main content
+FCC ID
+News
+Statistics
+API
+FCC ID
+FCC ID
+FCC ID, company, model
+FCC ID
+/
+RX2
+/
+RX2EN2
+/
+User manual
+EN2 Bluetooth Module User Manual - FCC ID RX2EN2
+FCC ID RX2EN2
+User manual
+Bluetooth Module
+by 
+Marelli Europe S.p.A.
+Page 2
+Page 3
+Page 4
+Page 5
+Page 6
+Page 7
+Page 8
+Page 9
+Page 10
+Page 11
+Page 12
+Page 13
+Page 14
+Page 15
+Page 16
+Page 17
+Page 18
+Page 19
+Page 20
+Page 21
+Page 22
+Page 23
+Page 24
+Page 25
+Document Details
+FCC ID
+RX2EN2
+Document ID
+2678195
+Document Type
+Users Manual
+Description
+User manual
+Applicant
+Marelli Europe S.p.A.
+Equipment Class
+Bluetooth Module
+Product Code
+EN2
+Application ID
+FxYpVW4vym4wbiJxUAOtYw==
+Application Purpose
+Original Equipment
+Application Date
+2015-07-16
+Frequency Range
+2402-2480 MHz
+FRN
+0010553956
+Test Firm
+7layers AG
+Certified By
+Abdellah Ahakki Project Manager
+Short-Term Confidentiality
+No
+Long-Term Confidentiality
+No
+Short-Term Confidentiality Date
+01/11/2016
+Grant Deferral
+No
+Modular Equipment
+Does not apply
+Composite Device
+No
+Composite Part
+No
+Submitted
+2015-07-14
+Available
+2016-01-11
+Created
+2012-09-12
+Modified
+2012-12-03
+Pages
+25
+File Type
+Adobe Acrobat PDF
+File Size
+648176
+File SHA-256
+6e7a4b4dfefbdd80501a4ad888f13f7f9628b1b1a8689d9104fe1752d62962a6
+PDF Metadata Producer
+XSL Formatter V4.3 MR8 (4,3,2009,0626) for Windows Antenna House PDF Output Library 2.6.0 (Windows)
+FCC.gov Sources
+FCC.gov 2678195
+Related FCC Exhibits
+Document
+Type
+Available
+File
+User manual
+Users Manual
+2016-01-11
+PDF 633 KB
+User manual_Declaration_Warning_Statements_15c_15b
+Users Manual
+2016-01-11
+PDF 74.7 KB
+Internal photo
+Internal Photos
+2016-01-11
+PDF 3.8 MB
+External photo
+External Photos
+2016-01-11
+PDF 851.8 KB
+ID label/Location info
+ID Label/Location Info
+2015-07-16
+PDF 450.5 KB
+Test setup photo
+Test Setup Photos
+2016-01-11
+PDF 725.2 KB
+Test report
+Test Report
+2015-07-16
+PDF 1.5 MB
+Antenna specification
+Cover Letter(s)
+2015-07-16
+PDF 86.2 KB
+BT Kabelantenne
+Cover Letter(s)
+2015-07-16
+PDF 54.3 KB
+Declaration for product names equivalence
+Cover Letter(s)
+2015-07-16
+PDF 50.2 KB
+Declaration of authorization
+Cover Letter(s)
+2015-07-16
+PDF 67.2 KB
+Power of Attorney
+Cover Letter(s)
+2015-07-16
+PDF 48 KB
+confidentiality
+Cover Letter(s)
+2015-07-16
+PDF 39.3 KB
+MPE
+RF Exposure Info
+2015-07-16
+PDF 106.9 KB
+Parts list (BOM)
+Parts List/Tune Up Info
+2015-07-16
+PDF 24.7 KB
+Block diagram 
+Metadata only
+Block Diagram
+PDF 35.6 KB
+Schematics 
+Metadata only
+Schematics
+PDF 1.4 MB
+Operational description 
+Metadata only
+Operational Description
+PDF 28.7 KB
+Short product description 
+Metadata only
+Operational Description
+PDF 248.6 KB
+FCC ID
+ — wireless certification records, FCC applications, exhibits, and device documents.
+Search
+ | 
+News
+ | 
+Statistics
+ | 
+Developer API
+ | 
+Grantees
+ | 
+FRNs
+ | 
+Filings by country
+ | 
+Frequency search
+ | 
+MAC lookup
+ | 
+IMEI / TAC lookup
+ | 
+Japan Giteki
+ | 
+News RSS
+ | 
+FRN RSS
+ | 
+Documents RSS
+ | 
+Applications RSS
+ | 
+Contact
+ | 
+Privacy

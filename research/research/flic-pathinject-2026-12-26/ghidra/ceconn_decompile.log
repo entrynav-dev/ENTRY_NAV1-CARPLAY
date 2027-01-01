@@ -1,0 +1,1401 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3183 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (6021 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/re-scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/ghidra/ceconn/ceconn (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/ghidra/ceconn/ceconn (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/ghidra/ceconn/ceconn (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/ceconn/bin/ceconn (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (ProgramLoader)  
+INFO  Using Language/Compiler: ARM:LE:32:v8:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/ceconn/bin/ceconn?MD5=5062c4d2726442bac2276b8137979f68...
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012e940 (Symbol = _ZTVSt9basic_iosIcSt11char_traitsIcEE) - Runtime copy not supported (16-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012e950 (Symbol = _ZNSs4_Rep20_S_empty_rep_storageE) - Runtime copy not supported (16-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012e960 (Symbol = _ZSt7nothrow) - Runtime copy not supported (1-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012e968 (Symbol = _ZTVSt18basic_stringstreamIcSt11char_traitsIcESaIcEE) - Runtime copy not supported (60-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012e9a8 (Symbol = _ZTVSt15basic_streambufIcSt11char_traitsIcEE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012e9e8 (Symbol = _ZTVN10__cxxabiv117__class_type_infoE) - Runtime copy not supported (44-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012ea18 (Symbol = _ZTTSt14basic_ofstreamIcSt11char_traitsIcEE) - Runtime copy not supported (16-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012ea28 (Symbol = _ZTVSt14basic_ifstreamIcSt11char_traitsIcEE) - Runtime copy not supported (40-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012ea50 (Symbol = _ZTVN10__cxxabiv120__si_class_type_infoE) - Runtime copy not supported (44-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012ea80 (Symbol = _ZTVSt15basic_stringbufIcSt11char_traitsIcESaIcEE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012eac0 (Symbol = _ZTVSt13basic_filebufIcSt11char_traitsIcEE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012eb00 (Symbol = _ZTVSt14basic_ofstreamIcSt11char_traitsIcEE) - Runtime copy not supported (40-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012eb28 (Symbol = stdout) - Runtime copy not supported (4-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012eb30 (Symbol = _ZTTSt18basic_stringstreamIcSt11char_traitsIcESaIcEE) - Runtime copy not supported (40-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 0012eb58 (Symbol = _ZTTSt14basic_ifstreamIcSt11char_traitsIcEE) - Runtime copy not supported (16-bytes)
+------------------------------------------------
+
+Linking the External Programs of 'ceconn' to imported libraries...
+  [libdl.so.2] -> not found in project
+  [libdbus-glib-1.so.2] -> not found in project
+  [libdbus-1.so.3] -> not found in project
+  [libgthread-2.0.so.0] -> not found in project
+  [libgmodule-2.0.so.0] -> not found in project
+  [libgobject-2.0.so.0] -> not found in project
+  [libglib-2.0.so.0] -> not found in project
+  [libudev.so.0] -> not found in project
+  [libusb-0.1.so.4] -> not found in project
+  [libdlt.so.2] -> not found in project
+  [librt.so.1] -> not found in project
+  [libpthread.so.0] -> not found in project
+  [libz.so.1] -> not found in project
+  [libsystemd-daemon.so.0] -> not found in project
+  [libstdc++.so.6] -> not found in project
+  [libm.so.6] -> not found in project
+  [libgcc_s.so.1] -> not found in project
+  [libc.so.6] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/ceconn] - 311 unresolved symbols, no external libraries configured - skipping
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/ceconn/bin/ceconn (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: [BuildIdDebugInfo [buildId=[-55, -80, 70, 58, 1, -28, 124, 14, 121, -98, 108, -74, -47, -7, 103, 36, -92, 49, 65, -120], objectType=DEBUGINFO, ]] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer           13.740 secs
+    ARM Symbol                                 0.014 secs
+    ASCII Strings                              0.989 secs
+    Apply Data Archives                        1.041 secs
+    Call Convention ID                        16.915 secs
+    Call-Fixup Installer                       0.107 secs
+    Create Address Tables                      0.766 secs
+    Create Address Tables - One Time           0.837 secs
+    Create Function                            0.731 secs
+    DWARF                                      0.013 secs
+    Data Reference                             2.637 secs
+    Decompiler Switch Analysis                10.934 secs
+    Demangler GNU                              7.026 secs
+    Disassemble                                0.016 secs
+    Disassemble Entry Points                  10.852 secs
+    Embedded Media                             0.057 secs
+    External Entry References                  0.119 secs
+    Function ID                                0.040 secs
+    Function Start Pre Search                  0.065 secs
+    Function Start Search                      1.382 secs
+    Function Start Search After Code           1.566 secs
+    Function Start Search After Data           1.664 secs
+    Function Start Search delayed - One Time   0.002 secs
+    Non-Returning Functions - Discovered       1.291 secs
+    Non-Returning Functions - Known            0.019 secs
+    Reference                                  2.940 secs
+    Shared Return Calls                        0.428 secs
+    Source Language Support                    0.019 secs
+    Stack                                     12.269 secs
+    Subroutine References                      0.325 secs
+    Subroutine References - One Time           0.000 secs
+    Variadic Function Signature Override       5.017 secs
+-----------------------------------------------------
+     Total Time   93 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/ceconn/bin/ceconn (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileAt.java '0x000a1f34' '0x000a2880' '0x000a0370' '0x000e10dc' '0x000e1220'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /opt/re-scripts/DecompileAt.java (HeadlessAnalyzer)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000a1f34 ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* WARNING: Removing unreachable block (ram,0x000a2818) */
+/* WARNING: Removing unreachable block (ram,0x000a2808) */
+/* WARNING: Removing unreachable block (ram,0x000a27b8) */
+/* WARNING: Removing unreachable block (ram,0x000a2704) */
+/* WARNING: Removing unreachable block (ram,0x000a27f8) */
+/* WARNING: Removing unreachable block (ram,0x000a285c) */
+/* WARNING: Removing unreachable block (ram,0x000a27e8) */
+/* WARNING: Removing unreachable block (ram,0x000a27d8) */
+/* WARNING: Removing unreachable block (ram,0x000a27c8) */
+/* CEConnDaemon::C_MassStorageDeviceWorker::ComposeNewMountPoint(char const*) */
+
+char * CEConnDaemon::C_MassStorageDeviceWorker::ComposeNewMountPoint(char *param_1)
+
+{
+  bool bVar1;
+  undefined1 *__src;
+  uint *puVar2;
+  int in_r1;
+  char *in_r2;
+  int iVar3;
+  uint uVar4;
+  int *piVar5;
+  uint *puVar6;
+  int iVar7;
+  int local_138 [2];
+  int local_130;
+  undefined4 local_12c;
+  undefined4 local_128;
+  undefined4 local_124;
+  undefined1 *local_120;
+  undefined1 *local_11c;
+  undefined1 *local_118;
+  undefined4 local_114;
+  locale alStack_110 [4];
+  undefined4 local_10c;
+  uint *local_108;
+  int local_104 [28];
+  undefined4 local_94;
+  undefined1 local_90;
+  undefined1 local_8f;
+  undefined4 local_8c;
+  undefined4 local_88;
+  undefined4 local_84;
+  undefined4 local_80;
+  uint *local_7c;
+  uint *local_78;
+  int local_74;
+  uint *local_70;
+  int local_6c;
+  int local_68;
+  int local_64;
+  int local_60 [8];
+  allocator aaStack_40 [4];
+  allocator aaStack_3c [12];
+  allocator aaStack_30 [4];
+  allocator aaStack_2c [8];
+  
+  std::string::string((string *)param_1,"",aaStack_2c);
+  std::string::string((string *)local_60,(string *)(in_r1 + 0x88));
+  if ((in_r2 == (char *)0x0) || (*in_r2 == '\0')) {
+    CEConnUtils::C_Logger::logDebugMessage
+              (g_logger,0x1091d0,(char *)0x310,
+               "UUID can not be used because is NULL. Composing a different mount-point name.");
+    std::ios_base::ios_base((ios_base *)local_104);
+    local_90 = 0;
+    local_104[0] = DAT_000a286c;
+    local_138[0] = std::stringstream::VTT._8_4_;
+    *(undefined4 *)((stringstream *)local_138 + *(int *)(std::stringstream::VTT._8_4_ + -0xc)) =
+         std::stringstream::VTT._12_4_;
+    local_138[1] = 0;
+    local_94 = 0;
+    local_8f = 0;
+    local_8c = 0;
+    local_88 = 0;
+    local_84 = 0;
+    local_80 = 0;
+    std::ios::init((streambuf *)
+                   ((stringstream *)local_138 + *(int *)(std::stringstream::VTT._8_4_ + -0xc)));
+    iVar3 = *(int *)(std::stringstream::VTT._16_4_ + -0xc);
+    local_130 = std::stringstream::VTT._16_4_;
+    *(undefined4 *)((ostream *)&local_130 + iVar3) = std::stringstream::VTT._20_4_;
+    std::ios::init((streambuf *)((ostream *)&local_130 + iVar3));
+    puVar6 = DAT_000a2870;
+    *(undefined4 *)((stringstream *)local_138 + *(int *)(std::stringstream::VTT._4_4_ + -0xc)) =
+         std::stringstream::VTT._24_4_;
+    local_128 = 0;
+    local_124 = 0;
+    local_130 = DAT_000a2874 + 0x14;
+    local_104[0] = DAT_000a2874 + 0x28;
+    local_138[0] = DAT_000a2874;
+    local_120 = (undefined1 *)0x0;
+    local_11c = (undefined1 *)0x0;
+    local_118 = (undefined1 *)0x0;
+    local_114 = 0;
+    local_12c = DAT_000a2878;
+    std::locale::locale(alStack_110);
+    local_108 = puVar6;
+    local_12c = DAT_000a287c;
+    local_10c = 0x18;
+    std::ios::init((streambuf *)local_104);
+    iVar3 = *(int *)(in_r1 + 0x9c) + 1;
+    *(int *)(in_r1 + 0x9c) = iVar3;
+    std::ostream::operator<<((ostream *)&local_130,iVar3);
+    std::string::string((string *)&local_6c,(string *)local_60);
+    std::string::append((string *)&local_6c);
+    __src = local_11c;
+    local_70 = puVar6;
+    if (local_118 == (undefined1 *)0x0) {
+      std::string::assign((string *)&local_70);
+    }
+    else if (local_120 < local_118) {
+      if (local_118 != local_11c) {
+        if (local_11c == (undefined1 *)0x0) {
+          std::__throw_logic_error("basic_string::_S_construct NULL not valid");
+LAB_000a2458:
+          std::string::~string((string *)&local_70);
+          std::string::~string((string *)&local_6c);
+          std::stringstream::~stringstream((stringstream *)local_138);
+          std::string::~string((string *)local_60);
+          std::string::~string((string *)param_1);
+                    /* WARNING: Subroutine does not return */
+          __cxa_end_cleanup();
+        }
+        uVar4 = (int)local_118 - (int)local_11c;
+        puVar2 = (uint *)std::string::_Rep::_S_create(uVar4,0,aaStack_40);
+        puVar6 = puVar2 + 3;
+        if (uVar4 == 1) {
+          *(undefined1 *)(puVar2 + 3) = *__src;
+        }
+        else {
+          memcpy(puVar6,__src,uVar4);
+        }
+        if (puVar2 != (uint *)std::string::_Rep::_S_empty_rep_storage) {
+          puVar2[2] = 0;
+          *puVar2 = uVar4;
+          *(undefined1 *)((int)puVar6 + uVar4) = 0;
+        }
+      }
+      local_7c = puVar6;
+      std::string::assign((string *)&local_70);
+      if ((allocator *)(local_7c + -3) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+        puVar6 = local_7c + -1;
+        DataMemoryBarrier(0xf);
+        do {
+          uVar4 = *puVar6;
+          bVar1 = (bool)hasExclusiveAccess(puVar6);
+        } while (!bVar1);
+        *puVar6 = uVar4 - 1;
+        DataMemoryBarrier(0xf);
+        if ((int)uVar4 < 1) {
+          std::string::_Rep::_M_destroy((allocator *)(local_7c + -3));
+        }
+      }
+    }
+    else {
+      if (local_120 != local_11c) {
+        if ((local_11c == (undefined1 *)0x0) && (local_120 != (undefined1 *)0x0)) {
+          std::__throw_logic_error("basic_string::_S_construct NULL not valid");
+          goto LAB_000a2458;
+        }
+        uVar4 = (int)local_120 - (int)local_11c;
+        puVar2 = (uint *)std::string::_Rep::_S_create(uVar4,0,aaStack_3c);
+        puVar6 = puVar2 + 3;
+        if (uVar4 == 1) {
+          *(undefined1 *)(puVar2 + 3) = *__src;
+        }
+        else {
+          memcpy(puVar6,__src,uVar4);
+        }
+        if (puVar2 != (uint *)std::string::_Rep::_S_empty_rep_storage) {
+          puVar2[2] = 0;
+          *puVar2 = uVar4;
+          *(undefined1 *)((int)puVar6 + uVar4) = 0;
+        }
+      }
+      local_78 = puVar6;
+      std::string::assign((string *)&local_70);
+      if ((allocator *)(local_78 + -3) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+        puVar6 = local_78 + -1;
+        DataMemoryBarrier(0xf);
+        do {
+          uVar4 = *puVar6;
+          bVar1 = (bool)hasExclusiveAccess(puVar6);
+        } while (!bVar1);
+        *puVar6 = uVar4 - 1;
+        DataMemoryBarrier(0xf);
+        if ((int)uVar4 < 1) {
+          std::string::_Rep::_M_destroy((allocator *)(local_78 + -3));
+        }
+      }
+    }
+    std::string::string((string *)&local_74,(string *)&local_6c);
+    std::string::append((string *)&local_74);
+    std::string::assign((string *)param_1);
+    if ((allocator *)(local_74 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+      piVar5 = (int *)(local_74 + -4);
+      DataMemoryBarrier(0xf);
+      do {
+        iVar3 = *piVar5;
+        bVar1 = (bool)hasExclusiveAccess(piVar5);
+      } while (!bVar1);
+      *piVar5 = iVar3 + -1;
+      DataMemoryBarrier(0xf);
+      if (iVar3 < 1) {
+        std::string::_Rep::_M_destroy((allocator *)(local_74 + -0xc));
+      }
+    }
+    if ((allocator *)(local_70 + -3) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+      puVar6 = local_70 + -1;
+      DataMemoryBarrier(0xf);
+      do {
+        uVar4 = *puVar6;
+        bVar1 = (bool)hasExclusiveAccess(puVar6);
+      } while (!bVar1);
+      *puVar6 = uVar4 - 1;
+      DataMemoryBarrier(0xf);
+      if ((int)uVar4 < 1) {
+        std::string::_Rep::_M_destroy((allocator *)(local_70 + -3));
+      }
+    }
+    if ((allocator *)(local_6c + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+      piVar5 = (int *)(local_6c + -4);
+      DataMemoryBarrier(0xf);
+      do {
+        iVar3 = *piVar5;
+        bVar1 = (bool)hasExclusiveAccess(piVar5);
+      } while (!bVar1);
+      *piVar5 = iVar3 + -1;
+      DataMemoryBarrier(0xf);
+      if (iVar3 < 1) {
+        std::string::_Rep::_M_destroy((allocator *)(local_6c + -0xc));
+      }
+    }
+    local_104[0] = DAT_000a2874 + 0x28;
+    local_138[0] = DAT_000a2874;
+    local_130 = DAT_000a2874 + 0x14;
+    local_12c = DAT_000a287c;
+    if ((allocator *)(local_108 + -3) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+      puVar6 = local_108 + -1;
+      DataMemoryBarrier(0xf);
+      do {
+        uVar4 = *puVar6;
+        bVar1 = (bool)hasExclusiveAccess(puVar6);
+      } while (!bVar1);
+      *puVar6 = uVar4 - 1;
+      DataMemoryBarrier(0xf);
+      if ((int)uVar4 < 1) {
+        std::string::_Rep::_M_destroy((allocator *)(local_108 + -3));
+      }
+    }
+    local_12c = DAT_000a2878;
+    std::locale::~locale(alStack_110);
+    iVar7 = *(int *)(std::stringstream::VTT._16_4_ + -0xc);
+    iVar3 = *(int *)(std::stringstream::VTT._8_4_ + -0xc);
+    *(undefined4 *)((stringstream *)local_138 + *(int *)(std::stringstream::VTT._4_4_ + -0xc)) =
+         std::stringstream::VTT._24_4_;
+    local_130 = std::stringstream::VTT._16_4_;
+    *(undefined4 *)((ostream *)&local_130 + iVar7) = std::stringstream::VTT._20_4_;
+    local_138[0] = std::stringstream::VTT._8_4_;
+    *(undefined4 *)((stringstream *)local_138 + iVar3) = std::stringstream::VTT._12_4_;
+    local_138[1] = 0;
+    local_104[0] = DAT_000a286c;
+    std::ios_base::~ios_base((ios_base *)local_104);
+  }
+  else {
+    std::string::string((string *)&local_64,in_r2,aaStack_30);
+    std::string::string((string *)&local_68,(string *)local_60);
+    std::string::append((string *)&local_68);
+    std::string::assign((string *)param_1);
+    if ((allocator *)(local_68 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+      piVar5 = (int *)(local_68 + -4);
+      DataMemoryBarrier(0xf);
+      do {
+        iVar3 = *piVar5;
+        bVar1 = (bool)hasExclusiveAccess(piVar5);
+      } while (!bVar1);
+      *piVar5 = iVar3 + -1;
+      DataMemoryBarrier(0xf);
+      if (iVar3 < 1) {
+        std::string::_Rep::_M_destroy((allocator *)(local_68 + -0xc));
+      }
+    }
+    if ((allocator *)(local_64 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+      piVar5 = (int *)(local_64 + -4);
+      DataMemoryBarrier(0xf);
+      do {
+        iVar3 = *piVar5;
+        bVar1 = (bool)hasExclusiveAccess(piVar5);
+      } while (!bVar1);
+      *piVar5 = iVar3 + -1;
+      DataMemoryBarrier(0xf);
+      if (iVar3 < 1) {
+        std::string::_Rep::_M_destroy((allocator *)(local_64 + -0xc));
+      }
+    }
+  }
+  CEConnUtils::C_Logger::logDebugMessage
+            (g_logger,0x1091d0,(char *)0x319,"Generated mount-point name: \'%s\'",
+             *(undefined4 *)param_1);
+  if ((allocator *)(local_60[0] + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar5 = (int *)(local_60[0] + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar3 = *piVar5;
+      bVar1 = (bool)hasExclusiveAccess(piVar5);
+    } while (!bVar1);
+    *piVar5 = iVar3 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar3 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_60[0] + -0xc));
+    }
+  }
+  return param_1;
+}
+
+ (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000a2880 ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* WARNING: Removing unreachable block (ram,0x000a314c) */
+/* WARNING: Removing unreachable block (ram,0x000a313c) */
+/* WARNING: Removing unreachable block (ram,0x000a3168) */
+/* WARNING: Removing unreachable block (ram,0x000a31bc) */
+/* WARNING: Removing unreachable block (ram,0x000a319c) */
+/* WARNING: Removing unreachable block (ram,0x000a31dc) */
+/* WARNING: Removing unreachable block (ram,0x000a31fc) */
+/* WARNING: Removing unreachable block (ram,0x000a31ac) */
+/* WARNING: Removing unreachable block (ram,0x000a31ec) */
+/* WARNING: Removing unreachable block (ram,0x000a31cc) */
+/* CEConnDaemon::C_MassStorageDeviceWorker::createMountPoint(char const*, char const*, std::string&)
+    */
+
+undefined4 __thiscall
+CEConnDaemon::C_MassStorageDeviceWorker::createMountPoint
+          (C_MassStorageDeviceWorker *this,char *param_1,char *param_2,string *param_3)
+
+{
+  bool bVar1;
+  char *pcVar2;
+  int iVar3;
+  char *pcVar4;
+  int *piVar5;
+  undefined4 uVar6;
+  uint uVar7;
+  allocator *paVar8;
+  uint local_ec;
+  stat sStack_d8;
+  int local_80;
+  int local_7c;
+  int local_78;
+  int local_74;
+  int local_70;
+  uint local_6c;
+  int local_68;
+  int local_64;
+  uint local_60;
+  int local_5c [11];
+  allocator aaStack_30 [4];
+  allocator aaStack_2c [8];
+  
+  if (param_2 == (char *)0x0) {
+    local_ec = *(uint *)(this + 0x90);
+  }
+  else {
+    local_ec = 1;
+  }
+  std::string::string((string *)local_5c,"",aaStack_2c);
+  local_60 = DAT_000a320c;
+  if (local_ec == 0) {
+    uVar7 = 0;
+  }
+  else {
+    uVar7 = 0;
+    paVar8 = (allocator *)(DAT_000a320c - 0xc);
+    do {
+      ComposeNewMountPoint((char *)&local_64);
+      std::string::assign(param_3);
+      if ((allocator *)(local_64 + -0xc) != paVar8) {
+        piVar5 = (int *)(local_64 + -4);
+        DataMemoryBarrier(0xf);
+        do {
+          iVar3 = *piVar5;
+          bVar1 = (bool)hasExclusiveAccess(piVar5);
+        } while (!bVar1);
+        *piVar5 = iVar3 + -1;
+        DataMemoryBarrier(0xf);
+        if (iVar3 < 1) {
+          std::string::_Rep::_M_destroy((allocator *)(local_64 + -0xc));
+        }
+      }
+      CEConnUtils::C_Logger::logDebugMessage
+                (g_logger,0x1091d0,(char *)0x150,
+                 "Verifying whether the directory \'%s\' is valid as mount point for the device...",
+                 *(undefined4 *)param_3);
+      iVar3 = __xstat(3,*(char **)param_3,&sStack_d8);
+      if (iVar3 == 0) {
+        iVar3 = getDeviceNode(*(char **)param_3,(string *)&local_60);
+        if (iVar3 == 0) {
+          CEConnUtils::C_Logger::logDebugMessage
+                    (g_logger,0x1091d0,(char *)0x16a,
+                     "Mount-point \'%s\' exists already, but no devices were mounted on it",
+                     *(undefined4 *)param_3);
+          piVar5 = __errno_location();
+          *piVar5 = 0;
+          iVar3 = rmdir(*(char **)param_3);
+          pcVar4 = g_logger;
+          if (iVar3 == 0) {
+            CEConnUtils::C_Logger::logDebugMessage
+                      (g_logger,0x1091d0,(char *)0x172,
+                       "Successfully removed mount-point \'%s\', recreating it...",
+                       *(undefined4 *)param_3);
+            pcVar4 = *(char **)param_3;
+            if (*(int *)(pcVar4 + -0xc) != 0) {
+              *piVar5 = 0;
+              iVar3 = mkdir(pcVar4,0x1b6);
+              if (iVar3 != 0) {
+                iVar3 = *piVar5;
+                goto LAB_000a2940;
+              }
+              CEConnUtils::C_Logger::logDebugMessage
+                        (g_logger,0x1091d0,(char *)0x562,"Mount-point \'%s\' created successfully",
+                         *(undefined4 *)param_3);
+              uVar6 = 1;
+              goto LAB_000a2c3c;
+            }
+            CEConnUtils::C_Logger::logErrorMessageWithColors
+                      (g_logger,0x1091d0,(char *)0x555,"Directory\'s name is empty!");
+          }
+          else {
+            uVar6 = *(undefined4 *)param_3;
+            pcVar2 = strerror(*piVar5);
+            CEConnUtils::C_Logger::logErrorMessageWithColors
+                      (pcVar4,0x1091d0,(char *)0x179,
+                       "Errors encountered when deleting mount-point \'%s\': \'%s\' before recreating it.."
+                       ,uVar6,pcVar2);
+          }
+        }
+        else {
+          if (param_1 != (char *)0x0) {
+            std::string::string((string *)&local_68,param_1,aaStack_30);
+            iVar3 = std::string::find((char *)&local_68,local_60,0);
+            if (iVar3 != -1) {
+              local_6c = DAT_000a320c;
+              std::string::reserve((uint)&local_6c);
+              std::string::append((char *)&local_6c,0x1013f4);
+              std::string::append((string *)&local_6c);
+              std::string::string((string *)&local_70,(string *)&local_6c);
+              std::string::append((char *)&local_70,0x109e74);
+              std::string::string((string *)&local_74,(string *)&local_70);
+              std::string::append((string *)&local_74);
+              std::string::string((string *)&local_78,(string *)&local_74);
+              std::string::append((char *)&local_78,0x109e94);
+              std::string::string((string *)&local_7c,(string *)&local_78);
+              std::string::append((string *)&local_7c);
+              std::string::string((string *)&local_80,(string *)&local_7c);
+              std::string::append((char *)&local_80,0x1013f4);
+              std::string::assign((string *)local_5c);
+              if (paVar8 != (allocator *)(local_80 + -0xc)) {
+                piVar5 = (int *)(local_80 + -4);
+                DataMemoryBarrier(0xf);
+                do {
+                  iVar3 = *piVar5;
+                  bVar1 = (bool)hasExclusiveAccess(piVar5);
+                } while (!bVar1);
+                *piVar5 = iVar3 + -1;
+                DataMemoryBarrier(0xf);
+                if (iVar3 < 1) {
+                  std::string::_Rep::_M_destroy((allocator *)(local_80 + -0xc));
+                }
+              }
+              if (paVar8 != (allocator *)(local_7c + -0xc)) {
+                piVar5 = (int *)(local_7c + -4);
+                DataMemoryBarrier(0xf);
+                do {
+                  iVar3 = *piVar5;
+                  bVar1 = (bool)hasExclusiveAccess(piVar5);
+                } while (!bVar1);
+                *piVar5 = iVar3 + -1;
+                DataMemoryBarrier(0xf);
+                if (iVar3 < 1) {
+                  std::string::_Rep::_M_destroy((allocator *)(local_7c + -0xc));
+                }
+              }
+              if (paVar8 != (allocator *)(local_78 + -0xc)) {
+                piVar5 = (int *)(local_78 + -4);
+                DataMemoryBarrier(0xf);
+                do {
+                  iVar3 = *piVar5;
+                  bVar1 = (bool)hasExclusiveAccess(piVar5);
+                } while (!bVar1);
+                *piVar5 = iVar3 + -1;
+                DataMemoryBarrier(0xf);
+                if (iVar3 < 1) {
+                  std::string::_Rep::_M_destroy((allocator *)(local_78 + -0xc));
+                }
+              }
+              if (paVar8 != (allocator *)(local_74 + -0xc)) {
+                piVar5 = (int *)(local_74 + -4);
+                DataMemoryBarrier(0xf);
+                do {
+                  iVar3 = *piVar5;
+                  bVar1 = (bool)hasExclusiveAccess(piVar5);
+                } while (!bVar1);
+                *piVar5 = iVar3 + -1;
+                DataMemoryBarrier(0xf);
+                if (iVar3 < 1) {
+                  std::string::_Rep::_M_destroy((allocator *)(local_74 + -0xc));
+                }
+              }
+              if (paVar8 != (allocator *)(local_70 + -0xc)) {
+                piVar5 = (int *)(local_70 + -4);
+                DataMemoryBarrier(0xf);
+                do {
+                  iVar3 = *piVar5;
+                  bVar1 = (bool)hasExclusiveAccess(piVar5);
+                } while (!bVar1);
+                *piVar5 = iVar3 + -1;
+                DataMemoryBarrier(0xf);
+                if (iVar3 < 1) {
+                  std::string::_Rep::_M_destroy((allocator *)(local_70 + -0xc));
+                }
+              }
+              if (paVar8 != (allocator *)(local_6c - 0xc)) {
+                piVar5 = (int *)(local_6c - 4);
+                DataMemoryBarrier(0xf);
+                do {
+                  iVar3 = *piVar5;
+                  bVar1 = (bool)hasExclusiveAccess(piVar5);
+                } while (!bVar1);
+                *piVar5 = iVar3 + -1;
+                DataMemoryBarrier(0xf);
+                if (iVar3 < 1) {
+                  std::string::_Rep::_M_destroy((allocator *)(local_6c - 0xc));
+                }
+              }
+            }
+            if (paVar8 != (allocator *)(local_68 + -0xc)) {
+              piVar5 = (int *)(local_68 + -4);
+              DataMemoryBarrier(0xf);
+              do {
+                iVar3 = *piVar5;
+                bVar1 = (bool)hasExclusiveAccess(piVar5);
+              } while (!bVar1);
+              *piVar5 = iVar3 + -1;
+              DataMemoryBarrier(0xf);
+              if (iVar3 < 1) {
+                std::string::_Rep::_M_destroy((allocator *)(local_68 + -0xc));
+              }
+            }
+          }
+          CEConnUtils::C_Logger::logInfoMessageWithColors
+                    (g_logger,0x1091d0,(char *)0x166,
+                     "Mount-point \'%s\' exists already and has the device \'%s\' mounted on it",
+                     *(undefined4 *)param_3,local_60);
+        }
+      }
+      else {
+        pcVar4 = *(char **)param_3;
+        if (*(int *)(pcVar4 + -0xc) == 0) {
+          CEConnUtils::C_Logger::logErrorMessageWithColors
+                    (g_logger,0x1091d0,(char *)0x555,"Directory\'s name is empty!");
+        }
+        else {
+          piVar5 = __errno_location();
+          *piVar5 = 0;
+          iVar3 = mkdir(pcVar4,0x1b6);
+          if (iVar3 == 0) {
+            CEConnUtils::C_Logger::logDebugMessage
+                      (g_logger,0x1091d0,(char *)0x562,"Mount-point \'%s\' created successfully",
+                       *(undefined4 *)param_3);
+            uVar6 = 1;
+            goto LAB_000a2c3c;
+          }
+          iVar3 = *piVar5;
+LAB_000a2940:
+          pcVar4 = g_logger;
+          uVar6 = *(undefined4 *)param_3;
+          pcVar2 = strerror(iVar3);
+          CEConnUtils::C_Logger::logErrorMessageWithColors
+                    (pcVar4,0x1091d0,(char *)0x569,
+                     "An error occurred when creating the mount point \'%s\' (errno \'%d\': %s)",
+                     uVar6,iVar3,pcVar2);
+        }
+      }
+      uVar7 = uVar7 + 1;
+    } while (uVar7 < local_ec);
+  }
+  if ((*(int *)(local_5c[0] + -0xc) == 0) && (local_ec <= uVar7)) {
+    std::string::assign((char *)local_5c,0x109fb0);
+  }
+  CEConnUtils::C_Logger::logErrorMessageWithColors
+            (g_logger,0x1091d0,(char *)0x186,"Mount-point was not ready after \'%d\' attemps (%s).",
+             uVar7,local_5c[0]);
+  uVar6 = 0;
+LAB_000a2c3c:
+  if ((allocator *)(local_60 - 0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar5 = (int *)(local_60 - 4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar3 = *piVar5;
+      bVar1 = (bool)hasExclusiveAccess(piVar5);
+    } while (!bVar1);
+    *piVar5 = iVar3 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar3 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_60 - 0xc));
+    }
+  }
+  if ((allocator *)(local_5c[0] + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar5 = (int *)(local_5c[0] + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar3 = *piVar5;
+      bVar1 = (bool)hasExclusiveAccess(piVar5);
+    } while (!bVar1);
+    *piVar5 = iVar3 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar3 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_5c[0] + -0xc));
+    }
+  }
+  return uVar6;
+}
+
+ (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000a0370 ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* WARNING: Removing unreachable block (ram,0x000a0f24) */
+/* WARNING: Removing unreachable block (ram,0x000a1028) */
+/* WARNING: Removing unreachable block (ram,0x000a111c) */
+/* WARNING: Removing unreachable block (ram,0x000a112c) */
+/* WARNING: Removing unreachable block (ram,0x000a0f04) */
+/* WARNING: Removing unreachable block (ram,0x000a131c) */
+/* WARNING: Removing unreachable block (ram,0x000a13d8) */
+/* WARNING: Removing unreachable block (ram,0x000a13e8) */
+/* WARNING: Removing unreachable block (ram,0x000a132c) */
+/* WARNING: Removing unreachable block (ram,0x000a0f14) */
+/* WARNING: Removing unreachable block (ram,0x000a0e5c) */
+/* WARNING: Removing unreachable block (ram,0x000a119c) */
+/* WARNING: Removing unreachable block (ram,0x000a1038) */
+/* WARNING: Removing unreachable block (ram,0x000a1018) */
+/* WARNING: Removing unreachable block (ram,0x000a1400) */
+/* WARNING: Removing unreachable block (ram,0x000a1224) */
+/* CEConnDaemon::C_MassStorageDeviceWorker::SysMountPartition(char const*, char const*) */
+
+int __thiscall
+CEConnDaemon::C_MassStorageDeviceWorker::SysMountPartition
+          (C_MassStorageDeviceWorker *this,char *param_1,char *param_2)
+
+{
+  bool bVar1;
+  char *pcVar2;
+  int *piVar3;
+  C_Configuration *this_00;
+  int iVar4;
+  char *pcVar5;
+  C_Logger *pCVar6;
+  int *piVar7;
+  int iVar8;
+  undefined4 uVar9;
+  char *pcVar10;
+  int iVar11;
+  timeval local_f8;
+  int local_f0;
+  undefined4 local_ec;
+  uint local_e8;
+  undefined4 local_e4;
+  uint local_e0;
+  undefined4 local_dc;
+  uint local_d8;
+  undefined4 local_d4;
+  uint local_d0;
+  undefined4 local_cc;
+  uint local_c8;
+  undefined4 local_c4;
+  uint local_c0;
+  undefined4 local_bc;
+  uint local_b8;
+  undefined4 local_b4;
+  uint local_b0;
+  int local_ac;
+  int local_a8;
+  int local_a4;
+  int local_a0;
+  int local_9c;
+  int local_98;
+  int local_94;
+  int local_90;
+  int local_8c;
+  int local_88;
+  int local_84;
+  int local_80;
+  int local_7c;
+  int local_78;
+  int local_74;
+  void *local_70 [17];
+  allocator aaStack_2c [8];
+  
+  if (param_1 == (char *)0x0) {
+    CEConnUtils::C_Logger::logErrorMessageWithColors
+              ((char *)g_logger,0x1091d0,(char *)0x8a,
+               "C_MassStorageDeviceWorker Error: The device node is NULL, can\'t mount partition");
+    return -1;
+  }
+  pcVar2 = strstr(param_2,"ext");
+  if (pcVar2 != (char *)0x0) {
+    return -1;
+  }
+  piVar3 = __errno_location();
+  pCVar6 = g_logger;
+  uVar9 = *(undefined4 *)(this + 0x18);
+  *piVar3 = 0;
+  pcVar2 = param_2;
+  CEConnUtils::C_Logger::logDebugMessage
+            ((char *)pCVar6,0x1091d0,(char *)0x90,
+             "Now mounting \'%s\' under \'%s\' (FS-type is \'%s\')...",param_1,uVar9,param_2);
+  this_00 = (C_Configuration *)C_Configuration::GetInstance();
+  iVar4 = C_Configuration::IsMountReadonly(this_00);
+  pcVar10 = "false";
+  if (iVar4 != 0) {
+    pcVar10 = "true";
+  }
+  CEConnUtils::C_Logger::logDebugMessage
+            ((char *)g_logger,0x1091d0,(char *)0x94,
+             "Readonly option as retrieved from the Configuration is \'%s\'",pcVar10,uVar9,pcVar2);
+  std::string::string((string *)local_70,"",aaStack_2c);
+  local_74 = DAT_000a13d4;
+  std::string::reserve((uint)&local_74);
+  std::string::append((char *)&local_74,0x109444);
+  std::string::append((string *)&local_74);
+  std::string::string((string *)&local_78,(string *)&local_74);
+  std::string::append((char *)&local_78,0x10944c);
+  std::string::string((string *)&local_7c,(string *)&local_78);
+  std::string::append((string *)&local_7c);
+  std::string::string((string *)&local_80,(string *)&local_7c);
+  std::string::append((char *)&local_80,0x109454);
+  std::string::assign((string *)local_70);
+  if ((allocator *)(local_80 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar7 = (int *)(local_80 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar8 = *piVar7;
+      bVar1 = (bool)hasExclusiveAccess(piVar7);
+    } while (!bVar1);
+    *piVar7 = iVar8 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar8 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_80 + -0xc));
+    }
+  }
+  if ((allocator *)(local_7c + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar7 = (int *)(local_7c + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar8 = *piVar7;
+      bVar1 = (bool)hasExclusiveAccess(piVar7);
+    } while (!bVar1);
+    *piVar7 = iVar8 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar8 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_7c + -0xc));
+    }
+  }
+  if ((allocator *)(local_78 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar7 = (int *)(local_78 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar8 = *piVar7;
+      bVar1 = (bool)hasExclusiveAccess(piVar7);
+    } while (!bVar1);
+    *piVar7 = iVar8 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar8 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_78 + -0xc));
+    }
+  }
+  if ((allocator *)(local_74 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar7 = (int *)(local_74 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar8 = *piVar7;
+      bVar1 = (bool)hasExclusiveAccess(piVar7);
+    } while (!bVar1);
+    *piVar7 = iVar8 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar8 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_74 + -0xc));
+    }
+  }
+  if (param_2 == (char *)0x0) {
+    iVar8 = 0;
+  }
+  else {
+    pcVar2 = strstr(param_2,"fat");
+    if (pcVar2 == (char *)0x0) {
+      pcVar2 = strstr(param_2,"hfs");
+      if (pcVar2 == (char *)0x0) {
+        iVar8 = strcmp("ntfs",param_2);
+        if (iVar8 != 0) {
+          iVar8 = 1 - (uint)(byte)*param_2;
+          if (1 < (byte)*param_2) {
+            iVar8 = 0;
+          }
+          goto LAB_000a068c;
+        }
+        CEConnUtils::C_Logger::logDebugMessage
+                  ((char *)g_logger,0x1091d0,(char *)0xaa,
+                   "Filesystem is \'ntfs\'. Changing mount options");
+        local_a0 = DAT_000a13d4;
+        std::string::reserve((uint)&local_a0);
+        std::string::append((char *)&local_a0,0x109444);
+        std::string::append((string *)&local_a0);
+        std::string::string((string *)&local_a4,(string *)&local_a0);
+        std::string::append((char *)&local_a4,0x10944c);
+        std::string::string((string *)&local_a8,(string *)&local_a4);
+        std::string::append((string *)&local_a8);
+        std::string::string((string *)&local_ac,(string *)&local_a8);
+        std::string::append((char *)&local_ac,0x109540);
+        std::string::assign((string *)local_70);
+        if ((allocator *)(local_ac + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage)
+        {
+          piVar7 = (int *)(local_ac + -4);
+          DataMemoryBarrier(0xf);
+          do {
+            iVar8 = *piVar7;
+            bVar1 = (bool)hasExclusiveAccess(piVar7);
+          } while (!bVar1);
+          *piVar7 = iVar8 + -1;
+          DataMemoryBarrier(0xf);
+          if (iVar8 < 1) {
+            std::string::_Rep::_M_destroy((allocator *)(local_ac + -0xc));
+          }
+        }
+        if ((allocator *)(local_a8 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage)
+        {
+          piVar7 = (int *)(local_a8 + -4);
+          DataMemoryBarrier(0xf);
+          do {
+            iVar8 = *piVar7;
+            bVar1 = (bool)hasExclusiveAccess(piVar7);
+          } while (!bVar1);
+          *piVar7 = iVar8 + -1;
+          DataMemoryBarrier(0xf);
+          if (iVar8 < 1) {
+            std::string::_Rep::_M_destroy((allocator *)(local_a8 + -0xc));
+          }
+        }
+        if ((allocator *)(local_a4 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage)
+        {
+          piVar7 = (int *)(local_a4 + -4);
+          DataMemoryBarrier(0xf);
+          do {
+            iVar8 = *piVar7;
+            bVar1 = (bool)hasExclusiveAccess(piVar7);
+          } while (!bVar1);
+          *piVar7 = iVar8 + -1;
+          DataMemoryBarrier(0xf);
+          if (iVar8 < 1) {
+            std::string::_Rep::_M_destroy((allocator *)(local_a4 + -0xc));
+          }
+        }
+        if ((allocator *)(local_a0 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage)
+        {
+          piVar7 = (int *)(local_a0 + -4);
+          DataMemoryBarrier(0xf);
+          do {
+            iVar8 = *piVar7;
+            bVar1 = (bool)hasExclusiveAccess(piVar7);
+          } while (!bVar1);
+          *piVar7 = iVar8 + -1;
+          DataMemoryBarrier(0xf);
+          if (iVar8 < 1) {
+            iVar8 = 0;
+            std::string::_Rep::_M_destroy((allocator *)(local_a0 + -0xc));
+            goto LAB_000a068c;
+          }
+        }
+      }
+      else {
+        CEConnUtils::C_Logger::logDebugMessage
+                  ((char *)g_logger,0x1091d0,(char *)0xa5,
+                   "Filesystem is \'hfs/hfsplus\'. Changing mount options");
+        local_94 = DAT_000a13d4;
+        std::string::reserve((uint)&local_94);
+        std::string::append((char *)&local_94,0x109444);
+        std::string::append((string *)&local_94);
+        std::string::string((string *)&local_98,(string *)&local_94);
+        std::string::append((char *)&local_98,0x10944c);
+        std::string::string((string *)&local_9c,(string *)&local_98);
+        std::string::append((string *)&local_9c);
+        std::string::assign((string *)local_70);
+        if ((allocator *)(local_9c + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage)
+        {
+          piVar7 = (int *)(local_9c + -4);
+          DataMemoryBarrier(0xf);
+          do {
+            iVar8 = *piVar7;
+            bVar1 = (bool)hasExclusiveAccess(piVar7);
+          } while (!bVar1);
+          *piVar7 = iVar8 + -1;
+          DataMemoryBarrier(0xf);
+          if (iVar8 < 1) {
+            std::string::_Rep::_M_destroy((allocator *)(local_9c + -0xc));
+          }
+        }
+        if ((allocator *)(local_98 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage)
+        {
+          piVar7 = (int *)(local_98 + -4);
+          DataMemoryBarrier(0xf);
+          do {
+            iVar8 = *piVar7;
+            bVar1 = (bool)hasExclusiveAccess(piVar7);
+          } while (!bVar1);
+          *piVar7 = iVar8 + -1;
+          DataMemoryBarrier(0xf);
+          if (iVar8 < 1) {
+            std::string::_Rep::_M_destroy((allocator *)(local_98 + -0xc));
+          }
+        }
+        if ((allocator *)(local_94 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage)
+        {
+          piVar7 = (int *)(local_94 + -4);
+          DataMemoryBarrier(0xf);
+          do {
+            iVar8 = *piVar7;
+            bVar1 = (bool)hasExclusiveAccess(piVar7);
+          } while (!bVar1);
+          *piVar7 = iVar8 + -1;
+          DataMemoryBarrier(0xf);
+          if (iVar8 < 1) {
+            iVar8 = 0;
+            std::string::_Rep::_M_destroy((allocator *)(local_94 + -0xc));
+            goto LAB_000a068c;
+          }
+        }
+      }
+      iVar8 = 0;
+    }
+    else {
+      CEConnUtils::C_Logger::logDebugMessage
+                ((char *)g_logger,0x1091d0,(char *)0x9f,
+                 "Filesystem is \'vfat\'. Adding UTF8 mounting options and Read/Write mode...");
+      local_84 = DAT_000a13d4;
+      std::string::reserve((uint)&local_84);
+      std::string::append((char *)&local_84,0x109444);
+      std::string::append((string *)&local_84);
+      std::string::string((string *)&local_88,(string *)&local_84);
+      std::string::append((char *)&local_88,0x10944c);
+      std::string::string((string *)&local_8c,(string *)&local_88);
+      std::string::append((string *)&local_8c);
+      std::string::string((string *)&local_90,(string *)&local_8c);
+      std::string::append((char *)&local_90,0x1094b4);
+      std::string::assign((string *)local_70);
+      if ((allocator *)(local_90 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+        piVar7 = (int *)(local_90 + -4);
+        DataMemoryBarrier(0xf);
+        do {
+          iVar4 = *piVar7;
+          bVar1 = (bool)hasExclusiveAccess(piVar7);
+        } while (!bVar1);
+        *piVar7 = iVar4 + -1;
+        DataMemoryBarrier(0xf);
+        if (iVar4 < 1) {
+          std::string::_Rep::_M_destroy((allocator *)(local_90 + -0xc));
+        }
+      }
+      if ((allocator *)(local_8c + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+        piVar7 = (int *)(local_8c + -4);
+        DataMemoryBarrier(0xf);
+        do {
+          iVar4 = *piVar7;
+          bVar1 = (bool)hasExclusiveAccess(piVar7);
+        } while (!bVar1);
+        *piVar7 = iVar4 + -1;
+        DataMemoryBarrier(0xf);
+        if (iVar4 < 1) {
+          std::string::_Rep::_M_destroy((allocator *)(local_8c + -0xc));
+        }
+      }
+      if ((allocator *)(local_88 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+        piVar7 = (int *)(local_88 + -4);
+        DataMemoryBarrier(0xf);
+        do {
+          iVar4 = *piVar7;
+          bVar1 = (bool)hasExclusiveAccess(piVar7);
+        } while (!bVar1);
+        *piVar7 = iVar4 + -1;
+        DataMemoryBarrier(0xf);
+        if (iVar4 < 1) {
+          std::string::_Rep::_M_destroy((allocator *)(local_88 + -0xc));
+        }
+      }
+      if ((allocator *)(local_84 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+        piVar7 = (int *)(local_84 + -4);
+        DataMemoryBarrier(0xf);
+        do {
+          iVar4 = *piVar7;
+          bVar1 = (bool)hasExclusiveAccess(piVar7);
+        } while (!bVar1);
+        *piVar7 = iVar4 + -1;
+        DataMemoryBarrier(0xf);
+        if (iVar4 < 1) {
+          iVar8 = 0;
+          std::string::_Rep::_M_destroy((allocator *)(local_84 + -0xc));
+          iVar4 = 0;
+          goto LAB_000a068c;
+        }
+      }
+      iVar8 = 0;
+      iVar4 = 0;
+    }
+  }
+LAB_000a068c:
+  if (g_logger == (C_Logger *)0x0) {
+    pCVar6 = operator_new(0x2c);
+    CEConnUtils::C_Logger::C_Logger(pCVar6);
+    g_logger = pCVar6;
+  }
+  CEConnUtils::C_Logger::logInfoMessageWithColors
+            ((char *)g_logger,0x1091d0,(char *)0xb7,"Before calling \'mount()\'");
+  if (iVar4 == 0) {
+    CEConnUtils::C_Logger::logDebugMessage
+              ((char *)g_logger,0x1091d0,(char *)0xc0,"READ-ONLY DISABLED");
+    local_f8.tv_sec = 0;
+    local_f8.tv_usec = 0;
+    if (iVar8 == 0) {
+      C_SystemdInterface::getInstance();
+      local_c0 = 0;
+      local_c4 = 2;
+      C_SystemdInterface::setThreadStatus(&local_c0,(thMonitoringStatus_t *)&local_c4,&local_f8);
+      pcVar2 = *(char **)(this + 0x18);
+      *piVar3 = 0;
+      iVar4 = mount(param_1,pcVar2,param_2,0x40a,local_70[0]);
+      C_SystemdInterface::getInstance();
+      local_c8 = 0;
+      local_cc = 0;
+      C_SystemdInterface::setThreadStatus(&local_c8,(thMonitoringStatus_t *)&local_cc,&local_f8);
+      pCVar6 = g_logger;
+      if (*piVar3 == 0x1e) {
+        uVar9 = *(undefined4 *)(this + 0x18);
+        pcVar2 = strerror(0x1e);
+        CEConnUtils::C_Logger::logErrorMessageWithColors
+                  ((char *)pCVar6,0x1091d0,(char *)0xe2,
+                   "Can\'t mount \'%s\' under \'%s\' (FS-type is \'%s\'). Error: %s. Retrying to mount read-only..."
+                   ,param_1,uVar9,param_2,pcVar2);
+        C_SystemdInterface::getInstance();
+        local_d0 = 0;
+        local_d4 = 2;
+        C_SystemdInterface::setThreadStatus(&local_d0,(thMonitoringStatus_t *)&local_d4,&local_f8);
+        iVar4 = mount(param_1,*(char **)(this + 0x18),param_2,0x40b,local_70[0]);
+        C_SystemdInterface::getInstance();
+        local_d8 = 0;
+        local_dc = 0;
+        C_SystemdInterface::setThreadStatus(&local_d8,(thMonitoringStatus_t *)&local_dc,&local_f8);
+      }
+    }
+    else {
+      iVar8 = 3;
+      this[0x65] = (C_MassStorageDeviceWorker)0x1;
+      do {
+        *piVar3 = 0;
+        C_SystemdInterface::getInstance();
+        local_e0 = 0;
+        local_e4 = 2;
+        C_SystemdInterface::setThreadStatus(&local_e0,(thMonitoringStatus_t *)&local_e4,&local_f8);
+        iVar4 = mount(param_1,*(char **)(this + 0x18),"fuseblk",0xc0ed0006,
+                      "allow_other,blksize=4096");
+        pCVar6 = g_logger;
+        uVar9 = *(undefined4 *)(this + 0x18);
+        pcVar5 = strerror(*piVar3);
+        pcVar2 = param_1;
+        pcVar10 = param_2;
+        iVar11 = iVar8;
+        CEConnUtils::C_Logger::logInfoMessageWithColors
+                  ((char *)pCVar6,0x1091d0,(char *)0x106,
+                   "Can\'t mount \'%s\' under \'%s\' (FS-type is \'%s\'). Error: %s. Retrying to mount...(\'%d\' remaining retries)..."
+                   ,param_1,uVar9,param_2,pcVar5,iVar8);
+        usleep(1000000);
+        C_SystemdInterface::getInstance();
+        local_e8 = 0;
+        local_ec = 0;
+        C_SystemdInterface::setThreadStatus(&local_e8,(thMonitoringStatus_t *)&local_ec,&local_f8);
+        iVar8 = iVar8 + -1;
+        if (iVar8 == 0) {
+          CEConnUtils::C_Logger::logInfoMessageWithColors
+                    ((char *)g_logger,0x1091d0,(char *)0x111,
+                     "No more retries are needed: resetting timeout to fire a Not-Supported Device..."
+                     ,pcVar2,uVar9,pcVar10,pcVar5,iVar11);
+          local_f0 = 10;
+          this[0x65] = (C_MassStorageDeviceWorker)0x0;
+          C_DeviceWorker::SetTimeOut((C_DeviceWorker *)this,&local_f0);
+        }
+      } while (*piVar3 == 0x7b && iVar8 != 0);
+      iVar8 = rmdir(*(char **)(this + 0x18));
+      if (iVar8 == 0) {
+        CEConnUtils::C_Logger::logInfoMessageWithColors
+                  ((char *)g_logger,0x1091d0,(char *)0x124,"Can not remove %s",
+                   *(undefined4 *)(this + 0x18));
+      }
+      else {
+        CEConnUtils::C_Logger::logInfoMessageWithColors
+                  ((char *)g_logger,0x1091d0,(char *)0x120,"Removed %s",*(undefined4 *)(this + 0x18)
+                  );
+      }
+    }
+  }
+  else {
+    CEConnUtils::C_Logger::logDebugMessage
+              ((char *)g_logger,0x1091d0,(char *)0xbc,"READ-ONLY ENABLED");
+    local_f8.tv_sec = 0;
+    local_f8.tv_usec = 0;
+    C_SystemdInterface::getInstance();
+    local_b0 = 0;
+    local_b4 = 2;
+    C_SystemdInterface::setThreadStatus(&local_b0,(thMonitoringStatus_t *)&local_b4,&local_f8);
+    iVar4 = mount(param_1,*(char **)(this + 0x18),param_2,0x40b,local_70[0]);
+    C_SystemdInterface::getInstance();
+    local_b8 = 0;
+    local_bc = 0;
+    C_SystemdInterface::setThreadStatus(&local_b8,(thMonitoringStatus_t *)&local_bc,&local_f8);
+  }
+  CEConnUtils::C_Logger::logDebugMessage
+            ((char *)g_logger,0x1091d0,(char *)0x128,"After calling \'mount()\'");
+  pCVar6 = g_logger;
+  if (iVar4 == 0) {
+    CEConnUtils::C_Logger::logDebugMessage
+              ((char *)g_logger,0x1091d0,(char *)0x12c,
+               "Successfully mounted \'%s\' under \'%s\' (FS-type is \'%s\')",param_1,
+               *(undefined4 *)(this + 0x18),param_2);
+  }
+  else {
+    uVar9 = *(undefined4 *)(this + 0x18);
+    pcVar2 = strerror(*piVar3);
+    CEConnUtils::C_Logger::logErrorMessageWithColors
+              ((char *)pCVar6,0x1091d0,(char *)0x132,
+               "Can\'t mount \'%s\' under \'%s\' (FS-type is \'%s\'). Error: %s",param_1,uVar9,
+               param_2,pcVar2);
+  }
+  if ((allocator *)((int)local_70[0] + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage
+     ) {
+    piVar3 = (int *)((int)local_70[0] + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar8 = *piVar3;
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = iVar8 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar8 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)((int)local_70[0] + -0xc));
+    }
+  }
+  return iVar4;
+}
+
+ (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000e10dc ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* WARNING: Removing unreachable block (ram,0x000e1210) */
+/* WARNING: Removing unreachable block (ram,0x000e11fc) */
+/* CEConnDaemon::C_Configuration::GetMountpointRootDir(std::string&) */
+
+undefined4 __thiscall
+CEConnDaemon::C_Configuration::GetMountpointRootDir(C_Configuration *this,string *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int *piVar3;
+  int local_24;
+  int local_20 [3];
+  allocator aaStack_14 [8];
+  
+  std::string::string((string *)local_20,"MOUNTPOINT_ROOT_DIRECTORY",aaStack_14);
+  C_ConfFile::GetString((string *)&local_24);
+  std::string::assign(param_1);
+  if ((allocator *)(local_24 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar3 = (int *)(local_24 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar2 = *piVar3;
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = iVar2 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar2 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_24 + -0xc));
+    }
+  }
+  if ((allocator *)(local_20[0] + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar3 = (int *)(local_20[0] + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar2 = *piVar3;
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = iVar2 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar2 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_20[0] + -0xc));
+    }
+  }
+  return 0;
+}
+
+ (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000e1220 ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* WARNING: Removing unreachable block (ram,0x000e1354) */
+/* WARNING: Removing unreachable block (ram,0x000e1340) */
+/* CEConnDaemon::C_Configuration::GetMassStorageDirPrefix(std::string&) */
+
+undefined4 __thiscall
+CEConnDaemon::C_Configuration::GetMassStorageDirPrefix(C_Configuration *this,string *param_1)
+
+{
+  bool bVar1;
+  int iVar2;
+  int *piVar3;
+  int local_24;
+  int local_20 [3];
+  allocator aaStack_14 [8];
+  
+  std::string::string((string *)local_20,"MASS_STORAGE_DIRECTORY_PREFIX",aaStack_14);
+  C_ConfFile::GetString((string *)&local_24);
+  std::string::assign(param_1);
+  if ((allocator *)(local_24 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar3 = (int *)(local_24 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar2 = *piVar3;
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = iVar2 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar2 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_24 + -0xc));
+    }
+  }
+  if ((allocator *)(local_20[0] + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar3 = (int *)(local_20[0] + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar2 = *piVar3;
+      bVar1 = (bool)hasExclusiveAccess(piVar3);
+    } while (!bVar1);
+    *piVar3 = iVar2 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar2 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_20[0] + -0xc));
+    }
+  }
+  return 0;
+}
+
+ (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/ceconn/bin/ceconn (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/ceconn/bin/ceconn (HeadlessAnalyzer)  
+INFO  /ceconn: file created (root) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /ceconn (ceconn:/ceconn) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+EXIT=0

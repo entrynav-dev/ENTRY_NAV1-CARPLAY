@@ -1,0 +1,340 @@
+ 
+Home
+Home
+Member List
+Member List
+Calendar
+Calendar
+Help
+Help
+Rules
+Rules
+Advanced Search
+Advanced Search
+Threaded Mode
+Threaded Mode | 
+ | Linear Mode
+Linear Mode
+16-06-2023, 11:51 AM,
+16-06-2023, 11:51 AM,
+Post: 
+Post: #11
+#11
+15-12-2026, 11:25 AM,
+15-12-2026, 11:25 AM,
+Post: 
+Post: #12
+#12
+15-12-2026, 16:14 PM,
+15-12-2026, 16:14 PM,
+Post: 
+Post: #13
+#13
+(15-12-2026, 11:25 AM)
+16-12-2026, 04:46 AM,
+16-12-2026, 04:46 AM,
+Post: 
+Post: #14
+#14
+16-12-2026, 10:14 AM,
+16-12-2026, 10:14 AM,
+Post: 
+Post: #15
+#15
+(15-12-2026, 16:14 PM)
+(15-12-2026, 11:25 AM)
+16-12-2026, 10:23 AM,
+16-12-2026, 10:23 AM,
+Post: 
+Post: #16
+#16
+(16-12-2026, 10:14 AM)
+(15-12-2026, 16:14 PM)
+(15-12-2026, 11:25 AM)
+16-12-2026, 10:44 AM, 
+16-12-2026, 10:44 AM, (This post was last modified: 16-12-2026, 10:45 AM by 
+(This post was last modified: 16-12-2026, 10:45 AM by bїшшёяSLO
+bїшшёяSLO.).)
+Post: 
+Post: #17
+#17
+16-12-2026, 10:55 AM,
+16-12-2026, 10:55 AM,
+Post: 
+Post: #18
+#18
+16-12-2026, 11:03 AM, 
+16-12-2026, 11:03 AM, (This post was last modified: 16-12-2026, 11:10 AM by 
+(This post was last modified: 16-12-2026, 11:10 AM by bїшшёяSLO
+bїшшёяSLO.).)
+Post: 
+Post: #19
+#19
+16-12-2026, 19:44 PM, 
+16-12-2026, 19:44 PM, (This post was last modified: 16-12-2026, 19:54 PM by 
+(This post was last modified: 16-12-2026, 19:54 PM by bїшшёяSLO
+bїшшёяSLO.).)
+Post: 
+Post: #20
+#20
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump: 
+---- BMW - Mini - Rolls Royce
+ Go
+Pages (2): « Previous  1  2
+Pages (2): « Previous  1  2
+Return to Top
+Return to Content
+PM = Private Message
+Email: [email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+Contact Us
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By MyBB, © 2026 MyBB Group.
+The Theme Modified By: Mouad Amenchar (volavka).
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for
+experimental and educational purposes ONLY. Use the information at your own risk
+Hello There, Guest! 
+Hello There, Guest! Login
+Login — 
+ — Register
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to [email-redacted]
+NBT enable SSH Telnet via OBD
+NBT enable SSH Telnet via OBD
+Wibbles 
+Donator
+Posts: 366
+Threads: 20
+Thanks Received: 208 in 112
+posts
+Thanks Given: 168
+Joined: May 2018
+Reputation: 58
+RE: NBT enable SSH Telnet via OBD
+No one is going to share a L5 key on a public forum, end of.
+Reputation: +2 - LeonidLunin [+1] , foxportal [+1]
+ 1 user says Thank You to Wibbles for this post
+bїшшёяSLO 
+Donator
+Posts: 248
+Threads: 71
+Thanks Received: 135 in 38
+posts
+Thanks Given: 67
+Joined: Apr 2017
+Reputation: 32
+RE: NBT enable SSH Telnet via OBD
+can anyone help me activate SSH Telnet on entrynav1?
+pRoxxxDD 
+Donator
+Posts: 119
+Threads: 11
+Thanks Received: 76 in 31 posts
+Thanks Given: 57
+Joined: Aug 2022
+Reputation: 28
+RE: NBT enable SSH Telnet via OBD
+bїшшёяSLO Wrote: 
+ 
+can anyone help me activate SSH Telnet on entrynav1?
+It's already open in BOLO, but like in CIC, you need DUB-E100.
+bїшшёяSLO 
+Donator
+Posts: 248
+Threads: 71
+Thanks Received: 135 in 38
+posts
+Thanks Given: 67
+Joined: Apr 2017
+Reputation: 32
+RE: NBT enable SSH Telnet via OBD
+Is there a password to enter?
+claw 
+Donator
+Posts: 425
+Threads: 52
+Thanks Received: 83 in 77 posts
+Thanks Given: 219
+Joined: Dec 2015
+Reputation: 15
+RE: NBT enable SSH Telnet via OBD
+pRoxxxDD Wrote: 
+ 
+bїшшёяSLO Wrote: 
+ 
+can anyone help me activate SSH Telnet on entrynav1?
+It's already open in BOLO, but like in CIC, you need DUB-E100.
+On both CIC and CIC-MID units, you can connect directly to the Ethernet pins on the Quadlock. And if the car is late 2009+, you can connect on OBD port.
+On entrynav1 i don't know if eth pins are connected, never tried.
+pRoxxxDD 
+Donator
+Posts: 119
+Threads: 11
+Thanks Received: 76 in 31 posts
+Thanks Given: 57
+Joined: Aug 2022
+Reputation: 28
+RE: NBT enable SSH Telnet via OBD
+claw Wrote: 
+ 
+pRoxxxDD Wrote: 
+ 
+bїшшёяSLO Wrote: 
+ 
+can anyone help me activate SSH Telnet on entrynav1?
+It's already open in BOLO, but like in CIC, you need DUB-E100.
+On both CIC and CIC-MID units, you can connect directly to the Ethernet pins on the Quadlock. And if the car is late 2009+, you can connect on OBD port.
+On entrynav1 i don't know if eth pins are connected, never tried.
+It's not about eth pins, it's about system setup. In entrynav1 Linux btw.
+ 1 user says Thank You to pRoxxxDD for this post
+bїшшёяSLO 
+Donator
+Posts: 248
+Threads: 71
+Thanks Received: 135 in 38
+posts
+Thanks Given: 67
+Joined: Apr 2017
+Reputation: 32
+RE: NBT enable SSH Telnet via OBD
+Linux in Entrynav1 has support for a specific USB to Ethernet adapter.
+But only these two:
+D-Link DUB-E100
+ASIX AX88772B
+You connect it to the HU USB port.
+Then you can connect to SSH. But probably still need the password.
+ 1 user says Thank You to bїшшёяSLO for this post
+claw 
+Donator
+Posts: 425
+Threads: 52
+Thanks Received: 83 in 77 posts
+Thanks Given: 219
+Joined: Dec 2015
+Reputation: 15
+RE: NBT enable SSH Telnet via OBD
+Same adapters as CIC. Dificult to find.
+Didn't knew Entrynav1 was Linux.
+Password is not know?
+bїшшёяSLO 
+Donator
+Posts: 248
+Threads: 71
+Thanks Received: 135 in 38
+posts
+Thanks Given: 67
+Joined: Apr 2017
+Reputation: 32
+RE: NBT enable SSH Telnet via OBD
+As of now, it is not known
+ 1 user says Thank You to bїшшёяSLO for this post
+bїшшёяSLO 
+Donator
+Posts: 248
+Threads: 71
+Thanks Received: 135 in 38
+posts
+Thanks Given: 67
+Joined: Apr 2017
+Reputation: 32
+RE: NBT enable SSH Telnet via OBD
+DES crypt hash of the password is
+[REDACTED-ROOT-HASH]
+But I dont have a good enough GPU to solve this in a short time
+« Next Oldest | Next Newest »
+Possibly Related Threads…
+Possibly Related Threads…
+Thread
+Thread
+Author
+Author
+Replies
+Replies
+Views
+Views
+Last Post
+Last Post
+ 
+Nbt Evo id5 hw 3.1 dump request
+parzo93
+9
+1,821
+18-12-2026, 12:39 PM
+Last Post: aejanow
+ 
+NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+Haug530d
+15
+1,437
+18-12-2026, 08:35 AM
+Last Post: NikTOOL
+ 
+[Request] Open SSH Feature Installer Code
+XuLeTZ
+124
+12,498
+18-12-2026, 00:33 AM
+Last Post: bmwkastela
+ 
+nbt ратсн fails
+redog4dy
+5
+454
+17-12-2026, 11:26 AM
+Last Post: redog4dy
+ 
+nbt id6 remote gps
+pabloMG
+0
+189
+13-12-2026, 16:02 PM
+Last Post: pabloMG
+ 
+S58 OBD DME циLoск
+rgbedin
+0
+217
+12-12-2026, 04:14 AM
+Last Post: rgbedin
+ 
+future installer code for nbt (next)
+mohb1
+2
+562
+10-12-2026, 17:35 PM
+Last Post: mohb1
+ 
+BMW NBT EVO CP REMOVAL
+Satia
+12
+1,905
+10-12-2026, 07:33 AM
+Last Post: ApeMAN
+ 
+12.3 Display on nbt evo id6
+Askq
+38
+6,277
+09-12-2026, 07:32 AM
+Last Post: lukaszb
+ 
+Unit63 — Community Edition [BETA] — Windows tool for BMW NBT Evo (ID5/ID6) head units
+mmihai82
+12
+2,176
+08-12-2026, 19:07 PM
+Last Post: mmihai82
+Users browsing this thread:
+Users browsing this thread:
+1 Guest(s)
+1 Guest(s)
+CAR CONNECTOR
+Remote Vehicle dїдgиo5тїcs for Professionals
+www.car-connector.co.uk | YouTube

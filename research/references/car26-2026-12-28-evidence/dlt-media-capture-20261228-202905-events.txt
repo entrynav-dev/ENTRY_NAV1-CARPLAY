@@ -1,0 +1,60 @@
+raw_capture: dlt-media-capture-20261228-202905.raw.gz
+raw_bytes: 16012652
+frames_scanned: 166382
+keyword_counts:
+  playTrack: 14 (frames containing term)
+  onPadAdded: 21 (frames containing term)
+  new pad: 7 (frames containing term)
+  video pad: 7 (frames containing term)
+  setSourceFile: 7 (frames containing term)
+  createPipeline: 4 (frames containing term)
+  buildCurrentPlayingDirectoryPath: 7 (frames containing term)
+  PC_SetCurrentTrack: 28 (frames containing term)
+  PC_Play: 14 (frames containing term)
+  GST error: 28 (frames containing term)
+  GST_STREAM_ERROR: 14 (frames containing term)
+  not-linked: 14 (frames containing term)
+  Could not decode: 7 (frames containing term)
+  MMStatusError: 28 (frames containing term)
+  ExtractAlbumCover: 6 (frames containing term)
+  CreateNewUser: 0 (frames containing term)
+  FLIC_CAR26: 0 (frames containing term)
+  flic_stock: 0 (frames containing term)
+normal_media_path_logs: 7
+armed_command_literal_logs: 0
+
+=== decisive frames (stream offset | text) ===
+   4317362 |  8 [tid=628 I: createPipeline @ 734] device = 'dev_es_usb'
+   4318875 |  D [tid=628 I: createPipeline @ 758] MTP pipeline. source name:msd_src
+   4320249 |  = [tid=628 I: playTrack @ 2496] trackPosition = 0, fromEnd = 0
+   4320481 |  W [tid=628 I: pushCommand @ 622] PC_SetCurrentTrack, 0 queued, m_runningCommand = (none)
+   4320818 |  _ [tid=628 I: playTrack @ 2577] m_currentPlayingObjectID is trk:4b87d39a4d97e86ca76370360d519f51
+   4320941 |  v [tid=628 I: buildCurrentPlayingDirectoryPath @ 2815] Build Current playing directory path from /media/284E-634B/p.mp4
+   4321198 |  X [tid=628 I: pushCommand @ 622] PC_Play, 0 queued, m_runningCommand = PC_SetCurrentTrack
+   4324307 |  5 [tid=628 I: start @ 47] PC_SetCurrentTrack starting
+   4329199 |  D [tid=628 I: setSourceFile @ 599] file path = /media/284E-634B/p.mp4
+   4350218 |  @ [tid=2102 I: onPadAdded @ 1290] new pad 'src0' from msd_decoder
+   4350476 |  A [tid=2102 I: onPadAdded @ 1297] caps struct 0: video/x-raw-rgb
+   4350569 |  D [tid=2102 I: onPadAdded @ 1322] video pad 'video/x-raw-rgb' ignored
+   4354082 |  b [tid=628 I: ExtractAlbumCoverAsync @ 394] media path: /media/284E-634B/p.mp4 width 300 height 300
+   4354313 |  b [tid=1661 I: ExtractAlbumCoverSync @ 582] media path: /media/284E-634B/p.mp4 width 300 height 300
+   4354439 |  W [tid=1661 I: ExtractAlbumCoverSync @ 922] Extract cover art for:/media/284E-634B/p.mp4
+   4355955 |  � [tid=628 E: parseError @ 1100] GST error from msd_src: 'Internal data flow error.' (debug info: gstbasesrc.c(2627): gst_base_src_loop (): /GstPipeline:pipeline/GstFileSrc:msd_src: streaming task paused, reason not-linked (-1))
+   4356210 |  ` [tid=628 E: parseError @ 1104] GST error message: GStreamer encountered a general stream error.
+   4356713 |  j [tid=628 I: finish @ 77] PC_SetCurrentTrack failed, error -1 (GST stream error: GST_STREAM_ERROR_FAILED)
+   4356847 |  f [tid=628 E: setError @ 1141] errorCode = -1, errorDetails = GST stream error: GST_STREAM_ERROR_FAILED
+   4366154 |  I [tid=628 I: setPlayState @ 857] old = MMStatusReady, new = MMStatusError
+   4366255 |  H [tid=628 W: scheduleCommand @ 648] PC_Play ignored due to MMStatusError
+   4366938 |  g [tid=628 I: publishPlayState @ 1056] m_publishedPlayState = MMStatusUnknown, playState = MMStatusError
+   4367069 |  8 [tid=628 I: MMOnNewStatus @ 880] status = MMStatusError
+   4367272 |  ? [tid=628 E: MMOnNewStatus @ 932] Could not decode media source
+   4475828 |  @ [tid=2102 I: onPadAdded @ 1290] new pad 'src1' from msd_decoder
+   4479487 |  I [tid=628 I: setPlayState @ 857] old = MMStatusError, new = MMStatusError
+   4479688 |  e [tid=628 I: publishPlayState @ 1056] m_publishedPlayState = MMStatusError, playState = MMStatusError
+   4541596 |  @ [tid=2102 I: onPadAdded @ 1290] new pad 'src2' from msd_decoder
+   4662754 |  @ [tid=2102 I: onPadAdded @ 1290] new pad 'src3' from msd_decoder
+   4747491 |  @ [tid=2102 I: onPadAdded @ 1290] new pad 'src4' from msd_decoder
+   6836829 |  @ [tid=2141 I: onPadAdded @ 1290] new pad 'src0' from msd_decoder
+   6836921 |  A [tid=2141 I: onPadAdded @ 1297] caps struct 0: video/x-raw-rgb
+   6837014 |  D [tid=2141 I: onPadAdded @ 1322] video pad 'video/x-raw-rgb' ignored
+   7019405 |  @ [tid=2141 I: onPadAdded @ 1290] new pad 'src1' from msd_decoder

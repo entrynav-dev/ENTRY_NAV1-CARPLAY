@@ -1,0 +1,61 @@
+### CEConn mount naming evidence (static, stock 130_026_001)
+
+ceconn binary sha256:
+  099c12b967ee790008100ca1302d39569341d11641d0a66f9548eb246e83a4ae  extract/afs_root/1410191851/app_fs/ceconn/bin/ceconn
+
+ceconn platform.conf:
+  MOUNTPOINT_ROOT_DIRECTORY=/media/
+  MASS_STORAGE_DIRECTORY_PREFIX=mass-storage
+  MOUNT_READONLY=YES
+  MOUNT_POINT_UID=2017
+  MOUNT_POINT_GID=2017
+
+ComposeNewMountPoint 0xa1f34 (see ghidra/ceconn_decompile.log):
+  - Worker constructor stores GetMountpointRootDir at worker+0x88 ("/media/")
+    and GetMassStorageDirPrefix at worker+0x8c ("mass-storage"); the fallback
+    counter is at worker+0x9c.
+  - UUID branch (0xa1f78..0xa1fa8): local_60 = worker+0x88;
+    local_68 = local_60; append(local_68, local_64 = uuid); result = local_68.
+    => /media/<uuid>
+  - Fallback branch (0xa215c..0xa2260): counter incremented and streamed;
+    local_6c = worker+0x88; append(worker+0x8c "mass-storage"); append(counter);
+    local_70 = local_6c + stream; result.
+    => /media/mass-storage<N>
+  - Debug strings: "UUID can not be used because is NULL. Composing a different
+    mount-point name." and "Generated mount-point name: '%s'".
+  - MountPartition 0xa3210 logs: "C_MassStorageDeviceWorker::MountPartition IN:
+    position '%d', fs type '%s', uuid '%s'".
+
+vmostAuxInUSB (consumer) strings:
+  /media/(.+)/.+
+  mountPath = %s
+
+CDeviceManager::on_device_attached receives DeviceAttached from
+com.magnetimarelli.EntryNav.CEConn (devInfo) via D-Bus; it takes the mount path
+from GValueArray index 3 and logs "mountPath = %s". vmostAuxInUSB does not
+create or rename the mount path itself.
+
+### Track URL format
+
+- libauxin-mcm RetrievePlaylistFromBrowseSync (0x843c4) builds each entry as
+  dirPath + "/" + d_name and passes that full path to CTrackInfo::setURL
+  (calls at 0x848e4 and 0x8499c). No file:// prefix and no percent encoding.
+- buildCurrentPlayingDirectoryPath then calls g_uri_unescape_string on the raw
+  URL; this design contains no '%' so the copy is unchanged.
+
+### LUM persistence
+
+libauxin-serializer sha256:
+  6fab35a06bdc4fc95a8aa7645c80775145d0c73df2a3a6ac51de8427dc56cd2e  extract/afs_root/1410191851/app_fs/media/lib/libauxin-serializer.so.0.0.1
+- CJsonSerializer uses jansson (json_dump_file, json_load_file,
+  json_string_nocheck) and writes <home>/.json/<serializer-name>/<dataset>.json.
+  getHomePath() returns getpwuid(getuid())->pw_dir; media is uid 2017,
+  home /home/media. Instance 12 builds serializer name "AuxInUSB_0x0C".
+- CJsonSerializer::setPlaylist/getPlaylist use CTrackInfo::getURL/setURL, so
+  the playlist URL is stored as a JSON string and round-trips unchanged.
+- CAbstractDevice::onDeviceRemoved (vmostAuxInUSB 0x14ded0) calls
+  CSimAuxiliaryInput::saveLumPlaylist at 0x14dfe0 before resetting the current
+  track index. This updates the in-RAM LUM vector for the next replug.
+- saveLumDataToPersistentStorage (disk flush) is called from shutdownCb
+  (0xbc8a8), which is invoked on PSM Prepare2Stop. A pure replug does not flush
+  the JSON; a clean shutdown does.

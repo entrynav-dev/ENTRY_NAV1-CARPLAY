@@ -1,0 +1,44 @@
+=== UPD07041.bin size=2775040 sha256=6669a51c8b75cb50d42256cf23735f11f8bafbd115a991d7116cf19b95a2a693
+OUTER_MEMBERS: SWIP_00001E40_130_017_033.xml(6395), SWUP_00001E44_110_005_011.bin(1024000), SWUP_00001E45_110_005_030.bin(716800), SWUP_0000244D_110_005_011.bin(849920), SWUP_00002450_130_017_032.bin(143360), SWUP_00002452_110_005_010.bin(25600)
+  <sweHeader CreatedBy="MM" comment="Software Update 10/2018" date="2018-10-11">
+  <description>Software Update 10/2018</description>
+  <targetECU>99</targetECU>
+  <creationdate>2018-10-11</creationdate>
+  <expirationdate>2048-10-11</expirationdate>
+  <releasestatus>released</releasestatus>
+  SWUP ('SWUP', '00002452', '110', '005', '010') hash=['+zO63iKOwRxBmnA5s59ftOiaVEtNayywdgHD89a/tJ0='] ECU=['<ECU address="99" name="EntryNav"/>']
+  SWUP ('SWUP', '00001E44', '110', '005', '011') hash=['yvCEJxAsnSqYbLMU6SmaCLuBVkSGwas9k8hziKyy+Is='] ECU=['<ECU address="99" name="EntryNav"/>']
+  SWUP ('SWUP', '00001E45', '110', '005', '030') hash=['lEnWgkHmoFfWdXwsnF0pK/Lb983VW0j159Ujb2sLEm0='] ECU=['<ECU address="99" name="EntryNav"/>']
+  SWUP ('SWUP', '0000244D', '110', '005', '011') hash=['Dsyyz3XHonF5gSUgdbWwWGDk6aogs+3dTUCp7gl8wsg='] ECU=['<ECU address="99" name="EntryNav"/>']
+  SWUP ('SWUP', '00002450', '130', '017', '032') hash=['ylt+xo0KyjCW7hqjTIuhiqzzzqfV+KgsrY0yyUNyELs='] ECU=['<ECU address="99" name="EntryNav"/>']
+  all ECU tags: <ECU address="99" name="EntryNav"/>
+MANIFEST_ROWS=97 config/meta files saved=12
+
+=== UPD07044.bin size=11100160 sha256=15e2d46690b498992d7d0b2cbdec63a5ef6744345459f2dc0a44254e2175468a
+OUTER_MEMBERS: SWIP_00001E40_130_025_044.xml(12684), SWUP_00001E44_130_008_020.bin(1628160), SWUP_00001E44_130_009_020.bin(1300480), SWUP_00001E45_130_025_041.bin(7147520), SWUP_0000244D_130_008_020.bin(849920), SWUP_00002450_130_025_041.bin(153600)
+  <sweHeader CreatedBy="MM" comment="Software Update 12/2018" date="2018-12-12">
+  <description>Software Update 12/2018</description>
+  <targetECU>99</targetECU>
+  <creationdate>2018-12-12</creationdate>
+  <expirationdate>2048-12-12</expirationdate>
+  <releasestatus>released</releasestatus>
+  SWUP ('SWUP', '00001E44', '130', '008', '020') hash=['Ki+WVgmcvMe1vbWFL8/9tj159ZwLOgxQHu03Lw1iRwc='] ECU=['<ECU address="99" name="EntryNav"/>']
+  SWUP ('SWUP', '00001E44', '130', '009', '020') hash=['C+NdT2WOFhUrpZ+sAGA6y9EO7gsGNb+fwg4HfuJlNjM='] ECU=['<ECU address="99" name="EntryNav"/>']
+  SWUP ('SWUP', '00001E45', '130', '025', '041') hash=['YH2LL46r2M4MVR/+6+WI14oPdG6xxAbwhh03YVkMEmk='] ECU=['<ECU address="99" name="EntryNav"/>']
+  SWUP ('SWUP', '0000244D', '130', '008', '020') hash=['Ys1sDTLc0wVuNMNS5b9QeRRtNd7cr4Do+WyQEoZkiZM='] ECU=['<ECU address="99" name="EntryNav"/>']
+  SWUP ('SWUP', '00002450', '130', '025', '041') hash=['5u6hPW2o8LysTVaRxuhghwfeFFeT2LJU1DBL3/WbqW8='] ECU=['<ECU address="99" name="EntryNav"/>']
+  all ECU tags: <ECU address="99" name="EntryNav"/>
+MANIFEST_ROWS=130 config/meta files saved=23
+
+=== UPD07052.bin size=9164800 sha256=a1469047115a455a18d19bbfc04a7ac538f24f24f173efb83afb770b157c915f
+OUTER_MEMBERS: SWIP_00001E40_130_027_052.xml(3778), SWUP_00001E45_130_027_051.bin(9021440), SWUP_00002450_130_027_051.bin(133120)
+  <sweHeader CreatedBy="MM" comment="Software Update 03/2019" date="2019-03-18">
+  <description>Software Update 03/2019</description>
+  <targetECU>99</targetECU>
+  <creationdate>2019-03-18</creationdate>
+  <expirationdate>2049-03-18</expirationdate>
+  <releasestatus>released</releasestatus>
+  SWUP ('SWUP', '00001E45', '130', '027', '051') hash=['4YU3K/wX+JnH3Y1wDsnQy5Q1zyZljC3Xi34IxJQeETw='] ECU=['<ECU address="99" name="EntryNav"/>']
+  SWUP ('SWUP', '00002450', '130', '027', '051') hash=['lmJaFJEn46Nz+xueSgWondi+K/ScG4F1cPsuOH+HBwA='] ECU=['<ECU address="99" name="EntryNav"/>']
+  all ECU tags: <ECU address="99" name="EntryNav"/>
+MANIFEST_ROWS=45 config/meta files saved=18

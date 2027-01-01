@@ -1,0 +1,27 @@
+STOP_PID=19508 CMD=./entrynav_carplayd_entrynav.alloc4m --mode usb --state-dir /tmp/carplay130-sw/state --rhmi-sock /tmp/entrynav-rhmi.sock --acp-i2c /dev/i2c-0 --width 800 --height 480 --video-backend tegra --audio-backend null --vmost-mode none 
+DAEMON_STOPPED
+
+PLUGIN_MOVED=/tmp/EntryNavCarPlay.disabled.1798680062
+
+HMI_RESTART_RC=0
+HMI_STATE=active WAIT=0
+CECONN_STATE=active
+
+FW_INPUT_REMOVED
+FW_OUTPUT_REMOVED
+
+=== POSTCHECK ===
+UP=4824.15
+HMI=active CECONN=active
+PLUGIN_DIR=absent
+IPHONE:
+  1-1 05ac:12a8 cfg=5
+PROCS:
+  PID=22393 COMM=HmiMain3D
+USB0_FW:
+TMP=tmp                    32M   16M   17M  48% /tmp
+MEM:
+MemTotal:         859632 kB
+MemFree:           72024 kB
+
+=== STDERR ===

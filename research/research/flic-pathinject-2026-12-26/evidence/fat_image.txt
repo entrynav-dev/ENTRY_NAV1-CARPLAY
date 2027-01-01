@@ -1,0 +1,54 @@
+### tree copied to FAT32
+.
+./flic;sh$IFS$(find$IFS
+./flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#
+./flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4
+./flicx.sh
+
+### blkid (FAT volume UUID would be the CEConn mount name)
+/workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/pathinject-fat32.img: LABEL_FATBOOT="F31FLIC" LABEL="F31FLIC" UUID="7FC1-4FD5" VERSION="FAT32" BLOCK_SIZE="512" TYPE="vfat" USAGE="filesystem"
+
+### mdir -/
+ Volume in drive : is F31FLIC    
+ Volume Serial Number is 7FC1-4FD5
+Directory for ::/
+
+FLIC_S~1     <DIR>     2026-12-26  16:06  flic;sh$IFS$(find$IFS
+flicx    sh       1749 2026-12-26  16:06 
+        2 files               1 749 bytes
+
+Directory for ::/flic;sh$IFS$(find$IFS
+
+.            <DIR>     2026-12-26  16:06 
+..           <DIR>     2026-12-26  16:06 
+MEDIA$~1 SH) <DIR>     2026-12-26  16:06  media$IFS-name${IFS}flicx.sh);#
+        3 files                   0 bytes
+
+Directory for ::/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#
+
+.            <DIR>     2026-12-26  16:06 
+..           <DIR>     2026-12-26  16:06 
+flicx    mp4     12503 2026-12-26  16:06 
+        3 files              12 503 bytes
+
+Total files listed:
+        8 files              14 252 bytes
+                         34 037 760 bytes free
+
+
+### fsck.vfat -n
+fsck.fat 4.2 (2021-01-31)
+/workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/pathinject-fat32.img: 5 files, 32/66512 clusters
+
+source sha256:   e55448ba3d432cea67a611ffbfd74922a7745099695fa4f864f9df53f0cb9142
+readback sha256: e55448ba3d432cea67a611ffbfd74922a7745099695fa4f864f9df53f0cb9142
+
+### negative controls (mtools)
+rejected as expected: q|u
+rejected as expected: q*u
+rejected as expected: q?u
+rejected as expected: q<u
+rejected as expected: q>u
+rejected as expected: q"u
+rejected as expected: q\\u
+rejected as expected: trail.

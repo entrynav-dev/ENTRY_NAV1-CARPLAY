@@ -1,0 +1,52 @@
+PROXY_READY listen=/tmp/entrynav-rhmi.sock daemon=/tmp/entrynav-rhmi.real.sock
+PLUGIN_CONNECTED
+P(31): {"ev":"create"}
+{"ev":"start"}
+P(18): {"ev":"activate"}
+D(226): {"cmd":"state","state":"STREAMING","device":"iPhone","fps":30,"rvc":0}
+{"cmd":"model","id":101,"text":"CarPlay Active"}
+{"cmd":"model","id":102,"text":"iPhone"}
+{"cmd":"model","id":103,"text":"800x480 @ 30 fps (Tegra2 Safe)"}
+P(14): {"ev":"init"}
+D(226): {"cmd":"state","state":"STREAMING","device":"iPhone","fps":30,"rvc":0}
+{"cmd":"model","id":101,"text":"CarPlay Active"}
+{"cmd":"model","id":102,"text":"iPhone"}
+{"cmd":"model","id":103,"text":"800x480 @ 30 fps (Tegra2 Safe)"}
+I(53): {"ev":"term_key","code":131085,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(48): {"ev":"term_key","code":1,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(48): {"ev":"term_key","code":1,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65550,"pressed":1,"long":0}
+I(48): {"ev":"term_key","code":1,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}
+I(52): {"ev":"term_key","code":65549,"pressed":1,"long":0}

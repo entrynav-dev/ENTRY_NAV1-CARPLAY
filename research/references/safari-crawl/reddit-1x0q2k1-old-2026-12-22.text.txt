@@ -1,0 +1,323 @@
+jump to content
+MY SUBREDDITS
+▼
+HOME
+-
+POPULAR
+-
+ALL
+-
+USERS
+ | 
+PIRACY
+-
+WALLSTREETBETS
+-
+BUILDAPC
+-
+PIRATEDGAMES
+-
+STEAMDECK
+-
+SELFHOSTED
+-
+FASHIONREPS
+-
+STOCKS
+-
+LOCALLLAMA
+-
+BAMBULAB
+-
+REPTIME
+-
+ANNOUNCEMENTS
+-
+QUALITYREPS
+-
+STREMIOADDONS
+-
+DESIGNERREPS
+-
+FRAGRANCECLONES
+-
+STREMIO
+-
+FPV
+-
+SIDELOADED
+-
+LEPIN
+-
+STEAMDECKPIRATES
+-
+CHINATIME
+-
+COUTUREREPS
+-
+MESHTASTIC
+-
+SEIKOMODS
+-
+AIRREPS
+-
+DECORREPS
+-
+CARHACKING
+-
+HARDWAREHACKING
+-
+RLREPS
+-
+U/ARCHAEDIN
+-
+DEEPSEEK
+-
+U/MRBLAHHH
+-
+KENNZEICHENSAMMLER
+-
+ARCHAEDINSWATCHBOX
+-
+U/JOOSTBOEM
+-
+DEEPSEEKHARNESS
+-
+U/ITS-TONYY
+-
+U/MOREPLY11
+EDIT »
+reddit.com
+CarHacking
+COMMENTS
+MastodonParty9065
+ (
+97
+)
+|
+You have new messages!
+messages
+210
+|
+notifications
+|
+chat messages
+|
+preferences
+|
+logout
+This post was submitted on 
+08 Oct 2026
+1
+point
+ (100% upvoted)
+Submit Link
+Submit a new link
+N/A
+N/A
+Submit Text
+Submit a new text post
+Subreddit Info
+CarHacking
+Leave
+Show my flair on this subreddit. It looks like:
+Show my flair on this subreddit. It looks like:
+(
+edit
+)
+Purpose:
+   While the engine is the heart of the car, the ECU has become the ever-evolving, all-knowing brain. However, this brain is a closed, locked-down black box. This is a place for people interested in taking back control of the car they own or keeping others out. New age hot rodders, ECO modders, security researchers, the curious, the paranoid, and the tinkerer are all welcome. Discussion is not limited to the ECU, post any hacked DIY Aero, powertrain, suspension, or other car topics the community might like.  
+Goals:
+ The car hacking community is alive but fractured and decentralized, let\'s start by aggregating all of the many projects, and hackers. We would also like to encourage the use of Open source hardware and software. Our long term goal is to become the most technical car subreddit.  
+Mod note: Most of my time is taken up building hardware, if a better person for the community comes along I would be willing to hand over the sub. We could also use help with our documentation/Wiki.  
+Getting started
+Resources
+Related Sub Reddits
+Tools
+Technical Forums
+Advocates
+Other social media
+Flair Filters
+CAN
+LIN
+SWCAN
+J1850 PWM
+J1850 VPW
+ISO 9141
+KWP 2000
+Multiple
+No Protocol
+created by 
+ScuderiaMacchina
+a community for 
+11 years
+MODERATORS
+MESSAGE THE MODS
+ScuderiaMacchina
+CANBUSHOBO
+Security Researcher
+about moderation team »
+ACCOUNT ACTIVITY
+This subreddit uses the /r/Naut theme.
+1
+Community
+Hacking 2016 F56 MINI Head Unit
+self.CarHacking
+Submitted 
+2 months ago
+*
+ by 
+alfiestutoring
+Hey guys,
+I\'m looking to see if its possible to hack the stock head unit on a 2016 F56 MINI to write my own custom infotainment software (GUI, apps etc.).
+I\'ve considered a few options. Building a custom interface was one option with a raspberry PI that interfaces the LVDS screen, but it would be too expensive and probably over complicated, it would probably be cheaper and easier to buy an Android interface and mod that instead.
+I looked into the PSDZData and pretty sure its running Linux/X Server, so this could be used for scripting, rendering to the screen etc. Claude has had a look at the files and found two methods to the shell, both by attaching a UART/USB-TTL adapter to the stock board.
+U-Boot init=/bin/sh, no password needed, but would only work if the bootloader is interruptible. I doubt it is interruptible as everything is very locked down (assuming that bootdelay=0), but I may be wrong.
+Serial login - COM Port 57600 baud. However, password is needed to enter the shell. Claude found the hash. Tried cracking with hashcat with digits/lowercase however both of these exhausted. I can\'t find the password anywhere online. It looks like if I have the password, that\'s the last thing needed to get shell access.
+I have the password hash, I just need to decrypt.
+Any help on this appreciated :)
+9 comments
+share
+save
+hide
+report
+crosspost
+all 9 comments
+sorted by: 
+new
+ ▼
+formatting help
+content policy
+[–]
+_Blikje_Cola_
+• 
+1 point
+1 month ago
+Hey 
+u/alfiestutoring
+ I am working on exactly this for my bmw.
+I also got the ssh hash but am stuck as i do not have the hardware to brute force it.
+Could you please send me an dm on how you got the ssh password? Hopefully you can atleast point me in the right direction.
+And hopefully we can help eachother in the future with this project!
+permalink
+embed
+save
+report
+reply
+[–]
+moreply11
+• 
+1 point
+1 month ago
+Hi only made an account to write you. The unit runs a special version of Linux simmilar to BMW CIC and Champ2 / CIC Mid unit. There is also Ethernet available via the Quadlock but SSH is not active. I am also into getting Access to that unit. Since the Entry units are the last unsolved mystery of BMW Headunits. Did you find UART on the Quadlock? I am only finding the RIN Pin of the MP227EI RS232 Chip. Or did you solder directly to the Chip? Maybe you want to share some knowledge.
+permalink
+embed
+save
+report
+reply
+[–]
+alfiestutoring
+[
+S
+]
+• 
+1 point
+1 month ago
+hey! we managed to crack the shell password from the Psdzdata but also struggling to get SSH. Currently trying to get access via Ethernet and E-Sys but haven’t been to do it so far. We were going to try UART next if we couldn’t find an Ethernet route. Just need to find a way to open up port 22 on Ethernet.
+permalink
+embed
+save
+parent
+report
+reply
+[–]
+MastodonParty9065
+• 
+1 point
+2 days ago
+hey could you maybe be so kind and dm me . I want to get CarPlay coded on entry nav and similar to this so I would like to get some of your findings if possible. Also don\'t use Claude it always refuses .
+permalink
+embed
+save
+parent
+edit
+disable inbox replies
+delete
+reply
+[–]
+alfiestutoring
+[
+S
+]
+• 
+1 point
+2 months ago
+Update: Got shell root password
+permalink
+embed
+save
+report
+reply
+[–]
+its-tonyy
+• 
+0 points
+1 month ago
+Hello bro, can I talk to you via dm? I want to do the same thing for my bmw f30 with entrynav
+permalink
+embed
+save
+parent
+report
+reply
+[–]
+Alfa147x
+• 
+1 point
+2 months ago
+Is that a BIS headunit? When I was tinkering with a nbt evo for 2016 bmw retrofit. I found that it ran QNX 6.5.0
+permalink
+embed
+save
+report
+reply
+[–]
+alfiestutoring
+[
+S
+]
+• 
+1 point
+2 months ago
+*
+Ah it might be, I haven\'t had chance to take the unit out and look yet. I know its called \'Visual Boost\' and the images seem to match BIS on google. Mine doesn\'t have navigation but online it seems to also be called EntryNav, which I did think was weird. I\'ll look into that
+Edit: I looked into the firmware for the software version of my head unit and it references "EntryNav" and it definitely seems to run Linux with NVIDIA Tegra 2
+permalink
+embed
+save
+parent
+report
+reply
+about
+blog
+about
+advertising
+careers
+help
+site rules
+Reddit help center
+reddiquette
+mod guidelines
+contact us
+apps & tools
+Reddit for iPhone
+Reddit for Android
+mobile website
+<3
+reddit premium
+Use of this site constitutes acceptance of our 
+User Agreement
+ and 
+Privacy Policy
+. © 2026 reddit inc. All rights reserved.
+REDDIT and the ALIEN Logo are registered trademarks of reddit inc.

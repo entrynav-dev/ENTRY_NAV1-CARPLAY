@@ -1,0 +1,167 @@
+Skip to main content
+BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware : r/CarHacking
+Search in ⁨r/CarHacking⁩
+Advertise on Reddit
+Create
+Create post
+Open inbox
+6
+Skip to Navigation
+Skip to Right Sidebar
+Go to CarHacking
+r/CarHacking
+16d ago
+u/its-tonyy
+BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware
+Original Project
+Hey everyone!
+I\'ve been working on a personal reverse engineering project involving the original EntryNav head unit in my 2016 BMW. My ultimate goal is to develop and run my own native applications on its Linux operating system.
+I\'ve spent quite a lot of time researching this unit, reverse engineering its firmware, and trying to understand its internal architecture.
+Unfortunately, I haven\'t been able to establish a working Linux connection to the physical head unit through ENET. I\'ve also tried Bavarian SSH Client without success.
+An engineer recently suggested disassembling the unit and investigating its hardware, particularly the UART interface and NAND/eMMC storage.
+Before going further, I\'d love to hear from anyone who has experience with this particular head unit, older NVIDIA Tegra embedded systems, or automotive embedded Linux in general.
+Has anyone worked with the first-generation Magneti Marelli EntryNav before? Is there any hardware documentation, board schematic, service documentation, or known development interface available for this platform?
+I\'d be happy to share my technical findings and discuss what I\'ve discovered so far. I\'m doing this primarily as a learning experience and because I genuinely enjoy understanding how these systems work.
+Any help, advice, or direction would be greatly appreciated.
+Thanks in advance!
+6
+Join the conversation
+Comments Section
+mrblahhh
+16d ago
+following along, I really need a working steering wheel next button, and I would like the dumb idrive knob spin direction reversed
+its-tonyy
+OP
+16d ago
+I have almost all the system reversed engineering, I can help you with that
+mrblahhh
+16d ago
+have the program changes ready to flash, but without bmw\'s secret key I cant get it on the hardware
+its-tonyy
+OP
+16d ago
+Do you know where we can find or buy that? i look that its very necesary
+mrblahhh
+16d ago
+I don\'t, maybe ai will crack 256 encryption soon
+its-tonyy
+OP
+16d ago
+if you can, let me know please, i have with this project like 3 months stuck tbh
+Remarkable_Day_4325
+1d ago
+Also following, I\'m hoping someone manages to gain access! I\'ve been looking out for cheap second hand units that I could bench test with
+iGalati
+16d ago
+Is indeed a pretty secure HU.
+I remember FSC codes for map updates couldn’t be generated using a normal generator from the Internet ( like the one that worked for NBT ).
+Let us know if you manage to hack it.
+Absolute_Boss
+3d ago
+Any update? I also couldn\'t find a way to establish a connection
+Community Info Section
+r/CarHacking
+Car Hacking: Hacks on CAN, OBD2, UDS, J1939, ECU, TCU,...
+Car Hacking - The ECU and protocols like CANbus have become the heart and brain of most modern cars, but it has also become a locked down black box. This is a place for people interested in taking back control of the car they bought. New age hot rodders, ECOmodders, Security researchers, the curious, the paranoid, and the tinkerers are all welcome. We encourage the use of open source solutions and tools like arduino and rasberry pi.
+Created Feb 25, 2015
+Public
+25K
+Weekly visitors
+402
+Weekly contributions
+USER FLAIR
+R/CARHACKING RULES
+1
+Allowed posts
+2
+Reposting limitations
+3
+No fear mongering
+4
+Be civil
+5
+Be Smart
+MODERATORS
+Message Mods
+u/ScuderiaMacchina
+u/CANBUSHOBO
+Security Researcher
+View all moderators
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Impressum
+Reddit, Inc. © 2026. All rights reserved.
+Home
+Popular
+News
+Explore
+GAMES ON REDDIT
+Hexa Stack
+Winter Magic Event
+137K
+ monthly players
+Auto Forge
+Death by AI
+Romantish
+Discover More
+CUSTOM FEEDS
+RECENT
+r/F30
+r/opencode
+r/ClaudeWorkflows
+r/selfhosted
+r/Piracy
+COMMUNITIES
+Manage Communities
+r/AirReps
+r/announcements
+r/ArchaedinsWatchBox
+r/BambuLab
+r/buildapc
+r/CarHacking
+r/ChinaTime
+r/CoutureReps
+r/DecorReps
+r/DeepSeek
+r/DeepSeekHarness
+r/DesignerReps
+r/FashionReps
+r/fpv
+r/fragranceclones
+r/Kennzeichensammler
+r/lepin
+r/LocalLLaMA
+r/meshtastic
+r/Piracy
+r/PiratedGames
+r/QualityReps
+r/RepTime
+r/RLREPS
+r/SeikoMods
+r/selfhosted
+r/sideloaded
+r/SteamDeck
+r/SteamDeckPirates
+r/stocks
+r/Stremio
+r/StremioAddons
+r/wallstreetbets
+RESOURCES
+About Reddit
+Advertise
+Developer Platform
+Reddit Pro
+BETA
+Help
+Blog
+Careers
+Press
+Best of Reddit
+Impressum
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Reddit, Inc. © 2026. All rights reserved.

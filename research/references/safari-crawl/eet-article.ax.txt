@@ -1,0 +1,542 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "​BMW 的Head Unit主机-电子工程专辑" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99645"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "​BMW 的Head Unit主机-电子工程专辑" url="https://www.eet-china.com/mp/a19216.html"
+        - [3] AXLink expanded=false "面包板" url="https://mbb.eet-china.com/"
+          - [4] AXImage expanded=false "面包板" url="https://mbb.eet-china.com//static/image/mianbaoban/specialcolumn/mianbaoban_logo.png"
+        - [5] AXGroup subrole=AXApplicationGroup expanded=false
+          - [6] AXGroup expanded=false
+            - [7] AXLink expanded=false "社区首页" url="https://mbb.eet-china.com/"
+              - [8] AXStaticText expanded=false = "社区首页"
+          - [9] AXGroup expanded=false
+            - [10] AXLink expanded=false "博客" url="https://mbb.eet-china.com/blog"
+              - [11] AXStaticText expanded=false = "博客"
+          - [12] AXGroup expanded=false
+            - [13] AXLink expanded=false "论坛" url="https://mbb.eet-china.com/forum"
+              - [14] AXStaticText expanded=false = "论坛"
+          - [15] AXGroup expanded=false
+            - [16] AXLink expanded=false "下载" url="https://mbb.eet-china.com/download"
+              - [17] AXStaticText expanded=false = "下载"
+          - [18] AXGroup expanded=false
+            - [19] AXLink expanded=false "文库" url="https://mbb.eet-china.com/tech"
+              - [20] AXStaticText expanded=false = "文库"
+          - [21] AXGroup expanded=false
+            - [22] AXLink expanded=false "评测" url="https://mbb.eet-china.com/evaluating"
+              - [23] AXStaticText expanded=false = "评测"
+          - [24] AXGroup expanded=false
+            - [25] AXLink expanded=false "芯语" url="https://www.eet-china.com/mp"
+              - [26] AXStaticText expanded=false = "芯语"
+          - [27] AXGroup expanded=false
+            - [28] AXLink expanded=false "研讨会" url="https://www.eet-china.com/webinars/#upcoming"
+              - [29] AXStaticText expanded=false = "研讨会"
+          - [30] AXGroup expanded=false
+            - [31] AXLink expanded=false "商城" url="https://estore.eet-china.com/"
+              - [32] AXStaticText expanded=false = "商城"
+          - [33] AXGroup expanded=false
+            - [34] AXLink expanded=false "EE直播间" url="https://www.eet-china.com/ee-live"
+              - [35] AXStaticText expanded=false = "EE直播间"
+          - [36] AXGroup expanded=false
+            - [37] AXLink expanded=false "芯视频" url="https://u.eet-china.com/"
+              - [38] AXStaticText expanded=false = "芯视频"
+          - [39] AXGroup expanded=false
+            - [40] AXLink expanded=false "E聘" url="https://job.eet-china.com/"
+              - [41] AXStaticText expanded=false = "E聘"
+          - [42] AXGroup expanded=false
+            - [43] AXLink expanded=false "更多" url="javascript:void(0)"
+              - [44] AXStaticText expanded=false = "更多 "
+        - [45] AXGroup subrole=AXLandmarkForm expanded=false
+          - [46] AXTextField subrole=AXSearchField expanded=false valueWritable=true selectionWritable=true value="" placeholder="请输入搜索内容" selection=[0,0]
+            - [47] AXGroup subrole=AXEmptyGroup expanded=false
+          - [48] AXButton expanded=false ""
+        - [49] AXGroup expanded=false
+          - [50] AXLink expanded=false "面包芯语" url="https://www.eet-china.com/mp"
+            - [51] AXImage expanded=false "面包芯语" url="https://www.eet-china.com/static/image/mianbaoban/specialcolumn/xinyu_logo.png"
+        - [52] AXHeading expanded=false "​BMW 的Head Unit主机" = "1"
+          - [53] AXStaticText expanded=false = "​BMW 的Head Unit主机"
+        - [54] AXLink expanded=false "汽车电子设计" url="https://www.eet-china.com/mp/u3887903"
+          - [55] AXImage expanded=false url="https://mbb.eet-china.com/uc_server/avatar.php?uid=3887903&size=small"
+          - [56] AXStaticText expanded=false = " 汽车电子设计"
+        - [57] AXStaticText expanded=false = "2020-06-14 00:00"
+        - [58] AXStaticText expanded=false = "3155浏览"
+        - [59] AXStaticText expanded=false = "0评论"
+        - [60] AXStaticText expanded=false = "1点赞"
+        - [61] AXLink expanded=false "【送京东卡】芯品星期三直播：极海6 套电源方案" url="https://www.eet-china.com/ee-live/entry/Geehy_20261223.html?source=zdguangg"
+          - [62] AXStaticText expanded=false = "【送京东卡】芯品星期三直播：极海6 套电源方案"
+        - [63] AXLink expanded=false "3D IC爆发前夜，你的EDA Flow准备好了吗？？" url="http://pubads.g.doubleclick.net/gampad/clk?id=7494261988&iu=/122049170/TEXT_AD"
+          - [64] AXStaticText expanded=false = "3D IC爆发前夜，你的EDA Flow准备好了吗？？"
+        - [65] AXGroup expanded=false
+          - [66] AXGroup subrole=AXEmptyGroup expanded=false
+          - [67] AXGroup subrole=AXEmptyGroup expanded=false
+          - [68] AXGroup expanded=false
+            - [69] AXImage expanded=false url="https://static.mianbaoban-assets.eet-china.com/2020/6/MBNj6j.jpeg"
+          - [70] AXGroup subrole=AXEmptyGroup expanded=false
+          - [71] AXGroup subrole=AXEmptyGroup expanded=false
+        - [72] AXGroup subrole=AXEmptyGroup expanded=false
+        - [73] AXGroup expanded=false
+          - [74] AXStaticText expanded=false = "引"
+        - [75] AXGroup expanded=false
+          - [76] AXStaticText expanded=false = "言"
+        - [77] AXGroup expanded=false
+          - [78] AXStaticText expanded=false = " 接昨天的文章，我们主要把目光聚焦于BMW的Head Unit主机，这个系统的功能分配也确实比较有意思，我花了很多的时间来整理，有错漏的地方各位读者也请担待。"
+        - [79] AXGroup expanded=false
+          - [80] AXStaticText expanded=false = "01"
+        - [81] AXGroup expanded=false
+          - [82] AXGroup subrole=AXEmptyGroup expanded=false
+          - [83] AXStaticText expanded=false = " 早期的Head Unit主机"
+          - [84] AXGroup subrole=AXEmptyGroup expanded=false
+        - [85] AXGroup subrole=AXEmptyGroup expanded=false
+        - [86] AXGroup expanded=false
+          - [87] AXStaticText expanded=false = "                                "
+        - [88] AXGroup expanded=false
+          - [89] AXStaticText expanded=false = "BMW早期的代号是这么排列的 "
+        - [90] AXGroup expanded=false
+          - [91] AXStaticText expanded=false = "2003-2007 MASK"
+        - [92] AXGroup expanded=false
+          - [93] AXStaticText expanded=false = "2008-2010 ID1CHAMP "
+        - [94] AXGroup expanded=false
+          - [95] AXStaticText expanded=false = "2008-2013 ID2 CIC MID "
+        - [96] AXGroup expanded=false
+          - [97] AXStaticText expanded=false = "2011-2014 ID3 CHAMP2 "
+        - [98] AXGroup expanded=false
+          - [99] AXStaticText expanded=false = "2011-2014 ID4Entry "
+        - [100] AXGroup expanded=false
+          - [101] AXStaticText expanded=false = "2014-2017 ID5 Entry Nav "
+        - [102] AXGroup expanded=false
+          - [103] AXStaticText expanded=false = "2016-2018 ID6 Entry Nav EVO（NBT EVO） "
+        - [104] AXGroup expanded=false
+          - [105] AXStaticText expanded=false = "2018-现在 ID7 MGU "
+        - [106] AXGroup expanded=false
+          - [107] AXStaticText expanded=false = "整个Head Unit的主机的系统架构如下，这个是ID5 Entry Nav做的版本。"
+          - [108] AXStaticText expanded=false = "这个2015年左右的产品，系统核心为："
+          - [109] AXStaticText expanded=false = " CPU："
+          - [110] AXStaticText expanded=false = "nViDIA ESOC3 RAM 1GB DDRII SDRAM Flash 512 MB SLC NAND Flash 备注："
+          - [111] AXStaticText expanded=false = "从Entry Nav EV0开始，处理核心改为了Xilinx FPGA; 英特尔 Atom CPU; nViDIA GPU "
+        - [112] AXGroup expanded=false
+          - [113] AXImage expanded=false url="https://static.mianbaoban-assets.eet-china.com/2020/6/BrEjAb.png"
+        - [114] AXGroup expanded=false
+          - [115] AXStaticText expanded=false = "图1 Entry Navi的系统框图概览 "
+        - [116] AXGroup expanded=false
+          - [117] AXImage expanded=false url="https://static.mianbaoban-assets.eet-china.com/2020/6/EBVzmq.png"
+        - [118] AXGroup expanded=false
+          - [119] AXStaticText expanded=false = "图2 Entry Navi结构图 "
+        - [120] AXGroup expanded=false
+          - [121] AXImage expanded=false url="https://static.mianbaoban-assets.eet-china.com/2020/6/jMZJbm.png"
+        - [122] AXGroup expanded=false
+          - [123] AXStaticText expanded=false = "图"
+          - [124] AXStaticText expanded=false = "3 Entry Navi的主板的正反面 "
+        - [125] AXGroup expanded=false
+          - [126] AXStaticText expanded=false = "02"
+        - [127] AXGroup expanded=false
+          - [128] AXGroup subrole=AXEmptyGroup expanded=false
+          - [129] AXStaticText expanded=false = "MGU 现在的HEAD UNIT"
+          - [130] AXGroup subrole=AXEmptyGroup expanded=false
+        - [131] AXGroup subrole=AXEmptyGroup expanded=false
+        - [132] AXGroup expanded=false
+          - [133] AXStaticText expanded=false = "                                "
+        - [134] AXGroup expanded=false
+          - [135] AXStaticText expanded=false = "MGU是由哈曼生产，这个系统是和RAM（Receiver Audio Module）一起使用的，是由1块主板组成。"
+          - [136] AXStaticText expanded=false = "如下图的结构来看，舍弃了MOST总线，全部采用以太网OABR进行连接，与之前的系统相比，一部分的功能从Head Unit上进行了分离，例如AM，FM，DAB，SDARS，这些功能，模拟电动汽车的声音发生器也做在了里面。"
+          - [137] AXStaticText expanded=false = " "
+        - [138] AXGroup subrole=AXEmptyGroup expanded=false
+        - [139] AXGroup expanded=false
+          - [140] AXImage expanded=false url="https://static.mianbaoban-assets.eet-china.com/2020/6/EBfUva.png"
+        - [141] AXGroup expanded=false
+          - [142] AXStaticText expanded=false = "图4 信息系统的示意图 "
+        - [143] AXGroup subrole=AXEmptyGroup expanded=false
+        - [144] AXGroup expanded=false
+          - [145] AXStaticText expanded=false = "该单元位于中央显示屏背面，内置储存了导航地图数据的320Gbyte硬盘（HDD），可从USB将音乐数据保存在HDD上。"
+          - [146] AXStaticText expanded=false = " NGU的控制主板上搭载的主处理器采用了英特尔公司的Atom，主板上搭载的子处理器是瑞萨的MPU以及100Mbps的Ether Net Chip。"
+          - [147] AXStaticText expanded=false = " "
+        - [148] AXGroup subrole=AXEmptyGroup expanded=false
+        - [149] AXGroup expanded=false
+          - [150] AXImage expanded=false url="https://static.mianbaoban-assets.eet-china.com/2020/6/aYvye2.png"
+        - [151] AXGroup expanded=false
+          - [152] AXStaticText expanded=false = "图5 MGU的系统图 "
+        - [153] AXGroup subrole=AXEmptyGroup expanded=false
+        - [154] AXGroup expanded=false
+          - [155] AXStaticText expanded=false = "我个人觉得，并不是目前BBA的很多娱乐信息系统在硬件设计上和Tesla有多大的差异化，很多的地方在于软件的系统结构和呈现的方式，在阅读BBA在导航、娱乐、仪表和总线系统的内容中，能看到发展到一定阶段以后，为了工程化需求所支出的很多成本。"
+          - [156] AXStaticText expanded=false = "为用户考虑的部分，反而没那么多，就像昨天有位朋友留言说，BMW做的手势识别用起来感觉自己是个弱智。"
+          - [157] AXStaticText expanded=false = "这套基于用户交互和用户体验出发，然后重构一套软件系统的能力，短期内德系很难从现有的产品工程师里面发掘出来，这个是最大的问题。"
+          - [158] AXStaticText expanded=false = " "
+        - [159] AXGroup subrole=AXEmptyGroup expanded=false
+        - [160] AXGroup expanded=false
+          - [161] AXImage expanded=false url="https://static.mianbaoban-assets.eet-china.com/2020/6/Z32eYf.png"
+        - [162] AXGroup expanded=false
+          - [163] AXStaticText expanded=false = "图6 MGU系统的主板"
+        - [164] AXGroup expanded=false
+          - [165] AXStaticText expanded=false = "小结："
+          - [166] AXStaticText expanded=false = "周末下载了不少BBA三家的导航和信息系统，在硬件的架构选择和未来的发展来看，随着集中算力的流行，未来这种基于类似工控电脑的集中式设计方法还是会重新流行，甚至总布置工程师需要为这些核心计算系统留下足够的空间，所以未来预期这块的硬件迭代和集成会很快，也慢慢为软件开发进行服务，三家都在做汽车级别的OS，到底出来什么的效果，我们拭目以待"
+        - [167] AXStaticText expanded=false = ""
+        - [168] AXList subrole=AXContentList expanded=false
+          - [169] AXGroup expanded=false
+            - [170] AXStaticText expanded=false = "/"
+            - [171] AXLink expanded=false "head" url="https://www.eet-china.com/mp/tags/73286"
+              - [172] AXStaticText expanded=false = "head"
+          - [173] AXGroup expanded=false
+            - [174] AXStaticText expanded=false = "/"
+            - [175] AXLink expanded=false "Unit" url="https://www.eet-china.com/mp/tags/75187"
+              - [176] AXStaticText expanded=false = "Unit"
+        - [177] AXGroup expanded=false
+          - [178] AXStaticText expanded=false = "免责声明："
+          - [179] AXStaticText expanded=false = " 该内容由专栏作者授权发布或作者转载，目的在于传递更多信息，并不代表本网赞同其观点，本站亦不保证或承诺内容真实性等。若内容或图片侵犯您的权益，请及时联系本站删除。侵权投诉联系：  "
+          - [180] AXStaticText expanded=false = "[email-redacted]"
+          - [181] AXStaticText expanded=false = "！"
+        - [182] AXLink expanded=false url="https://www.eet-china.com/mp/u3887903"
+          - [183] AXImage expanded=false url="https://mbb.eet-china.com/uc_server/avatar.php?uid=3887903&size=small"
+        - [184] AXLink expanded=false "汽车电子设计" url="https://www.eet-china.com/mp/u3887903"
+          - [185] AXStaticText expanded=false = "汽车电子设计"
+        - [186] AXStaticText expanded=false = "本公众号是博主和汽车电子的行业的工程师们一起交流、探讨、思考的小结，以作为技术交流和沟通的桥梁"
+        - [187] AXLink expanded=false "进入专栏" url="https://www.eet-china.com/mp/u3887903"
+          - [188] AXStaticText expanded=false = "进入专栏"
+        - [189] AXGroup expanded=false
+          - [190] AXStaticText expanded=false = "评论"
+          - [191] AXStaticText expanded=false = "（0）"
+        - [192] AXStaticText expanded=false = "请登录后参与评论回复"
+        - [193] AXLink expanded=false "登录" url="https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.eet-china.com/mp/a19216.html"
+          - [194] AXStaticText expanded=false = "登录"
+        - [195] AXGroup subrole=AXApplicationGroup expanded=false
+          - [196] AXGroup expanded=false
+            - [197] AXLink expanded=false "芯语" url="https://www.eet-china.com/mp/a19216.html#r-mp"
+              - [198] AXStaticText expanded=false = "芯语"
+          - [199] AXGroup expanded=false
+            - [200] AXLink expanded=false "帖子" url="https://www.eet-china.com/mp/a19216.html#r-forum"
+              - [201] AXStaticText expanded=false = "帖子"
+          - [202] AXGroup expanded=false
+            - [203] AXLink expanded=false "文库" url="https://www.eet-china.com/mp/a19216.html#r-tech"
+              - [204] AXStaticText expanded=false = "文库"
+          - [205] AXGroup expanded=false
+            - [206] AXLink expanded=false "下载" url="https://www.eet-china.com/mp/a19216.html#r-down"
+              - [207] AXStaticText expanded=false = "下载"
+          - [208] AXGroup expanded=false
+            - [209] AXLink expanded=false "博文" url="https://www.eet-china.com/mp/a19216.html#r-blog"
+              - [210] AXStaticText expanded=false = "博文"
+        - [211] AXGroup subrole=AXApplicationGroup expanded=false
+          - [212] AXGroup expanded=false = "2026-12-19 458浏览"
+            - [213] AXLink expanded=false url="https://www.eet-china.com/mp/a547691.html"
+            - [214] AXHeading expanded=false "从智驾芯片到物理AI，地平线凭什么成为下一个「ARM＋安卓」？" = "2"
+              - [215] AXLink expanded=false "从智驾芯片到物理AI，地平线凭什么成为下一个「ARM＋安卓」？" url="https://www.eet-china.com/mp/a547691.html"
+                - [216] AXStaticText expanded=false = "从智驾芯片到物理AI，地平线凭什么成为下一个「ARM＋安卓」？"
+            - [217] AXLink expanded=false "Vehicle" url="https://www.eet-china.com/mp/u3998777"
+              - [218] AXStaticText expanded=false = "Vehicle"
+            - [219] AXStaticText expanded=false = "2026-12-19"
+            - [220] AXStaticText expanded=false = "458浏览"
+          - [221] AXGroup expanded=false = "2026-12-20 250浏览"
+            - [222] AXLink expanded=false url="https://www.eet-china.com/mp/a547876.html"
+            - [223] AXHeading expanded=false "大睡理论盛行，阿里300亿有水分，视频模型扎堆发布，百度AI只剩算力｜爱分析锐评" = "2"
+              - [224] AXLink expanded=false "大睡理论盛行，阿里300亿有水分，视频模型扎堆发布，百度AI只剩算力｜爱分析锐评" url="https://www.eet-china.com/mp/a547876.html"
+                - [225] AXStaticText expanded=false = "大睡理论盛行，阿里300亿有水分，视频模型扎堆发布，百度AI只剩算力｜爱分析锐评"
+            - [226] AXLink expanded=false "爱分析ifenxi" url="https://www.eet-china.com/mp/u3995478"
+              - [227] AXStaticText expanded=false = "爱分析ifenxi"
+            - [228] AXStaticText expanded=false = "2026-12-20"
+            - [229] AXStaticText expanded=false = "250浏览"
+          - [230] AXGroup expanded=false = "2026-12-19 237浏览"
+            - [231] AXLink expanded=false url="https://www.eet-china.com/mp/a547742.html"
+            - [232] AXHeading expanded=false "易观分析：2026 中国具身智能行业应用年度报告" = "2"
+              - [233] AXLink expanded=false "易观分析：2026 中国具身智能行业应用年度报告" url="https://www.eet-china.com/mp/a547742.html"
+                - [234] AXStaticText expanded=false = "易观分析：2026 中国具身智能行业应用年度报告"
+            - [235] AXLink expanded=false "智能汽车设计" url="https://www.eet-china.com/mp/u4036853"
+              - [236] AXStaticText expanded=false = "智能汽车设计"
+            - [237] AXStaticText expanded=false = "2026-12-19"
+            - [238] AXStaticText expanded=false = "237浏览"
+          - [239] AXGroup expanded=false = "2026-12-20 218浏览"
+            - [240] AXLink expanded=false url="https://www.eet-china.com/mp/a547849.html"
+            - [241] AXHeading expanded=false "懂车帝测试负责人发声！数十位“洗地”大V被曝光！" = "2"
+              - [242] AXLink expanded=false "懂车帝测试负责人发声！数十位“洗地”大V被曝光！" url="https://www.eet-china.com/mp/a547849.html"
+                - [243] AXStaticText expanded=false = "懂车帝测试负责人发声！数十位“洗地”大V被曝光！"
+            - [244] AXLink expanded=false "电动知家" url="https://www.eet-china.com/mp/u3949308"
+              - [245] AXStaticText expanded=false = "电动知家"
+            - [246] AXStaticText expanded=false = "2026-12-20"
+            - [247] AXStaticText expanded=false = "218浏览"
+          - [248] AXGroup expanded=false = "2026-12-19 209浏览"
+            - [249] AXLink expanded=false url="https://www.eet-china.com/mp/a547824.html"
+            - [250] AXHeading expanded=false "27.88万起！102度电、5米车长、冰箱彩电大沙发全配齐！这就是蔚来ET5T？" = "2"
+              - [251] AXLink expanded=false "27.88万起！102度电、5米车长、冰箱彩电大沙发全配齐！这就是蔚来ET5T？" url="https://www.eet-china.com/mp/a547824.html"
+                - [252] AXStaticText expanded=false = "27.88万起！102度电、5米车长、冰箱彩电大沙发全配齐！这就是蔚来ET5T？"
+            - [253] AXLink expanded=false "电动车公社" url="https://www.eet-china.com/mp/u3985074"
+              - [254] AXStaticText expanded=false = "电动车公社"
+            - [255] AXStaticText expanded=false = "2026-12-19"
+            - [256] AXStaticText expanded=false = "209浏览"
+          - [257] AXGroup expanded=false = "2026-12-19 193浏览"
+            - [258] AXLink expanded=false url="https://www.eet-china.com/mp/a547814.html"
+            - [259] AXHeading expanded=false "2027年，中国联通怎么干？一个字——“稳”！" = "2"
+              - [260] AXLink expanded=false "2027年，中国联通怎么干？一个字——“稳”！" url="https://www.eet-china.com/mp/a547814.html"
+                - [261] AXStaticText expanded=false = "2027年，中国联通怎么干？一个字——“稳”！"
+            - [262] AXLink expanded=false "悲了伤的白犀牛" url="https://www.eet-china.com/mp/u3962417"
+              - [263] AXStaticText expanded=false = "悲了伤的白犀牛"
+            - [264] AXStaticText expanded=false = "2026-12-19"
+            - [265] AXStaticText expanded=false = "193浏览"
+          - [266] AXGroup expanded=false = "2026-12-18 193浏览"
+            - [267] AXLink expanded=false url="https://www.eet-china.com/mp/a547681.html"
+            - [268] AXHeading expanded=false "面向L4，地平线准备好了" = "2"
+              - [269] AXLink expanded=false "面向L4，地平线准备好了" url="https://www.eet-china.com/mp/a547681.html"
+                - [270] AXStaticText expanded=false = "面向L4，地平线准备好了"
+            - [271] AXLink expanded=false "赛博汽车" url="https://www.eet-china.com/mp/u4015436"
+              - [272] AXStaticText expanded=false = "赛博汽车"
+            - [273] AXStaticText expanded=false = "2026-12-18"
+            - [274] AXStaticText expanded=false = "193浏览"
+          - [275] AXGroup expanded=false = "2026-12-20 190浏览"
+            - [276] AXLink expanded=false url="https://www.eet-china.com/mp/a547855.html"
+            - [277] AXHeading expanded=false "李斌直接掀桌！蔚来全新ET5T猛砸旗舰配置，起售价反降近2万" = "2"
+              - [278] AXLink expanded=false "李斌直接掀桌！蔚来全新ET5T猛砸旗舰配置，起售价反降近2万" url="https://www.eet-china.com/mp/a547855.html"
+                - [279] AXStaticText expanded=false = "李斌直接掀桌！蔚来全新ET5T猛砸旗舰配置，起售价反降近2万"
+            - [280] AXLink expanded=false "智能车参考" url="https://www.eet-china.com/mp/u4015929"
+              - [281] AXStaticText expanded=false = "智能车参考"
+            - [282] AXStaticText expanded=false = "2026-12-20"
+            - [283] AXStaticText expanded=false = "190浏览"
+        - [284] AXLink expanded=false url="https://www.eet-china.com/mp/u3887903"
+          - [285] AXImage expanded=false url="https://mbb.eet-china.com/uc_server/avatar.php?uid=3887903&size=small"
+        - [286] AXLink expanded=false "汽车电子设计" url="https://www.eet-china.com/mp/u3887903"
+          - [287] AXStaticText expanded=false = "汽车电子设计"
+        - [288] AXStaticText expanded=false = "本公众号是博主和汽车电子的行业的工程师们一起交流、探讨、思考的小结，以作为技术交流和沟通的桥梁"
+        - [289] AXGroup expanded=false
+          - [290] AXStaticText expanded=false = "文章：5568篇"
+          - [291] AXStaticText expanded=false = "粉丝：98人"
+        - [292] AXLink expanded=false "关注" url="javascript:void%20(0)"
+          - [293] AXStaticText expanded=false = ""
+          - [294] AXStaticText expanded=false = "关注"
+        - [295] AXLink expanded=false " 私信" url="https://mbb.eet-china.com/home.php?mod=spacecp&ac=pm&op=showmsg&handlekey=showmsg_0&touid=3887903&pmid=0&daterange=2"
+          - [296] AXStaticText expanded=false = ""
+          - [297] AXStaticText expanded=false = " 私信"
+        - [298] AXHeading expanded=false "最近文章" = "2"
+          - [299] AXStaticText expanded=false = "最近文章"
+        - [300] AXGroup subrole=AXApplicationGroup expanded=false
+          - [301] AXGroup expanded=false
+            - [302] AXLink expanded=false "欧洲车市 | 捷克2026年6月：奇瑞系欧萌达与捷途挤进前12" url="https://www.eet-china.com/mp/a513442.html"
+              - [303] AXStaticText expanded=false = "欧洲车市 | 捷克2026年6月：奇瑞系欧萌达与捷途挤进前12"
+          - [304] AXGroup expanded=false
+            - [305] AXLink expanded=false "Arm 和Unity 中国的合作，从游戏到汽车" url="https://www.eet-china.com/mp/a513441.html"
+              - [306] AXStaticText expanded=false = "Arm 和Unity 中国的合作，从游戏到汽车"
+          - [307] AXGroup expanded=false
+            - [308] AXLink expanded=false "美国FCC 封杀中国人形机器人：封得住市场，封不住供应链" url="https://www.eet-china.com/mp/a513440.html"
+              - [309] AXStaticText expanded=false = "美国FCC 封杀中国人形机器人：封得住市场，封不住供应链"
+          - [310] AXGroup expanded=false
+            - [311] AXLink expanded=false "欧洲车市 | 芬兰2026年6月：比亚迪增速553.8%全场最快，中国品牌逆势突围" url="https://www.eet-china.com/mp/a513439.html"
+              - [312] AXStaticText expanded=false = "欧洲车市 | 芬兰2026年6月：比亚迪增速553.8%全场最快，中国品牌逆势突围"
+          - [313] AXGroup expanded=false
+            - [314] AXLink expanded=false "澎程 N90 到底哪些技术是真难做到的？｜课代表总结小米技术发布会" url="https://www.eet-china.com/mp/a513438.html"
+              - [315] AXStaticText expanded=false = "澎程 N90 到底哪些技术是真难做到的？｜课代表总结小米技术发布会"
+        - [316] AXHeading expanded=false "推荐" = "2"
+          - [317] AXStaticText expanded=false = "推荐"
+        - [318] AXGroup subrole=AXApplicationGroup expanded=false
+          - [319] AXGroup expanded=false
+            - [320] AXLink expanded=false "“傻瓜式”高密度电源设计" url="http://pubads.g.doubleclick.net/gampad/clk?id=7185295890&iu=/122049170/TEXT_AD"
+              - [321] AXStaticText expanded=false = "“傻瓜式”高密度电源设计"
+          - [322] AXGroup expanded=false
+            - [323] AXLink expanded=false "告别加班！让你的AI调试效率翻倍！" url="https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.microchip.com.cn/newcommunity/Uploads/202601/6976d130b6b95.pdf&event=3&type=5&host=https://www.eet-china.com&campaign=Microchip_RC_whitepaper06"
+              - [324] AXStaticText expanded=false = "告别加班！让你的AI调试效率翻倍！"
+          - [325] AXGroup expanded=false
+            - [326] AXLink expanded=false "【送京东卡】芯品星期三直播：极海6 套电源方案" url="https://www.eet-china.com/ee-live/entry/Geehy_20261223.html?source=zdguangg"
+              - [327] AXStaticText expanded=false = "【送京东卡】芯品星期三直播：极海6 套电源方案"
+          - [328] AXGroup expanded=false
+            - [329] AXLink expanded=false "电子设计不可或缺的基础模块" url="http://pubads.g.doubleclick.net/gampad/clk?id=7444774972&iu=/122049170/TEXT_AD"
+              - [330] AXStaticText expanded=false = "电子设计不可或缺的基础模块"
+        - [331] AXGroup expanded=false
+          - [332] AXGroup expanded=false
+            - [333] AXStaticText expanded=false = "在线研讨会"
+        - [334] AXGroup subrole=AXApplicationGroup expanded=false
+          - [335] AXGroup expanded=false
+            - [336] AXLink expanded=false url="https://www.eet-china.com/webinars/PI_20261222.html"
+            - [337] AXLink expanded=false "从快充到AI数据中心:高压PowiGaN带来显著优势" url="https://www.eet-china.com/webinars/PI_20261222.html"
+              - [338] AXStaticText expanded=false = "从快充到AI数据中心:高压PowiGaN带来显著优势"
+          - [339] AXGroup expanded=false
+            - [340] AXLink expanded=false url="https://www.eet-china.com/webinars/KSW_20261223.html"
+            - [341] AXLink expanded=false "一仪多用，智测随心——一体化矢量信号多场景复现回放方案" url="https://www.eet-china.com/webinars/KSW_20261223.html"
+              - [342] AXStaticText expanded=false = "一仪多用，智测随心——一体化矢量信号多场景复现回放方案"
+          - [343] AXGroup expanded=false
+            - [344] AXLink expanded=false url="https://www.eet-china.com/webinars/Tektronix_20270112.html"
+            - [345] AXLink expanded=false "从入门到旗舰，探索测量新边界 — 泰克新世代DPO推介会" url="https://www.eet-china.com/webinars/Tektronix_20270112.html"
+              - [346] AXStaticText expanded=false = "从入门到旗舰，探索测量新边界 — 泰克新世代DPO推介会"
+          - [347] AXGroup expanded=false
+            - [348] AXLink expanded=false url="https://www.eet-china.com/webinars/COMSOL_20270113.html"
+            - [349] AXLink expanded=false "多物理场仿真优化半导体制程工艺" url="https://www.eet-china.com/webinars/COMSOL_20270113.html"
+              - [350] AXStaticText expanded=false = "多物理场仿真优化半导体制程工艺"
+        - [351] AXGroup expanded=false
+          - [352] AXGroup expanded=false
+            - [353] AXStaticText expanded=false = "EE直播间"
+        - [354] AXGroup subrole=AXApplicationGroup expanded=false
+          - [355] AXGroup expanded=false = "直播时间：12月23日 15:00"
+            - [356] AXLink expanded=false url="https://www.eet-china.com/ee-live/Geehy_20261223.html"
+            - [357] AXLink expanded=false "芯品星期三 — MCU专场" url="https://www.eet-china.com/ee-live/Geehy_20261223.html"
+              - [358] AXStaticText expanded=false = "芯品星期三 — MCU专场"
+            - [359] AXStaticText expanded=false = "直播时间：12月23日 15:00"
+          - [360] AXGroup expanded=false = "直播时间：01月05日 10:00"
+            - [361] AXLink expanded=false url="https://www.eet-china.com/ee-live/jfvny_20270105.html"
+            - [362] AXLink expanded=false "商业航天晶振的选型和应用" url="https://www.eet-china.com/ee-live/jfvny_20270105.html"
+              - [363] AXStaticText expanded=false = "商业航天晶振的选型和应用"
+            - [364] AXStaticText expanded=false = "直播时间：01月05日 10:00"
+          - [365] AXGroup expanded=false = "直播时间：01月06日 19:30"
+            - [366] AXLink expanded=false url="https://www.eet-china.com/ee-live/Renesas_20270106.html"
+            - [367] AXLink expanded=false "【AI赋能・无限可能 | 2027瑞萨智慧健康线上技术月】第一讲：瑞萨家用医疗健康监测设备方案介绍" url="https://www.eet-china.com/ee-live/Renesas_20270106.html"
+              - [368] AXStaticText expanded=false = "【AI赋能・无限可能 | 2027瑞萨智慧健康线上技术月】第一讲：瑞萨家用医疗健康监测设备方案介绍"
+            - [369] AXStaticText expanded=false = "直播时间：01月06日 19:30"
+          - [370] AXGroup expanded=false = "直播时间：01月07日 10:00"
+            - [371] AXLink expanded=false url="https://www.eet-china.com/ee-live/Keysight_20270107.html"
+            - [372] AXLink expanded=false "是德科技 PCB 材料介电常数测量方法与实操系列一：高频低损耗时代，如何精准测准材料的 Dk 与 Df？" url="https://www.eet-china.com/ee-live/Keysight_20270107.html"
+              - [373] AXStaticText expanded=false = "是德科技 PCB 材料介电常数测量方法与实操系列一：高频低损耗时代，如何精准测准材料的 Dk 与 Df？"
+            - [374] AXStaticText expanded=false = "直播时间：01月07日 10:00"
+        - [375] AXGroup expanded=false
+          - [376] AXStaticText expanded=false = "E聘热招职位"
+        - [377] AXGroup subrole=AXEmptyGroup expanded=false
+        - [378] AXGroup expanded=false
+          - [379] AXStaticText expanded=false = "资料"
+        - [380] AXGroup expanded=false
+          - [381] AXStaticText expanded=false = "文库"
+        - [382] AXGroup expanded=false
+          - [383] AXStaticText expanded=false = "帖子"
+        - [384] AXGroup expanded=false
+          - [385] AXStaticText expanded=false = "博文"
+        - [386] AXGroup subrole=AXApplicationGroup expanded=false
+          - [387] AXGroup expanded=false
+            - [388] AXGroup expanded=false
+              - [389] AXStaticText expanded=false = "1"
+            - [390] AXLink expanded=false "国产替代产品选型" url="https://mbb.eet-china.com/download/322774.html"
+              - [391] AXStaticText expanded=false = "国产替代产品选型"
+          - [392] AXGroup expanded=false
+            - [393] AXGroup expanded=false
+              - [394] AXStaticText expanded=false = "2"
+            - [395] AXLink expanded=false "干货！车载网络入门培训_安森美" url="https://mbb.eet-china.com/download/322798.html"
+              - [396] AXStaticText expanded=false = "干货！车载网络入门培训_安森美"
+          - [397] AXGroup expanded=false
+            - [398] AXGroup expanded=false
+              - [399] AXStaticText expanded=false = "3"
+            - [400] AXLink expanded=false "星闪创为_XSCW63开发板使用手册_Rev1." url="https://mbb.eet-china.com/download/322808.html"
+              - [401] AXStaticText expanded=false = "星闪创为_XSCW63开发板使用手册_Rev1."
+          - [402] AXGroup expanded=false
+            - [403] AXGroup expanded=false
+              - [404] AXStaticText expanded=false = "4"
+            - [405] AXLink expanded=false "星闪创为_XSCW63_COM控制器板使用手册_Rev1.1" url="https://mbb.eet-china.com/download/322810.html"
+              - [406] AXStaticText expanded=false = "星闪创为_XSCW63_COM控制器板使用手册_Rev1.1"
+          - [407] AXGroup expanded=false
+            - [408] AXGroup expanded=false
+              - [409] AXStaticText expanded=false = "5"
+            - [410] AXLink expanded=false "亚马逊 SDWA 认证攻略" url="https://mbb.eet-china.com/download/322775.html"
+              - [411] AXStaticText expanded=false = "亚马逊 SDWA 认证攻略"
+          - [412] AXGroup expanded=false
+            - [413] AXGroup expanded=false
+              - [414] AXStaticText expanded=false = "6"
+            - [415] AXLink expanded=false "AD安装包|工具|资料|文档 免费分享" url="https://mbb.eet-china.com/download/322829.html"
+              - [416] AXStaticText expanded=false = "AD安装包|工具|资料|文档 免费分享"
+          - [417] AXGroup expanded=false
+            - [418] AXGroup expanded=false
+              - [419] AXStaticText expanded=false = "7"
+            - [420] AXLink expanded=false "免费干货！高速 FPD-Link™ 串行器_解串器同轴电缆通道的高级布局优化 指南" url="https://mbb.eet-china.com/download/322782.html"
+              - [421] AXStaticText expanded=false = "免费干货！高速 FPD-Link™ 串行器_解串器同轴电缆通道的高级布局优化 指南"
+          - [422] AXGroup expanded=false
+            - [423] AXGroup expanded=false
+              - [424] AXStaticText expanded=false = "8"
+            - [425] AXLink expanded=false "森美特/SUNMATE SMF5.0A-SMF170A系列 TVS瞬态抑制二极管规格书" url="https://mbb.eet-china.com/download/322827.html"
+              - [426] AXStaticText expanded=false = "森美特/SUNMATE SMF5.0A-SMF170A系列 TVS瞬态抑制二极管规格书"
+          - [427] AXGroup expanded=false
+            - [428] AXGroup expanded=false
+              - [429] AXStaticText expanded=false = "9"
+            - [430] AXLink expanded=false "CPO白皮书" url="https://mbb.eet-china.com/download/322816.html"
+              - [431] AXStaticText expanded=false = "CPO白皮书"
+          - [432] AXGroup expanded=false
+            - [433] AXGroup expanded=false
+              - [434] AXStaticText expanded=false = "10"
+            - [435] AXLink expanded=false "5G专利" url="https://mbb.eet-china.com/download/322815.html"
+              - [436] AXStaticText expanded=false = "5G专利"
+        - [437] AXStaticText expanded=false = "分享到"
+        - [438] AXLink expanded=false "" help="分享到微信" url="javascript:void%20(0)"
+          - [439] AXStaticText expanded=false = ""
+        - [440] AXStaticText expanded=false = "评论"
+        - [441] AXStaticText expanded=false = "0"
+        - [442] AXStaticText expanded=false = "点赞"
+        - [443] AXStaticText expanded=false = ""
+        - [444] AXStaticText expanded=false = "1"
+        - [445] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [446] AXGroup expanded=false
+            - [447] AXLink expanded=false "电子工程专辑" url="https://www.eet-china.com/"
+              - [448] AXStaticText expanded=false = "电子工程专辑"
+            - [449] AXLink expanded=false "电子技术设计" url="https://www.ednchina.com/"
+              - [450] AXStaticText expanded=false = "电子技术设计"
+            - [451] AXLink expanded=false "国际电子商情" url="https://www.esmchina.com/"
+              - [452] AXStaticText expanded=false = "国际电子商情"
+            - [453] AXLink expanded=false "面包板社区" url="https://mbb.eet-china.com/"
+              - [454] AXStaticText expanded=false = "面包板社区"
+          - [455] AXGroup expanded=false
+            - [456] AXStaticText expanded=false = "Copyright © 2000- 2026 eMedia Asia Ltd. All rights reserved. 北京科能广告有限公司深圳分公司 版权所有"
+          - [457] AXLink expanded=false "" url="https://weibo.com/edchina"
+            - [458] AXStaticText expanded=false = ""
+          - [459] AXStaticText expanded=false = ""
+        - [460] AXGroup subrole=AXEmptyGroup expanded=false
+      - [461] AXScrollBar expanded=false = "0"
+  - [462] AXToolbar
+    - [463] AXButton "Seitenleiste einblenden"
+    - [464] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [465] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [466] AXButton "AdGuard for Safari"
+    - [467] AXButton "Seitenmenü"
+    - [468] AXButton "Seite zur Leseliste hinzufügen"
+    - [469] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://www.eet-china.com/mp/a19216.html" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [470] AXButton "Übersetzung verfügbar"
+    - [471] AXButton "Diese Seite neu laden"
+    - [472] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [473] AXButton "hinzufügen" help="Neuer Tab"
+    - [474] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [475] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [476] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [477] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [478] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [479] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [480] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [481] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [482] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [483] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [484] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [485] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [486] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [487] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [488] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [489] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [490] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [491] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [492] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [493] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [494] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [495] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [496] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [497] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [498] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [499] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [500] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [501] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [502] AXRadioButton subrole=AXTabButton valueWritable=false "​BMW 的Head Unit主机-电子工程专辑" = "1" actions=["Tab schließen"]
+      - [503] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [504] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [505] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [506] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [507] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [508] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [509] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [510] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [511] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [512] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [513] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [514] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

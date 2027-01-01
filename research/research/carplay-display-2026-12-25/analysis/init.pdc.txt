@@ -1,0 +1,167 @@
+// callconv: r0 arm32 (r0, r1, r2, r3, stack);
+void method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ (int32_t arg1, int32_t arg2) {
+    push (r4, r5, r6, r7, r8, lr) // X11WindowSystem::init(BaseGraphicSystem<_XDisplay*, unsigned long>*)
+    r6 = r1       // arg2
+    r5 = [0x00015f98] // [0x15f98:4]=0x13790
+    sp -= 0x20
+    r4 = r0       // arg1
+    sym.imp.XInitThreads ()
+    [r4 + 0x120] = r6
+    r0 = sp
+    r5 = pc + r5  // 0x294d8 // section..got
+    [21] -rw- section size 1140 named .got
+    rsym._ZN16LogMessageBufferC1Ev ()
+    rsym._ZN3Log11getInstanceEv ()
+    r6 = r0
+    rsym._ZN3Log11getInstanceEv ()
+    rsym._ZN3Log13getLogContextEv ()
+    r1 = [0x00015f9c] // [0x15f9c:4]=0x7974
+    r7 = r0
+    r2 = var_1ch
+    r0 = var_ch
+    r1 = pc + r1  // 0x1d6e4 // "X11WindowSystem" // str.X11WindowSystem
+    method.std::string.basic_string_char_const__std::allocator_char__const_ ()
+    r1 = [0x00015fa0] // [0x15fa0:4]=0x84ec
+    r0 = sp
+    r1 = pc + r1  // 0x1e26c // "Initialization" // str.Initialization
+    rsym._ZN16LogMessageBufferlsEPKc ()
+    rsym._ZN16LogMessageBuffercvRSoEv ()
+    r1 = r0
+    r0 = sp
+    rsym._ZN16LogMessageBuffer3strERSo ()
+    r3 = r0
+    r1 = r7
+    r0 = r6
+    r2 = var_ch
+    rsym._ZN3Log4infoEPvRKSsS2_ ()
+    r2 = [0x00015fa4] // [0x15fa4:4]=0x450
+    r3 = [var_ch]
+    r6 = [r5 + r2] // 0x29928 // reloc.std::string::_Rep::_S_empty_rep_storage
+    r0 = r3 - 0xc
+    v = r0 - r6
+    if (r0 - r6) {
+        // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15db8(x)
+        r2 = [r5 + [0x00015fb4]]
+        v = r2 - 0
+        if (r2 != 0) {
+            r1 = ~0
+            r3 = r0 + 8
+            dmb sy
+            do {
+                // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15ed4(x)
+                ldrex r2, [r3]
+                ip = r2 + r1
+                strex r2, ip, [r3]
+                v = r2 ^ 0
+            } while (r2 ^ 0);
+            r2 = ip - r1
+            dmb sy
+        } else {
+            // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15eb4(x)
+            r2 = [r3 - 4]
+            r1 = r2 - 1
+            [r3 - 4] = r1
+        }
+        // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15f94(x)
+        v = r2 - 0
+        if (r2 <= 0) {
+            r1 = var_14h
+            std::string::_Rep::_M_destroy (std::allocator<char> const&)
+        }
+    }
+    // CODE XREFS from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15ee4(x), 0x15ef0(x)
+    r0 = sp
+    r7 = r4 + 0xa4
+    rsym._ZN16LogMessageBufferD1Ev ()
+    r0 = r7
+    sym.imp.pthread_mutex_lock ()
+    r2 = [0x00015fa8] // [0x15fa8:4]=0x404
+    r0 = r4 + 0x74
+    r1 = 0
+    r3 = r4
+    r2 = [r5 + r2] // 0x298dc // global.0x298dc
+    sym.imp.pthread_create ()
+    v = r0 - 0
+    if (!(r0 - 0)) {
+        r3 = [r4 + 0x74]
+        r1 = r7
+        r0 = r4 + 0xc0
+        [r4 + 4] = r3
+        sym.imp.pthread_cond_wait ()
+        r0 = r7
+        sym.imp.pthread_mutex_unlock ()
+        r0 = sp
+        rsym._ZN16LogMessageBufferC1Ev ()
+        rsym._ZN3Log11getInstanceEv ()
+        r7 = r0
+        rsym._ZN3Log11getInstanceEv ()
+        rsym._ZN3Log13getLogContextEv ()
+        r1 = [0x00015fac] // [0x15fac:4]=0x78a8
+        r8 = r0
+        r2 = var_18h
+        r0 = var_8h
+        r1 = pc + r1  // 0x1d6e4 // "X11WindowSystem" // str.X11WindowSystem
+        method.std::string.basic_string_char_const__std::allocator_char__const_ ()
+        r1 = [0x00015fb0] // [0x15fb0:4]=0x8430
+        r0 = sp
+        r1 = pc + r1  // 0x1e27c // "Initialization complete success :" // str.Initialization_complete_success_:
+        rsym._ZN16LogMessageBufferlsEPKc ()
+        r1 = (byte) [r4 + 0x59]
+        rsym._ZN16LogMessageBufferlsEb ()
+        r1 = r0
+        r0 = sp
+        rsym._ZN16LogMessageBuffer3strERSo ()
+        r3 = r0
+        r1 = r8
+        r0 = r7
+        r2 = var_8h
+        rsym._ZN3Log4infoEPvRKSsS2_ ()
+        r3 = [var_8h]
+        // DATA XREF from method.X11WindowSystem.configureSurfaceWindow_unsigned_long_ @ 0x1364c(r)
+        r0 = r3 - 0xc
+        v = r6 - r0
+        if (r6 - r0) {
+            // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15e80(x)
+            r2 = [r5 + [0x00015fb4]]
+            v = r2 - 0
+            if (r2 != 0) {
+                r1 = ~0
+                r3 = r0 + 8
+                dmb sy
+                do {
+                    // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15f20(x)
+                    ldrex r2, [r3]
+                    ip = r2 + r1
+                    strex r2, ip, [r3]
+                    v = r2 ^ 0
+                } while (r2 ^ 0);
+                r2 = ip - r1
+                dmb sy
+            } else {
+                // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15f00(x)
+                r2 = [r3 - 4]
+                r1 = r2 - 1
+                [r3 - 4] = r1
+            }
+            // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15f58(x)
+            v = r2 - 0
+            if (r2 <= 0) {
+                r1 = var_10h
+                std::string::_Rep::_M_destroy (std::allocator<char> const&)
+            }
+        }
+        // CODE XREFS from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15f30(x), 0x15f3c(x)
+        r0 = sp
+        rsym._ZN16LogMessageBufferD1Ev ()
+        r0 = (byte) [r4 + 0x59]
+    } else {
+        // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15dec(x)
+        r0 = r7
+        sym.imp.pthread_mutex_unlock ()
+        r0 = 0
+    }
+    // CODE XREF from method.X11WindowSystem.init_BaseGraphicSystem__XDisplay__unsigned_long__ @ 0x15ea4(x)
+    sp += 0x20
+    pop (r4, r5, r6, r7, r8, pc) // r13
+}
+

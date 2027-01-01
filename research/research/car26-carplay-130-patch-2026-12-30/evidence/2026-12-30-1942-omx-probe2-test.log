@@ -1,0 +1,26 @@
+BEFORE_UPTIME=423.95
+HMI=active
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[omxprobe2] OMX_Init -> 0x0
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[omxprobe2] OMX_GetHandle -> 0x0 handle=0x31158
+[omxprobe2] GetState(after get) -> 0x0 state=0x1
+[omxprobe2] GetParameter(VideoInit) -> 0x80001006 nPorts=0 start=0
+[omxprobe2] GetParameter(VideoPortFormat,port=0) -> 0x80001006 size=28 idx=0 comp=0x0 color=0x0
+[omxprobe2] GetParameter(VideoPortFormat,port=1) -> 0x80001006 size=28 idx=0 comp=0x0 color=0x0
+[omxprobe2] GetParameter(portdef,0,loaded) -> 0x80001006 min=0 actual=0 bufsize=0 dir=0
+[omxprobe2] SendCommand(StateSet,Idle) -> 0x80001006
+[omxprobe2] GetState(after idle cmd) -> 0x0 state=0x1
+[omxprobe2] GetParameter(portdef,0,after idle) -> 0x80001006 min=0 actual=0 bufsize=0 dir=0
+[omxprobe2] GetParameter(VideoPortFormat,port=0,after idle) -> 0x80001006 size=28 idx=0 comp=0x0 color=0x0
+[omxprobe2] GetParameter(VideoPortFormat,port=1,after idle) -> 0x80001006 size=28 idx=0 comp=0x0 color=0x0
+[omxprobe2] SendCommand(StateSet,Loaded) -> 0x80001006
+[omxprobe2] GetState(after loaded cmd) -> 0x0 state=0x1
+[omxprobe2] OMX_FreeHandle -> 0x0
+[omxprobe2] OMX_Deinit -> 0x0
+OMXPROBE2_RC=0
+AFTER_UPTIME=424.77
+HMI=active
+CECONN=active
+CLEANED

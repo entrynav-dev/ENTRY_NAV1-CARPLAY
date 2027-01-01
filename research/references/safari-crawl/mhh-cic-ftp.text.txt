@@ -1,0 +1,499 @@
+ MHH Auto
+™
+בּ
+ Guest
+
+
+ Donate
+嘆
+ Rules
+הּ
+ Members
+
+
+ Posts
+
+Welcome to world\'s most trustworthy automotive forum
+To obtain your registration code, please send an email to 
+[email-redacted]
+
+ Latest News:
+BMW F20 2013 manual – ELV fault 8043A2 after VVDI BMW Tool programming
+File Service Portal Open to 10 FREE Testing Solutions
+Hyundai Kona ESCL 81900-G2700 Virgin
+Pcmflash 1.5.0 with 101 modules activated no dongle
+Mercedes-Benz MCM2.1 d-3 A001 446 66 35 Need virginize
+BMW F20 2013 manual – ELV fault 8043A2 after VVDI BMW Tool programming
+File Service Portal Open to 10 FREE Testing Solutions
+Hyundai Kona ESCL 81900-G2700 Virgin
+Pcmflash 1.5.0 with 101 modules activated no dongle
+Mercedes-Benz MCM2.1 d-3 A001 446 66 35 Need virginize
+
+
+MHH AUTO FORUMS.
+
+General Automotive Help & Discussions.
+
+BMW Group BMW, Mini Discussions.
+淪
+
+BMW CIC FTP How to
+Thread Rating:
+89 Vote(s) - 3.03 Average
+1
+2
+3
+4
+5
+ﮏ
+Pages (2):
+1
+2
+
+ﮍ
+BMW CIC FTP How to
+ﮧ
+
+
+mhhtech
+Location Offline
+V.I.P
+Reputation: 
+3,171
+Thanks Given: 324
+Thanks Received: 6481 (198 Posts)
+Posts:  
+399
+  Threads:  
+83
+Joined: Sep 2013
+1
+03-17-2014, 10:53 PM
+I found a solution for cic ftp connection. I don\'t try it, please try and report!
+Don\'t forget thanks + rep if u like it!
+Attached Files
+cic ftp.txt
+
+ 3,114
+
+ 1.55 KB
+ﭫ
+Download
+- VVDI BMW IN SPECIAL PRICE -
+Thanks given by:
+26
+ users
+
+ Reply
+
+andrius1989
+Location Offline
+Senior Member
+Reputation: 
+304
+Thanks Given: 166
+Thanks Received: 528 (71 Posts)
+Posts:  
+253
+  Threads:  
+27
+Joined: Jan 2012
+2
+03-17-2014, 11:17 PM
+not work on new cic, NBT, only cic prior to flashing to ISTA 2.44 may work 
+ and to make manipulation you need root password 
+
+ Reply
+
+mhhtech
+Location Offline
+V.I.P
+Reputation: 
+3,171
+Thanks Given: 324
+Thanks Received: 6481 (198 Posts)
+Posts:  
+399
+  Threads:  
+83
+Joined: Sep 2013
+3
+03-17-2014, 11:28 PM
+(03-17-2014, 11:17 PM)
+andrius1989 Wrote:
+not work on new cic, NBT, only cic prior to flashing to ISTA 2.44 may work 
+ and to make manipulation you need root password 
+Thanks for info
+- VVDI BMW IN SPECIAL PRICE -
+
+ Reply
+
+etechnic
+Location Offline
+Junior Member
+Reputation: 
+11
+Thanks Given: 213
+Thanks Received: 35 (16 Posts)
+Posts:  
+63
+  Threads:  
+4
+Joined: Jun 2011
+4
+09-29-2014, 06:03 PM
+I have the old pass. Looking for a new password. Please help 
+You like please click [Image: 5hkRR] or [Image: jdCbU].
+
+ Reply
+
+etechnic
+Location Offline
+Junior Member
+Reputation: 
+11
+Thanks Given: 213
+Thanks Received: 35 (16 Posts)
+Posts:  
+63
+  Threads:  
+4
+Joined: Jun 2011
+5
+09-29-2014, 09:35 PM
+resolved.
+You like please click [Image: 5hkRR] or [Image: jdCbU].
+
+ Reply
+
+mhhtech
+Location Offline
+V.I.P
+Reputation: 
+3,171
+Thanks Given: 324
+Thanks Received: 6481 (198 Posts)
+Posts:  
+399
+  Threads:  
+83
+Joined: Sep 2013
+6
+10-28-2014, 01:47 PM
+(09-29-2014, 09:35 PM)
+etechnic Wrote:
+resolved.
+Can U share how to can be resolve?
+- VVDI BMW IN SPECIAL PRICE -
+
+ Reply
+
+alex5012
+Location Offline
+Junior Member
+Reputation: 
+496
+Thanks Given: 218
+Thanks Received: 866 (63 Posts)
+Posts:  
+120
+  Threads:  
+8
+Joined: Aug 2014
+7
+05-17-2015, 03:54 AM 
+(This post was last modified: 03-03-2016, 01:26 AM by 
+alex5012
+.)
+(09-29-2014, 06:03 PM)
+etechnic Wrote:
+I have the old pass. Looking for a new password. Please help 
+CIC root
+login: root
+pass: old: cic0803 New: Hm83stN)
+Start Tool32, load CICR.PRG and start the Job "status_get_ipconfig" to find out the IP Address the CIC got from your DHCP server (you need a DHCP Server in your network!).
+In this case, with the adapter, the CIC has a fixed IP address of: 160.48.199.99/198.51.100.128
+So set your PC/Notebook to e.g. 160.48.199.98/198.51.100.128
+Hint:
+I don\'t know why, but I\'m not able to directly download files from the read-only Filesystem in /etc via FTP, but you can get them if you first copy a file via Telnet Console to an other location. (e.g. /tmp or /mnt/hbuser) and retrieve it via FTP from there.
+Let\'s start!
+A summary of that I know so far...
+You can activate all FSC-locked functions by issuing the following commands:
+Code:
+echo "" > /mnt/persistency/00170001.swt
+echo "" > /mnt/persistency/00180001.swt
+echo "" > /mnt/persistency/00190001.swt
+echo "" > /mnt/persistency/001A0001.swt
+echo "" > /mnt/persistency/001B0001.swt
+There is even a ready made script already on the CIC:
+/mnt/persistency/activate_swt.sh
+This script does nothing else than creating the stated, empty files.
+Then reset/restart the CIC and all functions are unlocked (navigation, the map, speech recognition, BMW Apps)
+You can also issue the following command to restart the headunit:
+Code:
+slay HmiMain
+BUT, before you start jumping around: this "hack" only last for 1 restart!
+After activation by these files, the files get deleted, so after a further reboot, navigation, etc. are locked again.
+Flash
+There are 8 partitions in Flash: 0-7
+/dev/fs0p0 ... fs0p7
+1,3,5 and 6 are mounted:
+Code:
+/dev/fs0p1 on /mnt/equalizing
+/dev/fs0p3 on /mnt/EFS_RO
+/dev/fs0p5 on /mnt/HBpersistence
+/dev/fs0p6 on /mnt/logistics
+hint:
+to get the options of a command, just google e.g. "qnx mount" or "qnx flashctl"
+Flash Dump
+At least the CIC does not know the "dd" command, but dumping the flash is still quite easy, just use the "cp" command.
+e.g.:
+Code:
+cp /dev/fs0p6 /mnt/hbuser/tmp/fs0p6_dump.img
+This also works the other way round, so writing a dump back to the flash.
+But please be bloody careful(!!!) with this command, as it can totally brick the CIC if you e.g. overwrite the bootloader!
+Code:
+cp /mnt/hbuser/tmp/fs0p6_dump.img /dev/fs0p6
+HBpersistence
+if /mnt/HBpersistence is missing, it will be recreated from Flash Partition #0.
+see:
+/bin/checkpersistency.sh
+and
+/bin/createHBpersistence.sh
+createHBpersistence.sh:
+Code:
+#!/bin/ksh
+if test ! -d /mnt/HBpersistence || test ! -e /mnt/logistics/v.6 ; then
+if test -e /dev/starter/status ; then
+flashctl -vvvv -p /dev/fs0p0 -F -o 117504K -l 12288K -e -f -n /mnt/HBpersistence
+slay devf-generic
+/sbin/devf-generic -t4 -p400,32 -r -b9 -s0x0,128m,,,,,,1000,20
+waitfor /mnt/HBpersistence 2
+mkdir /mnt/HBpersistence/early
+mkdir /mnt/HBpersistence/normal
+echo "HBpersistence recovery on startup" > /mnt/logistics/v.6 ;
+else
+echo "HBpersistence could not created in Bootloader.";
+fi
+else
+echo "HBpersistence already exists."
+fi
+FSCs and Certificates:
+FSCs are stored in:
+/mnt/HBpersistence/normal/generalPersistencyData_DiagnosticSWTController
+Certs in: /mnt/HBpersistence
+rcert.swt root certificate
+scert.swt FSCS certificate
+fcert.swt SigS certificate
+Backups of the certificates are located in
+/mnt/hbdebug/data01
+/mnt/hbdebug/data02
+/mnt/hbdebug/data03
+(these are overwritten during each SWT activation)
+Thanks given by:
+19
+ users
+
+ Reply
+
+matigdy
+Location Offline
+Junior Member
+Reputation: 
+3
+Thanks Given: 49
+Thanks Received: 15 (11 Posts)
+Posts:  
+72
+  Threads:  
+17
+Joined: Dec 2013
+8
+05-23-2015, 09:27 PM
+Hi alex5012,
+Pleaase for a password for the archive?
+best regards,
+matigdy
+
+ Reply
+
+batje
+Location Offline
+Newbie
+Reputation: 
+0
+Thanks Given: 13
+Thanks Received: 4 (1 Posts)
+Posts:  
+3
+  Threads:  
+0
+Joined: Jul 2017
+9
+02-01-2018, 06:58 AM
+(05-17-2015, 03:54 AM)
+alex5012 Wrote:
+(09-29-2014, 06:03 PM)
+etechnic Wrote:
+I have the old pass. Looking for a new password. Please help 
+CIC root
+login: root
+pass: old: cic0803 New: Hm83stN)
+Start Tool32, load CICR.PRG and start the Job "status_get_ipconfig" to find out the IP Address the CIC got from your DHCP server (you need a DHCP Server in your network!).
+In this case, with the adapter, the CIC has a fixed IP address of: 160.48.199.99/198.51.100.128
+So set your PC/Notebook to e.g. 160.48.199.98/198.51.100.128
+Hint:
+I don\'t know why, but I\'m not able to directly download files from the read-only Filesystem in /etc via FTP, but you can get them if you first copy a file via Telnet Console to an other location. (e.g. /tmp or /mnt/hbuser) and retrieve it via FTP from there.
+Let\'s start!
+A summary of that I know so far...
+You can activate all FSC-locked functions by issuing the following commands:
+Code:
+echo "" > /mnt/persistency/00170001.swt
+echo "" > /mnt/persistency/00180001.swt
+echo "" > /mnt/persistency/00190001.swt
+echo "" > /mnt/persistency/001A0001.swt
+echo "" > /mnt/persistency/001B0001.swt
+There is even a ready made script already on the CIC:
+/mnt/persistency/activate_swt.sh
+This script does nothing else than creating the stated, empty files.
+Then reset/restart the CIC and all functions are unlocked (navigation, the map, speech recognition, BMW Apps)
+You can also issue the following command to restart the headunit:
+Code:
+slay HmiMain
+BUT, before you start jumping around: this "hack" only last for 1 restart!
+After activation by these files, the files get deleted, so after a further reboot, navigation, etc. are locked again.
+Flash
+There are 8 partitions in Flash: 0-7
+/dev/fs0p0 ... fs0p7
+1,3,5 and 6 are mounted:
+Code:
+/dev/fs0p1 on /mnt/equalizing
+/dev/fs0p3 on /mnt/EFS_RO
+/dev/fs0p5 on /mnt/HBpersistence
+/dev/fs0p6 on /mnt/logistics
+hint:
+to get the options of a command, just google e.g. "qnx mount" or "qnx flashctl"
+Flash Dump
+At least the CIC does not know the "dd" command, but dumping the flash is still quite easy, just use the "cp" command.
+e.g.:
+Code:
+cp /dev/fs0p6 /mnt/hbuser/tmp/fs0p6_dump.img
+This also works the other way round, so writing a dump back to the flash.
+But please be bloody careful(!!!) with this command, as it can totally brick the CIC if you e.g. overwrite the bootloader!
+Code:
+cp /mnt/hbuser/tmp/fs0p6_dump.img /dev/fs0p6
+HBpersistence
+if /mnt/HBpersistence is missing, it will be recreated from Flash Partition #0.
+see:
+/bin/checkpersistency.sh
+and
+/bin/createHBpersistence.sh
+createHBpersistence.sh:
+Code:
+#!/bin/ksh
+if test ! -d /mnt/HBpersistence || test ! -e /mnt/logistics/v.6 ; then
+if test -e /dev/starter/status ; then
+flashctl -vvvv -p /dev/fs0p0 -F -o 117504K -l 12288K -e -f -n /mnt/HBpersistence
+slay devf-generic
+/sbin/devf-generic -t4 -p400,32 -r -b9 -s0x0,128m,,,,,,1000,20
+waitfor /mnt/HBpersistence 2
+mkdir /mnt/HBpersistence/early
+mkdir /mnt/HBpersistence/normal
+echo "HBpersistence recovery on startup" > /mnt/logistics/v.6 ;
+else
+echo "HBpersistence could not created in Bootloader.";
+fi
+else
+echo "HBpersistence already exists."
+fi
+FSCs and Certificates:
+FSCs are stored in:
+/mnt/HBpersistence/normal/generalPersistencyData_DiagnosticSWTController
+Certs in: /mnt/HBpersistence
+rcert.swt root certificate
+scert.swt FSCS certificate
+fcert.swt SigS certificate
+Backups of the certificates are located in
+/mnt/hbdebug/data01
+/mnt/hbdebug/data02
+/mnt/hbdebug/data03
+(these are overwritten during each SWT activation)
+Sorry for reviving this thread but i\'m currently exploring a CIC MID (Business, Motion maps) from a 2010 e90.
+Dude, your knowledge is blowing my mind 
+Thanks a million times for sharing it 
+I have a few questions for you..
+First off, how did you get to know this stuff?
+From experimenting or from info gathered around on the interwebs? 
+So just to be clear, if i copy the diagnosticSWTcontroller file to my computer over telnet or ftp it does contains all my FSC\'s for nav enabler, bmw apps,... ?
+And if i copy the r, s, and fcert over i have the certificate for importing and activating those fsc\'s, right?
+How would i import them back into the headunit and get them activated properly in case something gets messed up from playing around with it ( which i totally plan on doing)? 
+I\'m very comfortable with tools like esys and tool32, i do a lot of coding on Fxx cars and have activated some FSC\'s on them too. Thing is E-Sys doesn\'t work on Exx CIC HU\'s, or does it?
+I already extracted the 1B FSC from it for a nav update, went fine though.
+Now i would like to know what the other possible FSC AppID\'s are that may live inside one of these CIC\'s and how to import and activate them without using ISTA/P (Since i don\'t have an ICOM yet + the DiagnosticSWTcontroller file isn\'t exactly a .FSC file ready to be imported 
+ )
+Also some of the earlier Business CIC\'s had an 8gb NAND and no HDD.
+That\'s the whole reason why so many people got into a disaster when updating their nav\'s to 2015-2 back then.
+The update would exceed the maximum available free space on the NAND and your CIC would be screwed up after first reboot.
+This was fixed in 2016 though, or so i believe, by reducing the update size.
+Anyway some people back then were reporting that if you wiped the old nav map data off of the nand, and then install the "problematic" 2015-2 update, it would have enough free space by using this method, thus not permanently crashing.
+So since the "how to do just that" was never mentioned somewhere on the internet that i could find myself, my question to you is how do you wipe the map data completely off of the nand and perform a \'clean install\' after the wipe?
+Also, if you\'ve got any other info other then what you already provided could you please share it here?
+I love tinkering with this kind of stuff 
+Your help is sooooooo much appreciated man!
+Thanks!
+
+ Reply
+ﮏ
+Pages (2):
+1
+2
+
+ﮍ
+Possibly Related Threads…
+BMW F20 2013 manual – ELV fault 8043A2 after VVDI BMW Tool programming
+Author: 
+NicolaTeam90
+Replies: 
+0
+Views: 1
+Last Post
+ by
+NicolaTeam90
+Less than 1 minute ago
+CIC ECE HDD IMAGE - MEGA
+Author: 
+elthox
+Replies: 
+18
+Views: 11,325
+Last Post
+ by 
+WhooKnew
+12-12-2026, 12:40 PM
+Users browsing this thread: 1 Guest(s)
+
+Useful Links
+
+ Lite (Archive) Mode
+
+ RSS Syndication
+
+ Help
+Disclaimer
+The contents of this forum are for experimental & educational purposes only. As such, it is not acceptable whatsoever to publish any software that is bound by any legal restriction. Member/s doing such will be membership revoked. MHH Auto greatly appreciates the cooperation from members on this critical issue. MHH is incompatible with Internet explorer!
+Contact Us
+
+
+
+
+This site is protected by reCAPTCHA and the Google
+Privacy Policy
+ and 
+Terms of Service
+ apply.
+© 2010-2026 
+MHH AUTO
+. All rights reserved.
+Powered By 
+MyBB
+, Concept: Rabih H.

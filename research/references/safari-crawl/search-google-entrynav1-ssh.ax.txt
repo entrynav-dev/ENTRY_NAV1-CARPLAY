@@ -1,0 +1,395 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "\"EntryNav1\" SSH OR root OR \"DUB-E100\" - Google Suche" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99662"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "\"EntryNav1\" SSH OR root OR \"DUB-E100\" - Google Suche" url="https://www.google.com/search?client=safari&rls=en&q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&ie=UTF-8&oe=UTF-8"
+        - [3] AXLink expanded=false "Zu den Hauptinhalten springen"
+          - [4] AXStaticText expanded=false = "Zu den Hauptinhalten springen"
+        - [5] AXLink expanded=false "Hilfe zur Barrierefreiheit" url="https://support.google.com/websearch/answer/181196?hl=de"
+          - [6] AXStaticText expanded=false = "Hilfe zur Barrierefreiheit"
+        - [7] AXButton expanded=false "Seitenleiste öffnen"
+        - [8] AXButton expanded=false "Neuer Thread"
+        - [9] AXButton expanded=false "Einstellungen"
+        - [10] AXGroup expanded=false
+          - [11] AXLink expanded=false "Weiter zur Google‑Startseite" url="https://www.google.com/webhp?hl=de&ictx=0&sa=X&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQPHoECAcQBA"
+        - [12] AXGroup subrole=AXLandmarkSearch expanded=false
+          - [13] AXGroup expanded=false
+            - [14] AXGroup expanded=false
+              - [15] AXGroup subrole=AXEmptyGroup expanded=false
+              - [16] AXGroup subrole=AXEmptyGroup expanded=false
+          - [17] AXGroup subrole=AXEmptyGroup expanded=false
+          - [18] AXComboBox expanded=false valueWritable=true selectionWritable=true "Suche" = "\"EntryNav1\" SSH OR root OR \"DUB-E100\"" selection=[0,0]
+            - [19] AXGroup expanded=false
+              - [20] AXStaticText expanded=false = "\"EntryNav1\" SSH OR root OR \"DUB-E100\""
+            - [21] AXUnknown expanded=false
+              - [22] AXGroup subrole=AXEmptyGroup expanded=false
+              - [23] AXUnknown expanded=false
+          - [24] AXButton expanded=false "Löschen"
+          - [25] AXButton expanded=false "Sprachsuche"
+          - [26] AXButton expanded=false "Suche anhand von Bildern"
+          - [27] AXGroup subrole=AXEmptyGroup expanded=false
+          - [28] AXGroup subrole=AXEmptyGroup expanded=false
+          - [29] AXGroup subrole=AXEmptyGroup expanded=false
+        - [30] AXButton expanded=false "Teilen"
+        - [31] AXGroup expanded=false
+          - [32] AXGroup expanded=false
+            - [33] AXButton expanded=false "Google-Apps"
+        - [34] AXPopUpButton expanded=false "Google-Konto: Operator FPV ([email-redacted])"
+        - [35] AXGroup subrole=AXLandmarkNavigation expanded=false
+          - [36] AXGroup expanded=false
+            - [37] AXList subrole=AXContentList expanded=false
+              - [38] AXGroup expanded=false
+                - [39] AXLink expanded=false "KI‑Modus" url="https://www.google.com/search?q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q%3A1797773554414&udm=50&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQ2J8OegQIFhAD&atvm=2"
+                  - [40] AXStaticText expanded=false = "KI‑Modus"
+              - [41] AXGroup expanded=false
+                - AXLink disabled expanded=false "Alle"
+                  - AXGroup disabled expanded=false
+                    - AXStaticText disabled expanded=false = "Alle"
+              - [42] AXGroup expanded=false
+                - [43] AXLink expanded=false "Bilder" url="https://www.google.com/search?client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&udm=2&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&sa=X&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQtKgLegQIGxAB"
+                  - [44] AXStaticText expanded=false = "Bilder"
+              - [45] AXGroup expanded=false
+                - [46] AXLink expanded=false "Videos" url="https://www.google.com/search?client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&udm=vids&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&sa=X&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQtKgLegQIHBAB"
+                  - [47] AXStaticText expanded=false = "Videos"
+              - [48] AXGroup expanded=false
+                - [49] AXLink expanded=false "Kurze Videos" url="https://www.google.com/search?client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&udm=short_vids&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&sa=X&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQs6gLegQIGRAB"
+                  - [50] AXStaticText expanded=false = "Kurze Videos"
+              - [51] AXGroup expanded=false
+                - [52] AXLink expanded=false "News" url="https://www.google.com/search?client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&tbm=nws&source=lnms&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&sa=X&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQ0pQJegQIGhAB"
+                  - [53] AXStaticText expanded=false = "News"
+              - [54] AXGroup expanded=false
+                - [55] AXLink expanded=false "Web" url="https://www.google.com/search?client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&udm=web&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&sa=X&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQs6gLegQIGBAB"
+                  - [56] AXStaticText expanded=false = "Web"
+              - [57] AXGroup expanded=false
+                - [58] AXButton expanded=false "Weitere Filter"
+            - [59] AXButton expanded=false "Suchfilter"
+            - [60] AXGroup subrole=AXEmptyGroup expanded=false
+          - [61] AXGroup subrole=AXEmptyGroup expanded=false
+          - [62] AXGroup subrole=AXEmptyGroup expanded=false
+        - [63] AXGroup subrole=AXEmptyGroup expanded=false
+        - [64] AXHeading expanded=false "Suchergebnisse" = "1"
+          - [65] AXStaticText expanded=false = "Suchergebnisse"
+        - [66] AXGroup subrole=AXEmptyGroup expanded=false
+        - [67] AXGroup subrole=AXLandmarkMain expanded=false
+          - [68] AXHeading expanded=false "Web results" = "2"
+            - [69] AXStaticText expanded=false = "Web results"
+          - [70] AXLink expanded=false "NBT enable SSH Telnet via OBD\n\nCarTechnoloGY https://cartechnology.co.uk › sho..." url="https://cartechnology.co.uk/showthread.php?tid=80075&page=2"
+            - [71] AXHeading expanded=false "NBT enable SSH Telnet via OBD" = "3"
+              - [72] AXStaticText expanded=false = "NBT enable SSH Telnet via OBD"
+            - [73] AXStaticText expanded=false = "CarTechnoloGY"
+            - [74] AXStaticText subrole=AXCiteStyleGroup expanded=false = "https://cartechnology.co.uk › sho..."
+          - [75] AXStaticText expanded=false = "·"
+          - [76] AXLink expanded=false "Diese Seite übersetzen" url="https://translate.google.com/translate?u=https://cartechnology.co.uk/showthread.php?tid%3D80075%26page%3D2&hl=de&sl=en&tl=de&client=search"
+            - [77] AXStaticText expanded=false = "Diese Seite übersetzen"
+          - [78] AXGroup expanded=false
+            - [79] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [80] AXStaticText expanded=false = "16.06.2023"
+          - [81] AXStaticText expanded=false = " — "
+          - [82] AXStaticText expanded=false = "... "
+          - [83] AXStaticText expanded=false = "SSH"
+          - [84] AXStaticText expanded=false = " Telnet on "
+          - [85] AXStaticText expanded=false = "entrynav1"
+          - [86] AXStaticText expanded=false = "? It\'s already open in BOLO, but like in CIC, you need "
+          - [87] AXStaticText expanded=false = "DUB-E100"
+          - [88] AXStaticText expanded=false = ". Quote this message in a reply. •. 2 hours ago,. Post ..."
+          - [89] AXGroup expanded=false
+            - [90] AXLink expanded=false "NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2" url="https://cartechnology.co.uk/showthread.php?tid=59090&page=2"
+              - [91] AXStaticText expanded=false = "NBT, NBTevo, "
+              - [92] AXStaticText expanded=false = "EntryNav1"
+              - [93] AXStaticText expanded=false = ",EntryNav2 ToolKit Reader v2.2"
+          - [94] AXGroup expanded=false
+            - [95] AXStaticText expanded=false = "8 Posts"
+          - [96] AXGroup expanded=false
+            - [97] AXStaticText expanded=false = "17. Jan. 2022"
+          - [98] AXGroup expanded=false
+            - [99] AXLink expanded=false "NBT EVO provisioning data file - CarTechnoloGY" url="https://cartechnology.co.uk/showthread.php?tid=59669"
+              - [100] AXStaticText expanded=false = "NBT EVO provisioning data file - CarTechnoloGY"
+          - [101] AXGroup expanded=false
+            - [102] AXStaticText expanded=false = "4 Posts"
+          - [103] AXGroup expanded=false
+            - [104] AXStaticText expanded=false = "25. Jan. 2022"
+          - [105] AXGroup expanded=false
+            - [106] AXLink expanded=false "Weitere Ergebnisse von cartechnology.co.uk" url="https://www.google.com/search?q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22+site:cartechnology.co.uk&client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&sa=X&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQrQIoAnoECB8QAw"
+              - [107] AXStaticText expanded=false = "Weitere Ergebnisse von cartechnology.co.uk"
+          - [108] AXGroup subrole=AXEmptyGroup expanded=false
+          - [109] AXGroup subrole=AXEmptyGroup expanded=false
+          - [110] AXLink expanded=false "Help with BMW EntryNav 1 and embedded Linux\n\nReddit · r/hardwarehacking vor 2 Wochen" url="https://www.reddit.com/r/hardwarehacking/comments/1ycdz28/bmw_entrynav_1_magneti_marelli_looking_for_help/"
+            - [111] AXHeading expanded=false "Help with BMW EntryNav 1 and embedded Linux" = "3"
+              - [112] AXStaticText expanded=false = "Help with BMW EntryNav 1 and embedded Linux"
+            - [113] AXStaticText expanded=false = "Reddit · r/hardwarehacking"
+            - [114] AXStaticText subrole=AXCiteStyleGroup expanded=false = "vor 2 Wochen"
+          - [115] AXGroup expanded=false
+            - [116] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [117] AXStaticText expanded=false = "Updating maps on the "
+          - [118] AXStaticText expanded=false = "EntryNav1"
+          - [119] AXStaticText expanded=false = " head unit. 4. 0. BMW EntryNav 1 ... Bmw Entrynav Evo "
+          - [120] AXStaticText expanded=false = "Ssh"
+          - [121] AXStaticText expanded=false = " and"
+          - [122] AXStaticText expanded=false = "Root"
+          - [123] AXStaticText expanded=false = ". 2. 10. How do you hypermile an EV? r ..."
+          - [124] AXGroup expanded=false
+            - [125] AXLink expanded=false "Wired carplay for BMW Entryna2 / EntryEvo with no ..." url="https://www.reddit.com/r/CarHacking/comments/1yj6161/wired_carplay_for_bmw_entryna2_entryevo_with_no/"
+              - [126] AXStaticText expanded=false = "Wired carplay for BMW Entryna2 / EntryEvo with no ..."
+          - [127] AXGroup expanded=false
+            - [128] AXStaticText expanded=false = "2 Posts"
+          - [129] AXGroup expanded=false
+            - [130] AXStaticText expanded=false = "13. Dez. 2026"
+          - [131] AXGroup expanded=false
+            - [132] AXLink expanded=false "Just, wow.. Carplay stock : r/F30 - Reddit" url="https://www.reddit.com/r/F30/comments/1yneyxc/just_wow_carplay_stock/"
+              - [133] AXStaticText expanded=false = "Just, wow.. Carplay stock : r/F30 - Reddit"
+          - [134] AXGroup expanded=false
+            - [135] AXStaticText expanded=false = "28 Posts"
+          - [136] AXGroup expanded=false
+            - [137] AXStaticText expanded=false = "17. Dez. 2026"
+          - [138] AXGroup expanded=false
+            - [139] AXLink expanded=false "Weitere Ergebnisse von www.reddit.com" url="https://www.google.com/search?q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22+site:www.reddit.com&client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&sa=X&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQrQIoAnoECCMQAw"
+              - [140] AXStaticText expanded=false = "Weitere Ergebnisse von www.reddit.com"
+          - [141] AXGroup subrole=AXEmptyGroup expanded=false
+          - [142] AXLink expanded=false "Nbt Evo Bmw - Niska cena na Allegro\n\nAllegro https://allegro.pl › listing" url="https://allegro.pl/listing?string=nbt%20evo%20bmw&p=3&srsltid=AY6E961W-WzOSRgAwv6NTngY57lHAJF4eXZY4zU135cseA78h3WAdh2F"
+            - [143] AXHeading expanded=false "Nbt Evo Bmw - Niska cena na Allegro" = "3"
+              - [144] AXStaticText expanded=false = "Nbt Evo Bmw - Niska cena na Allegro"
+            - [145] AXStaticText expanded=false = "Allegro"
+            - [146] AXStaticText subrole=AXCiteStyleGroup expanded=false = "https://allegro.pl › listing"
+          - [147] AXStaticText expanded=false = "·"
+          - [148] AXLink expanded=false "Diese Seite übersetzen" url="https://translate.google.com/translate?u=https://allegro.pl/listing?string%3Dnbt%2520evo%2520bmw%26p%3D3&hl=de&sl=pl&tl=de&client=search"
+            - [149] AXStaticText expanded=false = "Diese Seite übersetzen"
+          - [150] AXGroup expanded=false
+            - [151] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [152] AXStaticText expanded=false = "Nbt Evo Bmw Zróżnicowany zbiór ofert, najlepsze ceny i promocje. Wejdź i znajdź to, czego szukasz!"
+          - [153] AXGroup subrole=AXEmptyGroup expanded=false
+          - [154] AXLink expanded=false "NBT, NBTevo, EntryNav1, EntryNav2 FlashXTool Reader v8 | BMW ...\n\nbimmerfest.com https://www.bimmerfest.com › n..." url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/?tl=de"
+            - [155] AXHeading expanded=false "NBT, NBTevo, EntryNav1, EntryNav2 FlashXTool Reader v8 | BMW ..." = "3"
+              - [156] AXStaticText expanded=false = "NBT, NBTevo, EntryNav1, EntryNav2 FlashXTool Reader v8 | BMW ..."
+            - [157] AXStaticText expanded=false = "bimmerfest.com"
+            - [158] AXStaticText subrole=AXCiteStyleGroup expanded=false = "https://www.bimmerfest.com › n..."
+          - [159] AXStaticText expanded=false = "·"
+          - [160] AXLink expanded=false "Diese Seite übersetzen" url="https://translate.google.com/translate?u=https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/?tl%3Dde&hl=de&sl=en&tl=de&client=search"
+            - [161] AXStaticText expanded=false = "Diese Seite übersetzen"
+          - [162] AXGroup expanded=false
+            - [163] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [164] AXStaticText expanded=false = "NBT, NBTevo, "
+          - [165] AXStaticText expanded=false = "EntryNav1"
+          - [166] AXStaticText expanded=false = ", EntryNav2 FlashXTool Reader v8 ... RAM-Speicher (2 GB RAM für id4 und 4 GB RAM für id6). FSC-Status. Einheitsversion - aktuelles i-Level ..."
+          - [167] AXGroup subrole=AXEmptyGroup expanded=false
+          - [168] AXLink expanded=false "NBTevo flash with an OABR cable\n\nFlashXCode https://flashxcode.com › guides" url="https://flashxcode.com/guides/nbtevo-flash-oabr-cable"
+            - [169] AXHeading expanded=false "NBTevo flash with an OABR cable" = "3"
+              - [170] AXStaticText expanded=false = "NBTevo flash with an OABR cable"
+            - [171] AXStaticText expanded=false = "FlashXCode"
+            - [172] AXStaticText subrole=AXCiteStyleGroup expanded=false = "https://flashxcode.com › guides"
+          - [173] AXStaticText expanded=false = "·"
+          - [174] AXLink expanded=false "Diese Seite übersetzen" url="https://translate.google.com/translate?u=https://flashxcode.com/guides/nbtevo-flash-oabr-cable&hl=de&sl=en&tl=de&client=search"
+            - [175] AXStaticText expanded=false = "Diese Seite übersetzen"
+          - [176] AXGroup expanded=false
+            - [177] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [178] AXStaticText expanded=false = "The bench-style setup we use to flash an NBTevo unit through its OABR port — for retrofits from CIC, NBT, "
+          - [179] AXStaticText expanded=false = "EntryNav1"
+          - [180] AXStaticText expanded=false = " ... Open "
+          - [181] AXStaticText expanded=false = "SSH"
+          - [182] AXStaticText expanded=false = " on Units CarPlay & Android Auto ..."
+          - [183] AXGroup subrole=AXEmptyGroup expanded=false
+          - [184] AXLink expanded=false "6UF to 6UM ,Activate map function for the enrtynav2\n\nminif56.com https://www.minif56.com › thre..." url="https://www.minif56.com/threads/6uf-to-6um-activate-map-function-for-the-enrtynav2.97542/"
+            - [185] AXHeading expanded=false "6UF to 6UM ,Activate map function for the enrtynav2" = "3"
+              - [186] AXStaticText expanded=false = "6UF to 6UM ,Activate map function for the enrtynav2"
+            - [187] AXStaticText expanded=false = "minif56.com"
+            - [188] AXStaticText subrole=AXCiteStyleGroup expanded=false = "https://www.minif56.com › thre..."
+          - [189] AXStaticText expanded=false = "·"
+          - [190] AXLink expanded=false "Diese Seite übersetzen" url="https://translate.google.com/translate?u=https://www.minif56.com/threads/6uf-to-6um-activate-map-function-for-the-enrtynav2.97542/&hl=de&sl=en&tl=de&client=search"
+            - [191] AXStaticText expanded=false = "Diese Seite übersetzen"
+          - [192] AXGroup expanded=false
+            - [193] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [194] AXStaticText expanded=false = "17.10.2024"
+          - [195] AXStaticText expanded=false = " — "
+          - [196] AXStaticText expanded=false = "In order to activate navigation in these cars, you\'d need to swap the headunit with one that supports navigation. Is this your experience well?"
+          - [197] AXGroup subrole=AXEmptyGroup expanded=false
+          - [198] AXLink expanded=false "Install Android Auto and Apple CarPlay on BMW EntryNav2\n\nFacebook · BMW Coding 8 Kommentare · vor 5 Tagen" url="https://www.facebook.com/groups/2343863769065838/posts/29462797323412449/"
+            - [199] AXHeading expanded=false "Install Android Auto and Apple CarPlay on BMW EntryNav2" = "3"
+              - [200] AXStaticText expanded=false = "Install Android Auto and Apple CarPlay on BMW EntryNav2"
+            - [201] AXStaticText expanded=false = "Facebook · BMW Coding"
+            - [202] AXStaticText subrole=AXCiteStyleGroup expanded=false = "8 Kommentare · vor 5 Tagen"
+          - [203] AXGroup expanded=false
+            - [204] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [205] AXStaticText expanded=false = "Do you have solution for "
+          - [206] AXStaticText expanded=false = "entrynav1"
+          - [207] AXStaticText expanded=false = "? 4h. Alberto Aloisi."
+          - [208] AXLink expanded=false "Apple CarPlay on a BMW with the NBT head unit, installed ...\n\nInstagram · esysmax Ca. 2410 „Gefällt mir“-Angaben · vor 2 Tagen" url="https://www.instagram.com/reel/DhFJ4MqO88A/"
+            - [209] AXHeading expanded=false "Apple CarPlay on a BMW with the NBT head unit, installed ..." = "3"
+              - [210] AXStaticText expanded=false = "Apple CarPlay on a BMW with the NBT head unit, installed ..."
+            - [211] AXStaticText expanded=false = "Instagram · esysmax"
+            - [212] AXStaticText subrole=AXCiteStyleGroup expanded=false = "Ca. 2410 „Gefällt mir“-Angaben · vor 2 Tagen"
+          - [213] AXGroup expanded=false
+            - [214] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [215] AXLink expanded=false "Apple CarPlay on a BMW with the NBT head unit, installed ... von E-Sys MAX | BMW coding auf Instagram. Auf Instagram wiedergeben. 1:23" url="https://www.instagram.com/reel/DhFJ4MqO88A/"
+          - [216] AXStaticText expanded=false = "... "
+          - [217] AXStaticText expanded=false = "SSH"
+          - [218] AXStaticText expanded=false = " permanent Step 4: Install CarPlay + Android Auto, the head unit ... Can i do it on "
+          - [219] AXStaticText expanded=false = "Entrynav1"
+          - [220] AXStaticText expanded=false = "? unlicensed.my. Whoever found this code ..."
+          - [221] AXGroup subrole=AXEmptyGroup expanded=false
+          - [222] AXHeading expanded=false "Bilder" = "2"
+            - [223] AXStaticText expanded=false = "Bilder"
+          - [224] AXLink expanded=false "Apple CarPlay on a BMW with the NBT head unit, installed with one free app. Every step, filmed on a real F 10. Step 1: Download NBT CarPlay (free and open source), Step 2: Prepare an empty USB stick ... Instagram" url="https://www.instagram.com/reel/DhFJ4MqO88A/"
+          - [225] AXButton expanded=false "Apple CarPlay on a BMW with the NBT head unit, installed with one free app. Every step, filmed on a real F 10. Step 1: Download NBT CarPlay (free and open source), Step 2: Prepare an empty USB stick ... vor 2 Tagen"
+          - [226] AXGroup expanded=false
+            - [227] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [228] AXLink expanded=false "✅️ Hoy traemos una pequeña actualización. Hemos incluido ... Facebook" url="https://www.facebook.com/61595741378786/posts/%EF%B8%8F-hoy-traemos-una-peque%C3%B1a-actualizaci%C3%B3n-hemos-incluido-en-la-pagina-web-la-apert/122116211043524712/"
+          - [229] AXButton expanded=false "✅️ Hoy traemos una pequeña actualización. Hemos incluido ..."
+          - [230] AXGroup expanded=false
+            - [231] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [232] AXLink expanded=false "Apple CarPlay activation on BMW NBT Professional 🍏 Original ... Instagram" url="https://www.instagram.com/reel/DgstT-zsjgN/"
+          - [233] AXButton expanded=false "Apple CarPlay activation on BMW NBT Professional 🍏 Original ..."
+          - [234] AXGroup expanded=false
+            - [235] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [236] AXGroup subrole=AXEmptyGroup expanded=false
+          - [237] AXGroup subrole=AXEmptyGroup expanded=false
+          - [238] AXGroup subrole=AXEmptyGroup expanded=false
+          - [239] AXGroup subrole=AXEmptyGroup expanded=false
+          - [240] AXGroup subrole=AXEmptyGroup expanded=false
+          - [241] AXGroup subrole=AXEmptyGroup expanded=false
+          - [242] AXButton expanded=false "Mehr Bilder anzeigen"
+          - [243] AXGroup subrole=AXEmptyGroup expanded=false
+          - [244] AXHeading expanded=false "Результаты поиска" = "2"
+            - [245] AXStaticText expanded=false = "Результаты поиска"
+          - [246] AXLink expanded=false "Linux-магитола. Попытки решить \"машинку\" - BMW\n\nDRIVE2.RU https://www.drive2.ru › ..." url="https://www.drive2.ru/l/749113490874049803/"
+            - [247] AXHeading expanded=false "Linux-магитола. Попытки решить \"машинку\" - BMW" = "3"
+              - [248] AXStaticText expanded=false = "Linux-магитола. Попытки решить \"машинку\" - BMW"
+            - [249] AXStaticText expanded=false = "DRIVE2.RU"
+            - [250] AXStaticText subrole=AXCiteStyleGroup expanded=false = "https://www.drive2.ru › ..."
+          - [251] AXStaticText expanded=false = "·"
+          - [252] AXLink expanded=false "Diese Seite übersetzen" url="https://translate.google.com/translate?u=https://www.drive2.ru/l/749113490874049803/&hl=de&sl=ru&tl=de&client=search"
+            - [253] AXStaticText expanded=false = "Diese Seite übersetzen"
+          - [254] AXGroup expanded=false
+            - [255] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [256] AXStaticText expanded=false = "28.11.2026"
+          - [257] AXStaticText expanded=false = " — "
+          - [258] AXStaticText expanded=false = "На базе имеем "
+          - [259] AXStaticText expanded=false = "entrynav1"
+          - [260] AXStaticText expanded=false = " с уже присутствующей блютуз музыкой и громкой связью. ... "
+          - [261] AXStaticText expanded=false = "ssh"
+          - [262] AXStaticText expanded=false = " поменять картинку в самом линуксе. А вот с этой машинкой ..."
+          - [263] AXGroup subrole=AXEmptyGroup expanded=false
+          - [264] AXGroup subrole=AXEmptyGroup expanded=false
+          - [265] AXGroup subrole=AXEmptyGroup expanded=false
+          - [266] AXGroup subrole=AXLandmarkNavigation expanded=false
+            - [267] AXHeading expanded=false "Seitennavigation" = "1"
+              - [268] AXStaticText expanded=false = "Seitennavigation"
+            - [269] AXStaticText expanded=false = "1"
+            - [270] AXLink expanded=false "Seite 2" url="https://www.google.com/search?q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&ei=8tgna73xGO2Exc8P6bjXqAM&start=10&sa=N&sstk=AYl2yk9nuT6Ye-Tn9vvUs3QkwkGZ9m6MyUpwSN7bn1rWZFdJC7iuOw8F1hXUpcJiJGJvjwLxC035cL-A0zHbiDdYlj5VUSQl17ARWA&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQ8tMDegQILhAE"
+              - [271] AXStaticText expanded=false = "2"
+            - [272] AXLink expanded=false "Seite 3" url="https://www.google.com/search?q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&ei=8tgna73xGO2Exc8P6bjXqAM&start=20&sa=N&sstk=AYl2yk9nuT6Ye-Tn9vvUs3QkwkGZ9m6MyUpwSN7bn1rWZFdJC7iuOw8F1hXUpcJiJGJvjwLxC035cL-A0zHbiDdYlj5VUSQl17ARWA&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQ8tMDegQILhAG"
+              - [273] AXStaticText expanded=false = "3"
+            - [274] AXLink expanded=false "Seite 4" url="https://www.google.com/search?q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&ei=8tgna73xGO2Exc8P6bjXqAM&start=30&sa=N&sstk=AYl2yk9nuT6Ye-Tn9vvUs3QkwkGZ9m6MyUpwSN7bn1rWZFdJC7iuOw8F1hXUpcJiJGJvjwLxC035cL-A0zHbiDdYlj5VUSQl17ARWA&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQ8tMDegQILhAI"
+              - [275] AXStaticText expanded=false = "4"
+            - [276] AXLink expanded=false "Seite 5" url="https://www.google.com/search?q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&ei=8tgna73xGO2Exc8P6bjXqAM&start=40&sa=N&sstk=AYl2yk9nuT6Ye-Tn9vvUs3QkwkGZ9m6MyUpwSN7bn1rWZFdJC7iuOw8F1hXUpcJiJGJvjwLxC035cL-A0zHbiDdYlj5VUSQl17ARWA&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQ8tMDegQILhAK"
+              - [277] AXStaticText expanded=false = "5"
+            - [278] AXHeading expanded=false "Weiter" = "2"
+              - [279] AXLink expanded=false "Weiter" url="https://www.google.com/search?q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&client=safari&hs=VDYW&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414&ei=8tgna73xGO2Exc8P6bjXqAM&start=10&sa=N&sstk=AYl2yk9nuT6Ye-Tn9vvUs3QkwkGZ9m6MyUpwSN7bn1rWZFdJC7iuOw8F1hXUpcJiJGJvjwLxC035cL-A0zHbiDdYlj5VUSQl17ARWA&ved=2ahUKEwi9suOwjOKYAxVtQvEDHWncFTUQ8NMDegQILhAM"
+                - [280] AXStaticText expanded=false = "Weiter"
+          - [281] AXGroup subrole=AXEmptyGroup expanded=false
+          - [282] AXGroup subrole=AXEmptyGroup expanded=false
+          - [283] AXGroup subrole=AXEmptyGroup expanded=false
+        - [284] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [285] AXHeading expanded=false "Fußzeilenlinks" = "1"
+            - [286] AXStaticText expanded=false = "Fußzeilenlinks"
+          - [287] AXStaticText expanded=false = "Ergebnisse sind personalisiert"
+          - [288] AXStaticText expanded=false = "-"
+          - [289] AXLink expanded=false "Ohne Personalisierung ausprobieren" url="https://www.google.com/search?client=safari&rls=en&q=%22EntryNav1%22+SSH+OR+root+OR+%22DUB-E100%22&ie=UTF-8&oe=UTF-8&peek_pws=0&sxsrf=AKL5yDh3f9aBKzZ8le1yfX4jjyAu-3UI2Q:1797773554414"
+            - [290] AXStaticText expanded=false = "Ohne Personalisierung ausprobieren"
+          - [291] AXGroup expanded=false
+            - [292] AXStaticText expanded=false = "Deutschland"
+            - [293] AXGroup expanded=false
+              - [294] AXButton expanded=false "Bräuningshof, Langensendelbach  - Basierend auf deinen Orten (Zuhause)"
+              - [295] AXGroup subrole=AXEmptyGroup expanded=false
+              - [296] AXStaticText expanded=false = " - "
+              - [297] AXButton expanded=false "Standort aktualisieren"
+          - [298] AXGroup expanded=false
+            - [299] AXLink expanded=false "Hilfe" url="https://support.google.com/websearch/?p=ws_results_help&hl=de&fg=1"
+              - [300] AXStaticText expanded=false = "Hilfe"
+            - [301] AXButton expanded=false "Feedback geben"
+            - [302] AXGroup subrole=AXEmptyGroup expanded=false
+            - [303] AXLink expanded=false "Über Google" url="https://about.google/?utm_source=google-DE&utm_medium=referral&utm_campaign=hp-footer&fg=1"
+              - [304] AXStaticText expanded=false = "Über Google"
+            - [305] AXLink expanded=false "Datenschutzerklärung" url="https://policies.google.com/privacy?hl=de&fg=1"
+              - [306] AXStaticText expanded=false = "Datenschutzerklärung"
+            - [307] AXLink expanded=false "Nutzungsbedingungen" url="https://policies.google.com/terms?hl=de&fg=1"
+              - [308] AXStaticText expanded=false = "Nutzungsbedingungen"
+        - [309] AXGroup subrole=AXEmptyGroup expanded=false
+        - [310] AXGroup subrole=AXEmptyGroup expanded=false
+      - [311] AXScrollBar expanded=false = "0"
+  - [312] AXToolbar
+    - [313] AXButton "Seitenleiste einblenden"
+    - [314] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [315] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [316] AXButton "AdGuard for Safari"
+    - [317] AXButton "Seitenmenü"
+    - [318] AXButton "Seite zur Leseliste hinzufügen"
+    - [319] AXButton "Suchmenü einblenden"
+    - [320] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "\"EntryNav1\" SSH OR root OR \"DUB-E100\"" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [321] AXButton "Diese Seite neu laden"
+    - [322] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [323] AXButton "hinzufügen" help="Neuer Tab"
+    - [324] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [325] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [326] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [327] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [328] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [329] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [330] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [331] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [332] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [333] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [334] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [335] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [336] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [337] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [338] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [339] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [340] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [341] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [342] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [343] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [344] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [345] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [346] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [347] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [348] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [349] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [350] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [351] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [352] AXRadioButton subrole=AXTabButton valueWritable=false "\"EntryNav1\" SSH OR root OR \"DUB-E100\" - Google Suche" = "1" actions=["Tab schließen"]
+      - [353] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [354] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [355] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [356] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [357] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [358] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [359] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [360] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [361] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [362] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [363] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [364] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

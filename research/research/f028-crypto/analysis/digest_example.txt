@@ -1,0 +1,8 @@
+request  = 00000000
+ident    = 00001aba
+seed     = 0000000000000000
+MD5      = 05515720295fbc034edadddb8027c737
+expected = 0x8027c7374edadddb295fbc0305515720 (word-reversed 4 x BE32 limbs)
+word-order bytes = 8027c7374edadddb295fbc0305515720
+standard BE MD5  = 0x05515720295fbc034edadddb8027c737
+expected limb count = 4 (c1A00 requires 4)

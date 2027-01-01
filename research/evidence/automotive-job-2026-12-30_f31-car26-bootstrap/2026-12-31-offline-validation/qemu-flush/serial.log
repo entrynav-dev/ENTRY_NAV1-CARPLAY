@@ -1,0 +1,80 @@
+QEMU_INIT_START mode=omx timeout=180s
+QEMU_INIT_CONFIG client=/omx_test helper=/tmp/carplay130-sw/h264sb clip=/test.h264 expect_frames=60 expect_bytes=34560000
+[flush-test] clips: AUs=60/60 bytes=310092/310092
+[flush-test] OMX_Init -> 0x0
+swomx: GetHandle -> 0xb6e70808
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: SendCommand cmd=0 p1=2 state=1
+swomx: SendCommand cmd=0 p1=3 state=2
+swomx: helper started pid=304 800x480 threads=2
+[flush-test] A blocked: submitted=24 returned=10 frames=0
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+swomx: flush: kept helper, gen=1 marker_rc=0 returned in=13 out=0 kept_in=0 timed_out=0
+[flush-test] A(blocked-input) flush done in 43 ms
+[flush-test] after A: returned=24/24 zero_fills=0
+[flush-test] after B: frames=11 first_hash=8875899893746414969 captured=8875899893746414969
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+swomx: flush: kept helper, gen=2 marker_rc=0 returned in=0 out=10 kept_in=0 timed_out=0
+[flush-test] B(live-outputs) flush done in 16 ms
+[flush-test] after C flush: zero_fills=0 -> 10, frames=11
+[flush-test] after D mid-GOP: frames=14 (was 11), next AU=21, next IDR=30
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+swomx: flush: kept helper, gen=3 marker_rc=0 returned in=0 out=10 kept_in=0 timed_out=0
+[flush-test] C(mid-GOP) flush done in 7 ms
+[flush-test] after E replay: frames=29 captured_hash=8875899893746414969 first_hash=8875899893746414969
+swomx: SendCommand cmd=0 p1=2 state=3
+swomx: worker stopped, frames=30
+swomx: SendCommand cmd=0 p1=1 state=2
+swomx: FreeHandle state=1
+[flush-test] RESULT PASS (frames=30 zero_fills=20 bad_lens=0)
+QEMU_INIT_CHILD exited=1 status=0x0 raw_exit=0 elapsed=3s timed_out=0
+QEMU_INIT_OMX hashes=1 min_hash_lines=0 hashes_bytes=72
+QEMU_INIT_OMX frame0_bytes=-1 frame30_bytes=-1
+=== /out/hashes.txt ===
+flush-test frames=30 first=8875899893746414969 last=8875899893746414969
+=== END /out/hashes.txt ===
+QEMU_INIT_HELPER_LOG bytes=337 path=/tmp/carplay130-sw/helper.log
+=== /tmp/carplay130-sw/helper.log ===
+h264sb: 800x480 threads=2 active_thread_type=1
+h264sb: key gen=0 seq=1 flags=0x30 idr=1 bytes=11290
+h264sb: flush gen=1 frag=0 cfg=0 frames=10
+h264sb: key gen=1 seq=12 flags=0x30 idr=1 bytes=11290
+h264sb: flush gen=2 frag=0 cfg=0 frames=31
+h264sb: flush gen=3 frag=0 cfg=0 frames=40
+h264sb: key gen=3 seq=42 flags=0x30 idr=1 bytes=11290
+=== END /tmp/carplay130-sw/helper.log ===
+QEMU_TEST_RESULT PASS mode=omx exit=0 hashes=1 out_bytes=-1
+[    3.543826] reboot: Power down

@@ -1,0 +1,92 @@
+CarTechnoloGY
+CarTechnoloGY
+ > 
+Discussions All about Software and Hardware
+ > 
+Automotive Help & Discussions / Software and Hardware
+ > 
+BMW - Mini - Rolls Royce
+ > NBT ssh access
+Full Version:
+NBT ssh access
+You\'re currently viewing a stripped down version of our content. 
+View the full version
+ with proper formatting.
+Pages:
+1
+2
+3
+jararak
+16-01-2018, 16:06 PM
+Very long time ago I found way how to enable ssh to nbt, unfortunately, i\'m not able to find any relevant info for quite long time. I\'ve NBT with broken HDD which one I want to replace. Bought one with same geometry, create new рдятitions via LIVE CD of QNX, unfortunately navigation is still not working - should be problem of directories which are not corectly created.
+i\'m trying to find create_hdd.sh which should create all work for me 
+anees27
+16-01-2018, 19:35 PM
+Here you go...but this for the EVO.
+(16-01-2018, 16:06 PM)
+jararak Wrote: 
+[ -> ]
+Very long time ago I found way how to enable ssh to nbt, unfortunately, i\'m not able to find any relevant info for quite long time. I\'ve NBT with broken HDD which one I want to replace. Bought one with same geometry, create new рдятitions via LIVE CD of QNX, unfortunately navigation is still not working - should be problem of directories which are not corectly created.
+i\'m trying to find create_hdd.sh which should create all work for me 
+anees27
+16-01-2018, 22:05 PM
+I forgot to mention that the NBT uses hddsecurity.
+Check in the attached file for it.
+EVO uses hddsecurity2
+(16-01-2018, 19:35 PM)
+anees27 Wrote: 
+[ -> ]
+Here you go...but this for the EVO.
+Qwerti
+16-01-2018, 22:10 PM
+(16-01-2018, 16:06 PM)
+jararak Wrote: 
+[ -> ]
+Very long time ago I found way how to enable ssh to nbt, unfortunately, i\'m not able to find any relevant info for quite long time. I\'ve NBT with broken HDD which one I want to replace. Bought one with same geometry, create new рдятitions via LIVE CD of QNX, unfortunately navigation is still not working - should be problem of directories which are not corectly created.
+i\'m trying to find create_hdd.sh which should create all work for me 
+Hi!
+Can you send me the live cd of QNX or link for download?
+jararak
+17-01-2018, 08:24 AM
+Qnx can be optained at address bellow
+but I don\'t know how to obtain licence even some free debug
+jararak
+18-01-2018, 11:55 AM
+Guys thanks, but hddsecurity require library libsys_colibry.so.3, would someone share it?
+anees27
+20-01-2018, 15:37 PM
+This file enables SSH for the NBT, apparently.
+Check in here for some of the libraries you require. Use Winrar or 7zip to unzip the .zip file.
+Then unzip the binary file again.
+(18-01-2018, 11:55 AM)
+jararak Wrote: 
+[ -> ]
+Guys thanks, but hddsecurity require library libsys_colibry.so.3, would someone share it?
+jararak
+20-01-2018, 16:49 PM
+Unfortunatly this does notthing, as I know there is some way how can I get direct connection via some pins on PCB of NBT, but not sure which pins 
+for now port 22 and 23 are closed 
+ with nmon analyzer
+anees27
+20-01-2018, 18:19 PM
+Lol...it uses the SRM 5ёяvїcё, which runs as root to enable the SSH daemon - > thereby allowing one to connect via secure shell to the NBT. The ports are always open. It\'s just the 5ёяvїcёs / daemons which are not running.
+Here is the picture of the pins for the NBT SёяїдL
+Jartsa
+20-01-2018, 19:50 PM
+Use the sysetshell to turn on debug mode. Then your ssh daemin is up always. Ofcoirse this is done when you have console access
+Pages:
+1
+2
+3
+CarTechnoloGY
+ > 
+Discussions All about Software and Hardware
+ > 
+Automotive Help & Discussions / Software and Hardware
+ > 
+BMW - Mini - Rolls Royce
+ > NBT ssh access
+Powered By 
+MyBB
+, © 2002-2026 
+MyBB Group

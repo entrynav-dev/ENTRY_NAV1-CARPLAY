@@ -1,0 +1,7 @@
+# EdiabasX SGBD-Dokumentation – `entrynav.prg`
+
+- Quelle: https://emdzej.github.io/ediabasx-docs-sgbd/sgbd/entrynav/ (Abruf 2026-12-20; Seite nennt Datenstand 06.02.2026; Quellrepo https://github.com/emdzej/ediabasx-docs-sgbd , Commit 08.02.2026 laut Agentenrecherche).
+- Lokale Kopie: `entrynav-sgbd-doc.html` (948.664 Bytes, HTML der generierten Referenz; SHA-256 `27df3cefb4088861e37344f2f11af2d9b9f75303d68c2962ab18140559113919`). Kein PRG/Binary, nur generierte Job-/Tabellen-Doku.
+- Inhalt: 105 Jobs / 335 Tabellen für „Entry HeadUnit mit und ohne NAV“, Diagnoseadresse 63, Revision 24.000, Package 1.57. SWFL-/I-Stufen-Zuordnung nicht angegeben.
+- Belege: `_STATUS_LINUX_DEBUG_FACILITIES_ACTIVATION` (keine Argumente; Status unsigned char + Text); `_STEUERN_LINUX_DEBUG_FACILITIES_ACTIVATION` (Argument `ARG_LINUX_DEBUG_FACILITIES_ACTIVATION`, 0x00=AUS, 0x01=EIN; Result JOB_STATUS usw.). **Keine UDS-SID/RID-/SecurityAccess-Angabe** bei diesen Jobs (weder normaler Job-Text noch HTML-Anker enthalten Request-Bytes). Andere Jobs (z. B. `_STEUERN_MASTER_RESET_START` für FADO/Tegra, `_STEUERN_ESOC_RESET`, `_STEUERN_TRACE_DLT`, `_STEUERN_GPIO_CONFIGURATION`) sind dokumentiert, aber keine SSH-/Shell-Aktivierung.
+- Nutzung: Für einen Status-Test auf einer Bench muss das zum ECU-SW-Stand passende PRG in Tool32/EDIABAS geladen werden; die Doku allein genügt nicht zur Bildung eines UDS-Requests.

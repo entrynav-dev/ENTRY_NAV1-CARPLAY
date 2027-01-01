@@ -1,0 +1,38 @@
+BEFORE_UPTIME=784.28
+HMI=active
+===LOG===
+[entrynav_carplayd] mfi: mock oracle enabled
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+[entrynav_carplayd] video: backend=1 ready (800x480)
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:56026
+[entrynav_carplayd] rhmi: listening on /tmp/carplay130-patched/rhmi.sock
+DbusIpcmodule: using system bus
+ENTRYNAV_CARPLAYD_READY port=56026
+[entrynav_carplayd] ready mode=tcp port=56026 fps=30 kombi_target=REAL_HW
+NvMMDecTVMRDestroyParser Begin 
+--------- Closing TVMR Frame Delivery Thread -------------
+------- NvAvpClose -------
+NvMMDecTVMRDestroyParser Done 
+NvMMLiteTVMRDecPrivateClose Done 
+AFTER_UPTIME=795.34
+HMI=active
+CECONN=active
+===SURFACES===
+method return sender=:1.1 -> dest=:1.64 reply_serial=2
+   array [
+      uint32 0
+      uint32 131072
+      uint32 196609
+      uint32 458752
+      uint32 589824
+      uint32 589825
+   ]
+===USB===
+/sys/bus/usb/devices/1-1 05ac:12a8 cfg=2

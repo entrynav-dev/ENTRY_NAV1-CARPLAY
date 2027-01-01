@@ -1,0 +1,102 @@
+vmost_bridge: libvmostclient.so.1 loaded
+vmost_bridge: vmostConnect -> 0
+vmost_bridge: fd=5 reading=/tmp/carplay130-sw/rhmi-inject.fifo exit=/tmp/carplay130-sw/exit-request
+vmost_bridge: shadow E5.01 -> 0
+vmost_bridge: shadow E5.03 -> 0
+vmost_bridge: shadow E5.05 -> 0
+vmost_bridge: Get E5.01.c10 -> sent
+vmost_bridge: Get E5.01.c20 -> sent
+vmost_bridge: Get E5.03.c46 -> sent
+vmost_bridge: Get E5.03.c47 -> sent
+vmost_bridge: Get E5.03.c4f -> sent
+vmost_bridge: READY t=1163845
+vmost_bridge: audio source 0x1e activate -> sent
+vmost_bridge: audio source 0x1f activate -> sent
+vmost_bridge: t=1163942 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1164815 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1164876 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1167022 EVENT turn left/- -> code=65550
+vmost_bridge: t=1167085 EVENT turn left/- -> code=65550
+vmost_bridge: t=1167132 EVENT turn left/- -> code=65550
+vmost_bridge: t=1167187 EVENT turn left/- -> code=65550
+vmost_bridge: t=1167873 EVENT turn left/- -> code=65550
+vmost_bridge: t=1168424 EVENT turn left/- -> code=65550
+vmost_bridge: t=1172121 EVENT turn left/- -> code=65550
+vmost_bridge: t=1172181 EVENT turn left/- -> code=65550
+vmost_bridge: t=1173562 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1173621 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1173674 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1175906 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1176362 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1178340 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1181391 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1182314 EVENT push -> code=1
+vmost_bridge: push release
+vmost_bridge: t=1246270 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1246328 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1249228 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1249292 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1249409 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1250160 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1250228 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1251279 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1251379 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1251570 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1254958 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1255008 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1255889 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1255971 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1256839 EVENT turn left/- -> code=65550
+vmost_bridge: t=1256920 EVENT turn left/- -> code=65550
+vmost_bridge: t=1256989 EVENT turn left/- -> code=65550
+vmost_bridge: t=1257110 EVENT turn left/- -> code=65550
+vmost_bridge: t=1257969 EVENT turn left/- -> code=65550
+vmost_bridge: t=1258141 EVENT turn left/- -> code=65550
+vmost_bridge: t=1260929 EVENT turn left/- -> code=65550
+vmost_bridge: t=1260988 EVENT turn left/- -> code=65550
+vmost_bridge: t=1261921 EVENT turn left/- -> code=65550
+vmost_bridge: t=1261983 EVENT turn left/- -> code=65550
+vmost_bridge: t=1262088 EVENT turn left/- -> code=65550
+vmost_bridge: t=1263246 EVENT turn left/- -> code=65550
+vmost_bridge: t=1263301 EVENT turn left/- -> code=65550
+vmost_bridge: t=1263381 EVENT turn left/- -> code=65550
+vmost_bridge: t=1266888 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1266945 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1266989 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1269650 EVENT tilt left -> code=10
+vmost_bridge: tilt release
+vmost_bridge: t=1274179 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1274238 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1274317 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1274989 EVENT turn left/- -> code=65550
+vmost_bridge: t=1275037 EVENT turn left/- -> code=65550
+vmost_bridge: t=1275738 EVENT tilt left -> code=10
+vmost_bridge: tilt release
+vmost_bridge: t=1278119 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1278179 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1391383 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1391445 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1391490 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1391563 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1392161 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1392206 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1392256 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1392314 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1394043 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1394094 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1394159 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1394196 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1395145 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1395219 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1395254 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1395296 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1396484 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1396583 EVENT turn right/+ -> code=65549
+vmost_bridge: t=1397775 EVENT turn left/- -> code=65550
+vmost_bridge: t=1397836 EVENT turn left/- -> code=65550
+vmost_bridge: t=1397891 EVENT turn left/- -> code=65550
+vmost_bridge: t=1397934 EVENT turn left/- -> code=65550
+vmost_bridge: t=1397994 EVENT turn left/- -> code=65550
+vmost_bridge: t=1398723 EVENT turn left/- -> code=65550
+vmost_bridge: t=1398819 EVENT turn left/- -> code=65550
+vmost_bridge: t=1398890 EVENT turn left/- -> code=65550

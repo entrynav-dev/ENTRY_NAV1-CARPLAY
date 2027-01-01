@@ -1,0 +1,90 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "安全验证 - 与非网" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99661"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "安全验证 - 与非网" url="https://captcha.eefocus.com/index?et=1&s=vLJAghy4%2F9BOj2dZtFeGncwC9gNepejkEx3SjyY5qjN%2BHL3cusChsMtdlrJ8GtYl&uri=https%3A%2F%2Fwww.eefocus.com%2Farticle%2F467746.html"
+        - [3] AXImage expanded=false "eefocus 与非网" url="https://captcha.eefocus.com/assets/logo-eefocus-dark.svg"
+        - [4] AXGroup expanded=false
+          - [5] AXStaticText expanded=false = "正在确认"
+        - [6] AXGroup expanded=false
+          - [7] AXStaticText expanded=false = "只需片刻，确认后将自动返回原页面"
+        - [8] AXGroup subrole=AXEmptyGroup expanded=false
+        - [9] AXGroup expanded=false
+          - [10] AXStaticText expanded=false = "验证通过后将自动跳转回原页面"
+  - [11] AXToolbar
+    - [12] AXButton "Seitenleiste einblenden"
+    - [13] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [14] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [15] AXButton "AdGuard for Safari"
+    - [16] AXButton "Seitenmenü, „Übersetzen“ verfügbar"
+    - [17] AXButton "Seite zur Leseliste hinzufügen"
+    - [18] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://captcha.eefocus.com/index?et=1&s=vLJAghy4%2F9BOj2dZtFeGncwC9gNepejkEx3SjyY5qjN%2BHL3cusChsMtdlrJ8GtYl&uri=https%3A%2F%2Fwww.eefocus.com%2Farticle%2F467746.html" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [19] AXButton "Diese Seite neu laden"
+    - [20] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [21] AXButton "hinzufügen" help="Neuer Tab"
+    - [22] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [23] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [24] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [25] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [26] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [27] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [28] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [29] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [30] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [31] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [32] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [33] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [34] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [35] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [36] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [37] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [38] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [39] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [40] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [41] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [42] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [43] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [44] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [45] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [46] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [47] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [48] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [49] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [50] AXRadioButton subrole=AXTabButton valueWritable=false "安全验证 - 与非网" = "1" actions=["Tab schließen"]
+      - [51] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [52] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [53] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [54] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [55] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [56] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [57] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [58] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [59] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [60] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [61] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [62] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

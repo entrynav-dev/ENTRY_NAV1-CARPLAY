@@ -1,0 +1,171 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1611 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3276 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/ghidra/vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/ghidra/vmostAuxInUSB (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/ghidra/vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/bin/vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (ProgramLoader)  
+INFO  Using Language/Compiler: ARM:LE:32:v8:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/bin/vmostAuxInUSB?MD5=f0af29ae5f2f413bd19e706ed5282c57...
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197a68 (Symbol = _ZTVN8CStbBase19CDestroyArrayWindowE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197aa8 (Symbol = _ZTVN8CStbBase15CRessourceUsersE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197ae8 (Symbol = _ZTVN10__cxxabiv121__vmi_class_type_infoE) - Runtime copy not supported (44-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197b14 (Symbol = _ZTI14CSvcRecordStub) - Runtime copy not supported (12-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197b20 (Symbol = _ZTV13CSvcArrayStub) - Runtime copy not supported (72-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197b68 (Symbol = _ZTVSt9exception) - Runtime copy not supported (20-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197b7c (Symbol = _ZTI20CSvcDynamicArrayStub) - Runtime copy not supported (12-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197b88 (Symbol = _ZTV14CSvcRecordStub) - Runtime copy not supported (68-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197bd0 (Symbol = _ZTV20CSvcDynamicArrayStub) - Runtime copy not supported (76-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197c20 (Symbol = _ZTVN10__cxxabiv117__class_type_infoE) - Runtime copy not supported (44-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197c4c (Symbol = _wrsInitData) - Runtime copy not supported (16-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197c60 (Symbol = _ZTI8CStbBase) - Runtime copy not supported (12-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197c70 (Symbol = _ZTVN8CStbBase13CNotificationE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197cb0 (Symbol = _ZTI13CBufferStream) - Runtime copy not supported (12-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197cc0 (Symbol = _ZTV16CSvcFunctionStub) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197d00 (Symbol = _ZTVSt13runtime_error) - Runtime copy not supported (20-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197d18 (Symbol = _ZTI13CSessionQuery) - Runtime copy not supported (8-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197d20 (Symbol = _ZTI21CSvcArrayOfRecordStub) - Runtime copy not supported (12-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197d2c (Symbol = fbPrettyFunction) - Runtime copy not supported (1-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197d30 (Symbol = stdout) - Runtime copy not supported (4-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197d38 (Symbol = _ZTI21CSessionQueryMetadata) - Runtime copy not supported (12-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197d48 (Symbol = _ZTVN10__cxxabiv120__si_class_type_infoE) - Runtime copy not supported (44-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197d78 (Symbol = _ZTVN8CStbBase7CFktIDsE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197db8 (Symbol = _ZTV8CStbBase) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197df8 (Symbol = _ZTV21CSvcArrayOfRecordStub) - Runtime copy not supported (76-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197e44 (Symbol = _ZTISt13runtime_error) - Runtime copy not supported (12-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197e50 (Symbol = _ZTVN8CStbBase18CNotificationCheckE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197e90 (Symbol = stderr) - Runtime copy not supported (4-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197e98 (Symbol = _ZTVN8CStbBase12CDynArrayDelE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197ed8 (Symbol = _ZTI16CSvcFunctionStub) - Runtime copy not supported (12-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197ee8 (Symbol = _ZTVN8CStbBase16CMoveArrayWindowE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197f28 (Symbol = _ZTVN8CStbBase18CSearchArrayWindowE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197f68 (Symbol = _ZTVN8CStbBase18CCreateArrayWindowE) - Runtime copy not supported (64-bytes)
+ELF Relocation Failure: R_ARM_COPY (20, 0x14) at 00197fa8 (Symbol = _ZTVN8CStbBase14CFunctionUsersE) - Runtime copy not supported (64-bytes)
+------------------------------------------------
+
+Linking the External Programs of 'vmostAuxInUSB' to imported libraries...
+  [libvmostcpp.so.1] -> not found in project
+  [libvmost.so.1] -> not found in project
+  [libvmostclient.so.1] -> not found in project
+  [libdlt.so.2] -> not found in project
+  [libpthread.so.0] -> not found in project
+  [libz.so.1] -> not found in project
+  [libboost_signals.so.1.43.0] -> not found in project
+  [libgio-2.0.so.0] -> not found in project
+  [libgmodule-2.0.so.0] -> not found in project
+  [librt.so.1] -> not found in project
+  [libauxin-apple.so.1.6] -> not found in project
+  [libauxin-generic.so.0] -> not found in project
+  [libauxin-generic-dlt.so.0] -> not found in project
+  [libauxin-generic-proxies.so.0] -> not found in project
+  [libauxin-generic-language.so.0] -> not found in project
+  [libxml2.so.2] -> not found in project
+  [libdbus-glib-1.so.2] -> not found in project
+  [libdbus-1.so.3] -> not found in project
+  [libgobject-2.0.so.0] -> not found in project
+  [libglib-2.0.so.0] -> not found in project
+  [libceconn.so.0] -> not found in project
+  [libicui18n.so.46] -> not found in project
+  [libicuuc.so.46] -> not found in project
+  [libicudata.so.46] -> not found in project
+  [libsystemd-daemon.so.0] -> not found in project
+  [libtag.so.1] -> not found in project
+  [libcodingdata.so.0] -> not found in project
+  [libgthread-2.0.so.0] -> not found in project
+  [libbootwart.so] -> not found in project
+  [libstdc++.so.6] -> not found in project
+  [libm.so.6] -> not found in project
+  [libgcc_s.so.1] -> not found in project
+  [libc.so.6] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/vmostAuxInUSB] - 467 unresolved symbols, no external libraries configured - skipping
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/bin/vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: [BuildIdDebugInfo [buildId=[18, 5, -87, 108, 50, -19, -60, 82, -34, 32, 83, 76, -21, -126, 21, -110, -44, 103, -51, -16], objectType=DEBUGINFO, ], DebugLinkDebugInfo [filename=vmostAuxInUSB.debug, crc=258362813]] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer           10.677 secs
+    ARM Symbol                                 0.049 secs
+    ASCII Strings                              1.032 secs
+    Apply Data Archives                        0.819 secs
+    Call Convention ID                        17.064 secs
+    Call-Fixup Installer                       0.186 secs
+    Create Address Tables                      0.254 secs
+    Create Address Tables - One Time           0.335 secs
+    Create Function                            1.109 secs
+    DWARF                                      0.017 secs
+    Data Reference                             1.067 secs
+    Decompiler Switch Analysis                 7.546 secs
+    Demangler GNU                             11.337 secs
+    Disassemble                                0.246 secs
+    Disassemble Entry Points                   8.269 secs
+    Embedded Media                             0.063 secs
+    External Entry References                  0.083 secs
+    Function ID                                0.518 secs
+    Function Start Pre Search                  0.083 secs
+    Function Start Search                      3.757 secs
+    Function Start Search After Code           1.598 secs
+    Function Start Search After Data           2.883 secs
+    Function Start Search delayed - One Time   0.022 secs
+    Non-Returning Functions - Discovered       0.636 secs
+    Non-Returning Functions - Known            0.065 secs
+    Reference                                  1.424 secs
+    Shared Return Calls                        0.285 secs
+    Source Language Support                    0.006 secs
+    Stack                                     10.025 secs
+    Subroutine References                      0.447 secs
+    Variadic Function Signature Override       4.948 secs
+-----------------------------------------------------
+     Total Time   86 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/bin/vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  /vmostAuxInUSB: file created (root) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /vmostAuxInUSB (vmostAuxInUSB:/vmostAuxInUSB) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

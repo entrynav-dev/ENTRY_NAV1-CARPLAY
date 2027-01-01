@@ -1,0 +1,459 @@
+Home
+Member List
+Calendar
+Help
+Rules
+Advanced Search
+Hello There, Guest! 
+Login
+ — 
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to 
+[email-redacted]
+Pages (2):
+1
+2
+Next »
+Threaded Mode
+ | 
+Linear Mode
+NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+15-01-2022, 15:48 PM, 
+(This post was last modified: 16-01-2022, 08:09 AM by 
+flashxcode
+.)
+Post: 
+#1
+flashxcode
+Donator
+Posts: 150
+Threads: 17
+Thanks Received: 
+303
+ in 74 posts
+Thanks Given: 28
+Joined: Jan 2022
+Reputation: 
+125
+NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+Hi
+I\'ve created a tool that reads your car\'s unit.
+Works only with 
+ENET Cable
+It tells you important information about it like:
+RAM Memory (2GB RAM for id4 and 4GB RAM for id6).
+f5с Status.
+Reboot Unit
+EJECT DVD
+Current i-level and version.
+Unit SёяїдL Number
+Unit current files.
+Unit HWEL - tell you if the unit has WLAN ( for EntryNav2)
+Car IP, VIN, Port and MAC Address
+Read Faults 
+Clear Faults 
+Windows 8,10 and 11 supported.
+Disable antivirus
+. Don\'t worry the program doesn\'t have any viruses.
+Just connect your windows laptop to the car and press connect.
+After that click Read button and wait for 10-15 seconds.
+Enjoy!!
+If you have any questions or you find bugs, please post here.
+Attached Files
+Thumbnail(s)
+FlashXCode ToolKit.txt
+File Type:
+Downloaded:
+252 times
+Size:
+44 bytes
+Creator of FlashXTool Web
+- link
+CarPlay activations
+, 
+MGU virginize
+ and ратсн via enet cable
+...more on 
+FlashXCode.com
+Whatsapp : +40741888845
+Reputation: 
++17
+ - 
+Freddy1
+ [+1] , 
+flausatu
+ [+1] , 
+Radco555
+ [+1] , 
+simonchs
+ [+1] , 
+jimvou
+ [+1] , 
+ivoo
+ [+1] , 
+Arual
+ [+1] , 
+sebastianfernandes
+ [+1] , 
+noobontour
+ [+1] , 
+jimi
+ [+1] , 
+catalonia31
+ [+1] , 
+bmm-71
+ [+1] , 
+bumek
+[+1] , 
+Lux
+ [+1] , 
+Siki78
+ [+1] , 
+FlorinQCK
+ [+1] , 
+tyrystor
+ [+1]
+33 users say Thank You to 
+flashxcode
+ for this post
+16-01-2022, 08:06 AM,
+Post: 
+#2
+flausatu
+Member
+Posts: 95
+Threads: 16
+Thanks Received: 
+41
+ in 26 posts
+Thanks Given: 63
+Joined: Jan 2022
+Reputation: 
+17
+RE: NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+(15-01-2022, 15:48 PM)
+flashxcode Wrote: 
+Windows 8 and 10 supported.
+Works good also with Windows 11. I\'m using it from first version. Good tool!
+1 user says Thank You to 
+flausatu
+ for this post
+16-01-2022, 08:08 AM,
+Post: 
+#3
+flashxcode
+Donator
+Posts: 150
+Threads: 17
+Thanks Received: 
+303
+ in 74 posts
+Thanks Given: 28
+Joined: Jan 2022
+Reputation: 
+125
+RE: NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+(16-01-2022, 08:06 AM)
+flausatu Wrote: 
+(15-01-2022, 15:48 PM)
+flashxcode Wrote: 
+Windows 8 and 10 supported.
+Works good also with Windows 11. I\'m using it from first version. Good tool!
+Lool , now i realized that i’m using it on win 11 but i forgot to mention that in the post. Haha
+Creator of FlashXTool Web
+- link
+CarPlay activations
+, 
+MGU virginize
+ and ратсн via enet cable
+...more on 
+FlashXCode.com
+Whatsapp : +40741888845
+1 user says Thank You to 
+flashxcode
+ for this post
+16-01-2022, 15:00 PM,
+Post: 
+#4
+Ibrahim24
+Member
+Posts: 264
+Threads: 17
+Thanks Received: 
+24
+ in 19 posts
+Thanks Given: 190
+Joined: Jul 2017
+Reputation: 
+7
+RE: NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+Does this work on VM?
+16-01-2022, 15:01 PM,
+Post: 
+#5
+flashxcode
+Donator
+Posts: 150
+Threads: 17
+Thanks Received: 
+303
+ in 74 posts
+Thanks Given: 28
+Joined: Jan 2022
+Reputation: 
+125
+RE: NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+yeap, as long as u have win 8, 10 , 11 and a connection to the car
+Creator of FlashXTool Web
+- link
+CarPlay activations
+, 
+MGU virginize
+ and ратсн via enet cable
+...more on 
+FlashXCode.com
+Whatsapp : +40741888845
+1 user says Thank You to 
+flashxcode
+ for this post
+16-01-2022, 15:37 PM, 
+(This post was last modified: 16-01-2022, 15:39 PM by 
+flausatu
+.)
+Post: 
+#6
+flausatu
+Member
+Posts: 95
+Threads: 16
+Thanks Received: 
+41
+ in 26 posts
+Thanks Given: 63
+Joined: Jan 2022
+Reputation: 
+17
+RE: NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+@flashxcode
+I\'d like to make a suggestion if you don\'t mind. 
+Would it be possible to implement f5с code extraction for maps at the touch of a button? whether it\'s 1B, DE, DF or F0? 
+As long as the application identifies them, they could be extracted to generate the code for updating the maps after that.
+Thank you.
+17-01-2022, 07:48 AM,
+Post: 
+#7
+flashxcode
+Donator
+Posts: 150
+Threads: 17
+Thanks Received: 
+303
+ in 74 posts
+Thanks Given: 28
+Joined: Jan 2022
+Reputation: 
+125
+RE: NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+Hi mate. Thanks for the idea. Definitely to take into consideration! Until now i seached for all read commands for the unit! Things like injecting f5с pack , store f5с for map, open evo SSH etc, Future Installer is doing a damn good job!
+Creator of FlashXTool Web
+- link
+CarPlay activations
+, 
+MGU virginize
+ and ратсн via enet cable
+...more on 
+FlashXCode.com
+Whatsapp : +40741888845
+1 user says Thank You to 
+flashxcode
+ for this post
+17-01-2022, 11:06 AM,
+Post: 
+#8
+Wibbles
+Donator
+Posts: 366
+Threads: 20
+Thanks Received: 
+208
+ in 112 posts
+Thanks Given: 168
+Joined: May 2018
+Reputation: 
+58
+RE: NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+Nice app this, thanks for creating Flashxcode.
+17-01-2022, 17:15 PM,
+Post: 
+#9
+Sedoy
+Super Moderator
+Posts: 4,328
+Threads: 19
+Thanks Received: 
+7,848
+ in 2,686 posts
+Thanks Given: 484
+Joined: Sep 2017
+Reputation: 
+3,665
+RE: NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+(16-01-2022, 15:37 PM)
+flausatu Wrote: 
+@flashxcode
+I\'d like to make a suggestion if you don\'t mind. 
+Would it be possible to implement f5с code extraction for maps at the touch of a button? whether it\'s 1B, DE, DF or F0? 
+As long as the application identifies them, they could be extracted to generate the code for updating the maps after that.
+Thank you.
+Why not use my f5с-Reader?
+іLёаи offline LїСёи5ё5 (PM)
+FeatureCodes CarPlay (PM)
+f5с-gёиёяатоя
+17-01-2022, 23:02 PM,
+Post: 
+#10
+flausatu
+Member
+Posts: 95
+Threads: 16
+Thanks Received: 
+41
+ in 26 posts
+Thanks Given: 63
+Joined: Jan 2022
+Reputation: 
+17
+RE: NBT, NBTevo, EntryNav1,EntryNav2 ToolKit Reader v2.2
+(17-01-2022, 17:15 PM)
+Sedoy Wrote: 
+(16-01-2022, 15:37 PM)
+flausatu Wrote: 
+@flashxcode
+I\'d like to make a suggestion if you don\'t mind. 
+Would it be possible to implement f5с code extraction for maps at the touch of a button? whether it\'s 1B, DE, DF or F0? 
+As long as the application identifies them, they could be extracted to generate the code for updating the maps after that.
+Thank you.
+Why not use my f5с-Reader?
+Hello. Didn’t know about it. Can you post link please?
+« 
+Next Oldest
+ | 
+Next Newest
+ »
+Pages (2):
+1
+2
+Next »
+Possibly Related Threads…
+Thread
+Author
+Replies
+Views
+Last Post
+Nbt Evo id5 hw 3.1 dump request
+parzo93
+9
+1,829
+18-12-2026, 12:39 PM
+Last Post
+: 
+aejanow
+NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+Haug530d
+15
+1,468
+18-12-2026, 08:35 AM
+Last Post
+: 
+NikTOOL
+nbt ратсн fails
+redog4dy
+5
+461
+17-12-2026, 11:26 AM
+Last Post
+: 
+redog4dy
+NBT enable SSH Telnet via OBD
+bїшшёяSLO
+19
+6,438
+16-12-2026, 19:44 PM
+Last Post
+: 
+bїшшёяSLO
+nbt id6 remote gps
+pabloMG
+0
+193
+13-12-2026, 16:02 PM
+Last Post
+: 
+pabloMG
+future installer code for nbt (next)
+mohb1
+2
+566
+10-12-2026, 17:35 PM
+Last Post
+: 
+mohb1
+G30 Entrynav2 - rear camera retrofit problem
+Krysiaman
+23
+6,587
+10-12-2026, 08:49 AM
+Last Post
+: 
+gt678
+BMW NBT EVO CP REMOVAL
+Satia
+12
+1,911
+10-12-2026, 07:33 AM
+Last Post
+: 
+ApeMAN
+12.3 Display on nbt evo id6
+Askq
+38
+6,306
+09-12-2026, 07:32 AM
+Last Post
+: 
+lukaszb
+Unit63 — Community Edition [BETA] — Windows tool for BMW NBT Evo (ID5/ID6) head units
+mmihai82
+12
+2,184
+08-12-2026, 19:07 PM
+Last Post
+: 
+mmihai82
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump:
+Users browsing this thread:
+1 Guest(s)
+Return to Top
+Return to Content
+Contact Us
+PM = Private Message
+Email: 
+[email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By 
+MyBB
+, © 2026 
+MyBB Group
+.
+The Theme Modified By: 
+Mouad Amenchar (volavka)
+.
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk

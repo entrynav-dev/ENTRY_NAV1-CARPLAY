@@ -1,0 +1,25 @@
+BEFORE_UPTIME=340.79
+HMI=active
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[omxprobe] OMX_Init -> 0x0
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[omxprobe] OMX_GetHandle -> 0x0 handle=0x31158
+[omxprobe] vtable: GetParameter=0x2ac65c0c SetParameter=0x2ac65c5c GetState=0x2ac65e18
+[omxprobe] GetParameter(portdef) ver=0x00020101 port=0 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] GetParameter(portdef) ver=0x00020101 port=1 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] GetParameter(portdef) ver=0x00010101 port=0 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] GetParameter(portdef) ver=0x00010101 port=1 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] GetParameter(portdef) ver=0x00000101 port=0 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] GetParameter(portdef) ver=0x00000101 port=1 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] GetParameter(portdef) ver=0x00000100 port=0 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] GetParameter(portdef) ver=0x00000100 port=1 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] GetParameter(portdef) ver=0x00000000 port=0 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] GetParameter(portdef) ver=0x00000000 port=1 -> 0x80001006 size=176 min=0 actual=0 bufsize=0 dir=0
+[omxprobe] OMX_FreeHandle -> 0x0
+[omxprobe] OMX_Deinit -> 0x0
+OMXPROBE_RC=0
+AFTER_UPTIME=340.97
+HMI=active
+CECONN=active
+CLEANED

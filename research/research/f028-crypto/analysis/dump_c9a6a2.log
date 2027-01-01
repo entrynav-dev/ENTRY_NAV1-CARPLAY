@@ -1,0 +1,75 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3117 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (6476 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts
+    /workspace/carplay-f31-entrynav/research/f028-crypto/scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /btld_va.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpMany.java '0xC9A6A' '25'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /workspace/carplay-f31-entrynav/research/f028-crypto/scripts/DumpMany.java (HeadlessAnalyzer)  
+INFO  DumpMany.java> ### DUMP 000c9a6a count=25 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a6a  e_bl 0x0006d850 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a6e  se_cmpi r3,0x0 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a70  se_bne cr0,0x000c9a9c (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a72  se_li r30,0x0 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a74  se_stb r30,0x0(r29) (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a76  se_lbz r29,0x1(r29) (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a78  stbx r30,r28,r29 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a7c  e_rlwinm r7,r29,0x3,0x0,0x1c (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a80  lbzx r3,r27,r7 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a84  e_bl 0x000c8f10 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a88  se_lwz r6,0x0(r26) (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a8a  se_lwz r7,0x8(r26) (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a8c  se_lbz r6,0x0(r6) (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a8e  se_stb r6,0x0(r7) (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a90  se_li r6,0x1 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a92  se_sth r6,0xc(r26) (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a94  se_mr r3,r26 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a96  e_bl 0x000c8a4c (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a9a  se_b 0x000c9afa (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a9c  se_li r7,0x0 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9a9e  se_stb r7,0x0(r29) (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9aa0  se_lbz r5,0x1(r29) (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9aa2  add r29,r28,r5 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9aa6  lbzx r31,r28,r5 (GhidraScript)  
+INFO  DumpMany.java> DIS: 000c9aaa  se_addi r31,0x1 (GhidraScript)  
+INFO  DumpMany.java> ### done i=25 (GhidraScript)  
+INFO  REPORT: Discarding changes to the following read-only file: /btld_va.bin (HeadlessAnalyzer)  

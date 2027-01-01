@@ -1,0 +1,125 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "Reddit - The heart of the internet" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=53243"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "Reddit - The heart of the internet" url="https://www.reddit.com/message/messages/"
+        - [3] AXLink expanded=false "Skip to main content" url="https://www.reddit.com/message/messages/#main-content"
+          - [4] AXStaticText expanded=false = "Skip to main content"
+        - [5] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [6] AXGroup subrole=AXLandmarkNavigation expanded=false
+            - [7] AXGroup subrole=AXApplicationGroup expanded=false
+              - [8] AXButton expanded=false "Open menu"
+              - [9] AXGroup subrole=AXEmptyGroup expanded=false
+            - [10] AXGroup subrole=AXApplicationGroup expanded=false
+              - [11] AXLink expanded=false "Home" url="https://www.reddit.com/"
+            - [12] AXGroup subrole=AXLandmarkForm expanded=false
+              - [13] AXGroup subrole=AXLandmarkSearch expanded=false placeholder="Search Reddit"
+                - [14] AXGroup expanded=false
+                  - [15] AXTextArea expanded=false valueWritable=true selectionWritable=true value="" placeholder="Search Reddit" selection=[0,0]
+                    - [16] AXGroup expanded=false
+                      - [17] AXStaticText expanded=false = "Search Reddit"
+            - [18] AXGroup expanded=false
+              - [19] AXGroup subrole=AXApplicationGroup expanded=false
+                - [20] AXButton expanded=false "Open chat"
+              - [21] AXGroup subrole=AXEmptyGroup expanded=false
+            - [22] AXGroup subrole=AXApplicationGroup expanded=false
+              - [23] AXLink expanded=false "Create post" url="https://www.reddit.com/submit"
+                - [24] AXStaticText expanded=false = "Create"
+                - [25] AXStaticText expanded=false = "Create post"
+            - [26] AXGroup expanded=false
+              - [27] AXGroup subrole=AXApplicationGroup expanded=false
+                - [28] AXLink expanded=false "Open inbox" url="https://www.reddit.com/notifications"
+                  - [29] AXStaticText expanded=false = "Open inbox"
+              - [30] AXGroup expanded=false
+                - [31] AXStaticText expanded=false = "3"
+            - [32] AXGroup subrole=AXApplicationGroup expanded=false
+              - [33] AXGroup subrole=AXApplicationGroup expanded=false
+                - [34] AXPopUpButton expanded=false "User Avatar Expand user menu"
+        - [35] AXGroup subrole=AXApplicationGroup expanded=false
+          - [36] AXGroup subrole=AXEmptyGroup expanded=false
+        - [37] AXGroup subrole=AXLandmarkMain expanded=false
+          - [38] AXGroup expanded=false
+            - [39] AXHeading expanded=false "Private Message Archive" = "1"
+              - [40] AXStaticText expanded=false = "Private Message Archive"
+          - [41] AXGroup subrole=AXLandmarkBanner expanded=false
+            - [42] AXStaticText expanded=false = "Private messages are now archived. Use Chat to start a new conversation."
+            - [43] AXGroup expanded=false
+              - [44] AXLink expanded=false "Learn more" url="https://support.reddithelp.com/hc/articles/39411701270036"
+                - [45] AXStaticText expanded=false = "Learn more"
+              - [46] AXLink expanded=false "Open chat" url="https://chat.reddit.com/"
+                - [47] AXStaticText expanded=false = "Open chat"
+          - [48] AXImage expanded=false "snoo thinking" url="https://www.redditstatic.com/shreddit/assets/mod/snoo_thinking.png"
+          - [49] AXHeading expanded=false "No messages found" = "2"
+            - [50] AXStaticText expanded=false = "No messages found"
+        - [51] AXGroup subrole=AXEmptyGroup expanded=false "Entity Highlight Panel"
+        - [52] AXGroup subrole=AXApplicationGroup expanded=false
+          - [53] AXGroup expanded=false
+            - [54] AXLink expanded=false "Reddit Rules" url="https://www.redditinc.com/policies/content-policy"
+              - [55] AXStaticText expanded=false = "Reddit Rules"
+          - [56] AXGroup expanded=false
+            - [57] AXLink expanded=false "Privacy Policy" url="https://www.reddit.com/policies/privacy-policy"
+              - [58] AXStaticText expanded=false = "Privacy Policy"
+          - [59] AXGroup expanded=false
+            - [60] AXLink expanded=false "User Agreement" url="https://www.redditinc.com/policies/user-agreement"
+              - [61] AXStaticText expanded=false = "User Agreement"
+          - [62] AXGroup expanded=false
+            - [63] AXLink expanded=false "Accessibility" url="https://support.reddithelp.com/hc/sections/38303584022676-Accessibility"
+              - [64] AXStaticText expanded=false = "Accessibility"
+          - [65] AXGroup expanded=false
+            - [66] AXLink expanded=false "Impressum" url="https://www.redditinc.com/policies/impressum"
+              - [67] AXStaticText expanded=false = "Impressum"
+          - [68] AXGroup expanded=false
+            - [69] AXLink expanded=false "Reddit, Inc. © 2026. All rights reserved." url="https://redditinc.com/"
+              - [70] AXStaticText expanded=false = "Reddit, Inc. © 2026. All rights reserved."
+      - [71] AXScrollBar expanded=false = "0"
+  - [72] AXToolbar
+    - [73] AXButton "Seitenleiste einblenden"
+    - [74] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [75] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [76] AXButton "AdGuard for Safari"
+    - [77] AXButton "Seitenmenü"
+    - AXButton disabled "Seite zur Leseliste hinzufügen"
+    - [78] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://www.reddit.com/message/messages/" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [79] AXButton "Übersetzung verfügbar"
+    - [80] AXButton "Diese Seite neu laden"
+    - [81] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [82] AXButton "hinzufügen" help="Neuer Tab"
+    - [83] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 6 Tabs, 3 fixierte Tabs"
+    - [84] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [85] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [86] AXRadioButton subrole=AXTabButton valueWritable=false "Startseite" = "0" actions=["Tab schließen"]
+      - [87] AXButton "Tab schließen" description="Schließen"
+      - AXImage "Favorit"
+    - [88] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [89] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [90] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [91] AXRadioButton subrole=AXTabButton valueWritable=false "Reddit - The heart of the internet" = "1" actions=["Tab schließen"]
+      - [92] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+  - [93] AXButton subrole=AXCloseButton
+  - [94] AXButton subrole=AXFullScreenButton help="mit dieser Taste wird auch das Fenster vergrößert" actions=["ZoomWindow"]
+  - [95] AXButton subrole=AXMinimizeButton
+- [96] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [97] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [98] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [99] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [100] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [101] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [102] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [103] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [104] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [105] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [106] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

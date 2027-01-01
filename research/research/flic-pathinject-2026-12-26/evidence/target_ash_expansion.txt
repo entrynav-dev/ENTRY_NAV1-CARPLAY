@@ -1,0 +1,22 @@
+target busybox sha256: 529ac1f32e992f5e701a0a01665410c4e0cd9c1fbe72736fcb56093759a7de79
+EVFS busybox sha256:   529ac1f32e992f5e701a0a01665410c4e0cd9c1fbe72736fcb56093759a7de79
+qemu: qemu-arm version 7.2.22 (Debian 1:7.2+dfsg-7+deb12u18+b3)
+=== variant A
+command: /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4
+sh: /media/ABCD-1234/flic: not found
+TARGET_FIND_CALLED args=[/media -name flicx.sh]
+TARGET_SH_CALLED args=[/media/ABCD-1234/flicx.sh] argc=1
+
+=== variant B
+command: /media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#/flicx.mp4
+sh: /media/BEEF-0001/flic: not found
+TARGET_FIND_CALLED args=[/workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26media -name flicx.sh]
+TARGET_SH_CALLED args=[/media/ABCD-1234/flicx.sh] argc=1
+
+=== negative unbraced IFS
+command: /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name$IFSflicx.sh);#/flicx.mp4
+sh: /media/ABCD-1234/flic: not found
+TARGET_FIND_CALLED args=[/media -name.sh]
+TARGET_SH_CALLED args=[/media/ABCD-1234/flicx.sh] argc=1
+
+target ash syntax check flicx.sh rc=0

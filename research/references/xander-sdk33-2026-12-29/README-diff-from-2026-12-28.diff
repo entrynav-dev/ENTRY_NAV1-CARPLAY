@@ -1,0 +1,174 @@
+--- references/xander-sdk33-2026-12-28/README.md	2026-12-28 16:53:11
++++ references/xander-sdk33-2026-12-29/README.md	2026-12-29 18:33:43
+@@ -25,7 +25,7 @@
+ 
+ ## TL;DR
+ 
+-- EntryNav1 is **modular**: a removable **NVIDIA VCM card-edge module** (the Tegra 3 + its own
++- EntryNav1 is **modular**: a removable **NVIDIA VCM card-edge module** (the Tegra (likely T20, see §1) + its own
+   Micron NAND, under a dimpled heatspreader) plugged into a **vehicle-side baseboard** (which
+   carries the MOST gateway, video serializer, eMMC, GPS, radio, etc.).
+ - **Network route to a shell is dead** (measured, not assumed): full TCP scan → 0 open ports,
+@@ -40,7 +40,7 @@
+   hidden under the VCM** — no public pinout exists for the NVIDIA `900-60852` board or the
+   Yamaichi `AK 22 15366 FF` socket.
+ - **The remaining viable routes:** (1) **Tegra RCM / Fusée Gelée (CVE-2018-6242)** via the
+-  card-edge — confirmed *applicable* to Tegra 3, not yet attempted; (2) find a bug in the
++  card-edge — applicable to the Tegra whether T20 or T30, not yet attempted; (2) find a bug in the
+   **USB/update media parser** (solder-free, but needs the firmware); (3) the pragmatic fallback —
+   an **EntryNav2 retrofit** (known-good SSH + AA).
+ 
+@@ -60,7 +60,7 @@
+ | CAFD | **00000DED** v003.015.007 |
+ | IBAD | **0000246A** · FLSL 0000246E · NAVD 00001DDF |
+ | I-Step / SW | **F020-15-07-501** |
+-| SoC | **NVIDIA Tegra 3** (SW string `TEGRA_R19064A` → L4T R19 era; the HU's own NIC uses NVIDIA OUI `00:04:4b`) |
++| SoC | **NVIDIA Tegra 2 (T20), most likely — but unresolved.** UART-boot zImage strings (`tegra20_*`, `board_p852`) point to T20; however the `900-60852` VCM is also linked to Tegra-3 Tesla MCU1 modules and `TEGRA_R19064A` is ambiguous, so **T20-vs-T30 is not settled until an on-car RCM-PID read** (T20=`0955:7820`, T30=`0955:70xx`). NIC uses NVIDIA OUI `00:04:4b`. |
+ | Built | 18 Oct 2015, Slovakia; Class-1 laser unit |
+ | Display | "CID High" 8.8", driven over a single APIX / HSD coax (bordeaux Fakra) |
+ | Diagnostic address | HU answers UDS on **`0x63`**, gateway-routed over ENET (see §3) |
+@@ -77,12 +77,12 @@
+   all under a **dimpled heatspreader** I chose not to remove. Its own serial sticker is visible in
+   the photo below. (The same `900-60852` VCM reportedly appears, in pairs, in the Tesla Model S of
+   that era — a possible pinout source, see §8.)
+-- This carries the **Tegra 3** and is the brains. The Tegra's USB0 / FORCE_RECOV / UART almost
++- This carries the **Tegra** (likely T20, see §1) and is the brains. The Tegra's USB0 / FORCE_RECOV / UART almost
+   certainly leave the module **only through the card-edge fingers**.
+ - Socket on the baseboard: **Yamaichi `AK 22 15366 FF`** high-pin-count edge connector
+   (MXM-like). **No public pinout** for either the NVIDIA board or this socket.
+ 
+-![The removable **NVIDIA VCM** card-edge module — Tegra 3 + its own Micron NAND under the dimpled heatspreader (left in place). This is the "computer"; its USB0 / UART / FORCE_RECOV almost certainly exit only through the card-edge fingers, which is why there is no async console on the baseboard (§4).](vcm.jpg)
++![The removable **NVIDIA VCM** card-edge module — Tegra (likely T20) + its own Micron NAND under the dimpled heatspreader (left in place). This is the "computer"; its USB0 / UART / FORCE_RECOV almost certainly exit only through the card-edge fingers, which is why there is no async console on the baseboard (§4).](vcm.jpg)
+ 
+ ### Baseboard (vehicle-side carrier)
+ 
+@@ -113,10 +113,10 @@
+ 
+ ## 3. Measured dead-ends (so nobody re-walks them)
+ 
+-**Network shell — DEAD.** The HU's NVIDIA-OUI interface does DHCP on the ENET segment but runs a
++**Network shell over the gateway/ENET path — DEAD.** The HU's NVIDIA-OUI interface does DHCP on the ENET segment but runs a
+ full DROP firewall. A complete 1–65535 TCP connect-scan returns **zero open ports**, no RST, ICMP
+ dropped → no sshd/telnet/adb/http. (I leased it an IP via Windows ICS, then scanned.) This matches
+-the refused SSH/telnet others have reported. There is no network shell to find.
++the refused SSH/telnet others have reported. Note this is **field mode over the gateway**; a direct USB-Ethernet dongle in field-hybrid/debug is a separate, untested surface (see route 4).
+ 
+ **What *does* work (but is not code-exec):** read-only diagnostics over ENET — **HSFZ over TCP
+ 6801** to the FEM gateway (UDS). Fine for IDs/coding/DTCs, but it's gateway-routed UDS; no
+@@ -138,7 +138,7 @@
+   session only authorizes **BMW-signed** operations, not your own code. Not a code-exec path.
+ 
+ 
+-**Root password — not crackable (so far).** Even if that job opened sshd, root still needs a password. The Reddit-posted DES hash `[REDACTED-ROOT-HASH]` didn't fall to dictionary + rules + incremental (John), so the credential — if recoverable — likely comes *out of* the firmware/diagnostic data, not from brute force.
++**Root password — our 110.x hash still unknown.** Even with sshd open, root needs a password. The community has since **solved** the Reddit-posted **130.x** DES hash `[REDACTED-ROOT-HASH]` — but that is the 130-branch credential, it did **not** open SSH, and our **110.x** unit keeps its own hash in live NAND, still unrecovered. So the credential, if reachable at all, comes *out of* the firmware/NAND, not from brute force.
+ 
+ **Media-USB — not an RCM path.** The only user-facing USB is a single **host-mode media port**
+ (armrest). The HU reads sticks from it; it is not OTG/device and firmware updates over it are
+@@ -276,23 +276,23 @@
+ 
+ **(1) Tegra RCM / Fusée Gelée — CVE-2018-6242.** Every Tegra before T186 (so Tegra 2/3/4) has the
+ unpatchable BootROM RCM bug: unauthenticated code-exec from the USB stack, bypassing secure boot
+-and SBK fuses. Confirmed applicable to **T30 (Tegra 3)** (Toradex module list; `tofurky/
++and SBK fuses. This applies to any pre-T186 Tegra; **which toolchain/PID depends on the exact chip, and T20-vs-T30 is still unresolved** (the zImage says T20 → `0955:7820`; the `900-60852`/Tesla link and the earlier draft said T30 → `0955:70xx`), so **read the RCM PID on-car before committing to either**. For the T30 case: Toradex module list; `tofurky/
+ tegra30_debrick` as the toolchain: generic T30 payload + `nvflash` + a patched miniloader that
+ overrides the security-mode check **in RAM**, no fuse write). The blocker is purely physical:
+-**reach Tegra USB0**, which is on the card-edge. Expected RCM enumeration PID `0955:70xx/73xx`.
++**reach Tegra USB0**, which is on the card-edge. Expected RCM PID `0955:7820` (T20) or `0955:70xx/73xx` (T30) — the read that settles it.
+ *Not yet attempted* — I've chosen not to pull the VCM heatspreader or cut into the card-edge yet.
+ 
+ Practical notes for anyone trying it:
+ - **Trigger can be software.** From a boot/shell prompt you set the PMC recovery bit + reset
+-  (`0x2 → 0x7000E450`, then `0x10 → 0x7000E400`; T30 values still to be verified), so no physical
++  (`0x2 → 0x7000E450`, then `0x10 → 0x7000E400`; PMC base 0x7000E400 is common to T20/T30, exact values to verify on-chip), so no physical
+   FORCE_RECOV strap is strictly needed *if* you already have a prompt. Otherwise it's a pad/pin to
+   GND at power-on — location unknown without the card-edge pinout.
+-- **Enumeration PID** in RCM/APX is `0955:70xx / 71xx / 73xx` (Ouya 7030 / Surface RT 7130 / Nexus 7
++- **Enumeration PID** in RCM/APX is `0955:7820` for **T20**, or `0955:70xx / 71xx / 73xx` for T30 (Ouya 7030 / Surface RT 7130 / Nexus 7
+   7330 — SKU-dependent), on **Tegra USB0**.
+ - **Host matters.** The proven toolchain wants **Linux + a USB3 (XHCI) port**; the Windows path
+   (TegraRcmSmash + Zadig/libusbK on the "APX" device) is Switch/X1-oriented and **unproven on T30**.
+ - The device supplies its **own BCT** via `--getbct`, so a foreign BCT/bootloader (N7, Ouya) is not
+-  needed; the payload is T30-generic. A strict read-only envelope is payload → `--getbct` →
++  needed; the payload is Tegra-generation-specific (T20 vs T30 — match to the confirmed chip). A strict read-only envelope is payload → `--getbct` →
+   `--read` per partition → **STOP** (never `--download` / `--sync`).
+ 
+ **(2) USB / update media-parser bug (solder-free).** The industry pattern (CVE-2018-9322 on
+@@ -307,6 +307,25 @@
+ method and proven wired AA on F30 330d LCI, and is fully DIY-codeable via E-Sys (CP/FSC). It
+ doesn't crack EntryNav1, but it reaches the actual goal.
+ 
++**(4) USB-Ethernet dongle → direct HU network surface (firmware-derived, untested).**
++`etc/udev/rules.d/96-ethDLink.rules` matches a **D-Link DUB-E100 (`2001:3c05`)** or **ASIX
++AX88772B (`0b95:772b`)** USB-Ethernet adapter, names it `usbDLink0`, and `startNET.sh` gives the
++HU a static **192.0.2.2/24** — a line that does **not** traverse the gateway (which is why
++OBD-side scans read dead). Disassembly of `debug_mode_manager` shows the dongle only enumerates
++while `asix.ko` stays loaded: `do_field_mode()` loads it **iff** the CAFD `TRACE`/HUTR byte
++`0x30040B` == `0x01` (field-hybrid); `do_debug_mode()` (reached via F028) loads it unconditionally
++and also starts sshd. Two variants:
++- **TRACE=01 (normal `10 41` coding, no F028):** on `usbDLink0`, `fw-field-hyb-mode-v4` opens
++  `3490/tcp` (GENIVI `dlt-daemon` log stream), `3804/tcp+udp`, `3806/tcp` — **no SSH**. Plus three
++  interface-agnostic chains: `speech-input` **48925** (HARMAN BeComm/DSI, runs as root, imports
++  `system` + `CHBJobExecutor` — reachability of `system()` unproven, indirect dispatch),
++  `navigation-input` and `conn-static-input`.
++- **F028 / debug mode:** adds `22` (SSH) on `usbDLink0` via `debug-input-debug`.
++
++All static/firmware-derived; **nobody has yet coded TRACE=01, plugged a matching dongle and
++scanned 192.0.2.2** to see what actually *listens* (firewall-allow ≠ bound-to-interface — it may
++be `lo`-only). That one read-only test decides whether this is a usable non-F028 surface.
++
+ **Cheap non-code side-step.** The baseboard **Winbond W25Q32** SPI-NOR is a plain SOIC-8 and reads
+ out with a clip + a cheap programmer (no code-exec, no risk) — handy for understanding the
+ SPC5668 / MOST boot side even though it can't root the Tegra by itself.
+@@ -460,3 +479,52 @@
+ CarPlay/AA on the centre screen — but a **dead-end for the HUD** because it isn't on MOST. That it
+ already decodes the turn-by-turn data only underlines where the real wall is for everyone: the
+ **MOST → cluster transport** — i.e. the head-unit route in the main post.
++
++---
++
++## Community cross-check (2026-12-28)
++
++An independent investigation of 130.026.001 / 130.016.001 / 010.006.019 reference images and a
++130.008.003 field unit compared this write-up and the issue threads. Public-safe notes:
++
++- [findings/130.026.001-crosscheck-2026-12-28.md](findings/130.026.001-crosscheck-2026-12-28.md)
++- [findings/CAFD-TRACE-HUTR-2026-12-28.md](findings/CAFD-TRACE-HUTR-2026-12-28.md)
++
++Short version: the teardown and the raw F028 observations hold. Our 130.x evidence points to a
++Tegra 2-class **T20** rather than Tegra 3, so the T30 RCM route needs a chip or RCM PID check on
++this 110.x car; F028 is gated by session 0x60 + SA level 0x15; CAFD 00000DED names HUTR **TRACE**,
++which selects hybrid/DLT, not debug/SSH; the root hash is solved; SWFL XMLs are signed but not
++encrypted. These findings come from 130.x references and do not override measurements on the
++110.x F31; corrections and counter-evidence are welcome.
++
++## Progress update — late December 2026 (detailed)
++
++This extends the 130.x firmware analysis from the cross-check above. **Same honesty caveat:** these are static-analysis findings from the 130.x reference images (our 110.x branch isn't in current psdzdata), observed in disassembly and **not yet demonstrated on the car**. Still **no code execution** on EntryNav1 — but several walls are lower than they looked, and there are concrete things to test. Container provenance: `225E` = LZMA-TAR (carries the integrity DB), `2466` = LZMA-UBI (the Linux rootfs with the binaries below); both unpack offline, consistent with "SWFL signed but not encrypted" above.
++
++### 1. FIS (Marelli file-integrity) is a detector, not an enforcer
++The rootfs carries a `FisIntegrityDatabase` (`00_integrity/A-*.xmlf`, namespace `magnetimarelli.com/2011/01/fis`): a per-file hash + mode/uid/gid list. It **does not gate boot or execution** on a mismatch — the worst observed consequence is a diagnostic trouble code. It covers `/etc/*`, most of `/sbin/*` (including `kisurecovery`), systemd units and libraries — but **not** `/system/bin/*` (so the `kisuswagnt` update binary itself is unmonitored) and **not** `/opt/system/etc/*` (so the KISU config below is unmonitored).
++
++### 2. The firewall is mode-based; a coding flag selects "hybrid"
++`debug_mode_manager` selects one of three rule-sets (`field` = production, `field-hyb` = hybrid, `debug`), from `/var/opt/firewall/switch` plus the CAFD HUTR **TRACE** parameter. These control files live under `/opt/system/etc/fw/`, which (per §1) FIS doesn't monitor.
++- **TRACE** = CAFD `00000DED`, datagroup `0x3004` (SYSTEM_EINSTELLUNGEN), byte `0x0B`, mask `0xFF`; enum `nicht_aktiv=00` / `ext_tracing=01` / `int_tracing=02`. Our NCD reads `00`.
++- Setting it to `01` (E-Sys FDL, L3 — reversible) selects **hybrid**: the firewall opens the **DLT log stream (3490)** and **UDS diag (3804/3806)** on `eth0` and on the USB-Ethernet interface `usbDLink0`, plus a speech data port (§3). **Port 22 (SSH) stays closed.** A full root/SSH debug mode exists but needs the `switch` file set to `debug`, which coding alone does not do.
++- `usbDLink0` comes up at a fixed **192.0.2.2** only for the two dongles whitelisted in `96-ethDLink.rules` (ASIX `0b95:772b` or D-Link DUB-E100 `2001:3c05`) — the AX88772B/DUB-E100 lead from §6, now confirmed from the udev rule. Host side is `192.0.2.1/24`.
++
++So coding gives **no shell**, but it does give a **read path into the HU internals** (live DLT logs + diag over the dongle) that wasn't reachable before — the basis for verifying everything below on-car.
++
++### 3. A root-owned service is reachable in hybrid
++In hybrid the firewall also opens the data interface of the **voice/speech service**, which runs **as root** (`User=root`, caps `CAP_DAC_OVERRIDE` + `CAP_SYS_PTRACE`) and carries a TCP receive thread. Transport is Harman **DSI via `servicebroker`** (TCP 3746), with a firewall-opened data port (48925). It's an **identified candidate code-exec surface** — the only in-binary command-exec sink is a single `system()` (a `cp -f` backup routine), and whether any network-reachable DSI method feeds it attacker-controlled strings is **unproven**. A lead to probe on-car, **not a working exploit**; the method-export table isn't statically recoverable without the DSI interface definitions.
++
++### 4. Update parser (KISU) — extraction vs. verification ordering
++`kisuswagnt` is the signature/hash gate. Two extraction paths:
++- **Normal install path:** the package is hash- and signature-verified **before** extraction to `/aufs/kisu/install_area`; then pre/post-install scripts run via `/bin/sh`. The plain "feed it an unsigned update" idea is **closed** here.
++- **Second (control-command) path:** extracts to `/tmp/kisu/control_command_chk/` with **no signature-verify call visible** in that chain, and the extractor configures libarchive without the secure flags (`archive_write_disk_set_options(0xE7)` — missing `SECURE_NODOTDOT`/`SECURE_NOABSOLUTEPATHS`/`SECURE_SYMLINKS`); the output path is `prefix + "/" + raw-tar-entry-name` with no `..` filtering. Same **path-traversal class** as the NBT `apnnavc` bug cited in §6. **Observed in disassembly, not exercised** — a concrete thing to test, not a claim.
++- The KISU config also documents its own bypass: `kisuconf.ini` `[SIGNVERIFYOPTION]` is `1` (full SHA256) on our image; BMW's own comment says mode `2` (SHA1) **bypasses SWUP signature verification**. It's read once at startup (not per-update) and isn't FIS-monitored, but it lives on a read-only FS — flipping it needs an FS-write (a foothold or a NAND rewrite), not a standalone key.
++
++### 5. Android Auto cannot be switched on by coding (settled)
++`ceconn` reads its connectivity coding bits via `libcodingdataproxy`; the "A4A" family (datagroup `0x3003`) is **MirrorLink-class** (AOAP + a terminal UI), with **no Google-Android-Auto stack or markers** anywhere in the connectivity firmware. So no coding flag turns the HU into an AA receiver — the **HU-resident bridge (your own code on the HU) stays the only route** to the goal.
++
++### Net
++Firmware is readable, FIS doesn't enforce, hybrid is coding-reachable and gives a read path plus a root service to probe, and the update parser has a second extraction path worth testing. **The code-exec question is still open** — nothing here is demonstrated on the car yet. Immediate on-car steps: confirm hybrid comes up over the dongle (3490/3804/3806 open, 22 closed), read the DLT stream, and observe which KISU path a benign update medium actually takes. Corrections, counter-evidence, and anyone able to test on a car or with a **110.x dump** — very welcome.
++
++**Dig in. ⛏️**

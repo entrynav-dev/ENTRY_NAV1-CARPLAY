@@ -1,0 +1,344 @@
+Home
+Member List
+Calendar
+Help
+Rules
+Advanced Search
+Hello There, Guest! 
+Login
+ — 
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to 
+[email-redacted]
+Threaded Mode
+ | 
+Linear Mode
+Problem e70 CIC d link e100 CIC
+02-03-2016, 18:01 PM,
+Post: 
+#1
+Slim125
+Member
+Posts: 47
+Threads: 2
+Thanks Received: 
+14
+ in 5 posts
+Thanks Given: 39
+Joined: Jan 2014
+Reputation: 
+3
+Problem e70 CIC d link e100 CIC
+Good day
+There are two adapter d-link e100 B1
+manual
+cic get the ip 198.51.100.2 set your computer up
+to 198.51.100.3 with subnet 255.0.0.0
+F10 GT 198.51.100.2 ping OK
+E70 & E71 198.51.100.2 no ping
+what could be the problem?
+02-03-2016, 21:08 PM,
+Post: 
+#2
+Sabreace
+Member
+Posts: 87
+Threads: 3
+Thanks Received: 
+21
+ in 21 posts
+Thanks Given: 75
+Joined: Jan 2014
+Reputation: 
+2
+RE: Problem e70 CIC d link e100 CIC
+Maybe you try this
+subnet 255.255.0.0 or 255.255.255.0
+THX and REP
+will be nice
+03-03-2016, 05:10 AM,
+Post: 
+#3
+Slim125
+Member
+Posts: 47
+Threads: 2
+Thanks Received: 
+14
+ in 5 posts
+Thanks Given: 39
+Joined: Jan 2014
+Reputation: 
+3
+RE: Problem e70 CIC d link e100 CIC
+255.0.0.0
+f10 & GT ping OK
+05-03-2016, 11:49 AM,
+Post: 
+#4
+gt678
+Member
+Posts: 197
+Threads: 12
+Thanks Received: 
+63
+ in 47 posts
+Thanks Given: 20
+Joined: Mar 2014
+Reputation: 
+11
+RE: Problem e70 CIC d link e100 CIC
+There are two different hardware for CICs, one with only two plugs on the corner of its back (CID (purple) and USB (beige)) and one with three plugs (CID, USB and XXX (it is mostly orange)).
+These two types have different IPs.
+Unfortunately actually I don´t have the missing, second IP, but I hope that can help you anyhow.
+05-03-2016, 12:04 PM,
+Post: 
+#5
+SweetBMW
+Retrofitter
+Posts: 989
+Threads: 26
+Thanks Received: 
+409
+ in 282 posts
+Thanks Given: 303
+Joined: May 2015
+Reputation: 
+91
+RE: Problem e70 CIC d link e100 CIC
+This explains a lot. I have the one with only two plugs. I can\'t connect to my CIC with USB adapter. :-s
+ | 
+bїшшёяFiks AS
+ | 
+Instagram
+ |
+G31 530D xDrive  - Imperial Blau 
+Retrofits
+: 2TB - 710 - Alpina EGS Flash  - 
+Coming
+: M-Sport - M Performance Exhaust 
+F20 114i  - Alpine Weiss 
+Retrofits
+: 609 - 6NS - 6CP - 6WA - 6NW - 674 -  - 
+05-03-2016, 18:22 PM,
+Post: 
+#6
+Slim125
+Member
+Posts: 47
+Threads: 2
+Thanks Received: 
+14
+ in 5 posts
+Thanks Given: 39
+Joined: Jan 2014
+Reputation: 
+3
+RE: Problem e70 CIC d link e100 CIC
+All connected
+160.48.199.98, SM 198.51.100.128, DG 160.48.199.99
+2 users say Thank You to 
+Slim125
+ for this post
+16-03-2016, 19:50 PM,
+Post: 
+#7
+Patrick11021979
+Donator
+Posts: 318
+Threads: 66
+Thanks Received: 
+73
+ in 37 posts
+Thanks Given: 79
+Joined: Aug 2014
+Reputation: 
+13
+RE: Problem e70 CIC d link e100 CIC
+What is the solution? I have the same problem...
+Greets Patrick
+16-03-2016, 20:09 PM,
+Post: 
+#8
+Slim125
+Member
+Posts: 47
+Threads: 2
+Thanks Received: 
+14
+ in 5 posts
+Thanks Given: 39
+Joined: Jan 2014
+Reputation: 
+3
+RE: Problem e70 CIC d link e100 CIC
+(16-03-2016, 19:50 PM)
+Patrick11021979 Wrote: 
+What is the solution? I have the same problem...
+Greets Patrick
+Settings Network Card PC:
+160.48.199.98
+198.51.100.128
+Cic Adress:
+160.48.199.99
+16-03-2016, 20:45 PM,
+Post: 
+#9
+Patrick11021979
+Donator
+Posts: 318
+Threads: 66
+Thanks Received: 
+73
+ in 37 posts
+Thanks Given: 79
+Joined: Aug 2014
+Reputation: 
+13
+Problem e70 CIC d link e100 CIC
+Not working for me...
+16-03-2016, 20:51 PM,
+Post: 
+#10
+Sabreace
+Member
+Posts: 87
+Threads: 3
+Thanks Received: 
+21
+ in 21 posts
+Thanks Given: 75
+Joined: Jan 2014
+Reputation: 
+2
+RE: Problem e70 CIC d link e100 CIC
+Quote:
+Not working for me...
+Try this Setting:
+Network Card: 198.51.100.1 / 255.255.255.0
+CIC_IP: 198.51.100.2
+THX and REP
+will be nice
+2 users say Thank You to 
+Sabreace
+ for this post
+« 
+Next Oldest
+ | 
+Next Newest
+ »
+Possibly Related Threads…
+Thread
+Author
+Replies
+Views
+Last Post
+BMW MARS2 US to ECE coding problem
+mamut103
+8
+445
+2 hours ago
+Last Post
+: 
+Xeid51
+Native Android Auto for BMW CIC HU
+iCstyle
+40
+7,021
+5 hours ago
+Last Post
+: 
+masa52
+BMW E70 E90 E84 E60 Mod_Programmer BIN & WinKFP OPA Pack
+flint77
+67
+9,732
+Yesterday
+, 11:55 AM
+Last Post
+: 
+APStuning
+bmw cic
+JaVlk
+4
+242
+Yesterday
+, 09:09 AM
+Last Post
+: 
+Snejk
+G30 Entrynav2 - rear camera retrofit problem
+Krysiaman
+23
+6,587
+10-12-2026, 08:49 AM
+Last Post
+: 
+gt678
+E90 cic to E60 front panel lighting not working
+Fx82
+4
+1,341
+06-12-2026, 17:09 PM
+Last Post
+: 
+DPE57
+Request: ssd file E70
+_ViN__
+1
+101
+05-12-2026, 07:20 AM
+Last Post
+: 
+Transauto
+e70 reset ISN EGS 8HP (GSB233 E series) looking for WinKFP files
+NickMayer
+2
+451
+05-12-2026, 02:35 AM
+Last Post
+: 
+bruce68
+Request: ssd file E70
+_ViN__
+1
+123
+08-11-2026, 13:52 PM
+Last Post
+: 
+jaramillo
+BMW X5 E70 4.4 MSD85.1 – Turbo Coolant Pump DTC Disable / DTC Off Solution Needed
+dmxpowa
+2
+184
+01-11-2026, 15:38 PM
+Last Post
+: 
+dmxpowa
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump:
+Users browsing this thread:
+2 Guest(s)
+Return to Top
+Return to Content
+Contact Us
+PM = Private Message
+Email: 
+[email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By 
+MyBB
+, © 2026 
+MyBB Group
+.
+The Theme Modified By: 
+Mouad Amenchar (volavka)
+.
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk

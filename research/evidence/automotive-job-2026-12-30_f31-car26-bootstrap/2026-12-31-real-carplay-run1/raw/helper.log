@@ -1,0 +1,5 @@
+h264sb: unsupported pix_fmt 12
+[h264 @ 0x2aad0010] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one
+[h264 @ 0x2aad0010] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one
+[h264 @ 0x2ab20010] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one
+[h264 @ 0x2ab20010] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one

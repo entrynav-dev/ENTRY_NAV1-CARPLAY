@@ -1,0 +1,130 @@
+UPD07044|SWUP_00001E44_130_008_020.bin|META|0|0o750|451|beschreibungstabelle.sgbm
+UPD07044|SWUP_00001E44_130_008_020.bin|META|0|0o644|1621641|multimedia_1115_payload.tar.gz
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|5|0o755|0|fisdb
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o644|10355|fisdb/18414G.xml
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|5|0o755|0|media
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|5|0o755|0|media/bin
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|1605652|media/bin/vmostAuxInUSB
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|118256|media/bin/bullet-test
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|197728|media/bin/bullet
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|839660|media/bin/vmostMMP
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|24148|media/bin/bullet-diagnosis
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|5|0o755|0|media/lib
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|2|0o777|0|media/lib/libauxin-generic.so.0 -> libauxin-generic.so.0.0.1
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|76852|media/lib/libbullet-common.so.H_0.9.9
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|611008|media/lib/libbullet-core.so.H_0.9.9
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|2|0o777|0|media/lib/libtag.so.1 -> libtag.so.1.14.0
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|2|0o777|0|media/lib/libauxin-generic-proxies.so.0 -> libauxin-generic-proxies.so.0.0.1
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|2|0o777|0|media/lib/libauxin-generic-dlt.so.0 -> libauxin-generic-dlt.so.0.0.1
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o644|12900|media/lib/libtag_c.so.0.0.0
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o644|875584|media/lib/libtag.so.1.14.0
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|489532|media/lib/libauxin-generic.so.0.0.1
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|70404|media/lib/libbullet-accessor.so.H_0.9.9
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|35268|media/lib/libauxin-generic-dlt.so.0.0.1
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|2|0o777|0|media/lib/libauxin-generic-language.so.0 -> libauxin-generic-language.so.0.0.1
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|2|0o777|0|media/lib/libbullet-common.so -> libbullet-common.so.H_0.9.9
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|2|0o777|0|media/lib/libbullet-accessor.so -> libbullet-accessor.so.H_0.9.9
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|2|0o777|0|media/lib/libtag_c.so.0 -> libtag_c.so.0.0.0
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|586352|media/lib/libauxin-generic-proxies.so.0.0.1
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|2|0o777|0|media/lib/libbullet-core.so -> libbullet-core.so.H_0.9.9
+UPD07044|SWUP_00001E44_130_008_020.bin|multimedia_1115_payload.tar.gz|0|0o755|70412|media/lib/libauxin-generic-language.so.0.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|META|0|0o750|451|beschreibungstabelle.sgbm
+UPD07044|SWUP_00001E44_130_009_020.bin|META|0|0o644|1290084|multimedia_0316_0716_payload.tar.gz
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|5|0o755|0|fisdb
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o644|8785|fisdb/18414E.xml
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|5|0o755|0|media
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|5|0o755|0|media/bin
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|1605652|media/bin/vmostAuxInUSB
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|118144|media/bin/bullet-test
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|198128|media/bin/bullet
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|839660|media/bin/vmostMMP
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|24148|media/bin/bullet-diagnosis
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|5|0o755|0|media/lib
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|2|0o777|0|media/lib/libauxin-generic.so.0 -> libauxin-generic.so.0.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|2|0o777|0|media/lib/libauxin-generic-proxies.so.0 -> libauxin-generic-proxies.so.0.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|2|0o777|0|media/lib/libauxin-generic-dlt.so.0 -> libauxin-generic-dlt.so.0.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|77212|media/lib/libbullet-common.so.I_1.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|611152|media/lib/libbullet-core.so.I_1.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|489532|media/lib/libauxin-generic.so.0.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|35268|media/lib/libauxin-generic-dlt.so.0.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|2|0o777|0|media/lib/libauxin-generic-language.so.0 -> libauxin-generic-language.so.0.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|2|0o777|0|media/lib/libbullet-common.so -> libbullet-common.so.I_1.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|70404|media/lib/libbullet-accessor.so.I_1.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|2|0o777|0|media/lib/libbullet-accessor.so -> libbullet-accessor.so.I_1.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|586352|media/lib/libauxin-generic-proxies.so.0.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|2|0o777|0|media/lib/libbullet-core.so -> libbullet-core.so.I_1.0.1
+UPD07044|SWUP_00001E44_130_009_020.bin|multimedia_0316_0716_payload.tar.gz|0|0o755|70412|media/lib/libauxin-generic-language.so.0.0.1
+UPD07044|SWUP_00001E45_130_025_041.bin|META|0|0o750|451|beschreibungstabelle.sgbm
+UPD07044|SWUP_00001E45_130_025_041.bin|META|0|0o644|7139066|connectivity_0715_1118_payload.tar.gz
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|5|0o755|0|conn
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|5|0o755|0|conn/xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|5718|conn/xml/dpas_001.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|5711|conn/xml/dpas_002.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|2872|conn/xml/dpas_003.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|2869|conn/xml/dpas_004.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|2832|conn/xml/dpas_005.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|2829|conn/xml/dpas_006.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|3469|conn/xml/dpas_007.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|2832|conn/xml/dpas_008.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|2829|conn/xml/dpas_009.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|11418|conn/xml/das_000.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|12062|conn/xml/das_001.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|12043|conn/xml/das_002.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|9472|conn/xml/das_005.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|9462|conn/xml/das_006.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|164562|conn/xml/bin_cert.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|4210|conn/xml/b2v_bon_cert.xml
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|5|0o755|0|conn/data
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|25|conn/data/label.txt
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|5|0o755|0|conn/Connectivity
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o755|1139116|conn/Connectivity/ConnStarter
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o755|18421220|conn/Connectivity/Connectivity
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|5|0o755|0|fisdb
+UPD07044|SWUP_00001E45_130_025_041.bin|connectivity_0715_1118_payload.tar.gz|0|0o644|1851|fisdb/18414C.xml
+UPD07044|SWUP_0000244D_130_008_020.bin|META|0|0o750|451|beschreibungstabelle.sgbm
+UPD07044|SWUP_0000244D_130_008_020.bin|META|0|0o644|839207|ceconn_1115_payload.tar.gz
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|5|0o755|0|ceconn
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|5|0o755|0|ceconn/bin
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o755|1174896|ceconn/bin/ceconn
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|5|0o755|0|ceconn/etc
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|3200|ceconn/etc/custom.conf
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|3140|ceconn/etc/platform.conf
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|5|0o755|0|ceconn/lib
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|5|0o755|0|ceconn/lib/ceconn
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|5|0o644|0|ceconn/lib/ceconn/add-ons
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|18928|ceconn/lib/ceconn/add-ons/libcodingdataproxy.so.0.0.0
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|452220|ceconn/lib/ceconn/add-ons/libglueaddoninterface.so.0.0.0
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/add-ons/libglueaddoninterface.so -> libglueaddoninterface.so.0.0.0
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/add-ons/libcodingdataproxy.so.0 -> libcodingdataproxy.so.0.0.0
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/add-ons/libglueaddoninterface.so.0 -> libglueaddoninterface.so.0.0.0
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/add-ons/libcodingdataproxy.so -> libcodingdataproxy.so.0.0.0
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|0|ceconn/lib/ceconn/logo.bmp
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|5|0o755|0|ceconn/lib/ceconn/plugins
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libAndroid_plugin.so -> libAndroid_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|52432|ceconn/lib/ceconn/plugins/libAndroid_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libAndroid_plugin.so.0 -> libAndroid_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libMtp_plugin.so -> libMtp_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o755|206748|ceconn/lib/ceconn/plugins/libApple_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libApple_plugin.so -> libApple_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o755|601196|ceconn/lib/ceconn/plugins/libBMWiAP.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libMassStorage_plugin.so -> libMassStorage_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libApple_plugin.so.0 -> libApple_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libDummy_plugin.so.0 -> libDummy_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libDummy_plugin.so -> libDummy_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libMassStorage_plugin.so.0 -> libMassStorage_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libBMWiAP.so.0 -> libBMWiAP.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libMtp_plugin.so.0 -> libMtp_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|31252|ceconn/lib/ceconn/plugins/libDummy_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libBMWiAP.so -> libBMWiAP.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|123892|ceconn/lib/ceconn/plugins/libMtp_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|39580|ceconn/lib/ceconn/plugins/libMassStorage_plugin.so.0.0.1
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|5|0o755|0|fisdb
+UPD07044|SWUP_0000244D_130_008_020.bin|ceconn_1115_payload.tar.gz|0|0o644|4981|fisdb/18414B.xml
+UPD07044|SWUP_00002450_130_025_041.bin|META|0|0o750|451|beschreibungstabelle.sgbm
+UPD07044|SWUP_00002450_130_025_041.bin|META|0|0o644|140805|hmi-license_0715_1118_payload.tar.gz
+UPD07044|SWUP_00002450_130_025_041.bin|hmi-license_0715_1118_payload.tar.gz|5|0o755|0|fisdb
+UPD07044|SWUP_00002450_130_025_041.bin|hmi-license_0715_1118_payload.tar.gz|0|0o644|1426|fisdb/18414D.xml
+UPD07044|SWUP_00002450_130_025_041.bin|hmi-license_0715_1118_payload.tar.gz|5|0o770|0|hmi
+UPD07044|SWUP_00002450_130_025_041.bin|hmi-license_0715_1118_payload.tar.gz|5|0o770|0|hmi/data
+UPD07044|SWUP_00002450_130_025_041.bin|hmi-license_0715_1118_payload.tar.gz|5|0o770|0|hmi/data/ro
+UPD07044|SWUP_00002450_130_025_041.bin|hmi-license_0715_1118_payload.tar.gz|0|0o770|814237|hmi/data/ro/license.txt

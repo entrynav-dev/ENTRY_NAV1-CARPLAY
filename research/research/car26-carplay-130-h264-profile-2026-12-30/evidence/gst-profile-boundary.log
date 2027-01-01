@@ -1,0 +1,46 @@
+===PROFILE main_cavlc GST_RC=141 HELPER_RC=0===
+-rw-r--r-- 1 root root 1152000 Dec 30 22:22 /tmp/gst_main_cavlc_5-6.yuv
+--- helper log
+captured 2 frames after skipping 5
+--- gst tail
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+BeginSequence 800x480
+pnvsi->nDecodeBuffers = 4 
+Display Resolution : (800x480) 
+Display Aspect Ratio : (800x480) 
+cbBeginSequence@431: SurfaceLayout = 2
+pStreamInfo->NumOfSurfaces = 8, MaxDPB = 24, InteraceStream = 0, InterlaceEnabled = 0 
+Allocating new output: 800x480 (x 10)
+===PROFILE high_cavlc_8x8 GST_RC=141 HELPER_RC=0===
+-rw-r--r-- 1 root root 1152000 Dec 30 22:22 /tmp/gst_high_cavlc_8x8_5-6.yuv
+--- helper log
+captured 2 frames after skipping 5
+--- gst tail
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+BeginSequence 800x480
+pnvsi->nDecodeBuffers = 4 
+Display Resolution : (800x480) 
+Display Aspect Ratio : (800x480) 
+cbBeginSequence@431: SurfaceLayout = 2
+pStreamInfo->NumOfSurfaces = 8, MaxDPB = 24, InteraceStream = 0, InterlaceEnabled = 0 
+Allocating new output: 800x480 (x 10)
+===HMI===
+active
+active
+===PROCS===
+===UPTIME===
+2597.57 3755.96
+
+===STDERR===

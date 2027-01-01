@@ -1,0 +1,59 @@
+DAEMON_PID=6423
+DAEMON_ALIVE=1
+-rw-r--r-- 1 root root 5 Dec 31 02:54 daemon.pid
+===LOG_HEAD===
+[entrynav_carplayd] mfi: hardware ACP open on /dev/i2c-0 (proto=2.0)
+swomx: GetHandle -> 0xdc010
+swomx: SendCommand cmd=0 p1=2 state=1
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: SendCommand cmd=0 p1=3 state=2
+swomx: helper started pid=6428 800x480
+[entrynav_carplayd] video: backend=1 ready (800x480)
+DbusIpcmodule: using system bus
+Set name for thread 0x2d47e470 to 'jack'
+Set name for thread 0x2e349470 to 'jack'
+Jack: JackClient::SetupDriverSync driver sem in flush mode
+Jack: JackPosixSemaphore::Connect name = jack_sem.default_alsa-jack.J_a4aP.6423.0
+Jack: JackPosixSemaphore::Connect: jack_sem.default_alsa-jack.J_a4aP.6423.0 sem_getvalue=0
+Jack: Clock source : system clock via clock_gettime
+Jack: JackLibClient::Open name = alsa-jack.J_a4aP.6423.0 refnum = 7
+Jack: JackClient::PortRegister ref = 7 name = alsa-jack.J_a4aP.6423.0:out_000 type = 16 bit signed integer mono audio port_index = 17
+Jack: JackClient::PortRegister ref = 7 name = alsa-jack.J_a4aP.6423.0:out_001 type = 16 bit signed integer mono audio port_index = 18
+[entrynav_carplayd] audio: backend=3 started
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:7000
+[entrynav_carplayd] rhmi: listening on /tmp/entrynav-rhmi.sock
+ENTRYNAV_CARPLAYD_READY port=7000
+[entrynav_carplayd] ready mode=usb port=7000 fps=30 kombi_target=REAL_HW
+[entrynav_carplayd] usb: NCM ready on usb0 (ifindex=5)
+[entrynav_carplayd] airplay: airplay: rebound to 2001:db8::1
+[entrynav_carplayd] mdns: mdns: started on ifindex 5 port 5353
+[entrynav_carplayd] usbmux: usb_mux: version 2
+[entrynav_carplayd] lockdown: carkit: service port 50511 (TLS)
+[entrynav_carplayd] lockdown: carkit: connected
+[entrynav_carplayd] iap2: iap2: starting wired link
+[entrynav_carplayd] iap2: iap2: link up
+[entrynav_carplayd] iap2: iap2: sent MFi certificate (908 bytes)
+[entrynav_carplayd] iap2: iap2: sent MFi signature (128 bytes, proto 2)
+[entrynav_carplayd] iap2: iap2: authentication succeeded
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+===SHIM_MAP===
+2acbc000-2acbd000 r--p 00000000 00:0e 33492      /tmp/carplay130-sw/libnvomx.so
+2acbd000-2accc000 ---p 00001000 00:0e 33492      /tmp/carplay130-sw/libnvomx.so
+2accc000-2accf000 r-xp 00000000 00:0e 33492      /tmp/carplay130-sw/libnvomx.so
+===HELPERS===
+  PID=6428 COMM=h264sb
+
+=== STDERR ===

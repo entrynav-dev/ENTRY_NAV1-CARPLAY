@@ -1,0 +1,255 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "CarTechnoloGY - NBT ssh access" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99166"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "CarTechnoloGY - NBT ssh access" url="https://cartechnology.co.uk/archive/index.php/thread-31757-2.html"
+        - [3] AXHeading expanded=false "CarTechnoloGY" = "1"
+          - [4] AXLink expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/index.php"
+            - [5] AXStaticText expanded=false = "CarTechnoloGY"
+        - [6] AXGroup expanded=false
+          - [7] AXLink expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/archive/index.php"
+            - [8] AXStaticText expanded=false = "CarTechnoloGY"
+          - [9] AXStaticText expanded=false = " > "
+          - [10] AXLink expanded=false "Discussions All about Software and Hardware" url="https://cartechnology.co.uk/archive/index.php/forum-310.html"
+            - [11] AXStaticText expanded=false = "Discussions All about Software and Hardware"
+          - [12] AXStaticText expanded=false = " > "
+          - [13] AXLink expanded=false "Automotive Help & Discussions / Software and Hardware" url="https://cartechnology.co.uk/archive/index.php/forum-40.html"
+            - [14] AXStaticText expanded=false = "Automotive Help & Discussions / Software and Hardware"
+          - [15] AXStaticText expanded=false = " > "
+          - [16] AXLink expanded=false "BMW - Mini - Rolls Royce" url="https://cartechnology.co.uk/archive/index.php/forum-61.html"
+            - [17] AXStaticText expanded=false = "BMW - Mini - Rolls Royce"
+          - [18] AXStaticText expanded=false = " > NBT ssh access"
+        - [19] AXGroup expanded=false
+          - [20] AXStaticText expanded=false = "Full Version:"
+          - [21] AXLink expanded=false "NBT ssh access" url="https://cartechnology.co.uk/showthread.php?tid=31757&page=2"
+            - [22] AXStaticText expanded=false = "NBT ssh access"
+        - [23] AXGroup expanded=false
+          - [24] AXStaticText expanded=false = "You\'re currently viewing a stripped down version of our content. "
+          - [25] AXLink expanded=false "View the full version" url="https://cartechnology.co.uk/showthread.php?tid=31757&page=2"
+            - [26] AXStaticText expanded=false = "View the full version"
+          - [27] AXStaticText expanded=false = " with proper formatting."
+        - [28] AXGroup expanded=false
+          - [29] AXStaticText expanded=false = "Pages:"
+          - [30] AXLink expanded=false "1" url="https://cartechnology.co.uk/archive/index.php/thread-31757-1.html"
+            - [31] AXStaticText expanded=false = "1"
+          - [32] AXStaticText expanded=false = "2"
+          - [33] AXLink expanded=false "3" url="https://cartechnology.co.uk/archive/index.php/thread-31757-3.html"
+            - [34] AXStaticText expanded=false = "3"
+        - [35] AXHeading expanded=false "jararak" = "2"
+          - [36] AXLink expanded=false "jararak" url="https://cartechnology.co.uk/member.php?action=profile&uid=54719"
+            - [37] AXStaticText expanded=false = "jararak"
+        - [38] AXGroup expanded=false
+          - [39] AXStaticText expanded=false = "21-01-2018, 13:28 PM"
+        - [40] AXGroup expanded=false
+          - [41] AXStaticText expanded=false = "Yestedray I manage to enable console access - as SёяїдL consoel still need cross signal - you need connect Tx to Rx and vice versa, unfortunately on this picture, there is location, where you need connect Tx and Rx - so if I know this, this will works for me much earlyier "
+          - [42] AXImage expanded=false "wink" url="https://cartechnology.co.uk/images/smilies/wink.gif"
+          - [43] AXStaticText expanded=false = "@jartsa - some more info about this debug mode? how to enable it?"
+          - [44] AXStaticText expanded=false = "I find file with циLoск passwrd - mac, bt mac and SёяїдL number, unfortunately hdd security don\'t work because dependency hell with lot of required libraries, I found lot of those libraries in nbt, but with different number so it looks like it does not work as it should "
+          - [45] AXImage expanded=false "sad" url="https://cartechnology.co.uk/images/smilies/sad.gif"
+          - [46] AXStaticText expanded=false = "i\'m few miles far away from first post, but no real end till now"
+        - [47] AXHeading expanded=false "pshoey" = "2"
+          - [48] AXLink expanded=false "pshoey" url="https://cartechnology.co.uk/member.php?action=profile&uid=44503"
+            - [49] AXStaticText expanded=false = "pshoey"
+        - [50] AXGroup expanded=false
+          - [51] AXStaticText expanded=false = "21-01-2018, 17:52 PM"
+        - [52] AXGroup expanded=false
+          - [53] AXStaticText expanded=false = "@jararak to fїж the dependencies of hddsecurity, create links of the libraries you have to the names required - generally as long as the library name is the same, the number doesn\'t matter (especially if the number of the one you have is higher)."
+        - [54] AXHeading expanded=false "anees27" = "2"
+          - [55] AXLink expanded=false "anees27" url="https://cartechnology.co.uk/member.php?action=profile&uid=98752"
+            - [56] AXStaticText expanded=false = "anees27"
+        - [57] AXGroup expanded=false
+          - [58] AXStaticText expanded=false = "21-01-2018, 18:29 PM"
+        - [59] AXGroup expanded=false
+          - [60] AXStaticText expanded=false = "Here is a .4 library."
+          - [61] AXStaticText expanded=false = "Like Pshoey says, create a .3 symbolic link to the .4 library"
+        - [62] AXHeading expanded=false "jararak" = "2"
+          - [63] AXLink expanded=false "jararak" url="https://cartechnology.co.uk/member.php?action=profile&uid=54719"
+            - [64] AXStaticText expanded=false = "jararak"
+        - [65] AXGroup expanded=false
+          - [66] AXStaticText expanded=false = "21-01-2018, 21:46 PM"
+        - [67] AXGroup expanded=false
+          - [68] AXStaticText expanded=false = "Anees27 - thanks a lot - where do you have this file from? before - I have lot of error messages, now I have just core dump error, I don\'t know where to get those files from when I don\'t have access to nbt console, now I\'m able to download it but! as you can see, 3 files with different size"
+          - [69] AXStaticText expanded=false = "hu-jacinto:/> ls -la /opt/sys/lib/libsys_colibry.so.4"
+          - [70] AXStaticText expanded=false = "-r-xr-xr-x 1 root 0 241664 Jan 01 00:00 /opt/sys/lib/libsys_colibry.so.4"
+          - [71] AXStaticText expanded=false = "hu-jacinto:/> ls -la /net/hu-intel/fs/sda0/repository/istep/opt/sys/lib/libsys_colibry.so.4"
+          - [72] AXStaticText expanded=false = "-rwxrwxr-x 2 root 0 227432 Jan 01 2000 /net/hu-intel/fs/sda0/repository/istep /opt/sys/lib/libsys_colibry.so.4"
+          - [73] AXStaticText expanded=false = "hu-jacinto:/> ls -la /net/hu-intel/fs/sda0/opt/sys/lib/libsys_colibry.so.4"
+          - [74] AXStaticText expanded=false = "-rwxrwxr-x 2 root 0 227432 Jan 01 2000 /net/hu-intel/fs/sda0/opt/sys/lib/libs"
+        - [75] AXHeading expanded=false "anees27" = "2"
+          - [76] AXLink expanded=false "anees27" url="https://cartechnology.co.uk/member.php?action=profile&uid=98752"
+            - [77] AXStaticText expanded=false = "anees27"
+        - [78] AXGroup expanded=false
+          - [79] AXStaticText expanded=false = "22-01-2018, 08:46 AM"
+        - [80] AXStaticText expanded=false = "From the 3.56.5 Р5dZDата."
+        - [81] AXStaticText expanded=false = "What version is the NBT on ? And just to make sure...you are running this on a QNX o/s ?"
+        - AXSplitter subrole=AXContentSeparator disabled expanded=false
+        - [82] AXStaticText expanded=false = "Actually, maybe you can try to рдятition the drive correctly in QNX, then plug the drive back into the NBT."
+        - [83] AXStaticText expanded=false = "Then flash the NBT as you normally would. This could work."
+        - [84] AXGroup expanded=false
+          - [85] AXGroup subrole=AXCiteStyleGroup expanded=false
+            - [86] AXStaticText expanded=false = "(22-01-2018, 08:46 AM)"
+            - [87] AXStaticText expanded=false = "anees27 Wrote: "
+            - [88] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=314135#pid314135"
+              - [89] AXStaticText expanded=false = "[ -> ]"
+          - [90] AXStaticText expanded=false = "From the 3.56.5 Р5dZDата."
+          - [91] AXStaticText expanded=false = "What version is the NBT on ? And just to make sure...you are running this on a QNX o/s ?"
+        - [92] AXHeading expanded=false "X0ayham0x" = "2"
+          - [93] AXStaticText expanded=false = "X0ayham0x"
+        - [94] AXGroup expanded=false
+          - [95] AXStaticText expanded=false = "18-11-2018, 21:21 PM"
+        - [96] AXGroup expanded=false
+          - [97] AXStaticText expanded=false = "Can anyone please share the way to enable telnet or ssh on nbt?"
+        - [98] AXHeading expanded=false "smercki" = "2"
+          - [99] AXLink expanded=false "smercki" url="https://cartechnology.co.uk/member.php?action=profile&uid=42226"
+            - [100] AXStaticText expanded=false = "smercki"
+        - [101] AXGroup expanded=false
+          - [102] AXStaticText expanded=false = "19-11-2018, 12:38 PM"
+        - [103] AXGroup expanded=false
+          - [104] AXGroup subrole=AXCiteStyleGroup expanded=false
+            - [105] AXStaticText expanded=false = "(18-11-2018, 21:21 PM)"
+            - [106] AXStaticText expanded=false = "X0ayham0x Wrote: "
+            - [107] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=392681#pid392681"
+              - [108] AXStaticText expanded=false = "[ -> ]"
+          - [109] AXStaticText expanded=false = "Can anyone please share the way to enable telnet or ssh on nbt?"
+        - [110] AXStaticText expanded=false = "I\'m interested too"
+        - [111] AXHeading expanded=false "bmw0510" = "2"
+          - [112] AXLink expanded=false "bmw0510" url="https://cartechnology.co.uk/member.php?action=profile&uid=13213"
+            - [113] AXStaticText expanded=false = "bmw0510"
+        - [114] AXGroup expanded=false
+          - [115] AXStaticText expanded=false = "08-12-2018, 04:59 AM"
+        - [116] AXGroup subrole=AXCiteStyleGroup expanded=false
+          - [117] AXStaticText expanded=false = "(16-01-2018, 22:05 PM)"
+          - [118] AXStaticText expanded=false = "anees27 Wrote: "
+          - [119] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=312724#pid312724"
+            - [120] AXStaticText expanded=false = "[ -> ]"
+        - [121] AXStaticText expanded=false = "I forgot to mention that the NBT uses hddsecurity."
+        - [122] AXStaticText expanded=false = "Check in the attached file for it."
+        - [123] AXStaticText expanded=false = "EVO uses hddsecurity2"
+        - [124] AXGroup expanded=false
+          - [125] AXGroup subrole=AXCiteStyleGroup expanded=false
+            - [126] AXStaticText expanded=false = "(16-01-2018, 19:35 PM)"
+            - [127] AXStaticText expanded=false = "anees27 Wrote: "
+            - [128] AXLink expanded=false "[ -> ]" url="https://cartechnology.co.uk/showthread.php?pid=312685#pid312685"
+              - [129] AXStaticText expanded=false = "[ -> ]"
+          - [130] AXStaticText expanded=false = "Here you go...but this for the EVO."
+        - [131] AXStaticText expanded=false = "Can you tell me the location of this document(sysetshell-i) in NBT?"
+        - [132] AXHeading expanded=false "ivannw" = "2"
+          - [133] AXLink expanded=false "ivannw" url="https://cartechnology.co.uk/member.php?action=profile&uid=77478"
+            - [134] AXStaticText expanded=false = "ivannw"
+        - [135] AXGroup expanded=false
+          - [136] AXStaticText expanded=false = "07-02-2019, 12:12 PM"
+        - [137] AXGroup expanded=false
+          - [138] AXStaticText expanded=false = "do you know where are the pins on EntryNav?"
+        - [139] AXHeading expanded=false "Matthew53" = "2"
+          - [140] AXLink expanded=false "Matthew53" url="https://cartechnology.co.uk/member.php?action=profile&uid=160833"
+            - [141] AXStaticText expanded=false = "Matthew53"
+        - [142] AXGroup expanded=false
+          - [143] AXStaticText expanded=false = "01-05-2022, 15:12 PM"
+        - [144] AXGroup expanded=false
+          - [145] AXStaticText expanded=false = "Is there a way to copy some files like hddsecurity to /net/hu-intel/fs/sda0/repository/istep /opt/sys/lib with SёяїдL connection? Or do I need to have an access to SSH by the IP address on port 22 instead of SёяїдL connection to copy something?"
+        - [146] AXGroup expanded=false
+          - [147] AXStaticText expanded=false = "Pages:"
+          - [148] AXLink expanded=false "1" url="https://cartechnology.co.uk/archive/index.php/thread-31757-1.html"
+            - [149] AXStaticText expanded=false = "1"
+          - [150] AXStaticText expanded=false = "2"
+          - [151] AXLink expanded=false "3" url="https://cartechnology.co.uk/archive/index.php/thread-31757-3.html"
+            - [152] AXStaticText expanded=false = "3"
+        - [153] AXGroup expanded=false
+          - [154] AXLink expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/archive/index.php"
+            - [155] AXStaticText expanded=false = "CarTechnoloGY"
+          - [156] AXStaticText expanded=false = " > "
+          - [157] AXLink expanded=false "Discussions All about Software and Hardware" url="https://cartechnology.co.uk/archive/index.php/forum-310.html"
+            - [158] AXStaticText expanded=false = "Discussions All about Software and Hardware"
+          - [159] AXStaticText expanded=false = " > "
+          - [160] AXLink expanded=false "Automotive Help & Discussions / Software and Hardware" url="https://cartechnology.co.uk/archive/index.php/forum-40.html"
+            - [161] AXStaticText expanded=false = "Automotive Help & Discussions / Software and Hardware"
+          - [162] AXStaticText expanded=false = " > "
+          - [163] AXLink expanded=false "BMW - Mini - Rolls Royce" url="https://cartechnology.co.uk/archive/index.php/forum-61.html"
+            - [164] AXStaticText expanded=false = "BMW - Mini - Rolls Royce"
+          - [165] AXStaticText expanded=false = " > NBT ssh access"
+        - [166] AXGroup expanded=false
+          - [167] AXStaticText expanded=false = "Powered By "
+          - [168] AXLink expanded=false "MyBB" url="https://mybb.com/"
+            - [169] AXStaticText expanded=false = "MyBB"
+          - [170] AXStaticText expanded=false = ", © 2002-2026 "
+          - [171] AXLink expanded=false "MyBB Group" url="https://mybb.com/"
+            - [172] AXStaticText expanded=false = "MyBB Group"
+      - [173] AXScrollBar expanded=false = "0"
+  - [174] AXToolbar
+    - [175] AXButton "Seitenleiste einblenden"
+    - [176] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [177] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [178] AXButton "AdGuard for Safari"
+    - [179] AXButton "Seitenmenü"
+    - [180] AXButton "Seite zur Leseliste hinzufügen"
+    - [181] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://cartechnology.co.uk/archive/index.php/thread-31757-2.html" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [182] AXButton "Übersetzung verfügbar"
+    - [183] AXButton "Diese Seite neu laden"
+    - [184] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [185] AXButton "hinzufügen" help="Neuer Tab"
+    - [186] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [187] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [188] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [189] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [190] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [191] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [192] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [193] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [194] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [195] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [196] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [197] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [198] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [199] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [200] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [201] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [202] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [203] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [204] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [205] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [206] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [207] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [208] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [209] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [210] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [211] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [212] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [213] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [214] AXRadioButton subrole=AXTabButton valueWritable=false "CarTechnoloGY - NBT ssh access" = "1" actions=["Tab schließen"]
+      - [215] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [216] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [217] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [218] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [219] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [220] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [221] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [222] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [223] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [224] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [225] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [226] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

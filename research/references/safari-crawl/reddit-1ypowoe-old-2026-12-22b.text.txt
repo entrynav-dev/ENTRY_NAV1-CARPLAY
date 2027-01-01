@@ -1,0 +1,389 @@
+jump to content
+MY SUBREDDITS
+HOME
+-
+POPULAR
+-
+ALL
+-
+USERS
+ | 
+PIRACY
+-
+WALLSTREETBETS
+-
+BUILDAPC
+-
+PIRATEDGAMES
+-
+STEAMDECK
+-
+SELFHOSTED
+-
+FASHIONREPS
+-
+STOCKS
+-
+LOCALLLAMA
+-
+BAMBULAB
+-
+REPTIME
+-
+ANNOUNCEMENTS
+-
+QUALITYREPS
+-
+STREMIOADDONS
+-
+DESIGNERREPS
+-
+FRAGRANCECLONES
+-
+STREMIO
+-
+FPV
+-
+SIDELOADED
+-
+LEPIN
+-
+STEAMDECKPIRATES
+-
+CHINATIME
+-
+COUTUREREPS
+-
+MESHTASTIC
+-
+SEIKOMODS
+-
+AIRREPS
+-
+DECORREPS
+-
+CARHACKING
+-
+HARDWAREHACKING
+-
+RLREPS
+-
+U/ARCHAEDIN
+-
+DEEPSEEK
+-
+U/MRBLAHHH
+-
+KENNZEICHENSAMMLER
+-
+ARCHAEDINSWATCHBOX
+-
+U/JOOSTBOEM
+-
+DEEPSEEKHARNESS
+-
+U/ITS-TONYY
+-
+U/MOREPLY11
+EDIT »
+reddit.com
+hardwarehacking
+comments
+other discussions (1)
+MastodonParty9065
+ (
+97
+)
+|
+messages
+210
+|
+notifications
+|
+chat messages
+|
+preferences
+|
+logout
+this post was submitted on 
+20 Dec 2026
+7
+points
+ (100% upvoted)
+shortlink: 
+Submit a new link
+Submit a new text post
+hardwarehacking
+leave
+Show my flair on this subreddit. It looks like:
+Show my flair on this subreddit. It looks like:
+MastodonParty9065
+(
+edit
+)
+A subreddit for technological disobedience. The intersection of DIY, electrical engineering, repurposing, and security. Posts or discussions about improving, repurposing, hacking, or creating new devices out of old things are all welcome.
+This is for the people that loves to take things apart or create something amazing for the fun of it. Feel free to talk and brag about your latest hardware projects.
+Related Subreddits
+/r/arduino
+/r/AskElectronics
+/r/DIY
+/r/ECE
+/r/electronics
+/r/maker
+/r/openhardware
+/r/repurpose
+TOS
+No tech support, unless it involves reverse engineering, unintended use or extensive modifications. General tech support is better suited at 
+/r/techsupport
+created by 
+naught101
+a community for 
+13 years
+MODERATORS
+MESSAGE THE MODS
+Gavekort
+Fuck_Birches
+about moderation team »
+account activity
+7
+BMW EntryNav 1 CarPlay
+(
+self.hardwarehacking
+)
+submitted 
+1 day ago
+*
+ by 
+MastodonParty9065
+I have a 2018 BMW 3 series with HU_ENTRYNAV (EntryNav 1, ROUTE maps) and want to get CarPlay running. Research is done (Tegra, Linux, ARMv7 hard-float, I2C Apple auth at 0x10, offline HAL mock), but I am stuck on access.
+What I need:
+A working way to run code or get root/SSH. ENET only gives diagnostics, all TCP ports closed. Is the DUB-E100 / AX88772B USB-Ethernet lead real? What is BOLO?
+Plaintext for the DES hash [REDACTED-ROOT-HASH].
+SID/RID and SecurityAccess for the entrynav.prg Linux debug facility jobs.
+A full flash dump, partition layout or working recovery.
+Board photos or boot log: Apple auth chip, UART pads, Tegra RCM strap.
+Any thing is appreciated . Thanks a lot 🙏
+14 comments
+edit
+share
+save
+hide
+delete
+nsfw
+spoiler
+crosspost
+all 14 comments
+sorted by: 
+new
+disable inbox replies
+(?)
+pin to profile
+formatting help
+content policy
+[–]
+OwnedDiesel
+1 point
+10 hours ago
+is this promising or fake? it says ssh port access activation for EntryNav also
+https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518
+permalink
+embed
+save
+report
+reply
+[–]
+MastodonParty9065
+[
+S
+]
+1 point
+8 hours ago
+Well you can’t really tell but my guess is they only do entry nav 2 because this is a similar architecture to the nbt evo and also there are open source repos for getting ssh on them so I don’t think that helps but you could write and email and ask for entry nav 1. if they confirm it I think that would make sense
+permalink
+embed
+save
+parent
+edit
+disable inbox replies
+delete
+reply
+[–]
+OwnedDiesel
+1 point
+3 hours ago
+so I wrote a message and he told me that the SSH on EntryNav 1 is working but its open until restart only, but his tool would work for unlimited tries. So I think this seems promising, maybe he has the root credentials (which are needed for this)
+permalink
+embed
+save
+parent
+report
+reply
+[–]
+MastodonParty9065
+[
+S
+]
+1 point
+2 hours ago
+So I know by know how to probably get root credentials . As far as I understand you need the pdsz data or what’s it’s called and you can gain access throuch them but I don’t know how exactly . I will get the examples today from someone who tested it
+permalink
+embed
+save
+parent
+edit
+disable inbox replies
+delete
+reply
+[–]
+OwnedDiesel
+1 point
+2 hours ago
+Alright let me know the results, I have the Emulator running right now with UI tweaks for CarPlay and loading a custom video for test inside it already
+permalink
+embed
+save
+parent
+report
+reply
+[–]
+MastodonParty9065
+[
+S
+]
+1 point
+2 hours ago
+Can you dm me the files . I will open source everything when ready probably
+permalink
+embed
+save
+parent
+edit
+disable inbox replies
+delete
+reply
+[–]
+ClassicLawReader
+1 point
+1 hour ago
+*
+DES crypt hash of the password is
+[REDACTED-ROOT-HASH]
+This is needs to be decrypted with hashcat (depending on the GPU used, it can take 50days + or renting a GPU server 2-4 hours and $400) and you get the password for login. Username is root. I got this from psdzdata for entrynav1.
+SSH is already open on Entrynav1, but you can only access it thru the HU USB port with one of only these two USB-Ethernet adapters: D-Link DUB-E100 or ASIX AX88772B
+permalink
+embed
+save
+parent
+report
+reply
+[–]
+NIDGE11
+2 points
+1 day ago
+2018 is quite late for a ENTRY NAV maps. It shouldn\'t have the MFI I2C chip if it is an OG entrynav system you can use a file either way so that is not a blocker.
+As for getting SSH into the system its not well documented as I could find I also wanted to do this for my car.
+I\'d recommend getting your hands on PSdZData for the binary research. Also run and verify on QEMU rather than on your car.....
+permalink
+embed
+save
+report
+reply
+[–]
+Cosmic_Raymond
+1 point
+1 day ago
+If you have some QEMU tricks to share for emulating these kind of automotive system do not hesitate to share them
+permalink
+embed
+save
+parent
+report
+reply
+[–]
+NIDGE11
+1 point
+1 day ago
+Nothing past what a single google search will get you, Sorry about that!
+permalink
+embed
+save
+parent
+report
+reply
+[–]
+MastodonParty9065
+[
+S
+]
+1 point
+1 day ago
+I didn’t use my car as for now. I got someone that says he has reverse engineered the system completely and is willing to give me the files. We’ll see what this brings but I apreciate the input
+permalink
+embed
+save
+parent
+edit
+disable inbox replies
+delete
+reply
+[–]
+NIDGE11
+1 point
+1 day ago
+Lmk how you get on I am interested
+permalink
+embed
+save
+parent
+report
+reply
+[–]
+Cosmic_Raymond
+1 point
+1 day ago
+Is carplay even available on them as an option?
+permalink
+embed
+save
+report
+reply
+[–]
+MastodonParty9065
+[
+S
+]
+1 point
+1 day ago
+No it’s not and one of the big problems are related to that. Actually there is the apple mfi fitted to them but for example no WiFi antenna. The reason they were no available with CarPlay makes it way more difficult as you need to find every port , uart connection and so on on your own.
+permalink
+embed
+save
+parent
+edit
+disable inbox replies
+delete
+reply
+about
+blog
+about
+advertising
+careers
+help
+site rules
+Reddit help center
+reddiquette
+mod guidelines
+contact us
+apps & tools
+Reddit for iPhone
+Reddit for Android
+mobile website
+<3
+reddit premium
+Use of this site constitutes acceptance of our 
+User Agreement
+ and 
+Privacy Policy
+. © 2026 reddit inc. All rights reserved.
+REDDIT and the ALIEN Logo are registered trademarks of reddit inc.
+π

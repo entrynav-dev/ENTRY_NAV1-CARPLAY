@@ -1,0 +1,47 @@
+Skip to main content
+BMW EntryNav 1 CarPlay : r/hardwarehacking
+Search in ⁨r/hardwarehacking⁩
+Create
+Create post
+Open inbox
+3
+Go to hardwarehacking
+r/hardwarehacking
+2d ago
+u/MastodonParty9065
+BMW EntryNav 1 CarPlay
+I have a 2018 BMW 3 series with HU_ENTRYNAV (EntryNav 1, ROUTE maps) and want to get CarPlay running. Research is done (Tegra, Linux, ARMv7 hard-float, I2C Apple auth at 0x10, offline HAL mock), but I am stuck on access.
+What I need:
+A working way to run code or get root/SSH. ENET only gives diagnostics, all TCP ports closed. Is the DUB-E100 / AX88772B USB-Ethernet lead real? What is BOLO?
+Plaintext for the DES hash [REDACTED-ROOT-HASH].
+SID/RID and SecurityAccess for the entrynav.prg Linux debug facility jobs.
+A full flash dump, partition layout or working recovery.
+Board photos or boot log: Apple auth chip, UART pads, Tegra RCM strap.
+Any thing is appreciated . Thanks a lot 🙏
+Repost to another community
+6
+3.7K views
+See More Insights
+Comments Section
+Single comment thread
+See full discussion
+MastodonParty9065
+OP
+2h ago
+Can you dm me the files . I will open source everything when ready probably
+1
+ClassicLawReader
+1h ago
+Edited 
+1h ago
+DES crypt hash of the password is
+[REDACTED-ROOT-HASH]
+This is needs to be decrypted with hashcat (depending on the GPU used, it can take 50days + or renting a GPU server 2-4 hours and $400) and you get the password for login. Username is root. I got this from psdzdata for entrynav1.
+SSH is already open on Entrynav1, but you can only access it thru the HU USB port with one of only these two USB-Ethernet adapters: D-Link DUB-E100 or ASIX AX88772B
+1
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Impressum
+Reddit, Inc. © 2026. All rights reserved.

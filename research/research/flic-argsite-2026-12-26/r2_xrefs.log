@@ -1,0 +1,16 @@
+method.CSimAuxiliaryInput.restoreLumPlaylist_bool_ 0xc7744 [CALL:--x] bl sym.imp.g_file_test
+method.CSimAuxiliaryInput.restoreLumPlaylist_bool_ 0xc7778 [CALL:--x] bl sym.imp.g_file_test
+method.CSimAuxiliaryInput.restoreLumPlaylist_bool_ 0xc71ac [CALL:--x] bl sym.imp.g_uri_unescape_string
+method.CSimAuxiliaryInput.buildCurrentPlayingDirectoryPath_CTrackInfo_ 0xca1bc [CALL:--x] bl sym.imp.g_uri_unescape_string
+method.CSimAuxiliaryInput.reportNewTrackInfo_CTrackInfo__CTrackInfo__CTrackInfo_ 0xcb46c [CALL:--x] bl sym.imp.g_utf8_validate
+method.CSimAuxiliaryInput.reportNewTrackInfo_CTrackInfo__CTrackInfo__CTrackInfo_ 0xcb628 [CALL:--x] bl sym.imp.g_utf8_validate
+method.CSimAuxiliaryInput.writeCurrentPlayingDirectoryPath_int__std::string__std::string_ 0xcb864 [CALL:--x] bl sym.imp.g_utf8_validate
+method.CAbstractDevice.onDeviceReady__ 0x14d218 [CALL:--x] bl sym.imp.g_utf8_validate
+method.CDeviceManager.decodeLabel_std::string_ 0x151744 [CALL:--x] bl sym.imp.g_utf8_validate
+method.CAppleDevice.onDeviceNotSupported__ 0x15482c [CALL:--x] bl sym.imp.g_utf8_validate
+method.CSimAuxiliaryInput.loadLumDataFromPersistentStorage__ 0xc2ff0 [CALL:--x] bl sym.imp.g_free
+method.destructor.RaiiHandle_char__void__g_free_._RaiiHandle__ 0xeafe4 [CALL:--x] bl sym.imp.g_free
+method.CSimAuxiliaryInput.onA4AWrite_startResultAck_unsigned_short__unsigned_short__unsigned_int__CSvcStream_ 0x109458 [CALL:--x] bl sym.imp.g_free
+method.CSimAuxiliaryInput.A4A_Read_cb_std::_Rb_tree_iterator_std::pair_unsigned_int_const__CSimAuxiliaryInput::A4A_Transaction_____int__CSvcStream__t_status_ 0x10dba4 [CALL:--x] bl sym.imp.g_free
+method.CDeviceManager.decodeLabel_std::string_ 0x151700 [CALL:--x] bl sym.imp.g_free
+method.CMsdDevice.onNewPartition_std::string_const__Partition_ 0x152a4c [CALL:--x] bl sym.imp.g_free

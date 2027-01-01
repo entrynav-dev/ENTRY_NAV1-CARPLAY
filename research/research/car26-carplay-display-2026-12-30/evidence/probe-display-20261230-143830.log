@@ -1,0 +1,35 @@
+HU: 203.0.113.127
+payload uploaded and verified; gates: display
+
+=== display ===
+/tmp/entry-carplay/en1_carplay --no-audio --show /tmp/entry-carplay/prova-schermo.h264 --seconds 10
+** (gst-plugin-scanner:2117): WARNING **: could not find config file '/root/.config/gst-openmax.conf'.. using defaults!
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+BeginSequence 800x480
+pnvsi->nDecodeBuffers = 2 
+Display Resolution : (800x480) 
+Display Aspect Ratio : (800x480) 
+cbBeginSequence@431: SurfaceLayout = 2
+pStreamInfo->NumOfSurfaces = 6, MaxDPB = 24, InteraceStream = 0, InterlaceEnabled = 0 
+Allocating new output: 800x480 (x 8)
+NVMMLITE_TVMR: EOS detected
+870.620 entry_carplay: 800x480 at 30 fps, state in /tmp/entry-cp/state
+  870.623 display: gst-launch 2116 started (fdsrc fd=0 blocksize=4096 ! video/x-h264,stream-format=byte-stream,alignment=au,width=800,height=480,framerate=30/1 ! nv_omx_h264dec ! nv_gl_eglimagesink)
+  870.623 display: showing /tmp/entry-carplay/prova-schermo.h264 (52726 bytes) for 10 s
+Setting pipeline to PAUSED ...
+Pipeline is PREROLLING ...
+Pipeline is PREROLLED ...
+Setting pipeline to PLAYING ...
+New clock: GstSystemClock
+  880.624 display: 304 pictures (11 key) shown in 3 pass(es) of the file
+  883.693 display: gst-launch ended after SIGTERM
+exit=0
+evidence: $WORKSPACE/automotive/jobs/2026-12-30_f31-car26-bootstrap/evidence/2026-12-30-1440-probe-display.json
+
+probe summary: all passed

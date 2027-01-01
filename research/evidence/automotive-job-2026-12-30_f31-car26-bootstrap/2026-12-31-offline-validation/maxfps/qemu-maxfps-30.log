@@ -1,0 +1,33 @@
+QEMU_INIT_START mode=omx timeout=30s
+QEMU_INIT_CONFIG client=/entrynav_carplayd helper=/tmp/carplay130-sw/h264sb clip=/test.h264 expect_frames=0 expect_bytes=0
+Usage: /entrynav_carplayd [options]
+
+Transport & discovery:
+  --mode usb|tcp              Daemon mode (default: usb)
+  --bind <ip>                 Bind IP (default: 127.0.0.1 in tcp mode)
+  --port <N>                  AirPlay RTSP port (default: 7000; 0=ephemeral)
+  --iface <ifname>            Explicit network interface
+
+MFi authentication & state:
+  --mfi-dir <dir>             Software MFi 3.0 dir (certificate.p7b + identity.pk8)
+  --acp-i2c <dev>             Hardware ACP 2.0C I2C device (default: /dev/i2c-0)
+  --mock-mfi                  Mock MFi oracle (offline simulator/VM E2E)
+  --state-dir <dir>           Persistent state dir (0700/0600)
+
+RHMI & VMOST integration:
+  --rhmi-sock <path>          RHMI plugin Unix socket (default: /tmp/entrynav-rhmi.sock)
+  --vmost-mode auto|libvmost|sim|none
+  --vmost-sim-sock <path>     Unix socket for simulated VMOST events
+  --kombi-vdev-sim            Enable synthetic 0x82.00 Kombi TX (default: OFF/REAL_HW)
+
+Video & audio:
+  --video-backend auto|tegra|shm|null
+ QEMU_INIT_CHILD exited=1 status=0x0 raw_exit=0 elapsed=0s timed_out=0
+QEMU_INIT_OMX hashes=0 min_hash_lines=0 hashes_bytes=0
+QEMU_INIT_OMX frame0_bytes=-1 frame30_bytes=-1
+=== /out/hashes.txt ===
+=== END /out/hashes.txt ===
+QEMU_INIT_HELPER_LOG bytes=-1 path=/tmp/carplay130-sw/helper.log
+QEMU_DUMP_MISSING /tmp/carplay130-sw/helper.log
+QEMU_TEST_RESULT PASS mode=omx exit=0 hashes=0 out_bytes=-1
+[    2.789041] reboot: Power down

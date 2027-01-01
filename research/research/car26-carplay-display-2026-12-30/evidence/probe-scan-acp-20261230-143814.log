@@ -1,0 +1,46 @@
+HU: 203.0.113.127
+payload uploaded and verified; gates: scan, i2c, acp
+
+=== scan ===
+/tmp/entry-carplay/en1_carplay --scan
+852.662 entry_carplay: 800x480 at 30 fps, state in /tmp/entry-cp/state
+  852.662 usb: waiting up to 30 s for an Apple device (nothing will be changed)
+  852.666 usb: 05ac:12a8 on bus 1 device 2 (/sys/bus/usb/devices/1-1), 4 configuration(s), active 2
+  852.667 usb: configuration 1: 0=06/01/01
+  852.667 usb: configuration 2: 0=01/01/00 1=01/02/00 2=03/00/00
+  852.667 usb: configuration 3: 0=06/01/01 1=ff/fe/02
+  852.668 usb: configuration 4: 0=06/01/01 1=ff/fe/02 2=ff/fd/01
+  852.668 usb: interface 0 of configuration 2: driver snd-usb-audio
+  852.669 usb: interface 1 of configuration 2: driver snd-usb-audio
+  852.669 usb: interface 2 of configuration 2: driver usbhid
+  852.671 usb: no CarPlay configuration offered yet (the vendor request 0x52 would add it)
+exit=0
+
+=== i2c ===
+/tmp/entry-carplay/en1_carplay --acp-bus 0 --acp-addr 0x10 --i2c-probe
+853.139 entry_carplay: 800x480 at 30 fps, state in /tmp/entry-cp/state
+  853.142 probe: /dev/i2c-0 0x10 answers after 1 read(s): ff ff ff ff (slowest read 2 ms)
+  853.220 probe: /dev/i2c-0 0x11 no answer (Remote I/O error, slowest read 5 ms)
+  853.288 probe: /dev/i2c-1 0x10 no answer (Remote I/O error, slowest read 2 ms)
+  853.355 probe: /dev/i2c-1 0x11 no answer (Remote I/O error, slowest read 2 ms)
+  853.355 probe: /dev/i2c-2 0x10: Device or resource busy (a kernel driver has it: not touched)
+  853.425 probe: /dev/i2c-2 0x11 no answer (Remote I/O error, slowest read 2 ms)
+  853.500 probe: /dev/i2c-3 0x10 no answer (Remote I/O error, slowest read 3 ms)
+  853.569 probe: /dev/i2c-3 0x11 no answer (Remote I/O error, slowest read 2 ms)
+  853.569 probe: 1 address(es) answered
+exit=0
+
+=== acp ===
+/tmp/entry-carplay/en1_carplay --acp-bus 0 --acp-addr 0x10 --stop-after acp --seconds 5
+854.050 entry_carplay: 800x480 at 30 fps, state in /tmp/entry-cp/state
+  854.051 entry_carplay: random numbers (kernel entropy)
+  854.053 entry_carplay: random numbers ready
+  854.053 acp: opening /dev/i2c-0, address 0x10
+  854.053 acp: /dev/i2c-0 address 0x10
+  854.056 acp: version 0x03 (2.0B), protocol 2.0
+  854.245 acp: certificate 908 bytes
+  854.246 entry_carplay: --stop-after acp: the chip answers (protocol 2.x)
+exit=0
+evidence: $WORKSPACE/automotive/jobs/2026-12-30_f31-car26-bootstrap/evidence/2026-12-30-1438-probe-scan-acp.json
+
+probe summary: all passed

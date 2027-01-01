@@ -1,0 +1,3375 @@
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+B BM MW W E En nt tr ry y N Na av v
+H He ea ad d U Un ni it t E EN N2 2
+Filename: technical_specifications\nDate of issue: Friday, 22rd May 2015\nRevision level: 6.00\nNumber of pages: 145
+Document prepared by Magneti Marelli - HU core team
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+1/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+R RE EV VI
+IS SI
+IO ON N H HI
+IS ST TO OR RY Y
+Date
+Author(s)
+Version
+Description/comment
+19/06/09
+HU Core Team
+Ref. chap. 8
+1.00
+First issue:
+Preliminary documentation
+30/10/09
+HU Core Team
+Ref. chap. 8
+2.00
+Second issue:
+Document modified
+14/01/10
+HU Core Team
+Ref. chap. 8
+3.00
+Third issue:
+Document modified
+01/02/10
+HU Core Team
+Ref. chap. 8
+4.00
+Fourth issue:
+Document modified
+03/02/10
+HU Core Team
+Ref. chap. 8
+5.00
+Fifth issue:
+Document modified
+22/05/2015
+Wi-Fi deleted
+6.00
+Sixth issue:
+Wi-Fi deleted
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+2/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+T TA
+AB
+BL
+LE
+E O
+OF
+F C
+CO
+ON
+NT
+TE
+EN
+NT
+TS S
+B BM MW W E EN NT TR RY Y N NA AV V R RF FQ Q ................................................................................................................. 7
+1 INTRODUCTION ...................................................................................................................... 8
+1.1 DOCUMENT OVERVIEW .............................................................................................................................. 8
+1.2
+APPLICABLE DOCUMENTS (RECEIVED FROM BMW) .................................................................................. 9
+1.3 GLOBAL PRESENTATION .......................................................................................................................... 10
+B BM MW W E EN NT TR RY Y N NA AV V R RF FQ Q ............................................................................................................... 11
+2 HEAD UNIT ARCHITECTURE ............................................................................................ 12
+2.1 SYSTEM SYNOPTIC ................................................................................................................................... 14\n2.1.1 Option/Variant table ...................................................................................................................... 15
+B BM MW W E EN NT TR RY Y N NA AV V R RF FQ Q ............................................................................................................... 18
+3 MECHANICAL DESCRIPTION ........................................................................................... 19
+3.1
+HU PERSPECTIVE VIEWS .......................................................................................................................... 19
+3.2 EXPLODED VIEW ...................................................................................................................................... 20
+3.3
+SUBASSEMBLY GROUPS VIEWS ................................................................................................................ 25
+B BM MW W E EN NT TR RY Y R RF FQ Q ......................................................................................................................... 27
+4 HARDWARE ARCHITECTURE .......................................................................................... 28
+4.1 EXTERNAL CONNECTORS ........................................................................................................................ 28\n4.1.1 Fakra Radio Connector.................................................................................................................. 29\n4.1.2 FOT Connector .............................................................................................................................. 31\n4.1.3 AM/FM Connector (AM/FM1) ..................................................................................................... 32\n4.1.4 AM/FM Connector (AM/FM2) ..................................................................................................... 32\n4.1.5 GPS Antenna Connector ............................................................................................................... 33\n4.1.6 OPTION: DAB (DMB) Antenna Connectors (L-Band and Band III) ........................................... 34\n4.1.7 OPTION: SDARS Antenna Connector ......................................................................................... 35\n4.1.8 LVDS Connector (CID) ................................................................................................................ 36\n4.1.9 USB1 HSD Connector (USB 2.0) ................................................................................................. 37\n4.1.10 OPTION: USB2 HSD Connector (USB 2.0) ............................................................................ 37\n4.1.11 OPTION: USB3 HSD Connector (USB 2.0) ............................................................................ 38\n4.1.12 Short circuit protections ........................................................................................................... 38
+4.1.1 Fakra Radio Connector.................................................................................................................. 29
+4.1.2 FOT Connector .............................................................................................................................. 31
+4.2 HARDWARE SYSTEM ARCHITECTURE – BLOCK DIAGRAM ...................................................................... 39
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+3/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4.3 POWER SUPPLIES ..................................................................................................................................... 40
+4.3.1 Power Supply Operating Range .................................................................................................... 40\n4.3.2 Temperature Range ....................................................................................................................... 41\n4.3.3 Mode of Operation vs Power Supply ............................................................................................ 41\n4.3.4 Power supply ................................................................................................................................. 43\n4.3.5 Reverse battery protection ............................................................................................................. 45
+4.3.6 RAD_ON ...................................................................................................................................... 46
+4.3.7 Current Consumption .................................................................................................................... 47
+4.3.8 Sleep current consumption ............................................................................................................ 48\n4.3.9 Thermal Management ................................................................................................................... 49
+4.4
+FAN MODULE AND TEMPERATURE SENSOR .............................................................................................. 51
+4.4.1 MSA Support ................................................................................................................................ 53
+4.5 DAUGHTER BOARD .................................................................................................................................. 54
+4.5.1 CPU ............................................................................................................................................... 54\n4.5.1.1 nVIDIA ESoC3 .................................................................................................................................... 54
+4.5.2 System Memories .......................................................................................................................... 56
+4.5.3 Power supply & reset .................................................................................................................... 56\n4.5.4 Thermal management .................................................................................................................... 56\n4.5.5 Start-Up strategy ........................................................................................................................... 56\n4.5.6 DB to MB connector ..................................................................................................................... 57
+4.5.4 Thermal management .................................................................................................................... 56
+4.5.5 Start-Up strategy ........................................................................................................................... 56
+4.6
+MAIN BOARD MICROCONTROLLER .......................................................................................................... 58
+4.6.1 Reset Strategy................................................................................................................................ 60
+4.6.2 Power Management ....................................................................................................................... 61
+4.6.3 Thermal management .................................................................................................................... 61
+4.6.4 OPTION: UART ........................................................................................................................... 62
+4.7 MANAGED NAND FLASH...................................................................................................................... 63
+4.8
+CAN HIGH SPEED INTERFACE ................................................................................................................. 65
+4.9
+OPTION: MOST INIC ROM .................................................................................................................. 67
+4.10
+OPTION: MOST INIC FLASH .......................................................................................................... 69
+4.11
+OPTION: FOT (OPTICAL LINK TRANSCEIVER FOR MOST) ............................................................... 71
+4.12
+OPTION: GYROSCOPE & ACCELEROMETER INTERFACE ..................................................................... 76\n4.12.1.1 Accelerometer and Gyroscope Introduction ......................................................................................... 76\n4.12.1.2 OPTION: Accelerometer ...................................................................................................................... 76\n4.12.1.3 OPTION: Gyroscope ............................................................................................................................ 77
+4.13
+OPTION: SD CARD HOLDER ............................................................................................................. 78
+4.14 LAN FILTER ....................................................................................................................................... 81
+4.15
+USB 2.0 INTERFACES .......................................................................................................................... 83
+4.16
+CVBS - INPUT ARCHITECTURE ........................................................................................................... 85
+4.16.1 4.16.2
+Video Input Decoder ................................................................................................................ 86\nAnnex: Example of CVBS PAL signal .................................................................................... 87
+4.17
+LVDS OUTPUTS ARCHITECTURE ........................................................................................................ 90
+4.17.1
+LVDS INOVA APIX2 Transmitters ........................................................................................ 90
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+4/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4.17.2
+Pixel Channel Interface ............................................................................................................ 91
+4.17.3 4.17.4
+Downstream and upstream control data to CID via SPI ........................................................... 91\nPower supply for display .......................................................................................................... 92
+4.18
+AUDIO INPUT INTERFACE .................................................................................................................... 93
+4.18.1 Microphones ............................................................................................................................. 93\n4.18.2 Auxiliary Audio stereo Input Aux_IN and mono input Tel_IN................................................ 94\n4.18.3 Tel Mute ................................................................................................................................... 94
+4.19
+RADIO & DSP ..................................................................................................................................... 94
+4.19.1 Introduction .............................................................................................................................. 95
+4.19.2
+Radio function overview .......................................................................................................... 95
+4.19.3 Tuner owerview ........................................................................................................................ 96
+4.19.4 DSP......................................................................................................................................... 100\n4.19.4.1 Radio Processing ................................................................................................................................ 100\n4.19.4.2 Audio Processing ................................................................................................................................ 100\n4.19.4.3 Software Features ............................................................................................................................... 101\n4.19.4.4 Audio Functions ................................................................................................................................. 102\n4.19.4.5
+Analog Audio outputs ........................................................................................................................ 104\n4.19.4.6 Power supply for Radio section .......................................................................................................... 104\n4.19.4.7 Antenna interface for Phantom power supply .................................................................................... 104\n4.19.4.8 Auxiliary1 audio input ........................................................................................................................ 106\n4.19.4.9 FM Receivers electrical characteriztion ............................................................................................. 106\n4.19.4.10 AM Receivers electrical characteriztion ............................................................................................. 112\n4.19.4.11 RDS Test ............................................................................................................................................ 117\n4.19.4.12 Annex1 – Radio Test Description....................................................................................................... 118
+4.20 AUDIO AMPLIFIER ............................................................................................................................ 123
+4.21 CD-ROM DRIVE ............................................................................................................................... 127
+4.21.1 CDM-M10 drive ..................................................................................................................... 127
+4.21.2 4.21.3 CDM-M10 Power Supply Voltage ......................................................................................... 132\nCDM-M10 Operating Temperature ........................................................................................ 132\n4.21.4 CDM-M10 Vibration .............................................................................................................. 133
+4.22 BLUETOOTH ...................................................................................................................................... 135
+4.23 GPS .................................................................................................................................................. 135
+4.23.1 Block Diagram ....................................................................................................................... 136
+4.23.2 Architecture ............................................................................................................................ 137
+4.24
+3 AXIS ACCELEROMETER ................................................................................................................... 138
+4.25
+OPTION: DUAL DAB ...................................................................................................................... 140
+4.26
+OPTION: HD RADIO ........................................................................................................................ 140
+4.27 OPTION: VICS ................................................................................................................................ 140
+4.28 OPTION: SDARS ............................................................................................................................ 141\n4.28.1
+SDARS Module – Type Approval .......................................................................................... 141
+4.29 FPGA ............................................................................................................................................... 142
+4.29.1 Configuration.......................................................................................................................... 142
+4.30 OPTION: ASD ................................................................................................................................. 143
+4.31 PCB .................................................................................................................................................. 143
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+5/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4.31.1
+Main Board PCB .................................................................................................................... 143
+4.31.2
+Power Board PCB .................................................................................................................. 143
+4.32 EMC CONCEPTS ............................................................................................................................... 144
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+6/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+1
+B BM MW W E En nt tr ry y N Na av v INTRODUCTION
+R RF FQ Q
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+7/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+1 1
+I IN
+NT
+TR
+RO
+OD
+DU
+UC
+CT
+TI
+IO
+ON N
+This document constitutes the Magneti Marelli Electronic Systems proposal to develop and industrialize\nthe BMW Entry Nav Infotainment Head Unit.
+This document is intended to be considered as preliminary issue; contents and solutions need to be\nchecked and/or discussed with the BMW technical team.
+1 1.
+.1 1
+D Do
+oc
+cu
+um me
+en
+nt
+t o
+ov
+ve
+er
+rv
+vi
+ie
+ew w
+After a brief introduction in chapter-1, the Head Unit architecture is presented and described in
+chapter-2.
+This followed, in chapter-3, by the mechanical description of the design concept.
+Chapter-4 is describing the Hardware technical solution offered.
+Note:
+some documents (i.e. components datasheets, etc..) referenced in this one are strictly\nconfidential and have been released to Magneti Marelli under NDA, therefore they are not\nincluded in the documentation CD.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+8/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+1 1.
+.2 2
+A Ap pp pl li ic ca ab bl le e d do oc cu um me en nt ts s ( (r re ec ce ei iv ve ed d f fr ro om m B BM MW W)
+The applicable documents used for this answer to RFQ are the following:
+Optionen_ALH_090508.xls
+DOORS specification package
+Figure 1.– Doors specifications index
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+9/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+1 1. .3 3
+G Gl lo ob ba al l p pr re es se en nt ta at ti io on n
+The BMW Entry Nav Head Unit (also referred in the document as HU) is a highly integrated hardware\nplatform with a well defined features set, in 1-DIN format with remote display.
+Miscellaneous entertainment functions, like analogue and digital tuners, CD Audio Disks,\nMP3/MP4/DiVx from USB, will be combined with a multimodal MMI (voice recognition or haptic\ncontroller based) for vehicle settings, climate, entertainment, etc.
+Extensive navigation functions, including 3D Map as well as communication aspects (phone,\ntelematics, browser, ...) are included.
+Interconnection with the Car Network is provided with CAN (high speed) and MOST (25 Mbit/s);\nadditionally an Ethernet link is present for housekeeping aspects.
+A standard MOST/CAN Gateway (UGW) and the complete MOST master functionality are included.
+The HU will be build on the Standard BMW Autosar Core 2.1.
+Figure 2.– HU global view
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+10/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+2
+B BM MW W E En nt tr ry y N Na av v R RF FQ Q\nHEAD UNIT ARCHITECTURE
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+11/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+2 2
+H HE
+EA
+AD
+D U
+UN
+NI
+IT
+T A
+AR
+RC
+CH
+HI
+IT
+TE
+EC
+CT
+TU
+UR
+RE E
+The MM proposal is based on an evolution of the Viking Platform composed by a 1 DIN box, without\nfront panel, that include a CD mechanism and the electronic PCB boards.
+The HW architecture will be modified in order to host BMW specific contents like BTwi to take\nadvantage of technology evolution like the DDRII support.
+The electronics of HU is based on 4 boards
+- Logic Core Board (DB)
+- Main Board (MB)
+- Multimedia Board (MMB) [as an option]
+- Power Board (PB)
+The Logic Core Board includes the main CPU and Memories, while the Main Board includes most of the\ninterfaces toward car’s system.
+The Power Board implements the Audio Power Section, some specific interfaces and part of the power\nsupply block, while the multimedia functions, depending on destination markets, are implemented in\nthe Multimedia Board.
+The concept is to have four different boards conceived with an optimized functional partitioning that\nallow the flexibility to cover variants and evolution of the platform at a reasonable cost.
+In this way it will be possible for instance to upgrade the logic core according to the market\nperformance requirements in a given timeframe, by means of a replacement of the logic core board\nand without affecting motherboard, resulting in benefits in terms of development cost and validation.
+The cost is optimized too by building a large and rather simple PCB (MainBoard) and packing the high\nintegrated component on a smaller and more complicated one (Logic Core Board or Daughter board)
+Variants and optional functions are implemented in the Main Board and Multimedia Board by means of\ndepopulation and/or specific layout, while Logic Core and Power Board are stable in the various\nconfigurations with the exception of the memories size.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+12/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+The different configurations are covered by the following partitioning:
+Main Board (Mother Board)\nOne single PCB with several variants (BOM characterizations only and\npopulation/depopulation of component) according to variants/options\nrequired.
+Logic Core Board (Daughter Board)\nOne single PCB with few variants (BOM characterizations only and\npopulation/depopulation of component) according to variant/options\nrequired.
+Power Board\nOne single PCB integrating the audio power amplifier, the heat-sink, power\nsupplies for external displays and connectors variants.
+Multimedia Board\nOne single PCB with three variants:
+• Double Tuner DAB (plus IBOC if required);
+• US market (SDARS and IBOC);
+• Japanese market (VICS).
+Figure 3. – Modularity examples
+In figure above is shown an example of upgrade of the system by means of the addition or\nsubstitution of boards.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+13/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+2 2.
+.1 1
+S Sy ys st
+te em m s sy yn no op pt
+ti
+ic c
+The conceptual system overview of the MM proposal for the Head Unit is shown in the following
+figure:
+Figure 4. – Head Unit System overview
+The gray boxes are optional and are NOT present on the basis product offered.\nThe boxes with blue texts are designed and produced by HBAS
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+14/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+2 2. .1 1. .1 1
+O Op pt ti io on n/ /V Va ar ri ia an nt t t ta ab bl le e
+In the following table is summarized the partitioning of the main functional blocks versus the content\nof the printed circuit boards.
+Table 5. HU Functional blocks partitioning
+Type
+Functional Block
+HU
+DB
+MB
+MMB
+PB
+Comment
+Core
+CPU
+x x
+ESOC3 or Tunnel Creek + ConneXt
+Core
+DDRII SDRAM Memory
+x x
+Total of 1 GB
+Core
+NAND FLASH
+x x
+Fast Boot, 512 MB
+CD
+CDM M10 (slim)
+x/v
+HU_HWNOCD: CD Module
+System
+Microcontroller
+x x
+MPC5668
+Thermal
+FAN Module
+x x
+Thermal
+Thermal sensor
+x x
+Thermal
+Heat Sink
+x x
+Prot
+Reverse Battery\nprotection
+x x
+PSU
+RAD_ON
+x x
+Multifunction (signal/power) output\ninterface
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+15/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Type
+Functional\nBlock
+HU
+DB
+MB
+MMB
+PB
+Comment
+BT
+Bluetooth 2.1 EDR
+x x
+HBAS module
+NAV
+GPS receiver
+x x
+NAV
+Managed NAND
+x x
+16 GB of managed NAND FLASH
+NAV
+3 axys\naccelerometer
+o o
+Japanese market only
+NAV
+Gyroscope
+o o
+NAV
+SD card holder
+o o
+USB
+3x USB 2.0\nController (Host)
+x x
+USB
+USB1 2.0 Port\n(customer)
+x x
+5V/750mA, over-current protection;\nshort-circuit protection
+USB
+USB2 2.0 Port\n(customer)
+o o
+HU_HW2USB: 5V/750mA, over-current\nprotection; short-circuit protection
+USB
+USB3 2.0\n(Combox-green)
+o o
+HU_HW3USB: (Combox-green)\nfor NAD communication; 5V/750mA,\nover-current protection; short-circuit\nprotection
+ETH
+Ethernet
+x x
+100 MBit Fast Ethernet.\nThe compliance with the IEEE 802.3u\nstandard should not be affected
+UART
+UART interface
+o o
+UART for Log & Trace
+iPOD
+DRM Chip
+x x
+HU_HWAPPLEAUTH: Apple\nAuthentication-Chip
+CAN
+CAN HS
+x x
+MOST
+MOST Controller
+o/v
+o/v
+HU_HWNOFOT
+MOST
+FOT Transceiver
+o/v
+o/v
+HU_HWNOFOT
+VIP
+VIP Processor\n(SAF7115)
+o/v
+o/v
+HU_HWFBAS
+CVBS_IN
+2x CVBS Video IN
+o/v
+o/v
+o/v
+HU_HWFBAS
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+16/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Type
+Functional Block
+HU
+DB
+MB
+MMB
+PB
+Comment
+PSU_CID
+PSU CID
+x x
+Power supply for main CID\n(KL31, 8V)
+LVDS
+LVDS_Out CID
+x x
+LVDS connection to Central\nDisplay CID (with single SPI on\nLVDS Sideband).
+Tel_Mute
+Audio Mute\n(Tel_Mute)
+x x
+Re-configurable control input for\nexternal navigation or special\nvehicle support
+Tel_IN
+Mono LF Input\n(Tel_IN)
+x x
+Mono LF input for external\nnavigation device
+MIC_IN
+Microphone input
+x x
+Speech recognition and\ntelephone functions
+MIC2_IN
+Microphone input
+o o
+Telephone functions
+AUX_IN
+Auxiliary input
+x x
+x Stereo Input
+Audio_OUT
+Audio Power\nAmplifier
+x x
+This output will be used for\nStereo and HiFi. Not for Top HiFi\n(audio output via MOST)
+Radio/Audio
+Radio DSP
+x x
+NXP SAF7741HV (Dirana II)
+ASD
+Microcontroller
+o o
+MPC5668 + DAC
+RSE
+2x audio stereo out
+o o
+Only with MOST
+AM/FM\nTuner
+FM1/AM1 Phase\nDiversity Tuner
+x x
+AM/FM PD\nTuner
+FM2/AM2 Phase\nDiversity Tuner
+x x
+TMC Tuner
+TMC (RDS) Tuner
+x x
+2DAB\nmodule
+Dual Tuner DAB\nmodule
+o/a
+o/a
+HU_HW2DAB or HU_IBOC
+SDARS
+SDARS Double\nTuner module 4.5
+o/a
+o/a
+HU_HWSDARS
+VICS
+VICS Tuner
+o o
+For Japanese market only
+MSA
+MSA cranking\nprofile
+x x
+HU_HWMSA
+Legend:
+x = Base;\no = Option;\nv = Variant;\na = Alternative;\nHU = Head Unit;\nDB = Daughter board;\nMB = Main board / Mother board;\nMMB = Multimedia board;\nPB = Power board.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+17/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+3
+B BM MW W E En nt tr ry y N Na av v R RF FQ Q\nMECHANICAL DESCRIPTION
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+18/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+3 3
+M ME
+EC
+CH
+HA
+AN
+NI
+IC
+CA
+AL
+L D
+DE
+ES
+SC
+CR
+RI
+IP
+PT
+TI
+IO
+ON N
+3 3. .1 1
+H HU U P Pe er rs sp pe ec ct ti iv ve e v vi ie ew ws s
+Figure 6.
+- perspective front view
+Figure 7.
+- perspective rear view
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+19/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+3 3. .2 2
+E Ex xp pl lo od de ed d v vi ie ew w
+Figure 8. - HU exploded view
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+20/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Table 9. - HU PRO mechanical partlist
+Designation
+Material
+nr
+Note
+Silver Box
+DX52D + Z100 MB\n(ENI10130) 1
+Power Board\n+ Heat sink 1
+Fan 1
+Mother Board
+PCB FR4 1
+Daughter Board
+PCB FR4 1
+Central Part
+PC + ABS 1
+Finishing Part: Sputtering or\npulverized vacuum deposition
+Multimedia Board
+PCB FR4 1
+CD Reader 1
+Top Cover
+DX52D + Z100 MB\n(ENI10130) 1
+Overall dimensions: volume)\nWeight: about 1.5 kg
+outer dimensions like BMW CAD-model PF17705 (rear connectors are out of
+Figure 10. - Silver Box
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+21/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 11. Power Board + Heatsink
+Figure 12. Mother Board & Daughter Board
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+22/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 13. Central part + Fan
+Figure 14. Multimedia Board MMB
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+23/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 15. CD Reader
+Figure 16. - Top Cover
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+24/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+3 3. .3 3
+S Su ub ba as ss se em mb bl ly y G Gr ro ou up ps s v vi ie ew ws s
+Figure 17. - Group A: Silver Box + Mother Board & D aughter Board
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+25/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 18. - Group B : Central Part + Fan + Multimedia Board + Power Board
+Figure 19.
+- Group C: Group A + Group B
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+26/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4
+B BM
+MW W
+E EN
+NT
+TR
+RY
+Y R
+RF
+FQ Q
+HARDWARE ARCHITECTURE
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+27/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4
+H HA
+AR
+RD
+DW
+WA
+AR
+RE
+E A
+AR
+RC
+CH
+HI
+IT
+TE
+EC
+CT
+TU
+UR
+RE E
+4 4.
+.1 1
+E Ex xt te er
+rn na al
+l C Co on nn ne ec ct to or
+rs s
+The HU is connected to external devices in the car by the following connectors:
+• 1x 2+40 FAKRA Radio Connector (P1) – it includes:\na MiniFuse to protect the system against overcurrent;\na FOT Connector for Optical link over MOST.
+• 1x LVDS Connector
+• 2x AM/FM Connectors (used even for IBOC as an option)
+• 1x GPS Connector
+• 3x USB Connectors (2x as an option)
+• 1x BT Connector
+The Modular design allowes to include the following optional connectors, to cover the different\nvariants of the system:
+• OPTION SDARS: 1x RF Connector for SDARS Antenna Connector
+• OPTION Dual DAB: 2x RF Connectors for Dual DAB
+The display power supply will be delivered using the LVDS connector exploiting the differential nature\nof the LVDS and decoupling technique, in order to save pins and use only one radio connector.
+No Front Bezel nor Front Bezel Connector are implemented in this proposal.
+The following picture describes the rear panel of the HU, showing the position of the connectors.
+Figure 20. – External Connectors Overview
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+28/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.1 1.
+.1 1
+F Fa ak kr ra a R Ra ad di
+io o C Co on nn ne ec ct to or r
+The 40 vias Radio Connector is Fakra type by Molex and it is proposed with the following pinout:
+Note: the pinning of the following table is just a list of the pins signals and their relative positioning in\nthe connector side; the final pin assignment will be fixed upon agreement with customer.
+Table 21. – Proposal Pinning of Fakra Radio Connector (40 vias) - Coding 0-1241768-2.
+Side
+Pin\n# Name
+Direction
+Interface Type
+Comment
+1 LF Right Rear+
+Output
+Audio Power
+Speaker
+2 LF Right Front+
+Output
+Audio Power
+Speaker
+3 LF Left Front+
+Output
+Audio Power
+Speaker
+4 LF Left Rear+
+Output
+Audio Power
+Speaker
+5 LF Right Rear-
+Output
+Audio Power
+Speaker
+6 LF Right Front-
+Output
+Audio Power
+Speaker
+7 LF Left Front-
+Output
+Audio Power
+Speaker
+8 LF Left Rear-
+Output
+Audio Power
+Speaker
+9 RAD_ON
+Output
+Output with\nPower
+A
+High Side Switch\novercurrent/overvoltage protected\ncontrolled by uC and timers for start-up\nand shut down.
+10
+HS CAN+
+I/O Data
+CAN Interface
+High speed CAN, dual wire differential
+11
+UART_RX
+Input
+UART interface
+Debug UART interface RX
+12
+KL30B
+Input (I)
+Power_battery
+12V battery switched power supply; it\nswitches off 1 to 30 minutes after\nengine is off.
+13
+HS CAN-
+I/O Data
+CAN Interface
+High speed CAN, dual wire differential
+14
+UART_TX
+Output
+UART interface
+Debug UART interface TX
+15
+Not Used
+Spare pin
+16
+KL31
+Ground\nOutput (I)
+Power_gnd
+Main ground power.
+1 CVBS1_IN +
+Input
+Video input
+CVBS differential
+2 MIC1_Shield
+Input shield
+Shielding
+Mic1
+3 MIC1+
+Input
+Analog
+Microphone input
+4 Tel LF +
+Input
+LF Input
+Tel IN mono differential LF input
+5 Tel Mute
+Input
+On-Off
+6 CVBS2_IN +
+Input
+Video input
+CVBS differential
+B
+7 CVBS1_IN_GND
+Input gnd
+Analog ground
+CVBS ground
+8 CVBS1_IN_Shield
+Input_shield
+Video input\n(shield)
+CVBS shield
+9 MIC1-
+Input gnd
+Analog ground
+Mic1
+10
+Tel LF -
+input
+Analog
+Tel IN mono, differential LF input
+11
+CVBS2_IN_Shield
+Input_shield
+Video input\n(shield)
+CVBS shield
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+29/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Side
+Pin\n# Name
+CVBS2_IN_GND
+Direction
+Interface Type
+Comment
+12
+Input gnd
+Analog ground
+CVBS ground
+1 100bASEt_TX+
+Out - Data
+HS data
+Ethernet differential TX+
+2 100bASEt_RX+
+In - Data
+HS data
+Ethernet differential RX+
+3 MIC2_Shield
+Input shield
+shielding
+2nd Microphone shielding
+4 MIC2+
+Input
+Analog
+2nd Microphone positive input
+5 AUX_IN_R
+Input
+AUX-IN (stereo)
+AUX-IN Right
+6 AUX_IN_Shield
+Input
+AUX-IN (stereo)
+AUX-IN Shield
+7 100bASEt_TX-
+Out - Data
+HS data
+Ethernet differential TX
+C
+8 100bASEt_RX-
+In - Data
+HS data
+Ethernet differential RX-
+9 100bASEt_OnOff
+Input
+On-Off
+Ethernet On-Off switch signal
+10
+MIC2-
+Input gnd
+Analog ground
+2nd Microphone ground
+11
+AUX_IN_L
+Input
+AUX-IN (stereo)
+AUX-IN Left
+12
+AUX_IN_GND
+Input
+AUX-IN (stereo)
+AUX-GND
+Figure 22. – Fakra 2-40 pin (cfr DOC404_967)
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+30/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.1 1.
+.2 2
+F FO OT T C Co on nn ne ec ct to or r
+The FOT Connector in inserted in the 40 vias Fakra Connector.\nA Pigtail connects the FOT connector to the Main Board, where is located the Optical Transceiver.
+The FOT Connector pinout is the following:
+Table 23. - Pinning of FOT Connector
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Comment
+1 FOT_TX
+Output
+Optical signal
+2 FOT_RX
+Input
+Optical signal
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+31/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.1
+1.
+.3
+3 A
+AM M/
+/F
+FM M
+C Co
+on
+nn
+ne
+ec
+ct
+to
+or
+r (
+(A
+AM M/
+/F
+FM M1
+1)
+The connector for the AM/FM band is a FAKRA type connector as per BMW requirement. MM proposal\nis to use a HS Fakra type connector.
+Table 24.- Pinning of AM/FM antenna connector\n(BMW Drawing No.6901697, coding A, color Black - ( ref. DOC404)\nMM proposal: HS, coding A, color Black
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Type
+Comment
+1 AM/FM Signal
+Input
+AM/FM RF\nsignal
+2 Housing Gnd
+3 Housing Gnd
+4 Housing Gnd
+5 Housing Gnd
+4 4.
+.1
+1.
+.4
+4 A
+AM M/
+/F
+FM M
+C Co
+on
+nn
+ne
+ec
+ct
+to
+or
+r (
+(A
+AM M/
+/F
+FM M2
+2)
+A Fakra type connector for the use of a Phase Diversity antenna is offered. The Huber+Suner Fakra\ntype connector (or equivalent) will fulfill the BMW requirements
+Table 25. - Pinning of AM/FM Phase Diversity antenna connector (ref. DOC404_70)\n(coding B, color white RAL 9001, according to BMW Drawing No.6901697).\nMM proposal: Huber+Suner Fakra connector, ARC type, Coding B, color white
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Type
+Comment
+1 AM/FM signal
+Input
+RF
+2 Housing GND
+Input
+grounding
+3 Housing GND Input grounding
+4 Housing GND
+input
+grounding
+5
+Housing GND
+input
+grounding
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+32/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.1 1.
+.5 5
+G GP PS S A An nt
+te en nn na a C Co on nn ne ec ct
+to or r
+A Fakra type connector for the use of a GPS external antenna will be added for the optional GPS
+functions.\nThe corresponding interface inside the Main Board will be added by population of the assembled\nboard.
+Table 26. - Pinning of GPS antenna connector (ref. DOC404)\n(coding C, color Blue RAL 5005, according to BMW Drawing No.6901697.)\nMM proposal: Huber+Suner Fakra connector, color Blue, coding C
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Type
+Comment
+1 GPS signal
+Input
+RF
+2 Housing GND
+Input
+grounding
+3 Housing GND
+Input
+grounding
+4 Housing GND
+input
+grounding
+5 Housing GND
+input
+grounding
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+33/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .1 1. .6 6
+O OP PT TI IO ON N:
+: D DA AB B ( (D DM MB B) ) A An nt
+te en nn na a C Co on nn ne ec ct
+to or
+rs s ( (L L-
+-B Ba an nd d a an nd d B Ba an nd d I II II I)
+Two extra Fakra connectors as per BMW requirement will be added on the rear panel for both the\nexternal DAB L-Band Antenna and DAB Band III antenna. The interface for the dual DAB antennas will\nmade available on the Multimedia Board which is plugged on the Main Board.
+Table 27.- Pinning of DAB L-Band antenna connector (ref. DOC404)\n(BMW Drawing No. 6901697, coding E, color green RAL 6002.)\nMM proposal: Huber+Suner Fakra connector, color green , coding E
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Type
+Comment
+1 DAB signal
+Input
+RF
+2 Housing GND
+Input
+grounding
+3 Housing GND
+Input
+grounding
+4 Housing GND
+input
+grounding
+5 Housing GND
+input
+grounding
+Table 28.- Pinning of DAB Band III antenna connector (ref. DOC404)\n(BMW Drawing No. 6901697, coding K, color curry yellow RAL 1027.)\nMMProposal: Huber+Suner Fakra connector, coding K, color yellow
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Type
+Comment
+1 DAB signal
+Input
+RF
+2 Housing GND
+Input
+grounding
+3 Housing GND
+Input
+grounding
+4 Housing GND
+input
+grounding
+5 Housing GND
+input
+grounding
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+34/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.1 1.
+.7 7
+O OP PT TI IO ON N:
+: S SD DA AR RS S A An nt
+te en nn na a C Co on nn ne ec ct
+to or r
+A Fakra type connector for the use of a SDARS external antenna will be made available for the\noptional SDARS variant functions. Because SDARS variant and DAB variant are mutually exclusive, no\nextra space is required for the SDARS Antenna, therefore the SDARS antenna will replace the DAB\nBand-III antenna position.
+The corresponding interface for SDARS is implemented in the Multimedia Board –SDARS variant\nwhich is plugged on the Main Board.
+Table 29.- Pinning of SDARS antenna connector (ref. DOC404)\n(BMW Drawing No. 6901697, coding H, color violet RAL 4003.\nMMProposal: Huber+Suner Fakra connector, coding H, color violet
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Type
+Comment
+1
+SDARS signal
+Input
+RF
+SDARS connector replaces the\nDAB III connector for SDARS\nvariant.
+2 Housing GND
+Input
+grounding
+3 Housing GND
+Input
+grounding
+4 Housing GND
+input
+grounding
+5 Housing GND
+input
+grounding
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+35/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.1 1.
+.8 8
+L LV VD DS S C Co on nn ne ec ct
+to or
+r ( (C CI ID D)
+The LVDS Connector is the interface between the HU and CID display.
+MM Proposal is to use Rosenberger HSD type connector for the LVDS output signals, according to
+BMW requirement.\nTable 30. - Pinning of P3 LVDS Connector (6 vias)- (ref. DOC404)\n(BMW drawing No. 9141391 coding "D", color bordeauxviolet).\nMM Proposal: Rosenberger HSD type, coding D, color bordeaux violet
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Type
+Comment
+1 SDOUT+
+output
+High Speed\nData
+2 SDIN-
+input
+Grounding
+3 SDOUT +
+output
+High Speed\nData
+4 SDIN-
+input
+Grounding
+Housing
+GND
+input
+shielding
+5 Pwr CID+
+output
+Power
+6 Pwr CID-
+output
+Power
+Figure 31. – Rosenberger HSD 99S20D-40MA5-Y
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+36/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .1 1. .9 9
+U US SB B1 1 H HS SD D C Co on nn ne ec ct to or r ( (U US SB B 2 2. .0 0)
+The USB1, USB2, USB3 interface connectors will use an High Speed Data connector, according to\nBMW requirements. The connector will be provided on the main board.
+The interface is backward compatible with USB 1.1 and USB 1.0 standards.
+Table 32.- Pinning of USB1 external connector\n(BMW drawing No. 9141391 coding "B", color white.)\nMM Proposal: Rosenberger HSD type (EMI shielded version), coding B, color White (to be agreed with\nBMW)
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Type
+Comment
+1 GND
+Ground
+Ground connection
+2
+Data -
+I/O Data
+High\nSpeed\ndata
+High Speed data differential\nnegative
+3 Vcc
+Output
+Power\nSupply
+Power Supply +5V, 700 mA
+4 Data\n+ I/O Data
+High\nSpeed\ndata
+High Speed data differential\npositive
+Housing
+GND
+Housing
+Housing is connected to ground
+4 4. .1 1. .1 10 0
+O OP PT TI IO ON N: : U US SB B2 2 H HS SD D C Co on nn ne ec ct to or r ( (U US SB B 2 2. .0 0)
+A second USB 2.0 connector is provided. The High Speed interface for this second USB is provided in
+the Main board.
+The interface of this USB is backward compatible with USB 1.1 and USB 1.0 standards.
+Table 33.- Pinning of USB2 external connector (ref. DOC404_1441)\n(BMW drawing No. 9141391 coding "C", color blue.)\nMM Proposal: Rosenberger HSD type (EMI shielded version), coding C, color Blue (to be agreed with\nBMW)
+Pin\nNo. Name Direction Interface\nType Type Comment
+1 GND Ground Ground connection
+2 Data -
+I/O Data
+High Speed\ndata
+High Speed data\ndifferential negative
+3 Vcc
+Output
+Power\nSupply
+Power Supply +5V, 700
+mA
+4 Data +
+I/O Data
+High Speed\ndata
+High Speed data\ndifferential positive
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+37/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Housing
+GND
+Housing
+Housing is connected to\nground
+4 4. .1 1. .1 11 1
+O OP PT TI IO ON N: : U US SB B3 3 H HS SD D C Co on nn ne ec ct to or r ( (U US SB B 2 2. .0 0)
+A third USB 2.0 connector is provided for NAD operation. The High Speed interface for this third USB\nis provided in the Main board.
+The interface of this USB is backward compatible with USB 1.1 and USB 1.0 standards.
+Table 34.- Pinning of USB3 external connector (ref. DOC404)\n(BMW drawing No. 9141391 coding "E", color green)\nMM Proposal: Rosenberger HSD type (EMI shielded version), coding E and color Green
+Pin\nNo.
+Name
+Direction
+Interface\nType
+Coding
+Comment
+1 GND
+Ground
+Ground connection
+2 Data -
+I/O Data
+High Speed\ndata
+High Speed data\ndifferential negative
+3 Vcc
+Output
+Power\nSupply
+Power Supply +5V, 700
+mA
+4 Data +
+I/O Data
+High Speed\ndata
+High Speed data\ndifferential positive
+Housing
+GND
+Housing
+Housing is connected to\nground
+4 4. .1 1. .1 12 2
+S Sh ho or rt t c ci ir rc cu ui it t p pr ro ot te ec ct ti io on ns s
+Protection of output pins against short circuit to ground and to battery will be provided, according to\nthe internal rules of Magneti Marelli and to customer requests.
+Reference:
+[1] BMW DOC 404, sec 4.4.4.1.
+[2] Rosenberger HSD , High Speed Data Connector, catalog 2007.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+38/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.2 2
+H Ha ar rd dw wa ar re e S Sy ys st te em m A Ar rc ch hi it te ec ct tu ur re e
+B Bl lo oc ck k D Di ia ag gr ra am m
+The Block Diagram of the hardware architecture for the HU is shown in the following pictures.
+Figure 35. – HU Block Diagram
+The gray boxes are optional and are NOT present on the basis product offered.\nThe boxes with blue texts are designed and produced by HBAS
+In the next sections the main blocks will be described.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+39/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .3 3
+P Po ow we er r S Su up pp pl li ie es s
+4 4.
+.3 3.
+.1 1
+P Po ow we er r S Su up pp pl ly y O Op pe er ra at ti in ng g R Ra an ng ge e
+The system is over-current protected with a Minifuse integrated in the Main Connector. The Minifuse\nlimits the current from KL30B at a typical value of 15A (to be confirmed for the B Sample).
+The HU is powered by the KL30B supply line that is switched OFF some minutes after that engine is
+off.
+A KL30B voltage sensor using standard design technique will be implemented in the HU in order to\nmeasure the level of the battery voltage and to implement the required strategy of over/under\nvoltage.
+The following table summarizes the proposal for the main threshold of the power supply range.
+Table 36. Proposal of Power Supply Range (KL30B)\n(Ambient temperature)
+Pin\nNo.
+Power Supply Range
+Min
+Typ
+Max
+Comment
+KL30B
+Operating Voltage Range
+6.5V
+16V
+Full Operation
+KL30B
+Short Over-OverVoltage\nRange
+6.5V
+18V
+No Damage
+KL30B
+Overvoltage Recognition\nThreshold
+16V
+Audio Mute, RAD_ON Off
+KL30B
+Recovery from Max\nOvervoltage Threshold
+15.5V
+Audio Demute, RAD_ON On
+KL30B
+Threshold Under Voltage Recognition
+9V
+Audio Mute, RAD_ON On, MOST error\nstoring start.
+KL30B
+Voltage Threshold Recovery from Under
+9.5V
+Audio De-mute, RAD_ON Off, MOST\nerror storing stop.
+KL30B
+Low Voltage Release OFF
+6.5V
+MOST and FOT OFF are allowed; target\nis to have this limit as low as possible.
+KL30B
+Recovery Voltage from\nRelease OFF
+7V
+Able to be waked up via MOST and\nforward signals
+Depending on the final implementation and design, suitable thresholds will be fixed in order to\novercome the ±150 mV tolerance required, whilst maintaining the overall requirement about\nOver/Under Voltage recognition threshold and operating range.
+For example, assuming a threshold of 17V for the short OverVoltage (18V max), the tolerance can be\nrelaxed without reducing the operative range.
+Reference\n[1] BMW DOC404
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+40/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.3 3.
+.2 2
+T Te em mp pe er ra at tu ur re e R Ra an ng ge e
+MM proposal for the Operating Temperature Range is based on the maximum internal air temperature\nadmissible inside the box of the HU. The proposed operating temperature range is summarized in the\nfollowing table.
+Table 37. Proposal for Internal Air Temperature - Operating Range
+PCB\nBoard
+Temperature Range
+Min
+Typ
+Max
+Unit
+Comment
+Main\nBoard
+Operating Ambient\nTemperature range
+-40
++85
+°C
+Full Operation*
+MMB\nDAB /\nSDARS
+Operating Ambient\nTemperature range
+-40
++85
+°C
+Full Operation*
+Logic\nCore\nBoard
+Operating Ambient\nTemperature range
+-40
++85
+°C
+Full Operation*
+Power\nBoard
+Operating Ambient\nTemperature range
+-40
++85
+°C
+Full Operation
+* Thermal Management based on hardware and software strategy will be provided in order to\nmaintain the internal temperature inside the HU box according to the operating temperature range of\nthe product. Then some countermeasures could be applied to keep under control the internal\ntemperature (i.e. fan speed variations, volume limitations, turn-off of not used functional blocks, etc).
+4 4. .3 3. .3 3
+M Mo od de e o of f O Op pe er ra at ti io on n v vs s P Po ow we er r S Su up pp pl ly y
+The HU will operate in 11 modes of operation (status of the system). These modes of operation have\nimpact on the power supply management for both the hardware and software issues, and will be\ntaken into account for the design of the system power supply.
+Of course, the most important modes of operation for electronic design, are the Mode 0, Mode 1 and\nMode 2: sleep current minimizing on Mode 0, transition from the sleep and the wake-up events on\nMode1 and the power dissipation on Mode2.
+The table below summarizes the modes of operation taking into account the wake-up events and\npower supply of the function involved.
+Table 38. - HU Mode of Operation - (ref. DOC404_31)
+Mode
+Entering
+Active Function -
+Comment
+Mode 0\nSleep
+No CAN bus activity
+or\nNo Optical MOST bus\nactivity;\nClamp 30B (KL30B) is\nactive and will be\nactive for at least 1
+Supply of CAN and Optical\nReceiver (FOT) + necessary\nwake-up events (CD media\ninsertion)
+Sleep current > 100uA is\nNecessary to maintain in sleep\nmode the wake-up blocks (see\ndedicated section about Sleep\nCurrent Consumption).
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+41/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Mode
+Entering
+Active Function -
+Comment
+minute.
+Mode 1\nWakeup
+Sleep Mode and\nWakeUp via Eject key,\nETB (Entertainment\nbutton), insert CD,\nFSTP, CAN Wakeup,\nMOST Wakeup.
+KL30 B turned ON.
+Mode 0 and supply of all\nnecessary applications (CD\nmust be supplied in order to\nsense commands).
+At next start-up the drive\nrecognizes a No CD or new CD\ninserted condition.\nNo wakeup from Buttons is\nprovided. No wake-up via eject\nbutton is provided, because no\nbuttons are managed by HU\nproposal,
+Mode 2\nMaster
+The wakeup\nconditions in Mode 1\nwas CAN or MOST.\n(No buttons)
+Mode 0 + Communications,\nFull power master, Wakeup\nOtpical Link, GW MOST/CAN,
+2 independent timers are\nnecessary, Timer1 (20sec\ndefault) for wakeup and Timer 2\n(15s default) for the go-on\nsleep.
+Mode 22\nShutdown
+The timer 2 ends in\nmode 2
+The same of Mode 2
+Mode 3\nApplication
+Terminal R or\nTerminal 15 = active\n(KL15);
+KL30B, active turned-
+ON
+Full functionality (CAN,\nMOST, NAV, GPS, BT, etc)
+No Terminal R nor Terminal 15\n(KL15) are monitored by HU;\nthese signal are supposed to\ncome from CAN messages.
+Mode 4\nClamp 30\nEntert.
+Clamp 30B (KL30B) is\nactive
+Wake up coming from CAN\nor MOST.
+MM Assumption is that all the\nwakeup signals not directly\nwired on the HU (e.g. buttons)\nare coming from CAN or MOST.
+Mode 5\nDelay Mode
+When a phone call is\nactive there is a\nclamp change from\nClamp R or 15 to\nClamp 30.
+Information on R and\n15 terminal come\nfrom network CAN or\nMOST.
+HU is fully supplied and\napplication interface are\nsupplied if necessary.\n(Handsfree audio function,\nTelephone MMI depending\non MMI spec, interaction with\nthe system must be possible)
+Assumption: when engine is off,\nthe HU activities (eg. telephone\ncall) will last for a time duration\ndepending of the Clamp 30B\nelapsed time. Therefore the\ntelephone call shall have a\nmaximum duration taking into\naccount the maximum time of\nsystem shut-down.\nWhen a phone call is active\nthere should be a change from\nClamp 30B to Clamp 30. But HU\ncannot manage this change.
+Mode 6\nFeTraWe
+tbd
+tbd
+tbd
+Mode 7\nPowerDown
+Power Down\ncommand is expected\nto come from\nCAN/MOST messages.
+This is a diagnosis mode\nwhere the headunit has to be\nin mode 0 within 5 seconds
+Normal startup from Mode 7 can\nbe achieved only when Clamp\n30B is active, and status of\nterminal 15 or terminal R come\nvia CAN / MOST messages.
+Electrical shut-down, with proper\nsequence for power supply turn-
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+42/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Mode
+Entering
+Active Function -
+Comment
+off will be implemented by\nHW/SW functions.
+Mode 8\nFlash Mode
+tbd
+tbd
+tbd
+Mode 9\nSleep-Delay
+HU is in State 2/22
+CAN and MOST status\nfrom active to inactive
+Clamp 30B timer is\n>xx minutes
+All the active functions in the\nprevious Mode
+4 4. .3 3. .4 4
+P Po ow we er r s su up pp pl ly y
+The main concepts of the HU power supply proposed architecture are the following:
+Power Board\n- High current path and interface to the main supply rail are concentrated on the Power Board (PB)\nthat includes also the audio power amplifier. The power board feeds the main board with a protected\nbattery voltage power rail. This solution allows to control and dissipates the power thanks to the\nheatsink which is directly in contact with the Power Board PCB in the rear of the box.
+- A Minifuse, the reverse battery protection, the over-voltage protection and the total current\nlimitation will also be implemented in the power board.
+- The overall current flow of the HU is guaranteed by the Power Board that is also responsible for the\ncorrect power supply protection and filtering. The current sink from the Power Board flows into a\nunique supply rail and after a reverse battery protection switch (SW1) and an overvoltage switch\n(SW2) goes to the two main loads: the audio power amplifier in the Power Board and the remaining\nloads of the systems (MB, DB, MMB).
+Filtering\n- Separated filtering are used on the power rails for audio power and system boards in order to ensure\nproper decoupling, improve the overall electromagnetic immunity and emission and to avoid\ninterference and crosstalk
+The audio amplifier power supply will use locally filtering in order to reduce noise on the audio signals\nconnected to the loudspeakers.
+Some components needs to receive the power supply directly from the Vbat signal, this is the case of\nthe phantom antenna power supply signals and the battery voltage level measurement and\nmonitoring; for this a dedicated supply rail, reverse battery protected, is delivered from the PB to MB.
+Main Board\n- On the Main Board (MB) will be implemented the power supply regulators to serve as central supply\nfor the on board peripherals; the main board delivers the supply rails at 5V (5.2A max), 3V3 (3.5A)\nand battery voltage as derivation at low current from the power board. Dedicated step-up-down dc/dc
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+43/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+converter will be used to generate the 8 volt for the CID and for the CD drive (3.3A) and in order to\nsupply low voltage logic chip, 2V5 (0.2), 1V2 (0.2) and 1V8 (1.2A) rails are generated from 3V3. A\nsmart power High side switch will be used to for the multifunction output signal RAD_ON.\nThe high current DC/DC regulators present on the MB are all synchronous in order to improve the\nefficiency of power supply architecture. In particular the controller Maxim MAX15026, used to provide\n8V, 5V and 3.3V rails, has external N-MOSFET transistor and Texas Instrument TPS54218, used to\nprovide 1.8V voltage, is synchronous and monolithic (both high side and low side transistors are\nintegrated).
+In the follow block diagram is shown the power supply architecture for the Main Board:
+DC/DC (1)\nStep\nup/down
+Enable
+DC/DC (2)\nStep down
+Imax: 5.2 A
+CD-ROM M8, Display\nV: 8 V\nImax: 3.3A
+Logic Core, USB, CAN, SDARS\nV: 5V\nImax: 5.2 A
+Enable
+Imax: 3.5 A
+BATTERY
+Vin: 6.5V-18V\n(operating)
+Fq.Sw.: > 1.7 MHz
+MAX quiescent\ncurrent: 400 uA
+T: -40°/+85°
+DC/DC (3)\nStep down
+Enable
+DC/DC (4)\nStep down
+DC/DC (5)\nStep down
+Logic Chip Supplier\nV: 3.3V\nImax: 2.8 A
+Logic Chip Supplier\nV: 1.8V\nImax: 1.2 A
+LDO (1) Logic Chip Supplier\nV: 2.5V\nImax: 0.2 A
+Logic Chip Supplier\nV: 1.2V\nImax: 0.2 A
+uC, CAN PHY, MOST PHY\nV: 3.3V_SB\nImax: 420 mA
+LDO (2)
+- DC/DC (1) (2) (3) Maxim MAX15026
+- DC/DC (4) Texas Instrument TPS54218
+- DC/DC (5) National Semiconductor MAX16903
+- LDO (1) (2) Texas Instrument TPS73201
+Logic Core
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+44/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+- Logic Core Board (DB) receives 5V power supply rail and produces locally the power supplies blocks\nneeded to feed the high speed, high frequency logic circuitry and devices (CPU and Memories);\nmoreover, the concept of a de-location topology allows a quicker response to a rapid current\nconsumption decreasing the inductive value of power path and improving ground noise.
+Medium current (>150mA) low voltages supply will be derived from 5V power rail using high\nfrequency switched dc/dc converter in buck configuration (Step Down configuration).
+The local supply concept together with the High Frequency switched mode (>1.7MHz) of buck\nregulators allows to reduce ground noise that can impact on the radio receivers, as well as to reduce\ncrosstalk, interference, emissions and immunity aspects. A tradeoff will be evaluated and fixed in\norder to reach the optimal compromise among switching for dc/dc converters, standby current,\nemission and cost.
+Multimedia Board\n- Multimedia Board (MMB) receives battery voltage, 5V and 3V3 power rails from the Main Board; the\nlow current battery power rail will be used to feed the antennas interfaces while the 5V and 3V3 to\nfeed directly or via decoupled local regulators the medium currents loads (DAB and SDARS module).
+Locally decoupling\n- Both LDOs and Step Down regulators will have on the input and output pins several decoupling\ncapacitors at different values that provide local filtering in a wide frequency bandwidth. Further,\nappropriate values of capacitance near to high switching device will be used in order to make the\nresponse to an instantaneous consumption more reactive.
+Quiescent currents\n- MM proposal is based on using devices with shut-down and quiescent currents as low as possible to\nreduce the sleep current consumption at a minimum value. Moreover, mixed HW-SW strategy aimed\nto further decrease the sleep current will be analyzed carefully as well.
+4 4.
+.3 3.
+.5 5
+R Re ev ve er
+rs se e b ba at
+tt
+te er
+ry y p pr
+ro ot
+te ec ct
+ti
+io on n
+The reverse battery protection will be designed using a back to back configuration of very low on\nresistance and high current power MOSFETs. This proposal will reduce drop voltage and power\ndissipation respect to other traditional solutions using direct forward schottky diodes. The actual\nimplementation will be done with two Power N-Channel MOSFETs. The application circuit, used and\ntested in similar application is shown in the following figure and is built around two FDD8870, Q1 and\nQ2, featuring a maximum Rdson of 60mΩ at VSG of 10V and 175°C of Tj.
+The power devices FDD8870, or similar equivalent device, will have a DPACK(TO252) package capable\nto handle more than 30A.
+The both the MOS are always ON during normal condition while will be automatically turned OFF on\nreverse battery condition, allowing to block any reverse current thanks to the reverse biased internal\ndiode. Both the NMOS will be turned OFF in over-voltage condition in order to disconnect all loads.\nThe controlled signal will be derived directly from standard discrete circuitry that monitor the battery\nstatus, or as alternative, will derived from a mixed hardware/software solution involving the controller\nof the Main board.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+45/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 39.
+– Reverse Battery and Over-voltage appli cation circuit
+4 4. .3 3. .6 6
+R RA AD D\nO ON N
+MM HW proposal is to implement this function with an High Side switch connected to the power\nsupply rail with a Rdson that fulfill the request (1V drop at 500mA); the switch is controlled by the\nmicrocontroller.
+Short circuit to ground protection will be provided.
+The RAD_ON switches will be built around an High Side, smart power switch device like the BSP452\nby Infineon. A shottky diode (1A, 40V reverse) will be provided in series connections to avoid spurious\nrecirculation currents flowing from external load and injected inside the HU.
+Table 40. - Specification for the Head Unit as RAD_ON Source [DOC404_267]:
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+46/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Content
+symbol
+conditions
+min
+max
+Operating voltage for RAD_ON
+UB ? UBmin [1] and CAN activity
+Current to drive the sink
+IL
+500mA
+Capacitive load
+CL
+500µF
+Voltage loss Kl.30-RAD_ON
+IL=Imax
+1 V
+Rise time RAD_ON
+IL=Imax, CL=10nF
+Fall Time RAD_ON
+RL=10kOhm, CL=10nF
+1 ms
+Automatic Overload protection
+available
+The RAD_ON signals will be used for (ref. DOC404):\n- The analogue mute / de-mute control for the HiFi Amplifier is done by the RAD_ON signal will be\nused
+- The RAD_ON signal is also used as the pwer supply for the external Antenna Amplifier.
+Table 41. - Specification for the sum of all sinks on RAD_ON:
+Content
+conditions
+min
+max
+Current of all sinks
+0..16 V
+500mA
+Total Capacitance of all sinks
+@ switch-on
+500µF
+Total Capacitance of all sinks
+@ switch-off
+10nF
+Impedance of on sink
+0..16 V
+<10kOhm
+Inductive Load
+@ switch-off
+Recovery diode needed
+4 4.
+.3 3.
+.7 7
+C Cu ur rr re en nt t C Co on ns su um mp pt ti io on n
+A first estimation of the total current consumption for the loads present on the Power Board, on Main\nBoard, on the Logic Core Board and on the Multimedia is described in the following table:
+Table 42.– Max Average Current Consumption of MBoard, MMB oard, Daughter Board
+Max
+Max Current [A]
+Current of Power Amplifier in
+Battery Voltage [V]
+(MB, MMB, DB)
+PBoard [A]
+6.5 8 0.3\n9 6 6\n12 4.5 8\n14 3.8 7\n16 3.4 6
+The data of the above table have been estimated by averaging typical and maximum current\nconsumption of main devices, taking into account an efficiency of 90% for dc/dc and 99% for linear\nregulator. Then the results have been compared with actual data of similar product.
+A first estimation for the absolute maximum current gives a value of 12.5 A. The maximum current is\nreached at a battery voltage of 12V.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+47/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Therefore, a Minifuse of 15 A is the starting value for strong current limitation. The final type and\nrated current will be fixed on B sample design.
+Temperature sensors will be implemented in order to measure the ambient temperature around the\nmost critical chips and activates software thermal management strategy in order to keep the air\ntemperature inside the HU box under the maximum allowable by the electronics devices.
+4 4.
+.3 3.
+.8 8
+S Sl
+le ee ep p c cu ur
+rr
+re en nt t c co on ns su um mp pt ti
+io on n
+The low current consumption in sleep mode has several impact and depend on the system\nrequirements listed below:
+• CAN Wake Up (sensing of the CAN Bus activities must be supplied)
+• Optical MOST Wake Up (sensing of the Optical Transceiver must be supplied)
+• CD insert monitoring (sensing of the CD insert switch must be supplied)
+• Stand-by current of GPS section (clocks).
+Sleep Current must be achieved within 45 seconds, after the shut-down of the HU.
+In our proposal, the transition from the stand-by state to the operative state can be forced by three\ndifferent waking events, after KL30B is turned On:
+• CAN signal
+• MOST activity
+• Insertion of a CD media on the CD drive
+All these events are managed by the microcontroller (uC) device present on the Mother Board. The\nsame uC wakes the overall system enabling the not-standby power supply regulator in according to\nthe appropriate power-on timings of the components in the HU.
+This procedure requires that the u-Controller stay in a low power consumption state, called sleep\nmode, when the HU is turned off. In sleep mode condition the uC works at lower frequency than the\noperative frequency and only the wait circuits are supplied in order to allow a very low current\nconsumption.
+In the following table is showed the current consumption of devices supplied in stand-by mode. The\ncurrent consumption is considered at a battery voltage value of 12 V
+Table 43. – Typical Sleep current estimation @ 25°C
+Device enabled in Stand-\nby
+Working voltage
+Current consumption @ 25°C
+GPS
+3.3 V
+25 uA
+FOT MOST
+3.3 V
+20 uA
+CAN
+Vbat
+30 uA
+uController
+3.3 V
+160 uA
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+48/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Device enabled in Stand-\nby
+Working voltage
+Current consumption @ 25°C
+Reset circuitry
+3.3 V
+20 uA
+Battery voltage comparators
+Vbat
+260 uA
+Total Sleep Current at 25°C, 12V
+≤ 400 uA
+The Sleep Current will be less than 400 uA in the above mentioned condition. However, design effort\nwill be done in order to use components and circuit that will reduce this value.
+Note: the previous value of 400 uA already include the loss of the stand-by regulator at 3.3 V.
+4 4.
+.3 3.
+.9 9
+T Th he er rm ma al l M Ma an na ag ge em me en nt t
+In the previous section, the maximum peak current has been estimated in order to fix a target for the\ndesign of power supply blocks and define a limit for the absolute maximum input current of the HU.\nFrom that data a maximum peak input power can be estimated in about 150W considering a\nmaximum peak input power of the Audio amplifier of 96W.
+Data coming from experimental results and for analogy with similar telematics product in production\nsince many years, show that the maximum average power dissipation range between 20% and 40%\nof the total peak power, considering realistic operational power consuming activities of a complex\ntelematic box of 1DIN. Hence, the resulting realistic power dissipation for the HU can be estimated\naround 25W plus the power dissipation required by the audio amplifier. Realistic max power\ndissipation for the Audio power is around 25W, considering an output power of 2W per channel.
+For comparison, the following pictures show the results of Flowterm simulations of a telematic box in\nthe following condition:
+Dissipation power: 34 W (including 14 W due to Audio Power Amplifier)\nAmbient temperature (external temperature around the Box): 25°C\nAir Flow: 1.9 l/s\nMax Temperature inside the Box (Bottom of DB PCB): 45 °C (delta temperature = 20 °C)\nMax temperature of heat sink: 63°C (delta temperature = 38 °C)
+The equivalent thermal resistance from the bottom of Daughter board PCB and the external ambient\ntemperature, at power of 6 W is 20 °C / 6 W= 3.3 °C/W.
+The equivalent thermal resistance from top heat sink and the ambient temperature, at power of 14 W\n(Audio Power) is 38 °C / 14 W= 2.7 °C/W; for analogy, the target for the HU have to be less than 1.9\n°C/W to sustain a max power dissipation of 20 W inside the Power Board PCB; to reach this target the\nheat sink will be cooled down by the fan air flow.
+The major critical issues to take under control during development will be the following:
+• The max temperature on external part of the HU Box (heat sink metallic parts of rear cover)\ncannot exceed the maximum temperature allowable of 100°C.
+• Logic Core Board (DDRII SDRAM, CPU case temperature)
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+49/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+• Maximum external temperature around tuner modules and IC devices.
+The major issues to address and take into account for thermal management will be:
+• Size and weight of the HU Box
+• Efficiency of fan air flow
+• Multilayer PCB with extensively usage of thermal vias
+• Selection of IC package with the lowest thermal resistance and maximum operating junction\ntemperature (>120°C).
+• HW/SW power management aimed to turn-off or configure in low power mode the functions\nor application software non active
+• HW/SW configuration of audio power in High efficiency mode (switched class B mode)\nwhenever possible according to the volume set and environment condition
+• Thermal simulations and experimental measurements to check the implementation and\nincrease confidence of the thermal simulation models used
+• Thermal management based on control of fan air flow, aimed to maintain internal\ntemperature inside the box under a reasonable limit, not exceeding the allowable operating\nambient temperature of critical device (<85°C) up to 65°C of ambient temperature external to\nthe HU box; it will take into account the following inputs:\no HW/SW function activities\no thermal sensor inside the box\no thermal sensors inside critical devices (audio power, CPU, CD, tuners)
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+50/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 44. – Thermal simulation example of telemati c - at 25°C – medium power (34W) – Fan 1,9 l/s;\ndeltaT max = 40°C (heat sink); delta T max =25°C Bottom Logic PCB.
+4 4.
+.4 4
+F Fa an n m mo od du ul
+le e a an nd d t te em mp pe er
+ra at tu ur
+re e s se en ns so or r
+A MM standard circuit solution made of discrete components will be used to drive the fan motor; the\ncircuits allow maximum flexibility and low cost the fan will be supplied by a protected battery voltage.
+The drive circuit will be controlled with I/O port by the secondary microcontroller of the Main board.\nThe electrical schematic, reported in the figure below, is a MM standard solution for this kind of\napplication, suitable for a FAN with the following target characteristics (see mechanical section for\nmore details):
+Rated Supply Voltage: 12V typical\nOperating Supply Voltage: 7 to 13.8V\nMinimum Starting Voltage : 4.5V at -30 °C ; 7V at -40 °C\nInput Power : 1.8W (max 2.4W)
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+51/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Speed 8000 RPM\nMax Air Flux 0.268 m3/min (268/60 dm3/s =4.47 lt/s)\nOperating Temperature: -40 to 85°C\nPinning : Positive+ (Red); Negative– (Black); Speed (Blue)\nSize: 40mm x 40mm x 10mm
+Detailed characteristics are reported on the following table and in the reference data-sheet.
+A SW thermal management, working in combination with information coming from hardware circuit\nand thermal sensor located in specific part of the electronics board, will be implemented in order to\nkeep the ambient temperature inside the box at a safe temperature, not exceeding the rated ambient\ntemperature allowable for each devices or module. The target is to control the fan in order to never\nexceed an internal ambient temperature greater than 85°C by exploiting the air flow capability of the\nfan that can deliver up to 4.47 liters per second.
+Extensive thermal simulation and tests will be executed in order to fix the design for the B Sample
+phase.
+Figure 45. – FAN driver circuit example
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+52/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.4 4.
+.1 1
+M MS SA A S Su up pp po or rt t
+MSA support requires an extended operating voltage supply range from 8V up to 14.V according to\nGS95003-2 general requirement (dynamic I), instead of the nominal operating voltage 9V ≤ Vbat
+16V.
+The HU parts that have major impact on MSA support are the CD-ROM drive, the Power amplifier, the\ndisplay and microphone interfaces. All these blocks require a supply voltage of 8V, but the Power\nAmplifier that at 9V of battery voltage is in un-mute state. These operating voltage ranges are not\nsuitable for the operating voltage range required by the MSA, hence an extra performance is required\nto the HU to support the automatic start.
+The MM proposal is to design an HU able to be fully functional from 6.5 V up to 18 V. To obtain this\ngoal in the Main Board is present a DC/DC converter step up/down for the critical voltage of 8V. The\nother loads are at maximum voltage supply value of 5V that can be reached with a minimum battery\nvoltage of 6.5V. According to BMW requirements the Audio Amplifier could be set in un-mute state at\na voltage lower than 9V, so it’s not necessary to boost the battery voltage to supply it.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+53/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.5 5
+D Da au ug gh ht te er r B Bo oa ar rd d
+The Daughter Board (DB) is the central processing unit of the HU. It is based on the main CPU, the\nsystem FLASH and SDRAM memories; the DB include local power supply blocks derived from 5V\npower supply rail provided by the Main Board (MB). The DB is connected to the MB via a board-to-\nboard, high frequency, connector (MXM 2.0 - 230 pins).
+The Main Features of the Logic Core are:
+•
+• nVIDIA ESOC3
+•
+• 1 GB DDRII SDRAM
+•
+• 512 MB SLC RAW NAND FLASH
+At the DB-MB connector, independently of the CPU final choice, will be available the following
+interfaces:
+1 Video In (ITU656)
+1 Video Out dRGB 24 bit
+3 I2S/I2S TDM
+3 SPI
+3 USB*
+2 I2C
+3 UART
+1 JTAG
+2 SDIO (SD-MMC 4/8 bits)
+7 IRQ
+9 GPIO
+1 Ethernet*
+Table 46. - DB - MB connector signals
+*Note: when the Ethernet interface is used the USB2 interface is not available
+4 4. .5 5. .1 1
+C CP PU U
+4.5.1.1 nVIDIA ESoC3\nFollowing two images with the nVIDIA ESoC3 block diagram and main features.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+54/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 47. – nVIDIA ESoC block diagram
+Figure 48. – nVIDIA ESoC3 main features
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+55/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.5 5.
+.2 2
+S Sy ys st te em m M Me em mo or ri ie es s
+The System Memory will use 1 GByte of DDRII type SDRAM with a bus width of 16 bit, so eight chips\nwill be required each of size 64 Mb x16 (128 MB). A Micron SDRAM DDRII like the MT47H64M16, in a\nFBGA84 package will be used
+A dedicated NAND high speed FLASH will be used in order to support a fast start up time. The system\nwill be equipped with a minimum size of 512 MByte to store the main important application software\nthat must be ready as soon as possible after the power on.
+4 4. .5 5. .3 3
+P Po ow we er r s su up pp pl ly y & & r re es se et t
+The Logic Core Board will be supplied by 5V power supply coming from the Main Board. The local\nsupply voltages will be derived from the 5V rail by step-down dc-dc converter and LDO regulators.\nThe reason to use delocalized power supply concept is to maintain under control noise, power\ndissipation, as well as EMC immunity and emissions. The power supply blocks do have enabled signal\ncontrolled by the Main board’s microcontroller. A Smart Reset with supplies voltage monitoring will be\nused for the Hardware reset of the logic devices; however, all the reset signal are OR wired with the\ncontrol signal of the microcontroller of the main board.
+4 4.
+.5 5.
+.4 4
+T Th he er rm ma al l m ma an na ag ge em me en nt t
+The target at maximum current will allow to avoid starvation of current during peak of activities for all\nthe high speed devices (CPU, DDRII SDRAM memory). However, maximum average power output\npower lies in the 40% ÷ 60% range of the maximum output power.
+Localized power supplies dc-dc converters and LDO regulators will be used inside the Logic Core\nBoard, in order to spread as much as possible the power dissipation through the allowable size of the\nPCB and avoid hot spot areas; moreover, using several power supply stages with moderate output\npower (less than 4W) will allow better flexibility for the layout design of PCB, and cost optimization.
+Thermal simulation will be carried out in order to manage the required power dissipation taking into\naccount thermal resistance data, PCB layers and FAN air cooling.\nA big attention will be paid in order to exploit maximum efficiency of the thermal resistance of PCB\n(with extensively use of thermal vias) and device packages, as well as efficiency of the air flux of the\ninternal fan.
+4 4.
+.5 5.
+.5 5
+S St ta ar rt t-
+-U Up p s st tr ra at te eg gy y
+The start-up procedure is initialized by the microontroller in the main board.
+The main concept of the start-up procedure after power on is the following:
+1.
+Step1: uC in the main board is woken-up from sleep mode or turned-on from KL30B power\non; after reset time, the uController manage the following tasks:\na. b. c. Enables power supply of the Logic Core Board to allow BIOS execution via SPI.\nEnable and configure MOST and CAN functions.\nManage early communication for Gateway MOST/CAN.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+56/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+2. 3.
+Step2: Main CPU is booting from FLASH (BIOS NOR or DB NAND)\nStep3: the system is awake, hence the full OS and the application SW can be downloaded run\ntime form DB NAND FLASH and/or MB MMC NAND.
+Reference\nFrom BMW DOC404:
+• Rear View camera picture shall be visible within 1s after system activation.
+• Audio output of Parking Functions (PDC beeps) shall be available after 2s after system activation.
+• Entertainment audio shall be available after 5s aft er system activation.
+• MMI functions shall be available and usable after 8 s after system activation.
+• Navigation shall be available after 10s after system activation.
+• Telephone, Online and iSpeech shall be available af ter 15s after system activation.
+4 4. .5 5. .6 6
+D DB B t to o M MB B c co on nn ne ec ct to or r
+The board-to-board connection between the Main Board and the Logic Core Board will be performed\nwith MXM 2.0 connector.
+The first assumption is to use a 230 pins connector that includes extra spare pins for VDD and
+ground.
+In the following picture is shown the version at 230 pins.
+Figure 49. – 230 pins MXM 2.0 connector for MB-to-D B
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+57/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .6 6
+M Ma ai in n B Bo oa ar rd d M Mi ic cr ro oc co on nt tr ro ol ll le er r
+The selected secondary microcontroller is the Freescale MPC5668G with the e200z0 and e200z650
+cores.
+In the following figure is shown a top-level block dagram of the MPC5668G device.
+Figure 50. – MPC5668G Block Diagram
+Main features of the Logic core:
+• 32-bit CPU core complex (e200z650 – 116 MHz)
+• 32-bit I/O processor (e200z0 – 58 MHz)
+• 2 MB on-chip FLASH
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+58/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+• 512 kB + 80 kB (592 kB) on-chip ECC SRAM
+• 16-channel Direct Memory Access controller
+• Interrupt controller (INTC) supports 316 external interrupt vectors (22 are reserved)
+• System clocks\no Frequency-modulated phase-locked loop (FMPLL)\no 4 – 40 MHz crystal oscillator (XTAL)\no 32 kHz crystal oscillator (XTAL)\no Dedicated 16 MHz and 128 kHz internal RC oscillators
+• Internal voltage regulator allows operation from single 3.3 V or 5 V supply
+Package Parameters:
+• Package type is 17 mm x 17 mm, 208 MAPBGA, Pitch 1.00 mm
+• Module height (max) 2.00 mm
+Power Supply:
+• 1.2V (Core); 3.3V (I/O)
+Peripherals:
+• Media Local Bus (MLB) interface\no Supports 16 logical channels, max speed 1024 Fs
+• Deserial Serial Peripheral Interface (DSPI)\no Four individual DSPI modules\no Full duplex, synchronous transfers\no Master or slave operation
+• Inter-IC communication (I2C) interface\no Four individual I2C modules\no Multi-master operation
+• Fast ethernet controller\no Supports 10-Mbps and 100-Mbps IEEE 802.3 MII, 10-Mbps 7-wire interface\no IEEE 802.3 MAC (compliant with IEEE 802.3 1998 edition)
+• Controller Area Network (FlexCAN) module\no Compliant with CAN protocol specification, Version 2.0B active\no 64 mailboxes, each configurable as transmit or receive
+• Analog to Digital Converter (ADC) 10 bits module
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+59/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.6 6.
+.1 1
+R Re es se et t S St tr ra at te eg gy y
+The figure below shows the reset concept from the secondary microcontroller point of view. The\nmicrocontroller watches the Logic Core Board and the Peripherals.
+A SW reset management will be implemented in order to enable the power supply of the peripherals.
+Power Supply
+DB
+SPI\n(w/ watchdog)
+Reset/\nEnables
+3V3
+uController
+Enable_PS
+Peripherals
+HW_Reset
+Smart\nReset
+Reset
+WatchDog
+Enable_PS
+Figure 51. – Reset conceptual strategy
+MM proposal is to use a dedicated Smart Reset like the Maxim MAX809 or similar used to monitor the\npower supplies in the microcontroller. This circuit perform a single function: it asserts a reset signal\nwhenever the VCC supply voltage declines below a preset threshold, keeping it asserted for at specific\ntime delay (eg. 140ms for MAX809), after VCC has risen above the reset threshold. However, these\nkind of devices area is available in different versions (eg. Threshold, timing, reset output active\nLow/High, etc), so there is flexibility to choose the right version for the proper implementation of HU.\nThe figure below shows a possible hardware design used to reset the microcontroller.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+60/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 52.
+– Hardware design for the reset of the uC
+Therefore the MPC5668G has integrated a hardware watchdog timer, useful to monitor the program\nexecutions and detects automatically defective programs.
+4 4.
+.6 6.
+.2 2
+P Po ow we er
+r M Ma an na ag ge em me en nt t
+The goal is to control the status of the battery in order to manage the system power management.\nSpecific hardware circuits are used to know, for example, if the voltage of the battery is in a correct\nrange of values or if it is under a specific threshold.
+A SW power management, working in combination with information coming from the hardware circuit
+will be implemented.
+The MPC5668G has the capability to reduce the power consumption. Infact, a power control is\nintegrated inside the microcontroller. It can works in the following modes:
+• sleep mode
+• normal operating mode.
+MM proposal is to configure the secondary microcontroller in sleep mode because is the most power-\nsaving. due to all oscillators and resonators are stopped. That is, the CPU and peripheral functions,\nperated by the CPU clock and peripheral clock, also stop.
+Even in this case the secondary microcontroller is able to handle the wake up for CAN via dedicated\nwake-up interrupt and from MOST via external interrupt pin.
+The figure below lists the current consumption in differents measurement conditions.
+4 4.
+.6 6.
+.3 3
+T Th he er rm ma al l m ma an na ag ge em me en nt t
+MM proposal is to implememt a fan module together with a thermal sensor located in a specific part of\nelectronics board in order to keep the ambient temperature inside the box at a safe temperature. The
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+61/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+goal is to control the FAN in order to never exceed an internal ambient temperature greater then 85
+°C.
+A SW thermal management, working in combination with information coming from hardware circuit
+will be implemented.
+In order to read the temperature from the thermal sensor, MM proposal is to use the A/D converter\nbuilt inside the uC. The A/D converter consists of one 10-bit successive approximation A/D converter\nwith a capacitive coupling amplifier. The result of an A/D conversion is stored into the A/D registers\ncorresponding to selected pins.
+The fan speed is controlled with a PWM signal using an output compare of the microcontroller and\nmeasuring the fan speed through an input capture.
+4 4. .6 6. .4 4
+O OP PT TI IO ON N: : U UA AR RT T
+MM proposal for log & trace purposes is tu use a standard UART interface directly connected to the\nsecondary microcontroller (MPC5668 ) through an RS232 transceiver (the Maxim MAX3221E).
+In the following figure is shown the typical operating circuits:
+Figure 53. – MAX3221E - typical operating circuits
+Main features of the MAX3221E:
+• EIA/TIA-232 compliant
+• Shutdown/wakeup features
+• RS-232 transceiver
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+62/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Package Parameters:
+• 16 TSSOP
+Power Supply:
+• 3V3-powered
+The MAX3221E is 3V3-powered and is connected to secondary microcontroller MPC5668. The\nMAX3221E contains just one driver and one receiver, making it the smallest single-supply RS-232\ntransceiver.
+The MAX3221E achieve a 1µA supply current with Maxim’s revolutionary AutoShutdown™ feature.\nThey save power without changes to the existing BIOS or operating system by entering low-power\nshutdown mode when the RS-232 cable is disconnected, or when the transmitters of the connected\nperipherals are off.
+4 4.
+.7
+7 M
+Ma
+an
+na
+ag
+ge
+ed
+d N
+NA
+AN
+ND
+D F
+FL
+LA
+AS
+SH H
+The selected 16 GBytes managed NAND is the Micron MTFC16GEK, available in the extended\noperating temperature range version (-40°C to +85°C).
+In the following figure is shown the functional block diagram of the managed NAND.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+63/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Main features of the selected managed NAND:
+• Isolated MMC interface
+• MMC controller and NAND Flash
+• System voltage\no VCC: 2.7–3.6V\no VCCQ: 1.7–1.95V or 2.7–3.6V
+• Power dissipation (These values are sampled and are not 100 percent tested)\no Standby current (TYP): 90 uA\no Active current (TYP): 90 mA
+• Password protection
+• Permanent and temporary write protect
+• 52 MHz clock speed (MAX)
+• 416 Mb/s data rate (MAX)
+• Fully backward compatible with previous MMC modes
+• Package 169-ball FPGA 12mm x 18mm x 1.4mm
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+64/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .8 8
+C CA AN N H Hi ig gh h S Sp pe ee ed d i in nt te er rf fa ac ce e
+The CAN bus performs communication according to the CAN protocol version 2.0 part A and B. The bit\nrate can be programmed to values up to 1 MBit/s.
+For the connection to the physical layer, high speed transceiver hardware is required: TJA1041
+High speed transceiver NXP TJA1041 features are:
+• Fully compatible with the ISO 11898 standard
+• Communication speed up to 1 Mbit/s
+• Very low Electromagnetic Emission (EME)
+• Differential receiver with wide common-mode range, offering high Electromagnetic Immunity\n(EMI)
+• Passive behaviour when supply voltage is off
+• Automatic I/O-level adaptation to the host controller supply voltage
+• Recessive bus DC voltage stabilization for further improvement of EME behaviour
+• Listen-only mode for node diagnosis and failure containment
+• Very low-current in standby and sleep mode, with local and remote wake-up
+• Capability to power down the entire node, still allowing local and remote wake-up
+• Wake-up source recognition
+Figure 54.– CAN High Speed – Mode of operation
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+65/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 55. – CAN High Speed – Electrical application
+Note: chokes shall only be fitted following approval from the appropriate authority (P/N TDK ACT45B-
+510-2P-TL001)
+The TJA1041 can operate in different modes, each with specific features. Control pins STB and EN\nselect the operating mode.
+Normal operating mode is the mode for normal bi-directional CAN communication. The receiver will\nconvert analog data on the bus signal (pins CANH and CANL) into digital data, available for output to\npin RXD. The transmitter will convert digital data on pin TXD into a differential analog signal, available\nfor output to the bus pins.\nBus pins are biased at 2.5 Volt.
+The sleep mode is entered via the undervoltage detection time on either VCC or VI/O elapses before\nthat voltage level has recovered or via C-CAN2_STB and C-CAN2_EN signals.\nIn sleep mode pin INH is set floating. This pin is used to wake-up the system when CAN activity is\ndetected on the bus.
+Termination resistor (R342 and R343) are provided for terminating/no terminating node
+implementation.
+The default value of Resistor termination is 120 Ω. The final value, to implement on B Samples, must\nbe agreed with the customer.
+ESD protection is obtained placing close to bus connector pins (C_CAN_HS_L and C_CAN_HS_H)\nMMBZ27VALT1: ESD rating of class N (exceeding 16 kV) per the human body model
+Basic PCB design rules:
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+66/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+• the module has a ground plane under the CAN transceiver on the component layer of the PCB
+• no IC\'s between the CAN transceiver and PCB edge connector
+• transceiver is placed as close as possible to the PCB edge connector
+• CAN_H/CAN_L are routed together and the pair protected by guard tracks on the same PCB\nlayer
+4 4.
+.9 9
+O OP PT TI IO ON N:
+: M MO OS ST T I IN NI IC C R RO OM M
+The selected MOST network interface controller is the single chip OS81060, belonging to the SMSC\nIntelligent Network Interface Controller (INIC) family.
+Main features of the OS81060:
+• Complete MOST Network Interface on a single chip
+• Embedded MOST Network management\no Network protection mode\no Hardware and application watchdog timer\no Intelligent muting
+• Media Local Bus Port\no Support all MOST data types\no Eases inter-chip communication and streaming\no MediaLB 3-pin interface at speeds up to 1024 x Fs\no Legacy MediaLB 5-pin interface at speeds up to 512 x Fs
+• Control Port support I2C format for control messages and asynchronous packets
+• Streaming Port supports up to four serial interfaces for synchronous data
+• Dedicated application reset output
+• External switching power supply synchronazation output
+• Persistent memory for storing internal INIC values during low power operation (MOST Sleep\nMode)
+• One-Time Programmable (OTP) memory for initial configuration settings (INIC Configuration\nString)
+Package Parameters:
+• Package type is 6.00 x 6.00 mm, 40 QFN, Pitch 0.5 mm
+• Module height (max) 0.90 mm
+Power Supply:
+• Core (1,8 V); Peripheral (3,3 V)
+Figure below illustrates the OS81060, with the matching protocol stack implementation.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+67/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 56.– OS81060 – Protocol stack
+The OS81060 is connected to the secondary microcontroller MPC5668G via the Media Local Bus\n(MediaLB) serial port. The MPC5668G control the INIC either via MLB or via I2C serial port. The\nNetwork port TX/RX connects the OS81060 to the Optical Tranceiver. Moreover, the streaming port is\nused to transmit a multiplexed digital signal, an I2S/TDM at 8 stereo channels, to the MOST Network.\nThe bi-directional I2S/TDM channel connects the synchronous channel of Logic core with the external\ndevice connected to the MOST Network.
+The device is powered by a 3V3 and 1V8 supply voltages; a command for the Reset is managed.
+The Network Port can be configured as a network timing-master or timing-slave. As a timing-slave, the\nOS81060 internal timing is clocked from the recovered network clock. As a timing-master, the OS81060\ninternal timing and the network clock are determined by an external crystal. An internal PLL in the\nClock Manager multiplies the external timing source for the generation of internal clocks. The receiver\ninput pin (RX) is over-sampled by a high-frequency clock and data is recovered by a digital state\nmachine.
+The MediaLB Port is the primary interface between the EHC and the OS81060, and supports all types of\ndata transport methods supported by the network. The Control Port is the second interface between
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+68/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+the EHC and the OS81060, and supports message-based packet and control data. The Control Port also\nallows the EHC to enable and configure the MediaLB Port.
+The Streaming Port provides a gateway for high-speed streaming data between the OS81060 and\nexternal legacy devices such as ADCs, DACs, or co-processors. Some Streaming Port and MediaLB Port\nmodes are mutually exclusive.
+After reset, the OS81060 automatically interacts with the network, performing all necessary low-level\nnetwork management functions. This enables the EHC to configure its interface to the OS81060 when\nthe application is ready.
+4 4.
+.1
+10
+0 O OP PT
+TI
+IO ON N:
+: M MO OS
+ST
+T I
+IN NI
+IC C F FL
+LA AS
+SH H
+The selected MOST network interface controller is the single chip OS81050, belonging to the SMSC\nIntelligent Network Interface Controller (INIC) family. The OS81050 INIC is capable of more than 24\nMbit/s data throughput when interfacing to a MOST (Media Oriented Systems Transport) Network. All\nrelevant network management functions are handled on-chip, providing a complete system interface\nto the physical-layer components.
+It is connected to the secondary microcontroller MPC5668G via the Media Local Bus (MediaLB) serial\nport. The MPC5668G control the INIC via I2C serial port. The Network port TX/RX connects the\nOS81050 to the Optical Tranceiver. Moreover, the streaming port is used to transmit a multiplexed\ndigital signal, an I2S/TDM at 8 stereo channels, to the MOST Network. The bi-directional I2S/TDM\nchannel connects the synchronous channel of Logic core with the external device connected to the\nMOST Network.
+The 44 pin package OS81050 device is available in the standard temperature range of -40°C to 85°C\nas well as in the extended temperature range of -40°C to 105°C, so there is enough flexibility to select\nthe right version depending on the final requirement for the operating temperature range, measured\ninside the HU Box.
+The device is powered by a single 3V3 supply voltage; a command for the Reset is managed.
+A typical MOST Network node would consist of the physical-layer devices connected to the MOST\nNetwork, the OS81050 to handle the low-level protocols, and an External Host Controller (EHC) for the\nmid- to high-level functions. This configuration eliminates the need for the user to implement the\nlower levels of the MOST Specification protocol, thereby drastically shrinking development time.\nNetwork management functions are off-loaded from the programmer, allowing full concentration on\nthe application being developed.
+Figure below illustrates the OS81050, with the matching protocol stack implementation.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+69/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 57.– OS81050 – Protocol stack
+Package Parameters:
+• Package type is (max) 12.20 x 12.20 mm, 44 ETQFP, Pitch (typ) 0.80 mm
+• Module height (max) 1.20 mm
+Power Supply:
+• Core (2.5 V); Peripheral (3.3 V)
+The Network Port can be configured as a network timing-master or timing-slave. As a timing-slave, the\nOS81050 internal timing is clocked from the recovered network clock. As a timing-master, the OS81050\ninternal timing and the network clock are determined by an external crystal. An internal PLL in the\nClock Manager multiplies the external timing source for the generation of internal clocks. The receiver\ninput pin (RX) is over-sampled by a high-frequency clock and data is recovered by a digital state\nmachine.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+70/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+The MediaLB Port is the primary interface between the EHC and the OS81050, and supports all types of\ndata transport methods supported by the network. The Control Port is the second interface between\nthe EHC and the OS81050, and supports message-based packet and control data. The Control Port also\nallows the EHC to enable and configure the MediaLB Port.
+The Streaming Port provides a gateway for high-speed streaming data between the OS81050 and\nexternal legacy devices such as ADCs, DACs, or co-processors. Some Streaming Port and MediaLB Port\nmodes are mutually exclusive.
+After reset, the OS81050 automatically interacts with the network, performing all necessary low-level\nnetwork management functions. This enables the EHC to configure its interface to the OS81050 when\nthe application is ready.
+4 4. .1 11 1
+O OP PT TI IO ON N: : F FO OT T ( (O Op pt ti ic ca al l L Li in nk k T Tr ra an ns sc ce ei iv ve er r f fo or r M MO OS ST T)
+The Optical link selected is the Tyco 5-09603284 pigtail for MOST.\nIt is composed by:
+• The Fiber Optic Transmitter (FOX) together with the Fiber Optic Receiver (FOR);
+• The Plastical Optical Fiber (POF);
+• The pinheader.
+MM proposal is to use the Avago ODIN_MOT4_02 device as FOX device and Avago ODIN_MOR4_02\nas FOR device. Both the devices are available in the extended temperature range of -40°C to 95 °C.\nThe figure below shows the Tyco 5-09603284 pigtail for MOST.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+71/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 58. – FOT drawing
+The INIC Processor manages the transfer of data to and from the network. The Network Port\nconnects the INICS Processor to the network using the TX and RX pins to transmit and receive\nnetwork data to and from the FOX and FOR. Working in conjunction with the Clock Manager, the\nNetwork Port recovers the network clock, decodes received data, passes data to the INIC Processor,\nand encodes data for network.
+MM proposal is to connect the FOT to the MOST device as showed below.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+72/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+DB
+FOT\nENABLE
+FOT
+SPI
+I2STDM
+GND
+3,3V\nstby
+AND
+POF
+OR
+FOX\n(Tx)
+uC
+MPC5668G
+MLB
+3
+MOST
+OS81060 (option OS81050)
+TX_DATA
+RX_DATA
+3,3V\nstby
+GND
+FOT\nStatus
+POF
+FOR\n(Rx)
+Figure 59. – Most interface - Block Diagram
+In order to save power during the stand-by mode, MM proposal is to power-down the FOX device\nwhen there is not activity on the MOST network. To bring the FOX device back we have to monitor\nthe FOT status signal on FOR device that is always power up. When there is some activity on the
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+73/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+POF–RX side, the secondary microcontroller receives an interrupt and wakes up the FOX device\nthrough the FOT ENABLE signal.\nThe OS81050 INIC provides the ability to attenuate network optical power, by controlling the optical\npower output of the FOX with FOT INIC PWR.
+The current consumption depends on the settings of Rext. The nominal value for Rext is 15 kΩ. With\nRext = 30 kΩ the optical output power is about -3 dB of the nominal value.
+Table 60. - FOX consumption
+Parameter
+Condition
+Max
+Unit
+Supply Current
+Rext = 15 kΩ, ON state,\nbiphase coded data
+35
+mA
+Supply Current
+Rext = 15 kΩ, OFF state
+20
+uA
+The figure below shows the typical dependency of average optical output power (Popt) and Supply\nCurrent versus External Resistor.
+Figure 61. – Average Optical Output Power versus External Resistor
+The maximum current consumption for the FOR device is 28.5 mA. When the FOR doesn’t receive\ndata from the POF (dark condition) the maximum current consumption is only 15 uA in sleeping\ncondition mode. For more details, see also the table below:
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+74/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Table 62. - FOR consumption
+Parameter
+Condition
+Max
+Unit
+Supply Current
+Full Power Mode
+15
+mA
+Supply Current
+Low Power Mode
+10
+uA
+In order to achieve a low current consumption there is a control system inside the FOR device that\ndisable the transistors of the output stage when the optical receiver doesn’t receive data from the
+POF.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+75/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .1 12 2
+O OP PT TI IO ON N:
+: G Gy yr
+ro os sc co op pe e & & a ac cc ce el
+le er
+ro om me et te er
+r i
+in nt te er
+rf
+fa ac ce e
+Most of the current MM navigation systems are not requiring any gyroscope for navigation; the\ninformation needed for the Dead Reckoning algorithm are achieved by gathering and processing the\ndifferential odometers messages received through the CAN network.
+This results in cost saving opportunity.
+So, on the Entry Nav offer, MM will insert, just as an option, the possibility to mount a gyroscope as a\nbackup solution, in case of the Dead Reckoning algorithm won’t work correctly.
+4.12.1.1 Accelerometer and Gyroscope Introduction
+Gyroscopes measure the angular velocity of the system in the inertial reference frame. By using the\noriginal orientation of the system in the inertial reference frame as the initial condition and integrating\nthe angular velocity, the system\'s current orientation is known at all times.
+Accelerometers measure the linear acceleration of the system in the inertial reference frame, but in\ndirections that can only be measured relative to the moving system (since the accelerometers are\nfixed to the system and rotate with the system)
+4.12.1.2 OPTION: Accelerometer
+The LIS3LV02DQ is a three axes digital output linear accelerometer that includes a sensing element\nand an IC interface able to take the information from the sensing element and to provide the\nmeasured acceleration signals to the external world through an I2C serial interface.
+Figure 63. – Accelerometer Block Diagram
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+76/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Accelerometer is connected to host microprocessor via I2C:
+Figure 64. – Accelerometer application circuit
+4.12.1.3 OPTION: Gyroscope
+Murata gyroscope MEV50A is used to provide angular rotation of the vehicle. The correlation between\nangular velocity and output analog voltage, is depicted in the graph below.
+Figure 65. – Gyro characteristic
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+77/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 66. – Gyro application circuit
+Analog output need A/D conversion in order to feed host controller: the connection is via SPI.\nTo provide an appropriate accuracy, 12 bit A/D is adopted: TLV2544
+The block diagram of the A/D 12bit TLV2544 is shown in the following picture:
+Figure 67. – Gyro Block Diagram
+4 4. .1 13 3
+O OP PT TI IO ON N: : S SD D C Ca ar rd d H Ho ol ld de er r
+The selected SD Card Holder is the Molex 502570-0893. An hardware protection will limits the current\nin case of overload or short circuit: the threshold is 500mA. The selected automotive SD card interface\nprotector is the Maxim ATO314.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+78/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 68. – CAD model of the SD Card Holder
+Main features of the ATO314:
+• Current limited/protected Power FET – 500mA
+• 5V or 3.3V operation for SDCARD Power
+• Integrated 3.3V / 1.8V SDIO switchable LDO
+• Integrated Diagnostic with Fault Output
+• 8 5ohm Line Protection FETs
+• 8 Channel +-15kV ESD (Air)(8kV Contact ESD Array
+The Block diagram in the next figure gives an overview of the ATO314 Module.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+79/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 69. – SD Card Protector ATO314 Functional Bl ock Diagram
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+80/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .1 14 4
+L LA AN N F Fi il lt te er r
+In order to connect the PHY-Ethernet to the Fakra Radio Connector, we use one LAN filter. MM\nproposal is to use the LFE8505T manufactured by Delta. The figure below shows the LFE8505T circuit.
+Figure 70. – LAN Filter device schematics.
+The 16 pin package LFE8505T device, compliant with IEEE802.3 standard, is available in the\nautomotive temperature range -40°C +85 °C. The figure below shows the mechanical dimension:
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+81/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 71. – LAN Filter physical drawings
+MM proposal for the hardware design is showed below:
+Figure 72. – LAN Filter electrical schematics.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+82/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .1 15 5
+U US SB B 2 2. .0 0 i in nt te er rf fa ac ce es s
+The Logic Core Board can provide up to 3 USB 2.0 port including the physical layer integrated. The\ntwo USB ports will be routed on the external connector using two dedicated USB transceiver\nMAX16943, or equivalent. The USB3 port shall only be able to assure USB communication with NAD\nmodule.
+The figure below provides an overview of the USB communication.
+MB
+USB1
+MAX16943E
+NAD
+MAX16943E
+USB3
+USB2
+MAX16943E
+Figure 73. – USB interfaces - Block Diagram
+The MAX16943E provides high ESD and short circuit protections for the low voltage internal USB data\nand USB power line. The MAX16943E supports both USB High Speed (480Mbit) and USB Full Speed\n(12Mbit) operation.
+The short circuit protection features include “short to battery” on the protected HVBUS, HVD+, and\nHVD- outputs as well as short to HVBUS on the protected HVD+ and HVD- outputs.
+The MAX16943E is capable of “short to battery” condition of up to +18V.\nShort to GND protection and Over Current protection are also provided on the protected HVBUS\noutput to protect the internal BUS power rail from over current faults.
+The MAX16943E features High ESD protection to ±15kV Air Gap and ±8kV Contact on all protected\nHVBUS, HVD+, and HVD-
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+83/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 74. – Conceptual application of MAX16943
+Protection circuit provide low Ron(0.14 Ohm) and up to 1.2A of max current. The USB protector is\nable to drive at least 800 mA.
+Fault signal is also provided to host in case of:
+- short-circuit
+- power fails
+- power supply overcurrent
+The pinout on USB connector will be compliant to following BMW specification (refer to section
+external connector).
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+84/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .1 16 6
+C CV VB BS S - - I In np pu ut t A Ar rc ch hi it te ec ct tu ur re e
+The concept of the proposed solution for the CVBS video signals interface is depicted in the following
+figure.
+2x CVBS
+Differentail\nto single\nended\ncircutry
+VIDEO IN\n(SAF7115)
+CCIR 656
+I2C
+LOGIC\nCORE
+Figure 75. – CVBS Input Interface Architecture and conceptual data flow
+The basis version of the CVBS-Input Architecture will use one SAF7115 video input decoder that are\nable to manage up to 6 different single ended CVBS input signals with future variant to cover up to 6\nvideo input signals or 3 S-Video input signals.
+In the actual proposal, the SAF7115 Video Input Decoder, handles 2 single ended video signals. In\norder to deal with an input channel that can be single-ended or differential, a standard single-ended\nto differential conversion will be implemented; this is based on NJM25005 IC OpAmp, specifically\ndesigned for video bandwidth; the input interface is represented in the next figure.
+NJM2505F
+C1
+R1
+Vin+
+Vout
+Rd
+Co
+R1
+C1
+Vin-
+GND
+Figure 76. – CVBS differential Input Interface – conceptual schematic
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+85/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.1 16 6.
+.1 1
+V Vi id de eo o I In np pu ut t D De ec co od de er r
+The NXP SAF7115 is a video decoder capture device suitable for in-car entertainment.
+This decoder is based on the principle of line-locked clock decoding and is able to decode the color of\nPAL, SECAM and NTSC signals into ITU-601 compatible color component values. The SAF7115 accepts\nCVBS from TV or VCR sources as analog inputs, including weak and distorted signals.
+Automatic detection of (50/60 Hz) of the input source:
+• PAL N/M
+• NTSC M
+• NTSC-Japan
+• NTSC 4.43
+•
+SAF7115 perform horizontal and vertical down-scaling and up-scaling with 6-bit anti-aliasing filter to\nrandomly sized windows and zoom function.
+It can accept up to six CVBS input signals or in alternative 2 CVBS differential input signals.
+The device will powered with the 3,3V rail, requiring a current of 190mA (max); it is available in the\nHTQFP100 ( HW version, Rj-a=35 °C/W ) or TFBGA160 (ET version, Rj-a =23 °C/W ); the max\npower dissipation is 900mW and the operating ambient temperature is from -40 to +85°C.
+The block diagram is shown below:
+BUFFER\nAND\nSCALER
+Figure 77. – Video Input Decoder SAF7115 Functional Block Diagram
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+86/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 78. – Video Processor schematics example
+4 4. .1 16 6. .2 2
+A An nn ne ex x: : E Ex xa am mp pl le e o of f C CV VB BS S P PA AL L s si ig gn na al l
+The SAF7115 device can accept CVBS input video signal PAL/NTCS/SECAM.
+The following example describes how will be treated CVBS PAL signal in order to be displayed,\nassuming the requirements listed in the following table:
+Table 79. - CVBS PAL
+Specifications
+PAL
+Lines for one frame
+625
+Active line for each semi-frame
+287.5 (288)
+Vertical synchronism
+50 Hz
+Horizontal synchronism
+15625±0.0001% Hz
+Line period
+64 µs
+Blanking interval
+12±0.3 µs
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+87/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Every picture (frame) of the PAL consists of two semi-square (semi-frame), which is made up of 312.5\nlines. Only 288 lines are active, which contain data to be displayed. The rest consists of blanking lines.\nEach frame consists of 576 active lines.
+In the semi-frame odd active lines ranging from 23 to 310, while in the semi-frame, active lines\nranging from 336 to 623.
+Moreover in standard video PAL, only the second half of the first line of frame (line 23) is active and\nonly the first half of the last line of active frame (line 623) is active.
+Consequently, the lines really active in a frame are 575.
+A diagram of the frame PAL, is depicted here:
+FRAME FRAME FRAME FRAME\n625 linee 625 linee 625 linee 625 linee
+288 linee 288 linee 288 linee 288 linee
+288 linee 288 linee 288 linee 288 linee
+23 2323 23 24 2424 24 25 2525 25 308 308308 308 309 309309 309 310 310310 310
+336 336336 336 337 337337 337 338 338338 338 621 621621 621 622 622622 622 623 623623 623
+odd semi odd semi odd semi odd semi- - -frame frame frame frame
+even semi even semi even semi even semi- - -frame frame frame frame
+Figure 80. – PAL frame - Diagram
+The displays adopted will require a scaling in order to fit CVBS signal.
+First of all is necessary to digitalize analog video signal. This task is in charge to a video decoder.\nPAL signal will be digitalized in this way:
+Table 81. - Digital PAL
+Specifications
+PAL
+Samples for each line
+720
+Frame lines
+625
+Active line for each semi-frame
+287.5 (288)
+Vertical frequency
+50 Hz
+Horizontal frequency
+15625 Hz
+Pixel clock
+13.5 MHz
+As can be seen from the table, there are differences in terms of pixels per line and number of total
+lines:
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+88/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Table 82. - Digital PAL vs CID
+Specifications
+Digital PAL
+Display pixel
+Samples per line
+720
+800/1280
+80/560 less
+Active lines/frame
+576
+480
+96 linee more
+So, the signal must be scaled in order to fit into the display size.
+PAL PALPAL PAL
+48 lines
+WVGA WVGA WVGA WVGA
+40 pixels
+40 pixels
+Figure 83. – PAL vs WVGA - Comparison
+Reference
+[1] BMW DOC 404
+[2] SAF7115 Multi-standard video decoder with super-adaptive comb filter, scaler and VBI data read-\nback via I2C-bus, Product Specification, Rev. 01.04 — 9 October 2008.
+[3] NJM2505A, SINGLE ISOLATION AMPLIFIER, JRC data sheet, ver.4
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+89/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .1 17 7
+L LV VD DS S o ou ut
+tp pu ut
+ts s A Ar
+rc ch hi
+it
+te ec ct
+tu ur
+re e
+The proposed HU LVDS architecture, shown in the following figure, allows the HU to drive popular\nautomotive displays with video resolutions up to 1600x600 pixels, 24 bit colour depth and refresh\nrates of up to 100Hz.
+RGB (24 bit)
+1 pair
+Logic core
+APIX2
+SPI
+1 pair
+C\nO\nN\nN\nE\nC\nT\nO\nR
+Figure 84. – LVDS Display Outputs Interface
+The parallel RGB bus is serialized by a INOVA APIX2 INAP375T device and transmitted to the CID\ndisplay. APIX2 transmitter include one SPI serial line to send and receive information data to and from\nthe external display.
+The next section reports on the operation of INAP375T LVDS Transmitter.
+4 4.
+.1 17 7.
+.1 1
+L LV VD DS S I IN NO OV VA A A AP PI IX X2 2 T Tr ra an ns sm mi it tt te er rs s
+The HU-CID LVDS interface will be provided by the INOVA APIX2 INAP375 device.
+The INOVA APIX2 INAP375 component converts the parallel video data format into an high speed\nserial data video stream transmitted across one differential signal pair. The Control Data of the CID\nare transmitted across the two differential signal pairs present on the 4 wires connector. The\nconnector used is described on the connector chapter and agreed with BMW.
+Features @ 24 bits of color depth:\nBandwidth: Up to 3 Gbps\nDownstream Sampling Frequency: 30 MHz
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+90/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Figure 85. – LVDS Conceptual Block Diagram
+Together with the LVDS transmission, the APIX2 device is able to perform a bi-directional control data\ntransmission. The downstream control data to CID is merged together the video download stream on\nthe first differential pair, meanwhile the upstream control data is transmitted on a different differential\npair. The use of a separated and dedicated channel for the upstream control data from CID agrees\nwith recommendation of Inova in order to reduce EMI effect in automotive solution.
+4 4. .1 17 7. .2 2
+P Pi ix xe el l C Ch ha an nn ne el l I In nt te er rf fa ac ce e
+Up to 24 bit of parallel pixel data representing the pixel RGB values is received via the pixel interface.\nThe parallel pixel interface supports pixel formats of 10, 12, 18 and 24 bit + 3 control signals. Pixel\ndata and control signals are combined with the pixel interface clock.
+4 4. .1 17 7. .3 3
+D Do ow wn ns st tr re ea am m a an nd d u up ps st tr re ea am m c co on nt tr ro ol l d da at ta a t to o C CI ID D v vi ia a S SP PI I
+The Downstream Channel of control data is merged into the downstream Pixel Channel and contains\nthe data sampled asynchronously on the SBDOWN_DATA pin at the internally generated sampling\nfrequency. The sampling frequency at the considered bandwidth (3 Gbps) takes value 30 MHz. The\nmaximum data rate settable on the upstream interface is 9 Mbit/sec. The downstream control data\nand related clock are decoded from the data downstream by the APIX2 receiver device on the receiver\ndisplay (CID).
+Control data transmission to the display and vice versa is allowed by an SPI connection between the\nsecondary uProcessor and the APIX2 transmitter (cfr. DOC404).
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+91/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+CID
+HEAD UNIT
+DOWNLOAD LINK
+uProcessor
+SPI Master
+INAP375T\nAShell
+SPI Slave
+UPLOAD LINK
+INAP375R\nAshell
+Figure 86. – LVDS Download data to CID
+4 4. .1 17 7. .4 4
+P Po ow we er r s su up pp pl ly y f fo or r d di is sp pl la ay y
+The power supply for the CID will be provided using the power pins 5 (+8V) and 6 (GND) present on\nthe Rosenberger HSD Hybrid connector 99S20D-40MA5-Y.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+92/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .1 18 8
+A Au ud di
+io o I In np pu ut t i in nt te er
+rf
+fa ac ce e
+4 4.
+.1 18 8.
+.1 1
+M Mi ic cr ro op ph ho on ne es s
+For reference, the following table summarize the main BMW specification for the microphone.\nRef. Ref : [DOC404_185]\nInput current: 5.5mA +/- 1mA
+Sensitivity:
+E/1000 Hz: 75mV +/-3dB / 74 dB\nE/ 300 Hz: -8.5dB to -2.0dB based on 1000Hz\nE/3000 Hz: -1.2dB to +6.6dB based on 1000Hz
+Additionally each physical microphone input that th e Head Unit provides must conform to the\nfollowing specification (new type of microphones):
+Note: Magneti Marelli will provide a microphones power supply at 8V as agreed with BMW
+Following a figure on the microphones input interface that will be provided.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+93/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+8V
+51Ω
+180Ω
+Mic in N
+100µF
+Mic in P
+180Ω
+Parrot module
+51Ω
+Figure 87.– Microphones input conceptual schematics
+4 4. .1 18 8. .2 2
+A Au ux xi il li ia ar ry y A Au ud di io o s st te er re eo o I In np pu ut t A Au ux x\n_ _\nI IN N a an nd d m mo on no o i in np pu ut t T Te el l\nI IN N
+The HU will equipped with one auxiliary analog interfaces, AUX_IN for stereo inputs, and one mono\ninput signal for telephone audio input, Tel_IN. Standard interface, fully protected against short circuit\nto ground and battery voltage will be provided.
+Auxiliary stereo input signals and telephone audio signal will be connected to and processed by the\nNXP Radio Processor device SAF7741 (for further details about audio approach, please refer to the\ndedicated section Radio DSP).
+4 4. .1 18 8. .3 3
+T Te el l M Mu ut te e
+A standard interface circuit will be used for the interface of the on-off switching signal Tel_Mute .\nThe signal will be connected and managed by the uC of the Main Board.
+4 4. .1 19 9
+R Ra ad di io o & & D DS SP P
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+94/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4.
+.1 19 9.
+.1 1
+I In nt tr ro od du uc ct ti io on n
+This section contains technical specification and operating information for the integrated radio block,\ndeveloped for new MM telematic generation.
+Radio block is a basic modular function with one or two embedded AM/FM tuners (depending on\noptions), one RDS data tuner for TMC functionalities, audio processing capability and interfaces with a\ndigital SDARS and DAB radios.
+4 4. .1 19 9. .2 2
+R Ra ad di io o f fu un nc ct ti io on n o ov ve er rv vi ie ew w
+The basic radio function mainly consists of:
+• Audio-Radio digital signal processor based on NXP SAF7741;
+• Double AM/FM tuners with phase diversity based on IF sampling concept;
+• RDS tuner module for continuous RDS data acquisition and TMC management;
+• One or two Fakra antenna connectors and RF front-end;
+• Antennas phantom power with protections and diagnosis;
+• Interfaces with a digital radio board.
+The radio block is a slave peripheral and is controlled on I2C bus by the main CPU hosted in the Logic
+Core board.
+The Radio SW is running on the Main CPU that has in charge the following main features:
+• Power supply management, audio mute/de-mute and volume regulation
+• Manual tuning
+• Automatic tuning (seek)
+• Complete RDS management: TMC and PTY, PI, PS name, Alternative Frequency, TA, TP, EON.
+• PI Seek
+• FM and AM band management
+•
+• Station list
+• Basic Audio features like balance, bass, treble, loudness and fader
+• Equalizer, source mixing, source switching and AVC
+• Audio setting
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+95/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Base RADIO MODULE\nDouble World Wide AM FM Tuner – Phase diversity IF Sampling Radio DSP - RDS Tuner – Audio DSP
+Phantom_Power\nWith\nI2C Diagnosis
+AM2 FM2\nSUB ANTENNA\nINPUT
+AM1 FM1\nMAIN ANTENNA\nINPUT
+Phantom_Power\nWith\nI2C Diagnosis
+SUB_TUNER AM2 FM2 RDS2
+MAIN_TUNER\nAM1 FM1 RDS1
+I2C
+Reset
+RDS DATA\nTUNER
+IF_input2
+IF_input1
+DRM_I-Q
+4
+ADC1
+Analog_in1
+HD_I-Q
+ADC2
+I2C
+Audio
+Mux
+4
+Analog_in2
+2
+Audio Radio DSP
+ADC3
+Analog_in3
+2
+4 x I2S_in
+ADC4
+Analog_in4
+4 x I2S_out
+DAC_OUT Six Channels
+Analog_Audio_out to power module
+July. 16th, 2008 rev. 1.0
+Figure 88. - Base radio function schematic diagram
+4 4.
+.1 19 9.
+.3 3
+T Tu un ne er r o ow we er rv vi ie ew w
+The radio function may be provided with three tuners named: Main_Tuner, Sub_Tuner and
+RDS_Data_Tuner.
+Main_Tuner and Sub_Tuner are based on two NXP SAF7700 tuner ICs plus one SAF7741 DSP,\ndesigned to implement a double tuner based on the IF sampling concept to manage AM, FM and RDS.
+Each tuner is suitable for analog Frequency-Modulated/Amplitude-Modulated and Weatherband\n(FM/AM/WX) radio reception as well as reception of encoded digital signals such as HD Radio.
+HD Radio signals are fed on a dedicated I-Q digital bus to be decoded inside the digital radio module
+(optional).
+The third tuner is based on the Si4762 Silicon Labs chip (base offer) that’s designed for RDS data\ndecoding and for quality analysis on FM signal level.\nOptionally will be replaced by:\n1. the Si4761 chip, if HD Radio decoder is present;\n2. the Si4760 chip, if the VICS decoder is present.
+The radio module is provided with two antenna Fakra connectors: the Main_Tuner is connected on an\nA type Fakra connector, the Sub_Tuner is connected on a B type Fakra connector. The RDS data tuner\nis connected on the A type Fakra connector, through the Main_Tuner.
+The RF front end is compatible with 50 ohm active antennas and is able to deliver an independent\nswitched phantom power supply to both antennas. Activation or deactivation of each phantom power\nsupply is managed by uP. Phantom powers are short circuit protected and are under diagnosis (short\ncircuit, normal load and open circuit). The thresholds can be set by software.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+96/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Antenna connectors\nRadio module is provided with following connectors:
+Name
+Type
+Description
+AM1 – FM1
+FAKRA Code A male connector\nConnection to the antenna AM/FM1
+AM2 - FM2
+FAKRA Code B male connector\nConnection to the antenna AM2/FM2
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+97/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+The following bands are available on both Main_Tuner and Sub_Tuner:
+Frequency\nBand
+Country
+Frequency Range\nMin Max
+Unit
+FM
+Europe
+65 108
+MHz
+AM LW
+Europe
+153 282
+KHz
+AM MW
+Europe
+531 1620
+KHz
+AM SW
+Europe
+5800 6250
+KHz
+FM
+USA
+87.9 107.9
+MHz
+AM
+USA
+520 1720
+KHz
+FM
+Japan
+76 91
+MHz
+AM
+Japan
+531 1620
+KHz
+WX
+USA
+162.4 162.55
+MHz
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+98/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+Main_Tuner and Sub_Tuner can be configured according to the following radio modes:
+Mode name
+Main tuner
+Sub tuner
+Application remark
+AM
+AM
+- Single antenna
+FM
+FM
+- Single antenna
+WX
+WX
+- Single antenna
+FM SAD
+FM SAD
+Double antenna
+FM PhaseDiversity
+FM PhaseDiversity
+FM PhaseDiversity
+Double antenna
+AM / RBS
+AM
+RBS
+Single antenna
+FM / RBS
+FM
+RBS
+Single antenna
+FM SAD / RBS
+FM SAD
+RBS
+Double antenna
+FM / AM
+FM
+AM
+Same as Radio mode FM,\nbut with the following extra processing:\n• Sub path AM level detector,\n• Sub path AM offset detector,\n• Sub path AM Adjacent detector,\n• Sub path AM mono audio\ndemodulation,\n• Audio correlator off.
+• Sub path AM level detector,
+• Sub path AM offset detector,
+• Sub path AM Adjacent detector,
+• Sub path AM mono audio
+AM / AM
+AM
+AM
+Same as Radio mode AM,\nbut with the following extra processing:\n• Sub path AM level detector,\n• Sub path AM offset detector,\n• Sub path AM Adjacent detector,\n• Sub path AM mono audio\ndemodulation,\n• Audio correlator off.
+• Sub path AM level detector,
+• Sub path AM offset detector,
+• Sub path AM Adjacent detector,
+• Sub path AM mono audio
+AM / AM DTAC
+AM
+AM
+Same as Radio mode AM,\nbut with the following extra processing:\n• Sub path AM level detector,\n• Sub path AM offset detector,\n• Sub path AM Adjacent detector,\n• Sub path AM mono audio\ndemodulation,\n• Audio correlator on.
+• Sub path AM level detector,
+• Sub path AM offset detector,
+• Sub path AM Adjacent detector,
+• Sub path AM mono audio
+WX / AM
+WX
+AM
+Same as Radio mode WX,\nbut with the following extra processing:\n• Sub path AM level detector,\n• Sub path AM offset detector,\n• Sub path AM Adjacent detector,\n• Sub path AM mono audio\ndemodulation,\n• Audio correlator off.
+• Sub path AM level detector,
+• Sub path AM offset detector,
+• Sub path AM Adjacent detector,
+• Sub path AM mono audio
+FM / RBS+
+FM
+RBS+ [1]
+Same as Radio mode FM/RBS, but with the\nfollowing extra processing:
+• Sub path FM mono audio demodulation,
+• Audio correlator off.
+AM / RBS+
+AM
+RBS+ [1]
+Same as Radio mode AM/RBS, but with the\nfollowing extra processing:\n• Sub path FM mono audio\ndemodulation,\n• Audio correlator off.
+FM / RBS+ DTAC
+FM
+RBS+ [1]
+Same as Radio mode FM/RBS, but with the\nfollowing extra processing:\n• Sub path FM mono audio\ndemodulation,\n• Audio correlator on.
+[1] With RBS+ the normal RDS system is meant plus mono audio generation.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+99/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4 4. .1 19 9. .4 4
+D DS SP P
+The DSP SAF7741HV is a combined Intermediate-Frequency (IF) car radio and audio Digital Signal\nProcessor with several powerful cores integrated onto a single device. It combines analog IF input,\ndigital radio and audio processing, sample-rate converters and digital and analog audio outputs to\nenhance listening clarity and noise suppression while reducing multipath channel effect.
+It is equipped to work with the TEF7000 integrated tuners for analog and digital AM/FM decoding and
+sound processing.\nThe SAF7741HV consists of two main processing blocks; one for radio and the other for audio. These\nblocks demodulate the low-IF tuner output, delivering digital audio to internal Digital-to-Analog\nConverters (DACs). In addition to the main blocks there are a number of interfaces and dedicated\nsubcircuits.
+4.19.4.1 Radio Processing
+The IF radio block interfaces to the front-end tuner chips and supports either a so-called low-IF\nfrequency (of 60 kHz or 300 kHz). Two tuner interfaces are supported, each of which is suitable for\nanalog Frequency-Modulated/Amplitude-Modulated and Weatherband (FM/AM/WX) radio reception as\nwell as reception of encoded digital signals such as HD Radio.
+Signals received from the tuner front-end chips are digitized with integrated Intermediate-Frequency\nAnalog-to-Digital Converters . The resulting digital signals are then down-sampled, error corrected and\nfiltered in the digital domain to be suitable for further radio and audio processing by the DSPs.
+The SAF7741HV radio section incorporates the following features:\n• Two IFADCs to digitize the incoming analog IF signals from the tuner(s)\n• Two Primary Decimation Chains (PDCs) for analog and digital radio reception, including digital\nmixing to Zero IF (ZIF)\n• Software-based radio functionality running on one or more DSPs depending on the features set and\ndual or single tuner usage\nThe IFADC digitizes the incoming Near-Zero Intermediate Frequency (NZIF) signals. The IFADC is a\nbaseband Σ∆ ADC.\nThe software radio consists of three Tuner DSPs: TDSP1, TDSP2 and TDSP1E. All three TDSPs have a\nbasically identical structure, but TDSP1 and TDSP2 are extended with:\n• A Finite Impulse Response (FIR) filter\n• CORDIC (COordinate Rotation DIgital Calculation) Rotate and De-rotate (CRD) TDSP1E is extended\nwith a CRD only. Each FIR (controlled by the TDSP) is used for variable bandwidth control and for the\nPolar-to-Rectangular (P->R), Rectangular-to-Polar (R->P) and DIV conversions that will be used for\ndemodulation. Added to this block is a 2LOG(LD(x)) function.\nIn addition, a RDS decoder is included for each tuner channel.
+• A Finite Impulse Response (FIR) filter
+• CORDIC (COordinate Rotation DIgital Calculation) Rotate and De-rotate (CRD) TDSP1E is extended
+• Two IFADCs to digitize the incoming analog IF signals from the tuner(s)
+• Two Primary Decimation Chains (PDCs) for analog and digital radio reception, including digital
+4.19.4.2 Audio Processing\nThe audio processing block receives either external digital signals, or analog signals which are then\ndigitized by the integrated ADCs. Together with the internal radio audio signals these inputs are\navailable for further audio processing such as equalization, tone control and volume control. The\noutput signals of the audio processing block are provided in digital format on the Host IIS outputs and\nin analog format on the DAC outputs.
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+100/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4.19.4.3 Software Features
+The following software features are available for the SAF7741HV:
+• Improved FM weak-signal processing
+• Integrated 19 kHz Multiplexed (MPX) filter and de-emphasis
+• Electronic adjustment of FM/AM level and FM channel separation
+• Variable IF bandwidth.
+• Selective IF bandwidth for wideband FM, FM Weatherband and AM
+• Variable IF bandwidth on FM, dependent on the adjacent channel interference
+• Digital stereo decoder for FM and AM
+• Advanced digital Interference Absorption Circuit (IAC) for FM and AM
+• Digital Automatic Frequency Control (AFC)
+• RDS demodulation
+• Pause detection for RDS updates with audio mute during RDS updates
+• Baseband audio processing (treble, bass, balance, fader and volume)
+• Maximum of five audio SRCs
+• Dynamic loudness or bass boost
+• Audio level meter
+• Compact Disc (CD) dynamics compressor/expander
+• Improved AM processing with soft mute, high cut control
+• Soft audio mute
+• Extended chime functions
+• Signal level, noise and multi-path detection for AM/FM signal quality information
+• AM audio AGC
+• AGC click suppression in AM mode
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+101/145
+B BM MW W
+E En nt tr ry y
+N Na av v
+H He ea ad d
+U Un ni it t
+R RF FQ Q
+Date: 22/05/15\nRef.: BMW_LH_HU_Entry_Nav\nRev level: 1.00
+4.19.4.4 Audio Functions
+Three audio channels are managed in parallel
+1.
+Main channel with output on the main loudspeakers (stereo on front and rear) and on I2S for\necho cancelation (stereo of front or rear). The inputs are
+•
+• Blackfin with DAB or FM synchronized,
+•
+•
+•
+•
+•
+• Beep generator.
+2. Microphone in channel
+• On or Off,
+• gain control,
+•
+3. Microphone out channel
+• on or off,
+• gain control.
+The audio outputs are
+• Front and Rear analog stereo,
+• I2S for echo cancellation,
+• I2S FM for Blackfin
+• I2S Rear seat
+• microphone in,
+The audio features of each channel are
+1. Main channel
+•
+•
+• bass/treble,
+• fader/balance,
+•
+• preset equalizer,
+• auto volume control,
+• TTS mixing,
+• beep generator (single beep & cyclic beep),
+• hifi modes.
+2. Microphone in channel
+• On or Off,
+• Gain control,
+•
+3. Microphone out channel
+This document is Magneti Marelli property and cannot be copied or distributed without its agreement.
+102/145

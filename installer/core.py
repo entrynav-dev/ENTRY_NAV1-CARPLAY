@@ -4251,7 +4251,7 @@ class App:
             "status": "done",
             "message": "Demo: HUTR 01 written with a fresh signature; display restarted",
             "error": "",
-            "vin": "WBA3B1C50DF123456",
+            "vin": "WBA00000000000000",
             "backup": str(self.data_dir / "backups" / "coding" / "entrynav_original_demo.json"),
             "hutr": 1,
             "signature_valid": True,

@@ -1,0 +1,28 @@
+PASS model: legacy op0 len1 rejected
+PASS model: op6 len4 fkt0x100 -> ErrorAck 0x02
+PASS model: ErrorAck frame exact bytes
+PASS model: A4A media Evo(30, 0x1a) accepted
+PASS model: Evo accepted plans ProcessingAck then ResultAck
+PASS model: A4A mix Evo(31, 0x1c) accepted
+PASS model: Evo wrong length rejected
+PASS model: Evo edsp command 0x84 rejected
+PASS model: Evo unknown source -> ErrorAck 0x09
+PASS model: Deallocate(30) accepted and clears active
+PASS model: Deallocate not-allocated still accepted
+PASS model: old short op0 frame never reaches handler
+PASS bridge: no audio option sends no F4
+PASS bridge: E5 mode preserved (5 Get requests, READY)
+PASS bridge: legacy 'audio' ignored, no F4
+PASS bridge: --audio-alloc 30 0x1a 0x1234 sends exact Evo frame
+PASS bridge: --audio-alloc 31 0x1c 0xbeef sends exact Evo frame
+PASS bridge: --audio-dealloc 30 0x1234 sends exact Deallocate frame
+PASS bridge: invalid args ['--audio-alloc', '30', '0x84', '0x1234'] rejected rc=64
+PASS bridge: invalid args ['--audio-alloc', '30', '0x1a'] rejected rc=64
+PASS bridge: invalid args ['--audio-alloc', '0x10000', '0x1a', '0x1234'] rejected rc=64
+PASS bridge: invalid args ['--audio-dealloc', '30'] rejected rc=64
+PASS bridge: invalid args ['--audio-dealloc', '30', '0x10000'] rejected rc=64
+PASS bridge: invalid args ['--audio-alloc', '30', '0x1a', '0x1234', '--audio-dealloc', '30', '0x1235'] rejected rc=64
+PASS bridge: invalid args ['--bogus'] rejected rc=64
+PASS bridge: parses ErrorAck/ProcessingAck/ResultAck F4 replies
+
+SUMMARY passed=26 failed=0

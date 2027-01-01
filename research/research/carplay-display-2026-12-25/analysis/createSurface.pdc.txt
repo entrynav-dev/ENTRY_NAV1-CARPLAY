@@ -1,0 +1,400 @@
+// callconv: r0 arm32 (r0, r1, r2, r3, stack);
+void method.Scene.createSurface_unsigned_int__int_ (uint32_t arg1, uint32_t arg2, int32_t arg3, int32_t arg_2ch, int32_t arg_30h) {
+    // NULL XREF from aav.0x0000a415 @ +0x99f(r)
+    // NULL XREF from vtable.Scene.0 @ +0xc(r)
+    r3 = 0x8818   // Scene::createSurface(unsigned int, int) // "}"
+    push (r4, r5, r6, r7, r8, sb, sl, fp, lr)
+    r3 |= 2 << 16 // global.GraphicalObject::INVALID_ID
+    sp -= 0x3c
+    r5 = r1       // arg2
+    r6 = r0       // arg1
+    r7 = [r3]     // 0x28818 // global.GraphicalObject::INVALID_ID
+    GraphicalObject::INVALID_ID
+    sb = r2       // arg3
+    v = r7 - r1   // arg2
+    if (r7 != r1) {
+        r2 = [r0 + 0x70] // arg1
+        sl = r0 + 0x6c // arg1
+        r8 = sl
+        v = r2 - 0
+        moveq r0, sl
+        if (r2 != 0) {
+            r0 = sl
+            r3 = r2
+            do {
+                // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1b944(x)
+                r1 = [r3 + 0x10]
+                v = r5 - r1
+                movls r0, r3
+                ldrhi r3, [r3, 0xc]
+                ldrls r3, [r3, 8]
+                v = r3 - 0
+            } while (r3 - 0);
+        }
+        // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1b920(x)
+        v = sl - r0   // arg1
+        moveq r0, sl
+        if (sl != r0) {
+            r3 = [r0 + 0x10] // arg1
+            v = r5 - r3
+            movlo r0, sl
+        }
+        // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1b950(x)
+        v = sl - r0   // arg1
+        if (!(sl - r0)) {
+            // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1b968(x)
+            r0 = 0xd0
+            sym.imp.operator_new_unsigned_int_ () // operator new(unsigned int)
+            ip = 0x43f0
+            r2 = 0
+            ip |= 3 << 16 // global.GraphicalObject::nextGraphicId
+            [r0 + 0x1b] = (byte) r2
+            [r0 + 0x1c] = (byte) r2
+            r4 = r0
+            [r0 + 0x1d] = (byte) r2
+            fp = r2
+            r3 = [ip]     // 0x343f0 // global.GraphicalObject::nextGraphicId
+            GraphicalObject::nextGraphicId
+            r1 = 0
+            [r4 + 8] = (byte) r2
+            lr = r0 + 0x28
+            [r4 + 9] = (byte) r2
+            r2 = 0
+            r3 += 1
+            [r4 + 4] = r1
+            [var_4h] = r3
+            r3 = 0x3ff00000
+            [r4 + 0xc] = r1
+            strd r2, r3, [r4, 0x10]
+            r0 += 0x90
+            r2 = [var_4h]
+            [r4 + 0x18] = (byte) fp
+            [r4 + 0x19] = (byte) fp
+            [r4 + 0x1a] = (byte) fp
+            fp = [ip]     // 0x343f0 // global.GraphicalObject::nextGraphicId
+            GraphicalObject::nextGraphicId
+            [ip] = r2     // 0x343f0 // global.GraphicalObject::nextGraphicId
+            GraphicalObject::nextGraphicId
+            ip = 0x3f800000
+            [r4 + 0x40] = ip
+            ip = 2
+            [r4 + 0x44] = ip
+            r2 = 0
+            ip = vtable.Surface.0 // [0x29770:4]=0x1e0d8 method.Surface.virtual_0
+            [r4 + 0x20] = fp
+            fp = 0
+            [r4 + 0x28] = lr
+            [r4 + 0x2c] = lr
+            [r4 + 0x34] = r1
+            [r4 + 0x38] = r1
+            [r4 + 0x3c] = (byte) r1
+            [r4 + 0x48] = r1
+            [r4 + 0x4c] = r1
+            [r4 + 0x50] = r1
+            [r4 + 0x54] = r1
+            [r4 + 0x58] = r1
+            [r4 + 0x5c] = r1
+            [r4 + 0x60] = r1
+            [r4 + 0x64] = r1
+            [r4 + 0x3d] = (byte) fp
+            [r4 + 0x68] = r1
+            [r4] = ip
+            ip = 7
+            [r4 + 0x80] = ip
+            ip = ~0
+            [r4 + 0xac] = r2
+            [r4 + 0xb0] = r2
+            [r4 + 0xb4] = r2
+            [r4 + 0xb8] = r2
+            [r4 + 0xbc] = r2
+            [r4 + 0xc0] = r2
+            [r4 + 0xc4] = r2
+            [r4 + 0xc8] = r2
+            [r4 + 0x6c] = r1
+            [r4 + 0x70] = r1
+            [r4 + 0x74] = r1
+            [r4 + 0x78] = r1
+            [r4 + 0x7c] = r1
+            [r4 + 0x88] = (byte) r1
+            [r4 + 0x8c] = ip
+            [r4 + 0x24] = r5
+            [r4 + 0x30] = sb
+            [r4 + 0x84] = r7
+            [r4 + 0xa8] = (byte) fp
+            sym.imp.pthread_mutex_init ()
+            r3 = [r4]     // vtable.Surface.0
+            r0 = r4
+            r3 = [r3 + 0x18] // "$" method.Layer.virtual_24
+            method.GraphicalObject.getID__ (0xd0) // "$" method.Layer.virtual_24
+            r2 = [r6 + 0x70]
+            r3 = r0
+            while (true) {
+                // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1bd60(x)
+                v = r2 - 0
+                if (!(r2 - 0)) {
+                    break;
+                }
+                // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1bd7c(x)
+                r1 = [r2 + 0x10]
+                v = r3 - r1
+                movls r8, r2
+                ldrhi r2, [r2, 0xc]
+                ldrls r2, [r2, 8]
+            }
+            v = sl - r8
+            r0 = r8
+            if (sl != r8) {
+                r2 = [r8 + 0x10]
+                v = r3 - r2
+                if (((unsigned) v) < 0) {
+                    goto loc_0x0001bd98;
+                } else {
+                    goto loc_0x0001bc0c;
+                }
+            } else {
+                loc_0x0001bd98:
+                // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1bd88(x)
+                [var_14h] = r3
+                r0 = r6 + 0x68
+                r3 = 0
+                r1 = r8
+                r2 = var_14h
+                [var_18h] = r3
+                sym.std::_Rb_tree_unsigned_int__std::pair_unsigned_int_const__Surface___std::_Select1st_std::pair_unsigned_int_const__Surface_____std::less_unsigned_int___std::allocator_std::pair_unsigned_int_const__Surface_____::_M_insert_unique__std::_Rb_tree_const_iterator_std::pair_unsigned_int_const__Surface_____std::pair_unsigned_int_const__Surface__const_ (0x68, 0x6c, 0x177fb4) // std::_Rb_tree<unsigned int, std::pair<unsigned int const, Surface*>, std::_Select1st<std::pair<unsigned int const, Surface*> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, Surface*> > >::_M_insert_unique_(std::_Rb_tree_const_iterator<std::pair<unsigned int const, Surface*> >, std::pair<unsigned int const, Surface*> const&)
+                [r0 + 0x14] = r4
+            }
+        } else {
+            while (true) {
+                // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1b964(x)
+                v = r2 - 0
+                if (!(r2 - 0)) {
+                    break;
+                }
+                // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1b984(x)
+                r3 = [r2 + 0x10]
+                v = r5 - r3
+                movls r8, r2
+                ldrhi r2, [r2, 0xc]
+                ldrls r2, [r2, 8]
+            }
+            v = sl - r8
+            r0 = r8
+            if (sl != r8) {
+                r3 = [r8 + 0x10]
+                v = r5 - r3
+                if (((unsigned) v) < 0) {
+                    goto loc_0x0001b9a0;
+                }
+            } else {
+                loc_0x0001b9a0:
+                // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1b990(x)
+                r3 = 0
+                r0 = r6 + 0x68
+                r1 = r8
+                r2 = var_ch
+                [var_ch] = r5
+                [var_10h] = r3
+                sym.std::_Rb_tree_unsigned_int__std::pair_unsigned_int_const__Surface___std::_Select1st_std::pair_unsigned_int_const__Surface_____std::less_unsigned_int___std::allocator_std::pair_unsigned_int_const__Surface_____::_M_insert_unique__std::_Rb_tree_const_iterator_std::pair_unsigned_int_const__Surface_____std::pair_unsigned_int_const__Surface__const_ (0x68, 0x6c, 0x177fac) // std::_Rb_tree<unsigned int, std::pair<unsigned int const, Surface*>, std::_Select1st<std::pair<unsigned int const, Surface*> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, Surface*> > >::_M_insert_unique_(std::_Rb_tree_const_iterator<std::pair<unsigned int const, Surface*> >, std::pair<unsigned int const, Surface*> const&)
+            }
+            // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1b99c(x)
+            r4 = [r0 + 0x14]
+            r0 = var_24h  // int32_t arg1
+            LogMessageBuffer::LogMessageBuffer () // class.LogMessageBuffer(0x177fc4)
+            method.Log.getInstance__ ()
+            r6 = r0
+            method.Log.getInstance__ ()
+            method.Log.getLogContext__ (0x177fc4)
+            r1 = 0x99c0
+            r7 = r0
+            r1 |= 2 << 16 // 0x299c0 // "Scene" // str.Scene
+            r0 = var_2ch
+            r2 = var_34h
+            method.std::string.basic_string_char_const__std::allocator_char__const_ ()
+            r1 = 0x9acc
+            r0 = var_24h  // int32_t arg1
+            r1 |= 2 << 16 // 0x29acc // "Surface with id [" // int32_t arg2 // str.Surface_with_id__
+            method.LogMessageBuffer.operator___char_const_ (0x177fc4, 0x29acc)
+            r1 = r5       // int32_t arg2
+            method.LogMessageBuffer.operator___unsigned_int_ (0x177fc4, 0x0)
+            r1 = 0x9ae0
+            r2 = 3
+            r1 |= 2 << 16 // 0x29ae0 // " ] " // str.__
+            r5 = r0
+            sym.imp.std::basic_ostream_char__std::char_traits_char____std::__ostream_insert_char__std::char_traits_char____std::basic_ostream_char__std::char_traits_char_____char_const__int_ () // std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, int)
+            r1 = 0x9a5c
+            r0 = r5
+            r1 |= 2 << 16 // 0x29a5c // " already exists" // str._already_exists
+            r2 = 0x10
+            sym.imp.std::basic_ostream_char__std::char_traits_char____std::__ostream_insert_char__std::char_traits_char____std::basic_ostream_char__std::char_traits_char_____char_const__int_ () // std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, int)
+            r0 = var_24h  // int32_t arg1
+            r1 = r5
+            method.LogMessageBuffer.str_std::ostream_ (0x177fc4)
+            r3 = r0       // int32_t arg4
+            r1 = r7       // int32_t arg2
+            r0 = r6       // int32_t arg1
+            r2 = arg_2ch  // int32_t arg3
+            method.Log.debug_void__std::string_const__std::string_const_ (0x177fc4, 0x177fc4, 0x177fcc, 0x177fc4)
+            r2 = [arg_2ch]
+            r3 = obj.std::string::_Rep::_S_empty_rep_storage
+            r0 = r2 - 0xc
+            v = r0 - r3
+            if (r0 - r3) {
+                // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1ba64(x)
+                r3 = sym.imp.pthread_cancel
+                v = r3 - 0
+                if (r3 != 0) {
+                    r1 = ~0
+                    r2 = r0 + 8
+                    dmb sy
+                    do {
+                        // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1bde8(x)
+                        ldrex r3, [r2]
+                        fp = r3 + r1
+                        strex r3, fp, [r2]
+                        v = r3 ^ 0
+                    } while (r3 ^ 0);
+                    r3 = fp - r1
+                    dmb sy
+                } else {
+                    // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1bdc8(x)
+                    r3 = [r2 - 4]
+                    r1 = r3 - 1
+                    [r2 - 4] = r1
+                }
+                // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1be20(x)
+                v = r3 - 0
+                if (r3 <= 0) {
+                    r1 = arg_30h
+                    std::string::_Rep::_M_destroy (std::allocator<char> const&)
+                }
+            }
+            // CODE XREFS from method.Scene.createSurface_unsigned_int__int_ @ 0x1bdf8(x), 0x1be04(x)
+            r0 = var_24h  // int32_t arg1
+            method.destructor.LogMessageBuffer._LogMessageBuffer__ (0x177fc4, 0x177fc4) // LogMessageBuffer::~LogMessageBuffer()
+        }
+    } else {
+        // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1b908(x)
+        r0 = 0xd0
+        fp = 0
+        sym.imp.operator_new_unsigned_int_ () // operator new(unsigned int)
+        ip = 0x43f0
+        r3 = 0
+        ip |= 3 << 16 // global.GraphicalObject::nextGraphicId
+        [r0 + 0x1b] = (byte) r3
+        [r0 + 0x1c] = (byte) r3
+        r4 = r0
+        [r0 + 0x1d] = (byte) r3
+        r5 = r0 + 0x28
+        lr = [ip]     // 0x343f0 // global.GraphicalObject::nextGraphicId
+        GraphicalObject::nextGraphicId
+        sl = 0
+        [r4 + 4] = r3
+        fp |= 0x3ff0 << 16
+        [r4 + 8] = (byte) r3
+        r2 = 0
+        r8 = lr + 1
+        [r4 + 9] = (byte) r3
+        [r4 + 0xc] = r3
+        r1 = r3
+        [ip] = r8     // 0x343f0 // global.GraphicalObject::nextGraphicId
+        GraphicalObject::nextGraphicId
+        ip = 0x3f800000
+        [r4 + 0x40] = ip
+        ip = 2
+        [r4 + 0x44] = ip
+        r0 += 0x90
+        ip = vtable.Surface.0 // [0x29770:4]=0x1e0d8 method.Surface.virtual_0
+        [r4 + 0x18] = (byte) r3
+        [r4 + 0x19] = (byte) r3
+        [r4 + 0x1a] = (byte) r3
+        [r4 + 0x20] = lr
+        [r4 + 0x24] = lr
+        [r4 + 0x34] = r3
+        [r4 + 0x38] = r3
+        [r4 + 0x3c] = (byte) r3
+        [r4 + 0x3d] = (byte) r3
+        [r4 + 0x48] = r3
+        ~   [r4 + 0x4c] = r3
+        // NULL XREF from section..rel.dyn @ +0x94(r)
+        [r4 + 0x50] = r3
+        [r4 + 0x54] = r3
+        [r4 + 0x58] = r3
+        [r4 + 0x5c] = r3
+        [r4 + 0x60] = r3
+        [r4 + 0x64] = r3
+        [r4 + 0x68] = r3
+        strd sl, fp, [r4, 0x10]
+        [r4 + 0x28] = r5
+        [r4 + 0x2c] = r5
+        [r4 + 0x30] = sb
+        [r4] = ip
+        ip = 7
+        [r4 + 0x80] = ip
+        ip = ~0
+        [r4 + 0x8c] = ip
+        [r4 + 0xac] = r2
+        [r4 + 0xb0] = r2
+        [r4 + 0xb4] = r2
+        [r4 + 0xb8] = r2
+        [r4 + 0xbc] = r2
+        [r4 + 0xc0] = r2
+        [r4 + 0xc4] = r2
+        [r4 + 0xc8] = r2
+        [r4 + 0x6c] = r3
+        [r4 + 0x70] = r3
+        [r4 + 0x74] = r3
+        [r4 + 0x78] = r3
+        [r4 + 0x7c] = r3
+        [r4 + 0x88] = (byte) r3
+        [r4 + 0xa8] = (byte) r3
+        [r4 + 0x84] = r7
+        sym.imp.pthread_mutex_init ()
+        r3 = [r4]     // vtable.Surface.0
+        r0 = r4
+        r3 = [r3 + 0x18] // "$" method.Layer.virtual_24
+        method.GraphicalObject.getID__ (0xd0) // "$" method.Layer.virtual_24
+        ip = r6 + 0x6c
+        r3 = r0
+        r2 = [r6 + 0x70]
+        r1 = ip
+        while (true) {
+            // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1bbbc(x)
+            v = r2 - 0
+            if (!(r2 - 0)) {
+                break;
+            }
+            // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1bbd8(x)
+            r0 = [r2 + 0x10]
+            v = r3 - r0
+            movls r1, r2
+            ldrhi r2, [r2, 0xc]
+            ldrls r2, [r2, 8]
+        }
+        v = ip - r1
+        r0 = r1
+        if (ip != r1) {
+            r2 = [r1 + 0x10]
+            v = r3 - r2
+            if (((unsigned) v) < 0) {
+                goto loc_0x0001bbf4;
+            }
+        } else {
+            loc_0x0001bbf4:
+            // CODE XREF from method.Scene.createSurface_unsigned_int__int_ @ 0x1bbe4(x)
+            [var_1ch] = r3
+            r0 = r6 + 0x68
+            r3 = 0
+            r2 = var_1ch
+            [var_20h] = r3
+            sym.std::_Rb_tree_unsigned_int__std::pair_unsigned_int_const__Surface___std::_Select1st_std::pair_unsigned_int_const__Surface_____std::less_unsigned_int___std::allocator_std::pair_unsigned_int_const__Surface_____::_M_insert_unique__std::_Rb_tree_const_iterator_std::pair_unsigned_int_const__Surface_____std::pair_unsigned_int_const__Surface__const_ (0x68, 0x6c, 0x177fbc) // std::_Rb_tree<unsigned int, std::pair<unsigned int const, Surface*>, std::_Select1st<std::pair<unsigned int const, Surface*> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, Surface*> > >::_M_insert_unique_(std::_Rb_tree_const_iterator<std::pair<unsigned int const, Surface*> >, std::pair<unsigned int const, Surface*> const&)
+        }
+        loc_0x0001bc0c:
+        // CODE XREFS from method.Scene.createSurface_unsigned_int__int_ @ 0x1bbf0(x), 0x1bd94(x)
+        [r0 + 0x14] = r4
+    }
+    // CODE XREFS from method.Scene.createSurface_unsigned_int__int_ @ 0x1bc10(x), 0x1bdb8(x)
+    r0 = r4
+    sp += 0x3c
+    pop (r4, r5, r6, r7, r8, sb, sl, fp, pc) // r13
+}
+

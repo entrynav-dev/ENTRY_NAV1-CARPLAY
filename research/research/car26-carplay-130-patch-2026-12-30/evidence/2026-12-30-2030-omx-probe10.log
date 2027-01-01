@@ -1,0 +1,49 @@
+BEFORE_UPTIME=746.25
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[p10] Init -> 0x0
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[p10] GetHandle -> 0x0 h=0x42158
+[p10] GetState(after get) -> 0x0 state=0x1
+[p10] GetParameter(port=0) -> 0x0 dir=0 actual=10 min=10 size=1566720 enabled=1 populated=0
+[p10] GetParameter(port=1) -> 0x0 dir=1 actual=4 min=4 size=38016 enabled=1 populated=0
+[p10] SetCallbacks -> 0x0
+[p10] allocated 10 input and 4 output buffers
+[p10] GetParameter(port=0) -> 0x0 dir=0 actual=10 min=10 size=1566720 enabled=1 populated=0
+[p10] GetParameter(port=1) -> 0x0 dir=1 actual=4 min=4 size=38016 enabled=1 populated=0
+[p10] SendCommand(StateSet=0,Idle=2) -> 0x0
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+[p10] EVENT e=0 d1=0x0 d2=0x2
+[p10] state after 200 ms = 0x2
+[p10] SendCommand(StateSet=0,Executing=3) -> 0x0
+[p10] EVENT e=0 d1=0x0 d2=0x3
+[p10] state after exec 100 ms = 0x3
+[p10] FreeBuffer(port0 #0) -> 0x80001005
+[p10] FreeBuffer(port0 #1) -> 0x80001005
+[p10] FreeBuffer(port0 #2) -> 0x80001005
+[p10] FreeBuffer(port0 #3) -> 0x80001005
+[p10] FreeBuffer(port0 #4) -> 0x80001005
+[p10] FreeBuffer(port0 #5) -> 0x80001005
+[p10] FreeBuffer(port0 #6) -> 0x80001005
+[p10] FreeBuffer(port0 #7) -> 0x80001005
+[p10] FreeBuffer(port0 #8) -> 0x80001005
+[p10] FreeBuffer(port0 #9) -> 0x80001005
+[p10] FreeBuffer(port1 #0) -> 0x80001005
+[p10] FreeBuffer(port1 #1) -> 0x80001005
+[p10] FreeBuffer(port1 #2) -> 0x80001005
+[p10] FreeBuffer(port1 #3) -> 0x80001005
+[p10] SendCommand(StateSet=0,Loaded=1) -> 0x0
+NvMMDecTVMRDestroyParser Begin 
+--------- Closing TVMR Frame Delivery Thread -------------
+------- NvAvpClose -------
+NvMMDecTVMRDestroyParser Done 
+NvMMLiteTVMRDecPrivateClose Done 
+[p10] FreeHandle -> 0x80001010
+[p10] Deinit -> 0x80001005
+RC=0
+AFTER_UPTIME=746.62
+HMI=active
+CECONN=active

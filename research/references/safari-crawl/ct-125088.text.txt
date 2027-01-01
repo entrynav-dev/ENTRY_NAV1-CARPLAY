@@ -1,0 +1,151 @@
+Home
+Member List
+Calendar
+Help
+Rules
+Advanced Search
+Hello There, Guest! 
+Login
+ — 
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to 
+[email-redacted]
+Threaded Mode
+ | 
+Linear Mode
+Entrynav wlan usb port open ssh
+23-11-2026, 18:58 PM,
+Post: 
+#1
+bkmhh
+Member
+Posts: 77
+Threads: 31
+Thanks Received: 
+2
+ in 2 posts
+Thanks Given: 13
+Joined: Dec 2015
+Reputation: 
+0
+Entrynav wlan usb port open ssh
+Hello, I\'m trying to connect my new ottocast aibox, it finds it via CarPlay, but constantly breaks off, the manufacturer says you have to connect it via usb to Entrynav and the usb port has to be циLoскёd. At nbtevo it goes without problems
+« 
+Next Oldest
+ | 
+Next Newest
+ »
+Possibly Related Threads…
+Thread
+Author
+Replies
+Views
+Last Post
+OwlDrive: free, open-source iDrive 6 apps for G series MG1 cars
+Mygse
+11
+1,347
+Yesterday
+, 12:45 PM
+Last Post
+: 
+Mygse
+NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+Haug530d
+15
+1,468
+18-12-2026, 08:35 AM
+Last Post
+: 
+NikTOOL
+[Request] Open SSH Feature Installer Code
+XuLeTZ
+124
+12,565
+18-12-2026, 00:33 AM
+Last Post
+: 
+bmwkastela
+NBT enable SSH Telnet via OBD
+bїшшёяSLO
+19
+6,438
+16-12-2026, 19:44 PM
+Last Post
+: 
+bїшшёяSLO
+[Share] Openlдциcнёя: a free, open-source lдциcнёя for ё_5у5(up to 25.x)
+rocdeng
+15
+2,535
+26-11-2026, 19:44 PM
+Last Post
+: 
+CATAHA
+Free SSH циLоскёя for NBT EVO
+emhtuning
+4
+976
+13-11-2026, 14:26 PM
+Last Post
+: 
+emhtuning
+Open ssh nbt id3
+Evgeny10133
+19
+2,715
+12-11-2026, 19:16 PM
+Last Post
+: 
+bushido1992
+BMW EntryNav2 (Alpine Linux / DRA72x): Wired USB CarPlay & AA causes /dev/ttyS0 Bluet
+Kaptanturk_BMW
+2
+802
+10-11-2026, 20:54 PM
+Last Post
+: 
+Bugfїж
+Add active USB port MGU ID8
+skouk
+0
+209
+05-11-2026, 18:20 PM
+Last Post
+: 
+skouk
+way ssh
+BMWboy2020
+1
+402
+29-10-2026, 17:00 PM
+Last Post
+: 
+Wibbles
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump:
+Users browsing this thread:
+1 Guest(s)
+Return to Top
+Return to Content
+Contact Us
+PM = Private Message
+Email: 
+[email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By 
+MyBB
+, © 2026 
+MyBB Group
+.
+The Theme Modified By: 
+Mouad Amenchar (volavka)
+.
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk

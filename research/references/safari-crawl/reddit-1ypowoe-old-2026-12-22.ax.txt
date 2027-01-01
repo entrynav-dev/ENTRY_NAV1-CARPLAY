@@ -1,0 +1,1129 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "BMW EntryNav 1 CarPlay : hardwarehacking" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=53243"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "BMW EntryNav 1 CarPlay : hardwarehacking" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new"
+        - [3] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [4] AXLink expanded=false "jump to content" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#content"
+            - [5] AXStaticText expanded=false = "jump to content"
+          - [6] AXButton expanded=false "GET NEW REDDIT"
+          - [7] AXGroup expanded=false
+            - [8] AXStaticText expanded=false = "MY SUBREDDITS"
+          - [9] AXGroup expanded=false
+            - [10] AXGroup subrole=AXApplicationGroup expanded=false
+              - [11] AXGroup expanded=false
+                - [12] AXLink expanded=false "HOME" url="https://old.reddit.com/"
+                  - [13] AXStaticText expanded=false = "HOME"
+              - [14] AXGroup expanded=false
+                - [15] AXStaticText expanded=false = "-"
+                - [16] AXLink expanded=false "POPULAR" url="https://old.reddit.com/r/popular/"
+                  - [17] AXStaticText expanded=false = "POPULAR"
+              - [18] AXGroup expanded=false
+                - [19] AXStaticText expanded=false = "-"
+                - [20] AXLink expanded=false "ALL" url="https://old.reddit.com/r/all/"
+                  - [21] AXStaticText expanded=false = "ALL"
+              - [22] AXGroup expanded=false
+                - [23] AXStaticText expanded=false = "-"
+                - [24] AXLink expanded=false "USERS" url="https://old.reddit.com/users/"
+                  - [25] AXStaticText expanded=false = "USERS"
+            - [26] AXStaticText expanded=false = " | "
+            - [27] AXGroup subrole=AXApplicationGroup expanded=false
+              - [28] AXGroup expanded=false
+                - [29] AXLink expanded=false "PIRACY" url="https://old.reddit.com/r/Piracy/"
+                  - [30] AXStaticText expanded=false = "PIRACY"
+              - [31] AXGroup expanded=false
+                - [32] AXStaticText expanded=false = "-"
+                - [33] AXLink expanded=false "WALLSTREETBETS" url="https://old.reddit.com/r/wallstreetbets/"
+                  - [34] AXStaticText expanded=false = "WALLSTREETBETS"
+              - [35] AXGroup expanded=false
+                - [36] AXStaticText expanded=false = "-"
+                - [37] AXLink expanded=false "BUILDAPC" url="https://old.reddit.com/r/buildapc/"
+                  - [38] AXStaticText expanded=false = "BUILDAPC"
+              - [39] AXGroup expanded=false
+                - [40] AXStaticText expanded=false = "-"
+                - [41] AXLink expanded=false "PIRATEDGAMES" url="https://old.reddit.com/r/PiratedGames/"
+                  - [42] AXStaticText expanded=false = "PIRATEDGAMES"
+              - [43] AXGroup expanded=false
+                - [44] AXStaticText expanded=false = "-"
+                - [45] AXLink expanded=false "STEAMDECK" url="https://old.reddit.com/r/SteamDeck/"
+                  - [46] AXStaticText expanded=false = "STEAMDECK"
+              - [47] AXGroup expanded=false
+                - [48] AXStaticText expanded=false = "-"
+                - [49] AXLink expanded=false "SELFHOSTED" url="https://old.reddit.com/r/selfhosted/"
+                  - [50] AXStaticText expanded=false = "SELFHOSTED"
+              - [51] AXGroup expanded=false
+                - [52] AXStaticText expanded=false = "-"
+                - [53] AXLink expanded=false "FASHIONREPS" url="https://old.reddit.com/r/FashionReps/"
+                  - [54] AXStaticText expanded=false = "FASHIONREPS"
+              - [55] AXGroup expanded=false
+                - [56] AXStaticText expanded=false = "-"
+                - [57] AXLink expanded=false "STOCKS" url="https://old.reddit.com/r/stocks/"
+                  - [58] AXStaticText expanded=false = "STOCKS"
+              - [59] AXGroup expanded=false
+                - [60] AXStaticText expanded=false = "-"
+                - [61] AXLink expanded=false "LOCALLLAMA" url="https://old.reddit.com/r/LocalLLaMA/"
+                  - [62] AXStaticText expanded=false = "LOCALLLAMA"
+              - [63] AXGroup expanded=false
+                - [64] AXStaticText expanded=false = "-"
+                - [65] AXLink expanded=false "BAMBULAB" url="https://old.reddit.com/r/BambuLab/"
+                  - [66] AXStaticText expanded=false = "BAMBULAB"
+              - [67] AXGroup expanded=false
+                - [68] AXStaticText expanded=false = "-"
+                - [69] AXLink expanded=false "REPTIME" url="https://old.reddit.com/r/RepTime/"
+                  - [70] AXStaticText expanded=false = "REPTIME"
+              - [71] AXGroup expanded=false
+                - [72] AXStaticText expanded=false = "-"
+                - [73] AXLink expanded=false "ANNOUNCEMENTS" url="https://old.reddit.com/r/announcements/"
+                  - [74] AXStaticText expanded=false = "ANNOUNCEMENTS"
+              - [75] AXGroup expanded=false
+                - [76] AXStaticText expanded=false = "-"
+                - [77] AXLink expanded=false "QUALITYREPS" url="https://old.reddit.com/r/QualityReps/"
+                  - [78] AXStaticText expanded=false = "QUALITYREPS"
+              - [79] AXGroup expanded=false
+                - [80] AXStaticText expanded=false = "-"
+                - [81] AXLink expanded=false "STREMIOADDONS" url="https://old.reddit.com/r/StremioAddons/"
+                  - [82] AXStaticText expanded=false = "STREMIOADDONS"
+              - [83] AXGroup expanded=false
+                - [84] AXStaticText expanded=false = "-"
+                - [85] AXLink expanded=false "DESIGNERREPS" url="https://old.reddit.com/r/DesignerReps/"
+                  - [86] AXStaticText expanded=false = "DESIGNERREPS"
+              - [87] AXGroup expanded=false
+                - [88] AXStaticText expanded=false = "-"
+                - [89] AXLink expanded=false "FRAGRANCECLONES" url="https://old.reddit.com/r/fragranceclones/"
+                  - [90] AXStaticText expanded=false = "FRAGRANCECLONES"
+              - [91] AXGroup expanded=false
+                - [92] AXStaticText expanded=false = "-"
+                - [93] AXLink expanded=false "STREMIO" url="https://old.reddit.com/r/Stremio/"
+                  - [94] AXStaticText expanded=false = "STREMIO"
+              - [95] AXGroup expanded=false
+                - [96] AXStaticText expanded=false = "-"
+                - [97] AXLink expanded=false "FPV" url="https://old.reddit.com/r/fpv/"
+                  - [98] AXStaticText expanded=false = "FPV"
+              - [99] AXGroup expanded=false
+                - [100] AXStaticText expanded=false = "-"
+                - [101] AXLink expanded=false "SIDELOADED" url="https://old.reddit.com/r/sideloaded/"
+                  - [102] AXStaticText expanded=false = "SIDELOADED"
+              - [103] AXGroup expanded=false
+                - [104] AXStaticText expanded=false = "-"
+                - [105] AXLink expanded=false "LEPIN" url="https://old.reddit.com/r/lepin/"
+                  - [106] AXStaticText expanded=false = "LEPIN"
+              - [107] AXGroup expanded=false
+                - [108] AXStaticText expanded=false = "-"
+                - [109] AXLink expanded=false "STEAMDECKPIRATES" url="https://old.reddit.com/r/SteamDeckPirates/"
+                  - [110] AXStaticText expanded=false = "STEAMDECKPIRATES"
+              - [111] AXGroup expanded=false
+                - [112] AXStaticText expanded=false = "-"
+                - [113] AXLink expanded=false "CHINATIME" url="https://old.reddit.com/r/ChinaTime/"
+                  - [114] AXStaticText expanded=false = "CHINATIME"
+              - [115] AXGroup expanded=false
+                - [116] AXStaticText expanded=false = "-"
+                - [117] AXLink expanded=false "COUTUREREPS" url="https://old.reddit.com/r/CoutureReps/"
+                  - [118] AXStaticText expanded=false = "COUTUREREPS"
+              - [119] AXGroup expanded=false
+                - [120] AXStaticText expanded=false = "-"
+                - [121] AXLink expanded=false "MESHTASTIC" url="https://old.reddit.com/r/meshtastic/"
+                  - [122] AXStaticText expanded=false = "MESHTASTIC"
+              - [123] AXGroup expanded=false
+                - [124] AXStaticText expanded=false = "-"
+                - [125] AXLink expanded=false "SEIKOMODS" url="https://old.reddit.com/r/SeikoMods/"
+                  - [126] AXStaticText expanded=false = "SEIKOMODS"
+              - [127] AXGroup expanded=false
+                - [128] AXStaticText expanded=false = "-"
+                - [129] AXLink expanded=false "AIRREPS" url="https://old.reddit.com/r/AirReps/"
+                  - [130] AXStaticText expanded=false = "AIRREPS"
+              - [131] AXGroup expanded=false
+                - [132] AXStaticText expanded=false = "-"
+                - [133] AXLink expanded=false "DECORREPS" url="https://old.reddit.com/r/DecorReps/"
+                  - [134] AXStaticText expanded=false = "DECORREPS"
+              - [135] AXGroup expanded=false
+                - [136] AXStaticText expanded=false = "-"
+                - [137] AXLink expanded=false "CARHACKING" url="https://old.reddit.com/r/CarHacking/"
+                  - [138] AXStaticText expanded=false = "CARHACKING"
+              - [139] AXGroup expanded=false
+                - [140] AXStaticText expanded=false = "-"
+                - [141] AXLink expanded=false "HARDWAREHACKING" url="https://old.reddit.com/r/hardwarehacking/"
+                  - [142] AXStaticText expanded=false = "HARDWAREHACKING"
+              - [143] AXGroup expanded=false
+                - [144] AXStaticText expanded=false = "-"
+                - [145] AXLink expanded=false "RLREPS" url="https://old.reddit.com/r/RLREPS/"
+                  - [146] AXStaticText expanded=false = "RLREPS"
+              - [147] AXGroup expanded=false
+                - [148] AXStaticText expanded=false = "-"
+                - [149] AXLink expanded=false "U/ARCHAEDIN" url="https://old.reddit.com/user/Archaedin/"
+                  - [150] AXStaticText expanded=false = "U/ARCHAEDIN"
+              - [151] AXGroup expanded=false
+                - [152] AXStaticText expanded=false = "-"
+                - [153] AXLink expanded=false "DEEPSEEK" url="https://old.reddit.com/r/DeepSeek/"
+                  - [154] AXStaticText expanded=false = "DEEPSEEK"
+              - [155] AXGroup expanded=false
+                - [156] AXStaticText expanded=false = "-"
+                - [157] AXLink expanded=false "U/MRBLAHHH" url="https://old.reddit.com/user/mrblahhh/"
+                  - [158] AXStaticText expanded=false = "U/MRBLAHHH"
+              - [159] AXGroup expanded=false
+                - [160] AXStaticText expanded=false = "-"
+                - [161] AXLink expanded=false "KENNZEICHENSAMMLER" url="https://old.reddit.com/r/Kennzeichensammler/"
+                  - [162] AXStaticText expanded=false = "KENNZEICHENSAMMLER"
+              - [163] AXGroup expanded=false
+                - [164] AXStaticText expanded=false = "-"
+                - [165] AXLink expanded=false "ARCHAEDINSWATCHBOX" url="https://old.reddit.com/r/ArchaedinsWatchBox/"
+                  - [166] AXStaticText expanded=false = "ARCHAEDINSWATCHBOX"
+              - [167] AXGroup expanded=false
+                - [168] AXStaticText expanded=false = "-"
+                - [169] AXLink expanded=false "U/JOOSTBOEM" url="https://old.reddit.com/user/joostboem/"
+                  - [170] AXStaticText expanded=false = "U/JOOSTBOEM"
+              - [171] AXGroup expanded=false
+                - [172] AXStaticText expanded=false = "-"
+                - [173] AXLink expanded=false "DEEPSEEKHARNESS" url="https://old.reddit.com/r/DeepSeekHarness/"
+                  - [174] AXStaticText expanded=false = "DEEPSEEKHARNESS"
+              - [175] AXGroup expanded=false
+                - [176] AXStaticText expanded=false = "-"
+                - [177] AXLink expanded=false "U/ITS-TONYY" url="https://old.reddit.com/user/its-tonyy/"
+                  - [178] AXStaticText expanded=false = "U/ITS-TONYY"
+              - [179] AXGroup expanded=false
+                - [180] AXStaticText expanded=false = "-"
+                - [181] AXLink expanded=false "U/MOREPLY11" url="https://old.reddit.com/user/moreply11/"
+                  - [182] AXStaticText expanded=false = "U/MOREPLY11"
+          - [183] AXLink expanded=false "EDIT »" url="https://old.reddit.com/subreddits/"
+            - [184] AXStaticText expanded=false = "EDIT »"
+          - [185] AXGroup expanded=false
+            - [186] AXLink expanded=false "reddit.com" url="https://old.reddit.com/"
+              - [187] AXStaticText expanded=false = "reddit.com"
+            - [188] AXStaticText expanded=false = " "
+            - [189] AXLink expanded=false "hardwarehacking" url="https://old.reddit.com/r/hardwarehacking/"
+              - [190] AXStaticText expanded=false = "hardwarehacking"
+            - [191] AXGroup subrole=AXApplicationGroup expanded=false
+              - [192] AXGroup expanded=false
+                - [193] AXLink expanded=false "comments" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+                  - [194] AXStaticText expanded=false = "comments"
+              - [195] AXGroup expanded=false
+                - [196] AXLink expanded=false "other discussions (1)" url="https://old.reddit.com/r/hardwarehacking/duplicates/1ypowoe/bmw_entrynav_1_carplay/"
+                  - [197] AXStaticText expanded=false = "other discussions (1)"
+          - [198] AXGroup expanded=false
+            - [199] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065/"
+              - [200] AXStaticText expanded=false = "MastodonParty9065"
+            - [201] AXStaticText expanded=false = " ("
+            - [202] AXStaticText expanded=false = "97"
+            - [203] AXStaticText expanded=false = ")"
+            - [204] AXStaticText expanded=false = "|"
+            - [205] AXLink expanded=false "messages" help="new mail!" url="https://old.reddit.com/message/unread/"
+              - [206] AXStaticText expanded=false = "messages"
+            - [207] AXLink expanded=false "210" url="https://old.reddit.com/message/unread/"
+              - [208] AXStaticText expanded=false = "210"
+            - [209] AXStaticText expanded=false = "|"
+            - [210] AXLink expanded=false "notifications" url="https://reddit.com/notifications"
+              - [211] AXStaticText expanded=false = "notifications"
+            - [212] AXStaticText expanded=false = "|"
+            - [213] AXLink expanded=false "chat messages" url="https://chat.reddit.com/"
+              - [214] AXStaticText expanded=false = "chat messages"
+            - [215] AXStaticText expanded=false = "|"
+            - [216] AXGroup subrole=AXApplicationGroup expanded=false
+              - [217] AXGroup expanded=false
+                - [218] AXLink expanded=false "preferences" url="https://old.reddit.com/prefs/"
+                  - [219] AXStaticText expanded=false = "preferences"
+            - [220] AXStaticText expanded=false = "|"
+            - [221] AXGroup subrole=AXLandmarkForm expanded=false
+              - [222] AXLink expanded=false "logout" url="javascript:void(0)"
+                - [223] AXStaticText expanded=false = "logout"
+        - [224] AXGroup subrole=AXLandmarkSearch expanded=false
+          - [225] AXTextField subrole=AXSearchField expanded=false valueWritable=true selectionWritable=true value="" placeholder="search" selection=[0,0]
+            - [226] AXGroup subrole=AXEmptyGroup expanded=false
+          - [227] AXButton subrole=AXSearchField expanded=false
+        - [228] AXGroup expanded=false
+          - [229] AXStaticText expanded=false = "this post was submitted on "
+          - [230] AXGroup subrole=AXTimeGroup expanded=false
+            - [231] AXStaticText expanded=false = "20 Dec 2026"
+        - [232] AXGroup expanded=false
+          - [233] AXStaticText expanded=false = "5"
+          - [234] AXStaticText expanded=false = "points"
+          - [235] AXStaticText expanded=false = " (86% upvoted)"
+        - [236] AXGroup expanded=false
+          - [237] AXStaticText expanded=false = "shortlink: "
+          - [238] AXTextField expanded=false valueWritable=false selectionWritable=true = "https://redd.it/1ypowoe" selection=[0,0]
+            - [239] AXGroup subrole=AXEmptyGroup expanded=false
+        - [240] AXLink expanded=false "Submit a new link" url="https://old.reddit.com/r/hardwarehacking/submit"
+          - [241] AXStaticText expanded=false = "Submit a new link"
+        - [242] AXLink expanded=false "Submit a new text post" url="https://old.reddit.com/r/hardwarehacking/submit?selftext=true"
+          - [243] AXStaticText expanded=false = "Submit a new text post"
+        - [244] AXHeading expanded=false "hardwarehacking" = "1"
+          - [245] AXLink expanded=false "hardwarehacking" url="https://old.reddit.com/r/hardwarehacking/"
+            - [246] AXStaticText expanded=false = "hardwarehacking"
+        - [247] AXLink expanded=false "leave" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+          - [248] AXStaticText expanded=false = "leave"
+        - [249] AXGroup subrole=AXLandmarkForm expanded=false
+          - [250] AXCheckBox expanded=false valueWritable=false "Show my flair on this subreddit. It looks like:" = "1"
+          - [251] AXStaticText expanded=false = "Show my flair on this subreddit. It looks like:"
+            - [252] AXStaticText expanded=false = "Show my flair on this subreddit. It looks like:"
+        - [253] AXGroup expanded=false
+          - [254] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065"
+            - [255] AXStaticText expanded=false = "MastodonParty9065"
+          - [256] AXStaticText expanded=false = "("
+          - [257] AXLink expanded=false "edit" url="javascript://void(0)"
+            - [258] AXStaticText expanded=false = "edit"
+          - [259] AXStaticText expanded=false = ")"
+        - [260] AXGroup subrole=AXLandmarkForm expanded=false
+          - [261] AXGroup expanded=false
+            - [262] AXStaticText expanded=false = "A subreddit for technological disobedience. The intersection of DIY, electrical engineering, repurposing, and security. Posts or discussions about improving, repurposing, hacking, or creating new devices out of old things are all welcome."
+          - [263] AXGroup expanded=false
+            - [264] AXStaticText expanded=false = "This is for the people that loves to take things apart or create something amazing for the fun of it. Feel free to talk and brag about your latest hardware projects."
+          - [265] AXGroup expanded=false
+            - [266] AXStaticText expanded=false = "Related Subreddits"
+          - [267] AXList subrole=AXContentList expanded=false
+            - [268] AXGroup expanded=false
+              - [269] AXListMarker expanded=false = "•"
+              - [270] AXLink expanded=false "/r/arduino" url="https://old.reddit.com/r/arduino"
+                - [271] AXStaticText expanded=false = "/r/arduino"
+            - [272] AXGroup expanded=false
+              - [273] AXListMarker expanded=false = "•"
+              - [274] AXLink expanded=false "/r/AskElectronics" url="https://old.reddit.com/r/AskElectronics"
+                - [275] AXStaticText expanded=false = "/r/AskElectronics"
+            - [276] AXGroup expanded=false
+              - [277] AXListMarker expanded=false = "•"
+              - [278] AXLink expanded=false "/r/DIY" url="https://old.reddit.com/r/DIY"
+                - [279] AXStaticText expanded=false = "/r/DIY"
+            - [280] AXGroup expanded=false
+              - [281] AXListMarker expanded=false = "•"
+              - [282] AXLink expanded=false "/r/ECE" url="https://old.reddit.com/r/ECE"
+                - [283] AXStaticText expanded=false = "/r/ECE"
+            - [284] AXGroup expanded=false
+              - [285] AXListMarker expanded=false = "•"
+              - [286] AXLink expanded=false "/r/electronics" url="https://old.reddit.com/r/electronics"
+                - [287] AXStaticText expanded=false = "/r/electronics"
+            - [288] AXGroup expanded=false
+              - [289] AXListMarker expanded=false = "•"
+              - [290] AXLink expanded=false "/r/maker" url="https://old.reddit.com/r/maker"
+                - [291] AXStaticText expanded=false = "/r/maker"
+            - [292] AXGroup expanded=false
+              - [293] AXListMarker expanded=false = "•"
+              - [294] AXLink expanded=false "/r/openhardware" url="https://old.reddit.com/r/openhardware"
+                - [295] AXStaticText expanded=false = "/r/openhardware"
+            - [296] AXGroup expanded=false
+              - [297] AXListMarker expanded=false = "•"
+              - [298] AXLink expanded=false "/r/repurpose" url="https://old.reddit.com/r/repurpose"
+                - [299] AXStaticText expanded=false = "/r/repurpose"
+          - [300] AXGroup expanded=false
+            - [301] AXStaticText expanded=false = "TOS"
+          - [302] AXList subrole=AXContentList expanded=false
+            - [303] AXGroup expanded=false = "No tech support, unless it involves reverse engineering, unintended use or extensive modifications. General tech support is better suited at"
+              - [304] AXListMarker expanded=false = "•"
+              - [305] AXStaticText expanded=false = "No tech support, unless it involves reverse engineering, unintended use or extensive modifications. General tech support is better suited at "
+              - [306] AXLink expanded=false "/r/techsupport" url="https://old.reddit.com/r/techsupport"
+                - [307] AXStaticText expanded=false = "/r/techsupport"
+        - [308] AXGroup expanded=false
+          - [309] AXStaticText expanded=false = "created by "
+          - [310] AXLink expanded=false "naught101" url="https://old.reddit.com/user/naught101"
+            - [311] AXStaticText expanded=false = "naught101"
+          - [312] AXStaticText expanded=false = "a community for "
+          - [313] AXGroup subrole=AXTimeGroup expanded=false "Wed Sep 18 07:44:58 2013 UTC"
+            - [314] AXStaticText expanded=false = "13 years"
+        - [315] AXGroup expanded=false
+          - [316] AXHeading expanded=false "MODERATORS" = "1"
+            - [317] AXStaticText expanded=false = "MODERATORS"
+        - [318] AXGroup subrole=AXApplicationGroup expanded=false
+          - [319] AXGroup expanded=false
+            - [320] AXLink expanded=false "MESSAGE THE MODS" url="https://old.reddit.com/message/compose/?to=/r/hardwarehacking"
+              - [321] AXStaticText expanded=false = "MESSAGE THE MODS"
+          - [322] AXGroup expanded=false
+            - [323] AXLink expanded=false "Gavekort" url="https://old.reddit.com/user/Gavekort"
+              - [324] AXStaticText expanded=false = "Gavekort"
+          - [325] AXGroup expanded=false
+            - [326] AXLink expanded=false "Fuck_Birches" url="https://old.reddit.com/user/Fuck_Birches"
+              - [327] AXStaticText expanded=false = "Fuck_Birches"
+          - [328] AXGroup expanded=false
+            - [329] AXLink expanded=false "about moderation team »" url="https://old.reddit.com/r/hardwarehacking/about/moderators"
+              - [330] AXStaticText expanded=false = "about moderation team »"
+        - [331] AXGroup expanded=false
+          - [332] AXLink expanded=false "account activity" url="https://old.reddit.com/account-activity"
+            - [333] AXStaticText expanded=false = "account activity"
+        - [334] AXGroup subrole=AXLandmarkMain expanded=false
+          - [335] AXGroup subrole=AXEmptyGroup expanded=false
+          - [336] AXButton expanded=false "upvote"
+          - [337] AXGroup expanded=false help="5"
+            - [338] AXStaticText expanded=false = "5"
+          - [339] AXButton expanded=false "downvote"
+          - [340] AXLink expanded=false url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+          - [341] AXGroup expanded=false
+            - [342] AXLink expanded=false "BMW EntryNav 1 CarPlay" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+              - [343] AXStaticText expanded=false = "BMW EntryNav 1 CarPlay"
+            - [344] AXStaticText expanded=false = "("
+            - [345] AXLink expanded=false "self.hardwarehacking" url="https://old.reddit.com/r/hardwarehacking/"
+              - [346] AXStaticText expanded=false = "self.hardwarehacking"
+            - [347] AXStaticText expanded=false = ")"
+          - [348] AXGroup expanded=false
+            - [349] AXStaticText expanded=false = "submitted "
+            - [350] AXGroup subrole=AXTimeGroup expanded=false "Sun Dec 20 20:59:27 2026 UTC"
+              - [351] AXStaticText expanded=false = "1 day ago"
+            - [352] AXGroup subrole=AXTimeGroup expanded=false "last edited 1 day ago"
+              - [353] AXStaticText expanded=false = "*"
+            - [354] AXStaticText expanded=false = " by "
+            - [355] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065"
+              - [356] AXStaticText expanded=false = "MastodonParty9065"
+          - [357] AXGroup subrole=AXLandmarkForm expanded=false
+            - [358] AXGroup expanded=false
+              - [359] AXStaticText expanded=false = "I have a 2018 BMW 3 series with HU_ENTRYNAV (EntryNav 1, ROUTE maps) and want to get CarPlay running. Research is done (Tegra, Linux, ARMv7 hard-float, I2C Apple auth at 0x10, offline HAL mock), but I am stuck on access."
+            - [360] AXGroup expanded=false
+              - [361] AXStaticText expanded=false = "What I need:"
+            - [362] AXList subrole=AXContentList expanded=false
+              - [363] AXGroup expanded=false = "A working way to run code or get root/SSH. ENET only gives diagnostics, all TCP ports closed. Is the DUB-E100 / AX88772B USB-Ethernet lead real? What is BOLO?"
+                - [364] AXListMarker expanded=false = "1"
+                - [365] AXStaticText expanded=false = "A working way to run code or get root/SSH. ENET only gives diagnostics, all TCP ports closed. Is the DUB-E100 / AX88772B USB-Ethernet lead real? What is BOLO?"
+              - [366] AXGroup expanded=false = "Plaintext for the DES hash [REDACTED-ROOT-HASH]."
+                - [367] AXListMarker expanded=false = "2"
+                - [368] AXStaticText expanded=false = "Plaintext for the DES hash [REDACTED-ROOT-HASH]."
+              - [369] AXGroup expanded=false = "SID/RID and SecurityAccess for the entrynav.prg Linux debug facility jobs."
+                - [370] AXListMarker expanded=false = "3"
+                - [371] AXStaticText expanded=false = "SID/RID and SecurityAccess for the entrynav.prg Linux debug facility jobs."
+              - [372] AXGroup expanded=false = "A full flash dump, partition layout or working recovery."
+                - [373] AXListMarker expanded=false = "4"
+                - [374] AXStaticText expanded=false = "A full flash dump, partition layout or working recovery."
+              - [375] AXGroup expanded=false = "Board photos or boot log: Apple auth chip, UART pads, Tegra RCM strap."
+                - [376] AXListMarker expanded=false = "5"
+                - [377] AXStaticText expanded=false = "Board photos or boot log: Apple auth chip, UART pads, Tegra RCM strap."
+            - [378] AXGroup expanded=false
+              - [379] AXStaticText expanded=false = "Any thing is appreciated . Thanks a lot 🙏"
+          - [380] AXGroup subrole=AXApplicationGroup expanded=false
+            - [381] AXGroup expanded=false
+              - [382] AXLink expanded=false "14 comments" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+                - [383] AXStaticText expanded=false = "14 comments"
+            - [384] AXGroup expanded=false
+              - [385] AXLink expanded=false "edit" url="javascript:void(0)"
+                - [386] AXStaticText expanded=false = "edit"
+            - [387] AXGroup expanded=false
+              - [388] AXLink expanded=false "share" url="javascript:%20void%200;"
+                - [389] AXStaticText expanded=false = "share"
+            - [390] AXGroup expanded=false
+              - [391] AXLink expanded=false "save" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                - [392] AXStaticText expanded=false = "save"
+            - [393] AXGroup expanded=false
+              - [394] AXGroup subrole=AXLandmarkForm expanded=false
+                - [395] AXLink expanded=false "hide" url="javascript:void(0)"
+                  - [396] AXStaticText expanded=false = "hide"
+            - [397] AXGroup expanded=false
+              - [398] AXGroup subrole=AXLandmarkForm expanded=false
+                - [399] AXLink expanded=false "delete" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [400] AXStaticText expanded=false = "delete"
+            - [401] AXGroup expanded=false
+              - [402] AXGroup subrole=AXLandmarkForm expanded=false
+                - [403] AXLink expanded=false "nsfw" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [404] AXStaticText expanded=false = "nsfw"
+            - [405] AXGroup expanded=false
+              - [406] AXGroup subrole=AXLandmarkForm expanded=false
+                - [407] AXLink expanded=false "spoiler" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [408] AXStaticText expanded=false = "spoiler"
+            - [409] AXGroup expanded=false
+              - [410] AXLink expanded=false "crosspost" url="javascript:%20void%200;"
+                - [411] AXStaticText expanded=false = "crosspost"
+          - [412] AXGroup subrole=AXEmptyGroup expanded=false
+          - [413] AXGroup subrole=AXEmptyGroup expanded=false
+          - [414] AXGroup subrole=AXEmptyGroup expanded=false
+          - [415] AXGroup expanded=false
+            - [416] AXStaticText expanded=false = "all 14 comments"
+          - [417] AXGroup expanded=false
+            - [418] AXStaticText expanded=false = "sorted by: "
+            - [419] AXStaticText expanded=false = "new"
+            - [420] AXGroup subrole=AXLandmarkForm expanded=false
+              - [421] AXLink expanded=false "disable inbox replies" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                - [422] AXStaticText expanded=false = "disable inbox replies"
+            - [423] AXStaticText expanded=false = " "
+            - [424] AXStaticText expanded=false = "(?)"
+            - [425] AXGroup subrole=AXLandmarkForm expanded=false
+              - [426] AXLink expanded=false "pin to profile" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                - [427] AXStaticText expanded=false = "pin to profile"
+          - [428] AXGroup subrole=AXLandmarkForm expanded=false
+            - [429] AXGroup expanded=false
+              - [430] AXTextArea expanded=false valueWritable=true selectionWritable=true value="" selection=[0,0]
+            - [431] AXLink expanded=false "formatting help" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+              - [432] AXStaticText expanded=false = "formatting help"
+            - [433] AXLink expanded=false "content policy" url="https://old.reddit.com/help/contentpolicy"
+              - [434] AXStaticText expanded=false = "content policy"
+            - [435] AXGroup expanded=false
+              - [436] AXButton expanded=false "save"
+          - [437] AXGroup subrole=AXEmptyGroup expanded=false
+          - [438] AXButton expanded=false "upvote"
+          - [439] AXButton expanded=false "downvote"
+          - [440] AXGroup expanded=false
+            - [441] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [442] AXStaticText expanded=false = "[–]"
+            - [443] AXLink expanded=false "OwnedDiesel" url="https://old.reddit.com/user/OwnedDiesel"
+              - [444] AXStaticText expanded=false = "OwnedDiesel"
+            - [445] AXStaticText expanded=false = "1 point"
+            - [446] AXGroup subrole=AXTimeGroup expanded=false "Tue Dec 22 05:06:41 2026 UTC"
+              - [447] AXStaticText expanded=false = "10 hours ago"
+            - [448] AXStaticText expanded=false = " "
+          - [449] AXGroup subrole=AXLandmarkForm expanded=false
+            - [450] AXGroup expanded=false
+              - [451] AXStaticText expanded=false = "is this promising or fake? it says ssh port access activation for EntryNav also"
+            - [452] AXGroup expanded=false
+              - [453] AXLink expanded=false "https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518" url="https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518"
+                - [454] AXStaticText expanded=false = "https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518"
+          - [455] AXGroup subrole=AXApplicationGroup expanded=false
+            - [456] AXGroup expanded=false
+              - [457] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19uhpbfy9woyt/"
+                - [458] AXStaticText expanded=false = "permalink"
+            - [459] AXGroup expanded=false
+              - [460] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [461] AXStaticText expanded=false = "embed"
+            - [462] AXGroup expanded=false
+              - [463] AXLink expanded=false "save" url="javascript:void(0)"
+                - [464] AXStaticText expanded=false = "save"
+            - [465] AXGroup expanded=false
+              - [466] AXLink expanded=false "report" url="javascript:void(0)"
+                - [467] AXStaticText expanded=false = "report"
+            - [468] AXGroup expanded=false
+              - [469] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [470] AXStaticText expanded=false = "reply"
+          - [471] AXGroup subrole=AXEmptyGroup expanded=false
+          - [472] AXButton expanded=false "upvote"
+          - [473] AXButton expanded=false "downvote"
+          - [474] AXGroup expanded=false
+            - [475] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [476] AXStaticText expanded=false = "[–]"
+            - [477] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065"
+              - [478] AXStaticText expanded=false = "MastodonParty9065"
+            - [479] AXStaticText expanded=false = "["
+            - [480] AXLink expanded=false "S" help="submitter" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+              - [481] AXStaticText expanded=false = "S"
+            - [482] AXStaticText expanded=false = "]"
+            - [483] AXStaticText expanded=false = "1 point"
+            - [484] AXGroup subrole=AXTimeGroup expanded=false "Tue Dec 22 06:59:09 2026 UTC"
+              - [485] AXStaticText expanded=false = "8 hours ago"
+            - [486] AXStaticText expanded=false = " "
+          - [487] AXGroup subrole=AXLandmarkForm expanded=false
+            - [488] AXGroup expanded=false
+              - [489] AXStaticText expanded=false = "Well you can’t really tell but my guess is they only do entry nav 2 because this is a similar architecture to the nbt evo and also there are open source repos for getting ssh on them so I don’t think that helps but you could write and email and ask for entry nav 1. if they confirm it I think that would make sense"
+          - [490] AXGroup subrole=AXApplicationGroup expanded=false
+            - [491] AXGroup expanded=false
+              - [492] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19uhuc0yugig3/"
+                - [493] AXStaticText expanded=false = "permalink"
+            - [494] AXGroup expanded=false
+              - [495] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [496] AXStaticText expanded=false = "embed"
+            - [497] AXGroup expanded=false
+              - [498] AXLink expanded=false "save" url="javascript:void(0)"
+                - [499] AXStaticText expanded=false = "save"
+            - [500] AXGroup expanded=false
+              - [501] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19uhpbfy9woyt"
+                - [502] AXStaticText expanded=false = "parent"
+            - [503] AXGroup expanded=false
+              - [504] AXLink expanded=false "edit" url="javascript:void(0)"
+                - [505] AXStaticText expanded=false = "edit"
+            - [506] AXGroup expanded=false
+              - [507] AXGroup subrole=AXLandmarkForm expanded=false
+                - [508] AXLink expanded=false "disable inbox replies" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [509] AXStaticText expanded=false = "disable inbox replies"
+            - [510] AXGroup expanded=false
+              - [511] AXGroup subrole=AXLandmarkForm expanded=false
+                - [512] AXLink expanded=false "delete" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [513] AXStaticText expanded=false = "delete"
+            - [514] AXGroup expanded=false
+              - [515] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [516] AXStaticText expanded=false = "reply"
+          - [517] AXGroup subrole=AXEmptyGroup expanded=false
+          - [518] AXButton expanded=false "upvote"
+          - [519] AXButton expanded=false "downvote"
+          - [520] AXGroup expanded=false
+            - [521] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [522] AXStaticText expanded=false = "[–]"
+            - [523] AXLink expanded=false "OwnedDiesel" url="https://old.reddit.com/user/OwnedDiesel"
+              - [524] AXStaticText expanded=false = "OwnedDiesel"
+            - [525] AXStaticText expanded=false = "1 point"
+            - [526] AXGroup subrole=AXTimeGroup expanded=false "Tue Dec 22 12:48:01 2026 UTC"
+              - [527] AXStaticText expanded=false = "2 hours ago"
+            - [528] AXStaticText expanded=false = " "
+          - [529] AXGroup subrole=AXLandmarkForm expanded=false
+            - [530] AXGroup expanded=false
+              - [531] AXStaticText expanded=false = "so I wrote a message and he told me that the SSH on EntryNav 1 is working but its open until restart only, but his tool would work for unlimited tries. So I think this seems promising, maybe he has the root credentials (which are needed for this)"
+          - [532] AXGroup subrole=AXApplicationGroup expanded=false
+            - [533] AXGroup expanded=false
+              - [534] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19ui9w7djm1cw/"
+                - [535] AXStaticText expanded=false = "permalink"
+            - [536] AXGroup expanded=false
+              - [537] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [538] AXStaticText expanded=false = "embed"
+            - [539] AXGroup expanded=false
+              - [540] AXLink expanded=false "save" url="javascript:void(0)"
+                - [541] AXStaticText expanded=false = "save"
+            - [542] AXGroup expanded=false
+              - [543] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19uhuc0yugig3"
+                - [544] AXStaticText expanded=false = "parent"
+            - [545] AXGroup expanded=false
+              - [546] AXLink expanded=false "report" url="javascript:void(0)"
+                - [547] AXStaticText expanded=false = "report"
+            - [548] AXGroup expanded=false
+              - [549] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [550] AXStaticText expanded=false = "reply"
+          - [551] AXGroup subrole=AXEmptyGroup expanded=false
+          - [552] AXButton expanded=false "upvote"
+          - [553] AXButton expanded=false "downvote"
+          - [554] AXGroup expanded=false
+            - [555] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [556] AXStaticText expanded=false = "[–]"
+            - [557] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065"
+              - [558] AXStaticText expanded=false = "MastodonParty9065"
+            - [559] AXStaticText expanded=false = "["
+            - [560] AXLink expanded=false "S" help="submitter" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+              - [561] AXStaticText expanded=false = "S"
+            - [562] AXStaticText expanded=false = "]"
+            - [563] AXStaticText expanded=false = "1 point"
+            - [564] AXGroup subrole=AXTimeGroup expanded=false "Tue Dec 22 13:04:54 2026 UTC"
+              - [565] AXStaticText expanded=false = "2 hours ago"
+            - [566] AXStaticText expanded=false = " "
+          - [567] AXGroup subrole=AXLandmarkForm expanded=false
+            - [568] AXGroup expanded=false
+              - [569] AXStaticText expanded=false = "So I know by know how to probably get root credentials . As far as I understand you need the pdsz data or what’s it’s called and you can gain access throuch them but I don’t know how exactly . I will get the examples today from someone who tested it"
+          - [570] AXGroup subrole=AXApplicationGroup expanded=false
+            - [571] AXGroup expanded=false
+              - [572] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19uianb389un9/"
+                - [573] AXStaticText expanded=false = "permalink"
+            - [574] AXGroup expanded=false
+              - [575] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [576] AXStaticText expanded=false = "embed"
+            - [577] AXGroup expanded=false
+              - [578] AXLink expanded=false "save" url="javascript:void(0)"
+                - [579] AXStaticText expanded=false = "save"
+            - [580] AXGroup expanded=false
+              - [581] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19ui9w7djm1cw"
+                - [582] AXStaticText expanded=false = "parent"
+            - [583] AXGroup expanded=false
+              - [584] AXLink expanded=false "edit" url="javascript:void(0)"
+                - [585] AXStaticText expanded=false = "edit"
+            - [586] AXGroup expanded=false
+              - [587] AXGroup subrole=AXLandmarkForm expanded=false
+                - [588] AXLink expanded=false "disable inbox replies" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [589] AXStaticText expanded=false = "disable inbox replies"
+            - [590] AXGroup expanded=false
+              - [591] AXGroup subrole=AXLandmarkForm expanded=false
+                - [592] AXLink expanded=false "delete" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [593] AXStaticText expanded=false = "delete"
+            - [594] AXGroup expanded=false
+              - [595] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [596] AXStaticText expanded=false = "reply"
+          - [597] AXGroup subrole=AXEmptyGroup expanded=false
+          - [598] AXButton expanded=false "upvote"
+          - [599] AXButton expanded=false "downvote"
+          - [600] AXGroup expanded=false
+            - [601] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [602] AXStaticText expanded=false = "[–]"
+            - [603] AXLink expanded=false "OwnedDiesel" url="https://old.reddit.com/user/OwnedDiesel"
+              - [604] AXStaticText expanded=false = "OwnedDiesel"
+            - [605] AXStaticText expanded=false = "1 point"
+            - [606] AXGroup subrole=AXTimeGroup expanded=false "Tue Dec 22 13:25:32 2026 UTC"
+              - [607] AXStaticText expanded=false = "2 hours ago"
+            - [608] AXStaticText expanded=false = " "
+          - [609] AXGroup subrole=AXLandmarkForm expanded=false
+            - [610] AXGroup expanded=false
+              - [611] AXStaticText expanded=false = "Alright let me know the results, I have the Emulator running right now with UI tweaks for CarPlay and loading a custom video for test inside it already"
+          - [612] AXGroup subrole=AXApplicationGroup expanded=false
+            - [613] AXGroup expanded=false
+              - [614] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19uibkfheukx1/"
+                - [615] AXStaticText expanded=false = "permalink"
+            - [616] AXGroup expanded=false
+              - [617] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [618] AXStaticText expanded=false = "embed"
+            - [619] AXGroup expanded=false
+              - [620] AXLink expanded=false "save" url="javascript:void(0)"
+                - [621] AXStaticText expanded=false = "save"
+            - [622] AXGroup expanded=false
+              - [623] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19uianb389un9"
+                - [624] AXStaticText expanded=false = "parent"
+            - [625] AXGroup expanded=false
+              - [626] AXLink expanded=false "report" url="javascript:void(0)"
+                - [627] AXStaticText expanded=false = "report"
+            - [628] AXGroup expanded=false
+              - [629] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [630] AXStaticText expanded=false = "reply"
+          - [631] AXGroup subrole=AXEmptyGroup expanded=false
+          - [632] AXButton expanded=false "upvote"
+          - [633] AXButton expanded=false "downvote"
+          - [634] AXGroup expanded=false
+            - [635] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [636] AXStaticText expanded=false = "[–]"
+            - [637] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065"
+              - [638] AXStaticText expanded=false = "MastodonParty9065"
+            - [639] AXStaticText expanded=false = "["
+            - [640] AXLink expanded=false "S" help="submitter" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+              - [641] AXStaticText expanded=false = "S"
+            - [642] AXStaticText expanded=false = "]"
+            - [643] AXStaticText expanded=false = "1 point"
+            - [644] AXGroup subrole=AXTimeGroup expanded=false "Tue Dec 22 13:36:22 2026 UTC"
+              - [645] AXStaticText expanded=false = "2 hours ago"
+            - [646] AXStaticText expanded=false = " "
+          - [647] AXGroup subrole=AXLandmarkForm expanded=false
+            - [648] AXGroup expanded=false
+              - [649] AXStaticText expanded=false = "Can you dm me the files . I will open source everything when ready probably"
+          - [650] AXGroup subrole=AXApplicationGroup expanded=false
+            - [651] AXGroup expanded=false
+              - [652] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19uic1u8h69np/"
+                - [653] AXStaticText expanded=false = "permalink"
+            - [654] AXGroup expanded=false
+              - [655] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [656] AXStaticText expanded=false = "embed"
+            - [657] AXGroup expanded=false
+              - [658] AXLink expanded=false "save" url="javascript:void(0)"
+                - [659] AXStaticText expanded=false = "save"
+            - [660] AXGroup expanded=false
+              - [661] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19uibkfheukx1"
+                - [662] AXStaticText expanded=false = "parent"
+            - [663] AXGroup expanded=false
+              - [664] AXLink expanded=false "edit" url="javascript:void(0)"
+                - [665] AXStaticText expanded=false = "edit"
+            - [666] AXGroup expanded=false
+              - [667] AXGroup subrole=AXLandmarkForm expanded=false
+                - [668] AXLink expanded=false "disable inbox replies" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [669] AXStaticText expanded=false = "disable inbox replies"
+            - [670] AXGroup expanded=false
+              - [671] AXGroup subrole=AXLandmarkForm expanded=false
+                - [672] AXLink expanded=false "delete" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [673] AXStaticText expanded=false = "delete"
+            - [674] AXGroup expanded=false
+              - [675] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [676] AXStaticText expanded=false = "reply"
+          - [677] AXGroup subrole=AXEmptyGroup expanded=false
+          - [678] AXButton expanded=false "upvote"
+          - [679] AXButton expanded=false "downvote"
+          - [680] AXGroup expanded=false
+            - [681] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [682] AXStaticText expanded=false = "[–]"
+            - [683] AXLink expanded=false "ClassicLawReader" url="https://old.reddit.com/user/ClassicLawReader"
+              - [684] AXStaticText expanded=false = "ClassicLawReader"
+            - [685] AXStaticText expanded=false = "1 point"
+            - [686] AXGroup subrole=AXTimeGroup expanded=false "Tue Dec 22 14:21:15 2026 UTC"
+              - [687] AXStaticText expanded=false = "1 hour ago"
+            - [688] AXGroup subrole=AXTimeGroup expanded=false "last edited 1 hour ago"
+              - [689] AXStaticText expanded=false = "*"
+            - [690] AXStaticText expanded=false = " "
+          - [691] AXGroup subrole=AXLandmarkForm expanded=false
+            - [692] AXGroup expanded=false
+              - [693] AXStaticText expanded=false = "DES crypt hash of the password is"
+            - [694] AXGroup expanded=false
+              - [695] AXStaticText expanded=false = "[REDACTED-ROOT-HASH]"
+            - [696] AXGroup expanded=false
+              - [697] AXStaticText expanded=false = "This is needs to be decrypted with hashcat (depending on the GPU used, it can take 50days + or renting a GPU server 2-4 hours and $400) and you get the password for login. Username is root. I got this from psdzdata for entrynav1."
+            - [698] AXGroup expanded=false
+              - [699] AXStaticText expanded=false = "SSH is already open on Entrynav1, but you can only access it thru the HU USB port with one of only these two USB-Ethernet adapters: D-Link DUB-E100 or ASIX AX88772B"
+          - [700] AXGroup subrole=AXApplicationGroup expanded=false
+            - [701] AXGroup expanded=false
+              - [702] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19uie1wkfxkyq/"
+                - [703] AXStaticText expanded=false = "permalink"
+            - [704] AXGroup expanded=false
+              - [705] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [706] AXStaticText expanded=false = "embed"
+            - [707] AXGroup expanded=false
+              - [708] AXLink expanded=false "save" url="javascript:void(0)"
+                - [709] AXStaticText expanded=false = "save"
+            - [710] AXGroup expanded=false
+              - [711] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19uic1u8h69np"
+                - [712] AXStaticText expanded=false = "parent"
+            - [713] AXGroup expanded=false
+              - [714] AXLink expanded=false "report" url="javascript:void(0)"
+                - [715] AXStaticText expanded=false = "report"
+            - [716] AXGroup expanded=false
+              - [717] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [718] AXStaticText expanded=false = "reply"
+          - [719] AXGroup subrole=AXEmptyGroup expanded=false
+          - [720] AXGroup subrole=AXEmptyGroup expanded=false
+          - [721] AXGroup subrole=AXEmptyGroup expanded=false
+          - [722] AXGroup subrole=AXEmptyGroup expanded=false
+          - [723] AXGroup subrole=AXEmptyGroup expanded=false
+          - [724] AXGroup subrole=AXEmptyGroup expanded=false
+          - [725] AXGroup subrole=AXEmptyGroup expanded=false
+          - [726] AXGroup subrole=AXEmptyGroup expanded=false
+          - [727] AXGroup subrole=AXEmptyGroup expanded=false
+          - [728] AXGroup subrole=AXEmptyGroup expanded=false
+          - [729] AXGroup subrole=AXEmptyGroup expanded=false
+          - [730] AXGroup subrole=AXEmptyGroup expanded=false
+          - [731] AXGroup subrole=AXEmptyGroup expanded=false
+          - [732] AXGroup subrole=AXEmptyGroup expanded=false
+          - [733] AXGroup subrole=AXEmptyGroup expanded=false
+          - [734] AXGroup subrole=AXEmptyGroup expanded=false
+          - [735] AXButton expanded=false "upvote"
+          - [736] AXButton expanded=false "downvote"
+          - [737] AXGroup expanded=false
+            - [738] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [739] AXStaticText expanded=false = "[–]"
+            - [740] AXLink expanded=false "NIDGE11" url="https://old.reddit.com/user/NIDGE11"
+              - [741] AXStaticText expanded=false = "NIDGE11"
+            - [742] AXStaticText expanded=false = "2 points"
+            - [743] AXGroup subrole=AXTimeGroup expanded=false "Sun Dec 20 23:23:29 2026 UTC"
+              - [744] AXStaticText expanded=false = "1 day ago"
+            - [745] AXStaticText expanded=false = " "
+          - [746] AXGroup subrole=AXLandmarkForm expanded=false
+            - [747] AXGroup expanded=false
+              - [748] AXStaticText expanded=false = "2018 is quite late for a ENTRY NAV maps. It shouldn\'t have the MFI I2C chip if it is an OG entrynav system you can use a file either way so that is not a blocker."
+            - [749] AXGroup expanded=false
+              - [750] AXStaticText expanded=false = "As for getting SSH into the system its not well documented as I could find I also wanted to do this for my car."
+            - [751] AXGroup expanded=false
+              - [752] AXStaticText expanded=false = "I\'d recommend getting your hands on PSdZData for the binary research. Also run and verify on QEMU rather than on your car....."
+          - [753] AXGroup subrole=AXApplicationGroup expanded=false
+            - [754] AXGroup expanded=false
+              - [755] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19ufhs5xilye8/"
+                - [756] AXStaticText expanded=false = "permalink"
+            - [757] AXGroup expanded=false
+              - [758] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [759] AXStaticText expanded=false = "embed"
+            - [760] AXGroup expanded=false
+              - [761] AXLink expanded=false "save" url="javascript:void(0)"
+                - [762] AXStaticText expanded=false = "save"
+            - [763] AXGroup expanded=false
+              - [764] AXLink expanded=false "report" url="javascript:void(0)"
+                - [765] AXStaticText expanded=false = "report"
+            - [766] AXGroup expanded=false
+              - [767] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [768] AXStaticText expanded=false = "reply"
+          - [769] AXGroup subrole=AXEmptyGroup expanded=false
+          - [770] AXButton expanded=false "upvote"
+          - [771] AXButton expanded=false "downvote"
+          - [772] AXGroup expanded=false
+            - [773] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [774] AXStaticText expanded=false = "[–]"
+            - [775] AXLink expanded=false "Cosmic_Raymond" url="https://old.reddit.com/user/Cosmic_Raymond"
+              - [776] AXStaticText expanded=false = "Cosmic_Raymond"
+            - [777] AXStaticText expanded=false = "1 point"
+            - [778] AXGroup subrole=AXTimeGroup expanded=false "Mon Dec 21 09:18:05 2026 UTC"
+              - [779] AXStaticText expanded=false = "1 day ago"
+            - [780] AXStaticText expanded=false = " "
+          - [781] AXGroup subrole=AXLandmarkForm expanded=false
+            - [782] AXGroup expanded=false
+              - [783] AXStaticText expanded=false = "If you have some QEMU tricks to share for emulating these kind of automotive system do not hesitate to share them"
+          - [784] AXGroup subrole=AXApplicationGroup expanded=false
+            - [785] AXGroup expanded=false
+              - [786] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19ug8awmdrkv4/"
+                - [787] AXStaticText expanded=false = "permalink"
+            - [788] AXGroup expanded=false
+              - [789] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [790] AXStaticText expanded=false = "embed"
+            - [791] AXGroup expanded=false
+              - [792] AXLink expanded=false "save" url="javascript:void(0)"
+                - [793] AXStaticText expanded=false = "save"
+            - [794] AXGroup expanded=false
+              - [795] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19ufhs5xilye8"
+                - [796] AXStaticText expanded=false = "parent"
+            - [797] AXGroup expanded=false
+              - [798] AXLink expanded=false "report" url="javascript:void(0)"
+                - [799] AXStaticText expanded=false = "report"
+            - [800] AXGroup expanded=false
+              - [801] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [802] AXStaticText expanded=false = "reply"
+          - [803] AXGroup subrole=AXEmptyGroup expanded=false
+          - [804] AXButton expanded=false "upvote"
+          - [805] AXButton expanded=false "downvote"
+          - [806] AXGroup expanded=false
+            - [807] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [808] AXStaticText expanded=false = "[–]"
+            - [809] AXLink expanded=false "NIDGE11" url="https://old.reddit.com/user/NIDGE11"
+              - [810] AXStaticText expanded=false = "NIDGE11"
+            - [811] AXStaticText expanded=false = "1 point"
+            - [812] AXGroup subrole=AXTimeGroup expanded=false "Mon Dec 21 11:05:43 2026 UTC"
+              - [813] AXStaticText expanded=false = "1 day ago"
+            - [814] AXStaticText expanded=false = " "
+          - [815] AXGroup subrole=AXLandmarkForm expanded=false
+            - [816] AXGroup expanded=false
+              - [817] AXStaticText expanded=false = "Nothing past what a single google search will get you, Sorry about that!"
+          - [818] AXGroup subrole=AXApplicationGroup expanded=false
+            - [819] AXGroup expanded=false
+              - [820] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19ugd3qotiueb/"
+                - [821] AXStaticText expanded=false = "permalink"
+            - [822] AXGroup expanded=false
+              - [823] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [824] AXStaticText expanded=false = "embed"
+            - [825] AXGroup expanded=false
+              - [826] AXLink expanded=false "save" url="javascript:void(0)"
+                - [827] AXStaticText expanded=false = "save"
+            - [828] AXGroup expanded=false
+              - [829] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19ug8awmdrkv4"
+                - [830] AXStaticText expanded=false = "parent"
+            - [831] AXGroup expanded=false
+              - [832] AXLink expanded=false "report" url="javascript:void(0)"
+                - [833] AXStaticText expanded=false = "report"
+            - [834] AXGroup expanded=false
+              - [835] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [836] AXStaticText expanded=false = "reply"
+          - [837] AXGroup subrole=AXEmptyGroup expanded=false
+          - [838] AXGroup subrole=AXEmptyGroup expanded=false
+          - [839] AXGroup subrole=AXEmptyGroup expanded=false
+          - [840] AXGroup subrole=AXEmptyGroup expanded=false
+          - [841] AXGroup subrole=AXEmptyGroup expanded=false
+          - [842] AXGroup subrole=AXEmptyGroup expanded=false
+          - [843] AXButton expanded=false "upvote"
+          - [844] AXButton expanded=false "downvote"
+          - [845] AXGroup expanded=false
+            - [846] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [847] AXStaticText expanded=false = "[–]"
+            - [848] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065"
+              - [849] AXStaticText expanded=false = "MastodonParty9065"
+            - [850] AXStaticText expanded=false = "["
+            - [851] AXLink expanded=false "S" help="submitter" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+              - [852] AXStaticText expanded=false = "S"
+            - [853] AXStaticText expanded=false = "]"
+            - [854] AXStaticText expanded=false = "1 point"
+            - [855] AXGroup subrole=AXTimeGroup expanded=false "Sun Dec 20 23:54:12 2026 UTC"
+              - [856] AXStaticText expanded=false = "1 day ago"
+            - [857] AXStaticText expanded=false = " "
+          - [858] AXGroup subrole=AXLandmarkForm expanded=false
+            - [859] AXGroup expanded=false
+              - [860] AXStaticText expanded=false = "I didn’t use my car as for now. I got someone that says he has reverse engineered the system completely and is willing to give me the files. We’ll see what this brings but I apreciate the input"
+          - [861] AXGroup subrole=AXApplicationGroup expanded=false
+            - [862] AXGroup expanded=false
+              - [863] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19ufj5h403jvm/"
+                - [864] AXStaticText expanded=false = "permalink"
+            - [865] AXGroup expanded=false
+              - [866] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [867] AXStaticText expanded=false = "embed"
+            - [868] AXGroup expanded=false
+              - [869] AXLink expanded=false "save" url="javascript:void(0)"
+                - [870] AXStaticText expanded=false = "save"
+            - [871] AXGroup expanded=false
+              - [872] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19ufhs5xilye8"
+                - [873] AXStaticText expanded=false = "parent"
+            - [874] AXGroup expanded=false
+              - [875] AXLink expanded=false "edit" url="javascript:void(0)"
+                - [876] AXStaticText expanded=false = "edit"
+            - [877] AXGroup expanded=false
+              - [878] AXGroup subrole=AXLandmarkForm expanded=false
+                - [879] AXLink expanded=false "disable inbox replies" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [880] AXStaticText expanded=false = "disable inbox replies"
+            - [881] AXGroup expanded=false
+              - [882] AXGroup subrole=AXLandmarkForm expanded=false
+                - [883] AXLink expanded=false "delete" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [884] AXStaticText expanded=false = "delete"
+            - [885] AXGroup expanded=false
+              - [886] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [887] AXStaticText expanded=false = "reply"
+          - [888] AXGroup subrole=AXEmptyGroup expanded=false
+          - [889] AXButton expanded=false "upvote"
+          - [890] AXButton expanded=false "downvote"
+          - [891] AXGroup expanded=false
+            - [892] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [893] AXStaticText expanded=false = "[–]"
+            - [894] AXLink expanded=false "NIDGE11" url="https://old.reddit.com/user/NIDGE11"
+              - [895] AXStaticText expanded=false = "NIDGE11"
+            - [896] AXStaticText expanded=false = "1 point"
+            - [897] AXGroup subrole=AXTimeGroup expanded=false "Sun Dec 20 23:56:51 2026 UTC"
+              - [898] AXStaticText expanded=false = "1 day ago"
+            - [899] AXStaticText expanded=false = " "
+          - [900] AXGroup subrole=AXLandmarkForm expanded=false
+            - [901] AXGroup expanded=false
+              - [902] AXStaticText expanded=false = "Lmk how you get on I am interested"
+          - [903] AXGroup subrole=AXApplicationGroup expanded=false
+            - [904] AXGroup expanded=false
+              - [905] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19ufj9qbawktc/"
+                - [906] AXStaticText expanded=false = "permalink"
+            - [907] AXGroup expanded=false
+              - [908] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [909] AXStaticText expanded=false = "embed"
+            - [910] AXGroup expanded=false
+              - [911] AXLink expanded=false "save" url="javascript:void(0)"
+                - [912] AXStaticText expanded=false = "save"
+            - [913] AXGroup expanded=false
+              - [914] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19ufj5h403jvm"
+                - [915] AXStaticText expanded=false = "parent"
+            - [916] AXGroup expanded=false
+              - [917] AXLink expanded=false "report" url="javascript:void(0)"
+                - [918] AXStaticText expanded=false = "report"
+            - [919] AXGroup expanded=false
+              - [920] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [921] AXStaticText expanded=false = "reply"
+          - [922] AXGroup subrole=AXEmptyGroup expanded=false
+          - [923] AXGroup subrole=AXEmptyGroup expanded=false
+          - [924] AXGroup subrole=AXEmptyGroup expanded=false
+          - [925] AXGroup subrole=AXEmptyGroup expanded=false
+          - [926] AXGroup subrole=AXEmptyGroup expanded=false
+          - [927] AXGroup subrole=AXEmptyGroup expanded=false
+          - [928] AXGroup subrole=AXEmptyGroup expanded=false
+          - [929] AXGroup subrole=AXEmptyGroup expanded=false
+          - [930] AXButton expanded=false "upvote"
+          - [931] AXButton expanded=false "downvote"
+          - [932] AXGroup expanded=false
+            - [933] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [934] AXStaticText expanded=false = "[–]"
+            - [935] AXLink expanded=false "Cosmic_Raymond" url="https://old.reddit.com/user/Cosmic_Raymond"
+              - [936] AXStaticText expanded=false = "Cosmic_Raymond"
+            - [937] AXStaticText expanded=false = "1 point"
+            - [938] AXGroup subrole=AXTimeGroup expanded=false "Sun Dec 20 21:45:15 2026 UTC"
+              - [939] AXStaticText expanded=false = "1 day ago"
+            - [940] AXStaticText expanded=false = " "
+          - [941] AXGroup subrole=AXLandmarkForm expanded=false
+            - [942] AXGroup expanded=false
+              - [943] AXStaticText expanded=false = "Is carplay even available on them as an option?"
+          - [944] AXGroup subrole=AXApplicationGroup expanded=false
+            - [945] AXGroup expanded=false
+              - [946] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19ufdefi8sns3/"
+                - [947] AXStaticText expanded=false = "permalink"
+            - [948] AXGroup expanded=false
+              - [949] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [950] AXStaticText expanded=false = "embed"
+            - [951] AXGroup expanded=false
+              - [952] AXLink expanded=false "save" url="javascript:void(0)"
+                - [953] AXStaticText expanded=false = "save"
+            - [954] AXGroup expanded=false
+              - [955] AXLink expanded=false "report" url="javascript:void(0)"
+                - [956] AXStaticText expanded=false = "report"
+            - [957] AXGroup expanded=false
+              - [958] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [959] AXStaticText expanded=false = "reply"
+          - [960] AXGroup subrole=AXEmptyGroup expanded=false
+          - [961] AXButton expanded=false "upvote"
+          - [962] AXButton expanded=false "downvote"
+          - [963] AXGroup expanded=false
+            - [964] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [965] AXStaticText expanded=false = "[–]"
+            - [966] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065"
+              - [967] AXStaticText expanded=false = "MastodonParty9065"
+            - [968] AXStaticText expanded=false = "["
+            - [969] AXLink expanded=false "S" help="submitter" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+              - [970] AXStaticText expanded=false = "S"
+            - [971] AXStaticText expanded=false = "]"
+            - [972] AXStaticText expanded=false = "1 point"
+            - [973] AXGroup subrole=AXTimeGroup expanded=false "Sun Dec 20 23:11:55 2026 UTC"
+              - [974] AXStaticText expanded=false = "1 day ago"
+            - [975] AXStaticText expanded=false = " "
+          - [976] AXGroup subrole=AXLandmarkForm expanded=false
+            - [977] AXGroup expanded=false
+              - [978] AXStaticText expanded=false = "No it’s not and one of the big problems are related to that. Actually there is the apple mfi fitted to them but for example no WiFi antenna. The reason they were no available with CarPlay makes it way more difficult as you need to find every port , uart connection and so on on your own."
+          - [979] AXGroup subrole=AXApplicationGroup expanded=false
+            - [980] AXGroup expanded=false
+              - [981] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19ufh9l7b7n1d/"
+                - [982] AXStaticText expanded=false = "permalink"
+            - [983] AXGroup expanded=false
+              - [984] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [985] AXStaticText expanded=false = "embed"
+            - [986] AXGroup expanded=false
+              - [987] AXLink expanded=false "save" url="javascript:void(0)"
+                - [988] AXStaticText expanded=false = "save"
+            - [989] AXGroup expanded=false
+              - [990] AXLink expanded=false "parent" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#19ufdefi8sns3"
+                - [991] AXStaticText expanded=false = "parent"
+            - [992] AXGroup expanded=false
+              - [993] AXLink expanded=false "edit" url="javascript:void(0)"
+                - [994] AXStaticText expanded=false = "edit"
+            - [995] AXGroup expanded=false
+              - [996] AXGroup subrole=AXLandmarkForm expanded=false
+                - [997] AXLink expanded=false "disable inbox replies" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [998] AXStaticText expanded=false = "disable inbox replies"
+            - [999] AXGroup expanded=false
+              - [1000] AXGroup subrole=AXLandmarkForm expanded=false
+                - [1001] AXLink expanded=false "delete" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+                  - [1002] AXStaticText expanded=false = "delete"
+            - [1003] AXGroup expanded=false
+              - [1004] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [1005] AXStaticText expanded=false = "reply"
+          - [1006] AXGroup subrole=AXEmptyGroup expanded=false
+          - [1007] AXGroup subrole=AXEmptyGroup expanded=false
+          - [1008] AXGroup subrole=AXEmptyGroup expanded=false
+          - [1009] AXGroup subrole=AXEmptyGroup expanded=false
+          - [1010] AXGroup subrole=AXEmptyGroup expanded=false
+        - [1011] AXGroup subrole=AXApplicationGroup expanded=false
+          - [1012] AXGroup expanded=false = "about"
+            - [1013] AXStaticText expanded=false = "about"
+          - [1014] AXGroup expanded=false
+            - [1015] AXLink expanded=false "blog" url="https://redditblog.com/"
+              - [1016] AXStaticText expanded=false = "blog"
+          - [1017] AXGroup expanded=false
+            - [1018] AXLink expanded=false "about" url="https://www.redditinc.com/"
+              - [1019] AXStaticText expanded=false = "about"
+          - [1020] AXGroup expanded=false
+            - [1021] AXLink expanded=false "advertising" url="https://www.redditinc.com/advertising"
+              - [1022] AXStaticText expanded=false = "advertising"
+          - [1023] AXGroup expanded=false
+            - [1024] AXLink expanded=false "careers" url="https://www.redditinc.com/careers"
+              - [1025] AXStaticText expanded=false = "careers"
+        - [1026] AXGroup subrole=AXApplicationGroup expanded=false
+          - [1027] AXGroup expanded=false = "help"
+            - [1028] AXStaticText expanded=false = "help"
+          - [1029] AXGroup expanded=false
+            - [1030] AXLink expanded=false "site rules" url="https://old.reddit.com/rules/"
+              - [1031] AXStaticText expanded=false = "site rules"
+          - [1032] AXGroup expanded=false
+            - [1033] AXLink expanded=false "Reddit help center" url="https://www.reddithelp.com/"
+              - [1034] AXStaticText expanded=false = "Reddit help center"
+          - [1035] AXGroup expanded=false
+            - [1036] AXLink expanded=false "reddiquette" url="https://old.reddit.com/wiki/reddiquette/"
+              - [1037] AXStaticText expanded=false = "reddiquette"
+          - [1038] AXGroup expanded=false
+            - [1039] AXLink expanded=false "mod guidelines" url="https://old.reddit.com/help/healthycommunities/"
+              - [1040] AXStaticText expanded=false = "mod guidelines"
+          - [1041] AXGroup expanded=false
+            - [1042] AXLink expanded=false "contact us" url="https://old.reddit.com/contact/"
+              - [1043] AXStaticText expanded=false = "contact us"
+        - [1044] AXGroup subrole=AXApplicationGroup expanded=false
+          - [1045] AXGroup expanded=false = "apps & tools"
+            - [1046] AXStaticText expanded=false = "apps & tools"
+          - [1047] AXGroup expanded=false
+            - [1048] AXLink expanded=false "Reddit for iPhone" url="https://itunes.apple.com/us/app/reddit-the-official-app/id1064216828?mt=8"
+              - [1049] AXStaticText expanded=false = "Reddit for iPhone"
+          - [1050] AXGroup expanded=false
+            - [1051] AXLink expanded=false "Reddit for Android" url="https://play.google.com/store/apps/details?id=com.reddit.frontpage"
+              - [1052] AXStaticText expanded=false = "Reddit for Android"
+          - [1053] AXGroup expanded=false
+            - [1054] AXLink expanded=false "mobile website" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new#"
+              - [1055] AXStaticText expanded=false = "mobile website"
+        - [1056] AXGroup subrole=AXApplicationGroup expanded=false
+          - [1057] AXGroup expanded=false = "<3"
+            - [1058] AXStaticText expanded=false = "<3"
+          - [1059] AXGroup expanded=false
+            - [1060] AXLink expanded=false "reddit premium" url="https://old.reddit.com/premium/"
+              - [1061] AXStaticText expanded=false = "reddit premium"
+        - [1062] AXGroup expanded=false
+          - [1063] AXStaticText expanded=false = "Use of this site constitutes acceptance of our "
+          - [1064] AXLink expanded=false "User Agreement" url="https://old.reddit.com/help/useragreement"
+            - [1065] AXStaticText expanded=false = "User Agreement"
+          - [1066] AXStaticText expanded=false = " and "
+          - [1067] AXLink expanded=false "Privacy Policy" url="https://old.reddit.com/help/privacypolicy"
+            - [1068] AXStaticText expanded=false = "Privacy Policy"
+          - [1069] AXStaticText expanded=false = ". © 2026 reddit inc. All rights reserved."
+        - [1070] AXGroup expanded=false
+          - [1071] AXStaticText expanded=false = "REDDIT and the ALIEN Logo are registered trademarks of reddit inc."
+        - [1072] AXGroup expanded=false
+          - [1073] AXStaticText expanded=false = "π"
+          - [1074] AXStaticText expanded=false = " "
+      - [1075] AXScrollBar expanded=false = "0"
+  - [1076] AXToolbar
+    - [1077] AXButton "Seitenleiste einblenden"
+    - [1078] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [1079] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [1080] AXButton "AdGuard for Safari"
+    - [1081] AXButton "Seitenmenü"
+    - [1082] AXButton "Seite zur Leseliste hinzufügen"
+    - [1083] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/?sort=new" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [1084] AXButton "Übersetzung verfügbar"
+    - [1085] AXButton "Diese Seite neu laden"
+    - [1086] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [1087] AXButton "hinzufügen" help="Neuer Tab"
+    - [1088] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 6 Tabs, 3 fixierte Tabs"
+    - [1089] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [1090] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1091] AXRadioButton subrole=AXTabButton valueWritable=false "Startseite" = "0" actions=["Tab schließen"]
+      - [1092] AXButton "Tab schließen" description="Schließen"
+      - AXImage "Favorit"
+    - [1093] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [1094] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [1095] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [1096] AXRadioButton subrole=AXTabButton valueWritable=false "BMW EntryNav 1 CarPlay : hardwarehacking" = "1" actions=["Tab schließen"]
+      - [1097] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+  - [1098] AXButton subrole=AXCloseButton
+  - [1099] AXButton subrole=AXFullScreenButton help="mit dieser Taste wird auch das Fenster vergrößert" actions=["ZoomWindow"]
+  - [1100] AXButton subrole=AXMinimizeButton
+- [1101] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [1102] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [1103] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [1104] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [1105] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [1106] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [1107] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [1108] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [1109] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [1110] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [1111] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

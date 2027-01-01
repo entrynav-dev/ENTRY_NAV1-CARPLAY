@@ -1,0 +1,169 @@
+Debug-mode switching - static verification on 130.026.001 assets
+Generated: 2026-12-28T22:45:59Z UTC
+Scope: static analysis only; no car test and no debug-mode activation performed.
+No passwords, private keys or VINs are included.
+
+=== 1. debug_mode_manager binary, symlink and FIS permissions ===
+85d94a165fa624a454a3de3e322c904ba3724e4cfba3a977825c4035ba609fc4  extract/evfs_root/1608752697/ev_fs/bin/debug_mode_manager-3.9.0
+lrwxr-xr-x@ 1 $USER  staff     24 Dec 28 16:18 extract/evfs_root/1608752697/ev_fs/bin/debug_mode_manager -> debug_mode_manager-3.9.0
+-rw-r--r--@ 1 $USER  staff  29052 Dec 28 16:18 extract/evfs_root/1608752697/ev_fs/bin/debug_mode_manager-3.9.0
+extract/evfs_root/1608752697/ev_fs/bin/debug_mode_manager-3.9.0: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 3.1.10, BuildID[sha1]=830a07aefe4f68ad864bff215ca41ec23f53c3ba, stripped
+<FisFileData gid="2002" mode="104750" uid="0"><Path>/bin/debug_mode_manager-3.9.0</Path><Hash>S/Yw3t6axSxIwBGR9B7DmA==</Hash></FisFileData>
+
+=== 2. Boot unit fw-debug-mode.service and enablement ===
+--- unit content
+[Unit]
+Description=Firewall debug mode manager
+Requires=sync-overlay-fs.target var.mount
+After=sync-overlay-fs.target var.mount
+After=firewall-debug.service firewall-field-hyb.service firewall-field.service
+
+[Service]
+LimitCORE=infinity
+Type=oneshot
+ExecStart=/bin/debug_mode_manager automatic
+RemainAfterExit=true
+--- symlink
+lrwxr-xr-x@ 1 $USER  staff  24 Dec 28 16:18 extract/evfs_root/1608752697/ev_fs/lib/systemd/system/multi-user.target.wants/fw-debug-mode.service -> ../fw-debug-mode.service
+--- sshd unit enablement (field mode removes it at runtime)
+lrwxr-xr-x@ 1 $USER  staff  15 Dec 28 16:18 extract/evfs_root/1608752697/ev_fs/lib/systemd/system/multi-user.target.wants/sshd.service -> ../sshd.service
+
+=== 3. Accounts and group membership (passwd/group, no shadow) ===
+root:x:0:0:root:/root:/bin/sh
+nav:x:1000:1000:Navigation (HB) domain user:/home/nav:/sbin/nologin
+udsdiag:x:2002:2002:UDS Diagnosis domain user:/:/sbin/nologin
+hmi:x:2004:2004:HMI domain user:/home/hmi:/sbin/nologin
+speech:x:2008:2008:Speech domain user:/:/sbin/nologin
+logging:x:2009:2009:DLT Logging domain user:/:/sbin/nologin
+hbcom:x:2013:2013:Connectivity (HB) and HBSHARE domain user:/home/hbcom:/sbin/nologin
+media:x:2017:2017:Multimedia domain user:/home/media:/sbin/nologin
+nav:x:1000:hbcom,udsdiag
+udsdiag:x:2002:hbcom
+vmost:x:2003:hmi,coding,udsdiag,pia,lifecycl,nav
+hmi:x:2004:udsdiag
+speech:x:2008:nav
+logging:x:2009:logging,udsdiag
+hbcom:x:2013:nav,browser,udsdiag
+media:x:2017:speech,pia,nav
+
+=== 4. Services running as hbcom or udsdiag (unit User=; svkmanager has CRLF in extracted unit) ===
+HBAudioProcess.service       User=hbcom    Exec=/opt/hbshare/bin/AudioProcess --tp=/opt/hbshare/etc/AudioProcess.hbtc --bp=/var/opt --trc-dlt --trc-
+HBCarPia.service             User=hbcom    Exec=/opt/hbshare/bin/CarPia --tp=/opt/hbshare/etc/CarPia.hbtc --trc-dlt --trc-dlt-appid=HADQ -OOMM_CODEP
+HBConnectivity.service       User=hbcom    Exec=/opt/conn/Connectivity/ConnStarter --tp=/opt/conn/Connectivity/EntryNav_ConnStarter.hbtc --bp=/var/o
+HBDmsServerADDR.service      User=hbcom    Exec=/opt/conn/Connectivity/dmsserver dmsconfig_addr --confdir=/opt/conn/Connectivity/ --mapDms.DSYSOnOff
+HBDmsServerPIM.service       User=hbcom    Exec=/opt/conn/Connectivity/dmsserver dmsconfig_mobileoffice --confdir=/opt/conn/Connectivity/ --mapDms.D
+HBEngineeringServerApp.service User=hbcom    Exec=/opt/hbshare/bin/EngineeringServerApp --trc-dlt --trc-dlt-appid=HADG
+HBEngineeringWrapper.service User=hbcom    Exec=/opt/hbshare/bin/EngineeringWrapper --tp=/opt/hbshare/etc/EngineeringWrapper.hbtc --trc-dlt --trc-dl
+HBErrormemoryAdapter.service User=hbcom    Exec=/opt/hbshare/bin/ErrormemoryAdapter --tp=/opt/hbshare/etc/ErrormemoryAdapter.hbtc --trc-dlt --trc-dl
+HBMediadetectorAdapter.service User=hbcom    Exec=/opt/hbshare/bin/MediadetectorAdapter --tp=/opt/hbshare/etc/MediadetectorAdapter.hbtc --trc-dlt --tr
+HBMost.service               User=hbcom    Exec=/opt/hbshare/bin/harmanmost --poweron=true --devmode=client --tp=/opt/hbshare/etc/harmanmost.hbtc --
+HBPersistency.service        User=hbcom    Exec=/opt/hbshare/bin/Persistency --persstate=R --persfscommit=Y --tp=/opt/hbshare/etc/Persistency.hbtc -
+HBPersistencyAdapter.service User=hbcom    Exec=/opt/hbshare/bin/PersistencyAdapter --tp=/opt/hbshare/etc/PersistencyAdapter.hbtc --trc-dlt --trc-dl
+HBSySetSvr.service           User=hbcom    Exec=/opt/hbshare/bin/SystemsettingsAdapter --tp=/opt/hbshare/etc/SystemsettingsAdapter.hbtc --trc-dlt --
+HBTraceServer.service        User=hbcom    Exec=/opt/hbshare/bin/dev-mv2trace -f -l -c 10
+demdbusserver.service        User=udsdiag  Exec=/usr/bin/demdbusserver
+logistics-manager.service    User=udsdiag  Exec=/usr/bin/logistics-manager
+vmostcdcfb.service           User=udsdiag  Exec=/usr/bin/vmostcdcfb
+svkmanager.service           User=udsdiag  Exec=/usr/bin/SVKManager
+Hardening check: all 18 hbcom/udsdiag units set User= only; no NoNewPrivileges=,
+SupplementaryGroups=, Group= or RestrictSUIDSGID= override was found.
+
+=== 5. Enabled HB*/svkmanager units in multi-user.target.wants ===
+HBCarPia.service
+HBEngineeringServerApp.service
+HBEngineeringWrapper.service
+HBErrormemoryAdapter.service
+HBMediadetectorAdapter.service
+HBPersistency.service
+HBPersistencyAdapter.service
+HBSySetSvr.service
+HBTraceServer.service
+svkmanager.service
+
+=== 6. Callers of debug_mode_manager in EVFS binaries/units ===
+usr/bin/vmostcdcfb
+lib/systemd/system/fw-debug-mode.service
+Note: /opt/hbshare/bin/HB* binaries are not present in this EVFS extract, so no
+statement is made about references inside those binaries. No other EVFS binary
+or unit references debug_mode_manager.
+=== 7. Debug manager strings (start/automatic/status and mode messages) ===
+/var/opt/firewall/switch
+Debug mode manager switch file name:
+Usage: debug_mode_manager.sh <command>
+Unexpected firewall switch size
+Cannot open firewall switch
+Firewall switch key:
+Can't open firewall switch file:
+Firewall switch filename is NULL
+Removing sshd service link
+Stopping sshd daemon
+start
+Debug mode manager called with start flag
+Cannot switch to debug mode
+stop
+Debug mode manager called with stop flag
+Cannot switch to field mode
+Debug mode manager called with status flag
+automatic
+Debug mode manager called with automatic flag
+Field flag asserts debug mode
+Field flag asserts field mode
+Cannot read field flag status - fallback to default mode
+Cannot switch to default mode
+Debug mode manager called with unknown flag
+debug_mode_manager-3.9.0.debug
+
+=== 8. Debug firewall: chains and interface rules ===
+74:-A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN,RST,ACK SYN -j synflood-hsfz
+84:-A INPUT -i eth0 -p tcp -m tcp --dport 3806 -j ACCEPT
+85:-A INPUT -i eth0 -p tcp -m tcp --dport 3804 -j ACCEPT
+86:-A INPUT -i eth0 -p udp -m udp --dport 3804 -j ACCEPT
+93:-A INPUT -i eth0 -j debug-input-hsfz
+94:-A INPUT -i usbDLink0 -j debug-input-debug
+126:-A debug-input-debug -p tcp -m tcp --dport 22 -j ACCEPT
+127:-A debug-input-debug -p tcp -m tcp --dport 3333 -j ACCEPT
+128:-A debug-input-debug -p tcp -m tcp --dport 1038 -j ACCEPT
+129:-A debug-input-debug -p tcp -m tcp --dport 20000 -j ACCEPT
+130:-A debug-input-debug -p tcp -m tcp --dport 20002 -j ACCEPT
+131:-A debug-input-debug -p tcp -m tcp --dport 8888 -j ACCEPT
+132:-A debug-input-debug -p tcp -m tcp --dport 4004 -j ACCEPT
+133:-A debug-input-debug -p tcp -m tcp --dport 3490 -j ACCEPT
+134:-A debug-input-debug -p udp -m udp --dport 47111 -j ACCEPT
+135:-A debug-input-debug -p tcp -m tcp --dport 65200 -j ACCEPT
+136:-A debug-input-debug -p tcp -m tcp --dport 3806 -j ACCEPT
+137:-A debug-input-debug -p tcp -m tcp --dport 3804 -j ACCEPT
+138:-A debug-input-debug -p udp -m udp --dport 3804 -j ACCEPT
+139:-A debug-input-hsfz -p tcp -m tcp --dport 22 -j ACCEPT
+140:-A debug-input-hsfz -p tcp -m tcp --dport 3490 -j ACCEPT
+141:-A debug-input-hsfz -p udp -m udp --dport 47111 -j ACCEPT
+143:-A debug-input-hsfz -p udp -m udp --dport 6811 -j ACCEPT
+144:-A debug-input-hsfz -p tcp -m tcp --dport 6801 -j ACCEPT
+145:-A debug-input-hsfz -p tcp -m tcp --dport 65200 -j ACCEPT
+--- hybrid field mode ports (for contrast: no 22)
+76:-A INPUT -i eth0 -p tcp -m tcp --dport 3490 -j ACCEPT
+77:-A INPUT -i usbDLink0 -p tcp -m tcp --dport 3490 -j ACCEPT
+83:-A INPUT -i eth0 -p tcp -m tcp --dport 3806 -j ACCEPT
+84:-A INPUT -i eth0 -p tcp -m tcp --dport 3804 -j ACCEPT
+85:-A INPUT -i eth0 -p udp -m udp --dport 3804 -j ACCEPT
+86:-A INPUT -i usbDLink0 -p tcp -m tcp --dport 3806 -j ACCEPT
+87:-A INPUT -i usbDLink0 -p tcp -m tcp --dport 3804 -j ACCEPT
+88:-A INPUT -i usbDLink0 -p udp -m udp --dport 3804 -j ACCEPT
+123:-A speech-input -p tcp -m tcp --dport 48925 -j ACCEPT
+
+=== 9. UART console evidence ===
+mtdparts=tegra_nand:128K@50304K(env),128K@51072K(fact),76800K@51840K(ev_fs),395648K@128640K(app) ubi.mtd=2 root=ubi0:ev_fs rootfstype=ubifs rw rootwait quiet console=ttyS0,57600n8 systemd.unit=start.target loglevel=3 user_debug=31
+--- serial-getty@.service
+Description=Serial Getty on %I
+ExecStart=-/sbin/getty 57600 %I
+--- console-shell.service
+Description=Console Shell
+ExecStart=-/sbin/sulogin
+
+=== 10. F028 gate and L5 references (existing analyses) ===
+docs/gateway-bypass-2026-12-25.md: gate only on 31 01 F0 28 01; status/stop bypass does not reach start.
+docs/gateway-bypass-2026-12-25.md: gateway callback 0xDDBC0 checks session 0x60 and level 0x15; Linux handler 0x2AE14 runs debug_mode_manager start.
+research/f028-crypto/README.md: RSA-1024/e=3, MD5 over request+seed, full 16-byte compare; no padding gap; L5 private key absent; online ISTA/AOS untested.
+
+=== 11. Known root credential status (no secret material repeated) ===
+Root password hash for 130.026.001 verified in prior work; credential file: secrets/CAR26-CREDENTIALS-2026-12-28.md (private).
+Password opens UART/serial login only if physical console access exists; it does not enable sshd or the debug firewall.

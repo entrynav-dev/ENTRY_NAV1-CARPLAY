@@ -1,0 +1,63 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "Reddit - The heart of the internet" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=53243"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "Reddit - The heart of the internet" url="https://www.reddit.com/room/!HZsQmhvapqdmgNxs9R6o7ax3YYi7BSsgkYrFg-gJ7wE%3Areddit.com"
+        - [3] AXLink expanded=false "Skip to main content" url="https://www.reddit.com/room/!HZsQmhvapqdmgNxs9R6o7ax3YYi7BSsgkYrFg-gJ7wE%3Areddit.com#main-content"
+          - [4] AXStaticText expanded=false = "Skip to main content"
+        - [5] AXHeading expanded=false "Page not found" = "1"
+          - [6] AXStaticText expanded=false = "Page not found"
+        - [7] AXGroup subrole=AXLandmarkNavigation expanded=false
+          - [8] AXLink expanded=false "Explore Reddit Communities" url="https://www.reddit.com/"
+            - [9] AXStaticText expanded=false = "Explore Reddit Communities"
+  - [10] AXToolbar
+    - [11] AXButton "Seitenleiste einblenden"
+    - [12] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [13] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [14] AXButton "AdGuard for Safari"
+    - [15] AXButton "Seitenmenü"
+    - [16] AXButton "Seite zur Leseliste hinzufügen"
+    - [17] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://www.reddit.com/room/!HZsQmhvapqdmgNxs9R6o7ax3YYi7BSsgkYrFg-gJ7wE%3Areddit.com" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [18] AXButton "Übersetzung verfügbar"
+    - [19] AXButton "Diese Seite neu laden"
+    - [20] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [21] AXButton "hinzufügen" help="Neuer Tab"
+    - [22] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 6 Tabs, 3 fixierte Tabs"
+    - [23] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [24] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [25] AXRadioButton subrole=AXTabButton valueWritable=false "Startseite" = "0" actions=["Tab schließen"]
+      - [26] AXButton "Tab schließen" description="Schließen"
+      - AXImage "Favorit"
+    - [27] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [28] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [29] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [30] AXRadioButton subrole=AXTabButton valueWritable=false "Reddit - The heart of the internet" = "1" actions=["Tab schließen"]
+      - [31] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+  - [32] AXButton subrole=AXCloseButton
+  - [33] AXButton subrole=AXFullScreenButton help="mit dieser Taste wird auch das Fenster vergrößert" actions=["ZoomWindow"]
+  - [34] AXButton subrole=AXMinimizeButton
+- [35] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [36] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [37] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [38] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [39] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [40] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [41] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [42] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [43] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [44] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [45] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

@@ -1,0 +1,167 @@
+jump to content
+MY SUBREDDITS
+HOME
+-
+POPULAR
+-
+ALL
+-
+USERS
+ | 
+PIRACY
+-
+WALLSTREETBETS
+-
+BUILDAPC
+-
+PIRATEDGAMES
+-
+STEAMDECK
+-
+SELFHOSTED
+-
+FASHIONREPS
+-
+STOCKS
+-
+LOCALLLAMA
+-
+BAMBULAB
+-
+REPTIME
+-
+ANNOUNCEMENTS
+-
+QUALITYREPS
+-
+STREMIOADDONS
+-
+DESIGNERREPS
+-
+FRAGRANCECLONES
+-
+STREMIO
+-
+FPV
+-
+SIDELOADED
+-
+LEPIN
+-
+STEAMDECKPIRATES
+-
+CHINATIME
+-
+COUTUREREPS
+-
+MESHTASTIC
+-
+SEIKOMODS
+-
+AIRREPS
+-
+DECORREPS
+-
+CARHACKING
+-
+HARDWAREHACKING
+-
+RLREPS
+-
+U/ARCHAEDIN
+-
+DEEPSEEK
+-
+U/MRBLAHHH
+-
+KENNZEICHENSAMMLER
+-
+ARCHAEDINSWATCHBOX
+-
+U/JOOSTBOEM
+-
+DEEPSEEKHARNESS
+-
+U/ITS-TONYY
+-
+U/MOREPLY11
+EDIT »
+reddit.com
+ClassicLawReader
+overview
+comments
+submitted
+MastodonParty9065
+ (
+97
+)
+|
+messages
+210
+|
+notifications
+|
+chat messages
+|
+preferences
+|
+logout
+ClassicLawReader
++ friends
+1
+ post karma
+0
+ comment karma
+get extra features and help support reddit with a reddit premium subscription
+Block user
+get them help and support
+redditor for 
+5 years
+TROPHY CASE
+Five-Year Club
+account activity
+sorted by: 
+new
+BMW EntryNav 1 CarPlay
+ by 
+MastodonParty9065
+ in 
+hardwarehacking
+[–]
+ClassicLawReader
+1 point
+an hour ago
+*
+DES crypt hash of the password is
+[REDACTED-ROOT-HASH]
+This is needs to be decrypted with hashcat (depending on the GPU used, it can take 50days + or renting a GPU server 2-4 hours and $400) and you get the password for login. Username is root. I got this from psdzdata for entrynav1.
+SSH is already open on Entrynav1, but you can only access it thru the HU USB port with one of only these two USB-Ethernet adapters: D-Link DUB-E100 or ASIX AX88772B
+permalink
+save
+context
+full comments (14)
+report
+about
+blog
+about
+advertising
+careers
+help
+site rules
+Reddit help center
+reddiquette
+mod guidelines
+contact us
+apps & tools
+Reddit for iPhone
+Reddit for Android
+mobile website
+<3
+reddit premium
+Use of this site constitutes acceptance of our 
+User Agreement
+ and 
+Privacy Policy
+. © 2026 reddit inc. All rights reserved.
+REDDIT and the ALIEN Logo are registered trademarks of reddit inc.
+π

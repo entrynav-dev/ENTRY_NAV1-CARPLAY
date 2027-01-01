@@ -1,0 +1,12 @@
+2. What was the "WHITE SCREEN" and what is the status of the HU?
+The screen you photographed is neither an indicator of an exploit nor proof of root access. The execution flow is as follows:
+
+HBMost.service → OnFailure=msr-fake-action@HBMost.service → msr-lobby.sh → msr-whitescreen.sh HBMost.service 60 → dlt-whitescreen
+
+`harmanmost` was running as the `hbcom` user and terminated with Signal 6 (SIGABRT) in the `[timerServer]` thread. Since `HBMost.service` has `WatchdogSec=180` and `HB_ENABLE_ABORT_ON_WATCHDOG_ERROR=1` set, both a watchdog failure and an internal `abort()` call are consistent with what was observed. The `msr-whitescreen.sh` script displays the process, signal, CrashID, and "LC time," after which the MSR initiates a reset. The `msr-lobby.sh` script has a `WHITESCR_TIMEOUT` of 60 seconds and executes `msr-action.sh` after 45 seconds. The "LC time 661.22 s" suggests that the service had been running for approximately 661 seconds (≈18:31:18), though this is an inference.
+
+The root cause of the `SIGABRT` in `harmanmost` remains unknown, as does its potential connection to the USB device or the state of the media. There is no `dmesg` log or core dump from the HU to definitively determine the cause.
+
+Following the "white screen," the HU reappeared at 203.0.113.189 at 18:53:35, lost the connection at 18:55:56, and returned again at 18:57:53. It is unclear whether this was an MSR reset, a helper restart, a power cycle, or an `HBMost` failure; I am leaving this issue marked as open.
+
+A new and significant finding: upon reconnection, Windows reclassified the Ethernet connection as "Public." In that profile, `AllowInboundRules=False` causes Windows to ignore even the rules that allow traffic on ports 81/8888, and it does not log any blocks either. It was corrected to "Private" at 18:59:35, which is why I left the watchdog active. If the HU restarts and the profile reverts to "Public," any reverse connection from the helper would be lost without a trace, and the "echo b" from v7 could potentially create a loop. This pattern aligns with the observed cycles, although there is no direct proof that the helper attempted to connect while the profile was set to "Public."

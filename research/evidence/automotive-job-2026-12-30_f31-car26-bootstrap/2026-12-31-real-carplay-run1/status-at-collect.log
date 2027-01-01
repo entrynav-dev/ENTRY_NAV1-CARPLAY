@@ -1,0 +1,74 @@
+UP=4810.40
+HMI=active CECONN=active
+PLUGIN_DIR=present
+DAEMON_PID=19508
+DAEMON_COMM=entrynav_carpla
+-n DAEMON_CMD=
+./entrynav_carplayd_entrynav.alloc4m --mode usb --state-dir /tmp/carplay130-sw/state --rhmi-sock /tmp/entrynav-rhmi.sock --acp-i2c /dev/i2c-0 --width 800 --height 480 --video-backend tegra --audio-backend null --vmost-mode none 
+SHIM_MAPPED=yes
+HELPER_PROCS:
+  PID=19513 PPID=19508 STATE=R
+HMI_PROCS:
+  PID=19968
+  PLUGIN_MAPPED=yes
+IPHONE:
+  1-1 05ac:12a8 cfg=5
+USB0_FW:
+-A INPUT -i usb0 -j ACCEPT 
+-A OUTPUT -o usb0 -j ACCEPT 
+DAEMON_LOG_MILESTONES:
+[entrynav_carplayd] mfi: hardware ACP open on /dev/i2c-0 (proto=2.0)
+swomx: GetHandle -> 0xdbff8
+swomx: helper started pid=19513 800x480
+[entrynav_carplayd] video: backend=1 ready (800x480)
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] rhmi: listening on /tmp/entrynav-rhmi.sock
+[entrynav_carplayd] ready mode=usb port=7000 fps=30 kombi_target=REAL_HW
+[entrynav_carplayd] usb: NCM ready on usb0 (ifindex=5)
+[entrynav_carplayd] iap2: iap2: authentication succeeded
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+swomx: frames 300
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+swomx: frames 600
+swomx: frames 900
+DAEMON_LOG_TAIL:
+swomx: SendCommand cmd=0 p1=3 state=2
+swomx: helper started pid=19513 800x480
+[entrynav_carplayd] video: backend=1 ready (800x480)
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:7000
+[entrynav_carplayd] rhmi: listening on /tmp/entrynav-rhmi.sock
+DbusIpcmodule: using system bus
+ENTRYNAV_CARPLAYD_READY port=7000
+[entrynav_carplayd] ready mode=usb port=7000 fps=30 kombi_target=REAL_HW
+[entrynav_carplayd] usb: NCM ready on usb0 (ifindex=5)
+[entrynav_carplayd] airplay: airplay: rebound to 2001:db8::1
+[entrynav_carplayd] mdns: mdns: started on ifindex 5 port 5353
+[entrynav_carplayd] usbmux: usb_mux: version 2
+[entrynav_carplayd] lockdown: carkit: service port 50207 (TLS)
+[entrynav_carplayd] lockdown: carkit: connected
+[entrynav_carplayd] iap2: iap2: starting wired link
+[entrynav_carplayd] iap2: iap2: link up
+[entrynav_carplayd] iap2: iap2: sent MFi certificate (908 bytes)
+[entrynav_carplayd] iap2: iap2: sent MFi signature (128 bytes, proto 2)
+[entrynav_carplayd] iap2: iap2: authentication succeeded
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+swomx: frames 300
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+swomx: frames 600
+swomx: frames 900
+HELPER_LOG_TAIL:
+h264sb: unsupported pix_fmt 12
+[h264 @ 0x2aad0010] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one
+[h264 @ 0x2aad0010] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one
+[h264 @ 0x2ab20010] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one
+[h264 @ 0x2ab20010] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one
+
+=== STDERR ===

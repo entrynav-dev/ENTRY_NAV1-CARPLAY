@@ -1,0 +1,192 @@
+Xander issue #1 new-comment claims - verification against 130.026.001 assets
+Generated: 2026-12-28T21:42:01Z UTC; refreshed 2026-12-28T22:00Z UTC.
+Source issue: https://github.com/XanderSDK33/bmw-entrynav1--entrynav-reverse-engineering/issues/1
+Comment count: 23 at final capture. Sections 1-7 verify comments 17-20; comment 21 is an unverified community offer; comments 22-23 are recorded in the snapshot/report; kisurecovery claim verified separately in comment23-kisurecovery-verification.txt.
+
+=== 0. Car state at verification time ===
+local: 2026-12-28 22:42:01 CET
+TCP 3490 TimeoutError
+TCP 22 TimeoutError
+  PID ELAPSED COMMAND
+DHCP helper: not running (7200 s run ended ~22:00 CET)
+
+=== 1. fw-debug-mode.service and target.wants symlink (26 EVFS) ===
+-rw-r--r--@ 1 $USER  staff  315 Dec 28 16:18 extract/evfs_root/1608752697/ev_fs/lib/systemd/system/fw-debug-mode.service
+lrwxr-xr-x@ 1 $USER  staff   24 Dec 28 16:18 extract/evfs_root/1608752697/ev_fs/lib/systemd/system/multi-user.target.wants/fw-debug-mode.service -> ../fw-debug-mode.service
+../fw-debug-mode.service
+[Unit]
+Description=Firewall debug mode manager
+Requires=sync-overlay-fs.target var.mount
+After=sync-overlay-fs.target var.mount
+After=firewall-debug.service firewall-field-hyb.service firewall-field.service
+
+[Service]
+LimitCORE=infinity
+Type=oneshot
+ExecStart=/bin/debug_mode_manager automatic
+RemainAfterExit=true
+
+=== 2. 96-ethDLink.rules and startNET.sh (26 EVFS) ===
+#Ethernet DLink rules
+ACTION!="add|change", GOTO="ethDLink_end"
+
+KERNEL=="eth*", ATTRS{product}=="DUB-E100", ATTRS{idProduct}=="3c05", ATTRS{idVendor}=="2001", NAME="usbDLink0", RUN+="/lib/systemd/scripts/startNET.sh $name", TAG+="systemd", ENV{SYSTEMD_WANTS}="remote-login.target", ENV{SYSTEMD_ALIAS}="/sys/class/net/$name"
+
+KERNEL=="eth*", ATTRS{idProduct}=="772b", ATTRS{idVendor}=="0b95", NAME="usbDLink0", RUN+="/lib/systemd/scripts/startNET.sh $name", TAG+="systemd", ENV{SYSTEMD_WANTS}="remote-login.target", ENV{SYSTEMD_ALIAS}="/sys/class/net/$name"
+
+LABEL="ethDLink_end"
+
+--- startNET.sh ---
+#!/bin/sh
+
+LOGFILE=${LOGFILE:-"/dev/kmsg"}
+HEADER="=== $(basename $0)[$$]"
+NETIF=${1:-"usbDLink0"}
+NETADDR=${2:-"192.0.2.2"}
+
+echo "${HEADER} - BEGIN"                >>"${LOGFILE}"
+echo "${HEADER} - NETIF   = ${NETIF}"   >>"${LOGFILE}"
+echo "${HEADER} - NETADDR = ${NETADDR}" >>"${LOGFILE}"
+ifconfig ${NETIF} ${NETADDR} up
+ifconfig ${NETIF}                       >>"${LOGFILE}"
+echo "${HEADER} - END"                  >>"${LOGFILE}"
+--- asix module ---
+extract/afs_root/1410191851/app_fs/system/lib/modules/3.1.10-WR3.0.2ax_standard/kernel/drivers/net/asix_ext/edimax_asix.ko
+extract/afs_root/1410191851/app_fs/system/lib/modules/3.1.10-WR3.0.2ax_standard/kernel/drivers/net/usb/asix.ko
+
+=== 3. debug_mode_manager 3.9.0 symbols and mode strings ===
+0000a184 T DebugModeManager::load_module_asix()
+0000ab10 T DebugModeManager::get_coding_flags()
+0000baac T DebugModeManager::check_kmodule_asix()
+0000babc T DebugModeManager::check_kmodule_edimax()
+0000c028 T DebugModeManager::set_kmodule_asix(bool)
+0000c038 T DebugModeManager::set_kmodule_edimax(bool)
+0000cb40 T DebugModeManager::do_field_mode()
+0000cbf8 T DebugModeManager::do_debug_mode()
+/opt/system/etc/fw/fw-debug-mode-v4
+/opt/system/etc/fw/fw-field-hyb-mode-v4
+/opt/system/lib/modules/3.1.10-WR3.0.2ax_standard/kernel/drivers/net/asix_ext/edimax_asix.ko
+/opt/system/lib/modules/3.1.10-WR3.0.2ax_standard/kernel/drivers/net/asix_ext/no-edimax_asix.ko
+/opt/system/lib/modules/3.1.10-WR3.0.2ax_standard/kernel/drivers/net/usb/asix.ko
+/opt/system/lib/modules/3.1.10-WR3.0.2ax_standard/kernel/drivers/net/usb/no-asix.ko
+Disabling kernel module asix
+Enabling kernel module asix
+Loading kernel module asix
+Loading kernel module edimax
+Unloading kernel module asix
+
+=== 4. Hybrid firewall high-port chains and debug SSH rules ===
+59::conn-static-input - [0:0]
+60::navigation-input - [0:0]
+61::speech-input - [0:0]
+67:-A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN,RST,ACK SYN -j synflood-hsfz 
+76:-A INPUT -i eth0 -p tcp -m tcp --dport 3490 -j ACCEPT 
+77:-A INPUT -i usbDLink0 -p tcp -m tcp --dport 3490 -j ACCEPT 
+83:-A INPUT -i eth0 -p tcp -m tcp --dport 3806 -j ACCEPT 
+84:-A INPUT -i eth0 -p tcp -m tcp --dport 3804 -j ACCEPT 
+85:-A INPUT -i eth0 -p udp -m udp --dport 3804 -j ACCEPT 
+86:-A INPUT -i usbDLink0 -p tcp -m tcp --dport 3806 -j ACCEPT 
+87:-A INPUT -i usbDLink0 -p tcp -m tcp --dport 3804 -j ACCEPT 
+88:-A INPUT -i usbDLink0 -p udp -m udp --dport 3804 -j ACCEPT 
+89:-A INPUT -j conn-static-input 
+90:-A INPUT -j navigation-input 
+91:-A INPUT -j speech-input 
+111:-A conn-static-input -p tcp -m tcp --dport 59524 -j ACCEPT 
+112:-A conn-static-input -p tcp -m tcp --dport 36682 -j ACCEPT 
+113:-A conn-static-input -p tcp -m tcp --dport 47925 -j ACCEPT 
+114:-A conn-static-input -p tcp -m tcp --dport 43100 -j ACCEPT 
+115:-A navigation-input -p tcp -m tcp --dport 41984 -j ACCEPT 
+116:-A navigation-input -p tcp -m tcp --dport 39370 -j ACCEPT 
+117:-A navigation-input -p tcp -m tcp --dport 56366 -j ACCEPT 
+118:-A navigation-input -p tcp -m tcp --dport 38707 -j ACCEPT 
+119:-A navigation-input -p tcp -m tcp --dport 40440 -j ACCEPT 
+120:-A navigation-input -p tcp -m tcp --dport 46329 -j ACCEPT 
+121:-A navigation-input -p tcp -m tcp --dport 52668 -j ACCEPT 
+122:-A navigation-input -p tcp -m tcp --dport 38559 -j ACCEPT 
+123:-A speech-input -p tcp -m tcp --dport 48925 -j ACCEPT 
+--- fw-debug-mode-v4 selected rules ---
+93:-A INPUT -i eth0 -j debug-input-hsfz 
+94:-A INPUT -i usbDLink0 -j debug-input-debug 
+126:-A debug-input-debug -p tcp -m tcp --dport 22 -j ACCEPT 
+128:-A debug-input-debug -p tcp -m tcp --dport 1038 -j ACCEPT 
+129:-A debug-input-debug -p tcp -m tcp --dport 20000 -j ACCEPT 
+130:-A debug-input-debug -p tcp -m tcp --dport 20002 -j ACCEPT 
+133:-A debug-input-debug -p tcp -m tcp --dport 3490 -j ACCEPT 
+135:-A debug-input-debug -p tcp -m tcp --dport 65200 -j ACCEPT 
+136:-A debug-input-debug -p tcp -m tcp --dport 3806 -j ACCEPT 
+137:-A debug-input-debug -p tcp -m tcp --dport 3804 -j ACCEPT 
+138:-A debug-input-debug -p udp -m udp --dport 3804 -j ACCEPT 
+139:-A debug-input-hsfz -p tcp -m tcp --dport 22 -j ACCEPT 
+140:-A debug-input-hsfz -p tcp -m tcp --dport 3490 -j ACCEPT 
+173:-A speech-input -p tcp -m tcp --dport 48925 -j ACCEPT 
+
+=== 5. HBSpeech.service and Speech binary imports ===
+Description=HB Speech Application
+User=root
+Environment=DSI_SB_ROOT=/run
+Environment=SB_PATH=/servicebroker
+Environment=HB_ENABLE_ABORT_ON_WATCHDOG_ERROR=1
+ExecStart=/opt/speech/Speech --tp=speech.hbtc --bp=/var/opt/speech --trc-dlt --trc-dlt-appid=HADI
+00000000      DF *UND*	00000000              _ZN20CHBComponentRegistry13doExportTCPIPERKS_RK19CHBComponentAddress
+00000000      DF *UND*	00000000 (GLIBC_2.4)  system
+         U CHBJobExecutor::execute(CHBJob*, unsigned char)
+         U CHBComponentRegistry::doExportTCPIP(CHBComponentRegistry const&, CHBComponentAddress const&)
+         U system@GLIBC_2.4
+
+=== 6. DSI dynamic-port note (prior static analysis) ===
+
+Die Firewall-Profile `fw-field-mode-v4` und `fw-field-hyb-mode-v4` geben
+diese Ports ohne Interface-Bindung frei; sie gelten daher auch auf
+`usbDLink0`, sobald das USB-Netz existiert:
+
+- 4x `conn-static-input`: 59524, 36682, 47925, 43100
+- 8x `navigation-input`: 41984, 39370, 56366, 38707, 40440, 46329, 52668, 38559
+- 1x `speech-input`: 48925
+
+Sie sind **keine festen Dienstports**. Der Code in
+`libSysMoCCAFrameworkSharedSo.so.6`
+(`CHBDSITCPIPReceiverThread::bindServerSockets`, um `0x746ac`) bindet die
+Sockets mit Port 0 (`bind(addr, 0)`, `listen(32)`) und fragt den
+zugewiesenen Port mit `getPort()` ab. Die Ports sind damit dynamische
+MoCCA-DSI-over-TCP-Ports. Die Firewall-Zahlen sind der Stand eines
+Referenzboots (identisch in 010_006_019 und 130_026_001); ob sie nach jedem
+Boot gleich bleiben, ist nicht belegt.
+
+- Keine Authentisierungs-, Passwort- oder Permission-Pruefung in den
+  DSI-Bibliotheken gefunden; `DSI_SB_ROOT=/run`, `SB_PATH=/servicebroker`.
+  `DSI_IP_TRUSTED_ADDRESSES` ist in den Units nicht gesetzt.
+- Als Prozesse kommen ConnStarter, Connectivity, dmsserver (ADDR/PIM),
+  NavEntryController/HBNavigation sowie Speech/DynVocabServer/NATPAdapter
+  in Frage. Die exakte Port-/PID-Zuordnung ist statisch nicht ableitbar.
+- `HBSpeech.service` laeuft als `root`, `HBConnMoCCA.service` ohne eigenen
+  `User=` (Default root). Welche DSI-Methoden erreichbar sind und ob ein
+  Client ohne ServiceBroker-Registrierung akzeptiert wird, ist offen.
+- Das ist der naechste Live-Test: `ss -lntp` auf der HU, DSI-Handshake und
+  Methodenliste, besonders Speech. Kein Erfolgsnachweis und kein CVE-Treffer.
+
+=== 7. Prior live scan over 26 eth0 (not usbDLink0) ===
+## 2. Live port results in hybrid mode
+
+Observed after the hybrid boot on 2026-12-28 (18:18 and 18:26 CET), HU
+`203.0.113.10`:
+
+| Port / protocol | Result | Interpretation |
+| --- | --- | --- |
+| TCP 3490 | **OPEN** | `dlt-daemon` 2.9.0, unauthenticated; accepts raw DLT frames |
+| TCP 3804 | RST | firewall accepts, no listener |
+| TCP 3806 | RST | firewall accepts, no listener |
+| UDP 3804 | timeout (no reply) | no usable EQ_tool UDP service observed |
+| TCP 22 | timeout | hybrid does not start debug SSH |
+| TCP 1038, 20000, 20002, 65200 | timeout | not opened by hybrid profile |
+| 13 DSI high ports | RST | allowed by firewall, no listening DSI service at scan time |
+| TCP 3804/3806 on `usbDLink0` | not tested | requires a USB Ethernet adapter at the HU; EQ_tool runs as `audio` |
+
+The 3804/3806 services belong to `EQ_tool` (`eq_tool.service`, User `audio`).
+Its unit is enabled, but in the tested no-adapter state it was not listening on
+`eth0`. The known 3806 download handler executes a constant `zip` command and
+does not take attacker input; no upload/write path was found. Port 3804 uses
+HiQNet; no authenticated/service reachable target or memory-corruption proof
+exists. The DSI high ports are dynamically allocated by
+`CHBDSITCPIPReceiverThread` and no listener was active during the scan. Neither
+target currently yields a usable root/SSH path.
+

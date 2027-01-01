@@ -1,0 +1,1509 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "NBT, NBTevo, EntryNav1,EntryNav2 FlashXTool Reader v8 | BMW Forum - BimmerFest BMW Forums" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99561"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "NBT, NBTevo, EntryNav1,EntryNav2 FlashXTool Reader v8 | BMW Forum - BimmerFest BMW Forums" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/"
+        - [3] AXLink expanded=false "Header Banner" url="https://www.bimmerfest.com/"
+          - [4] AXImage expanded=false "BMW Forum - BimmerFest BMW Forums banner" url="https://images.platforum.cloud/banners/bimmerfest_com_banner_2880w.jpg?auto=webp&fit=bounds&format=pjpg&optimize=high&quality=50"
+        - [5] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [6] AXGroup expanded=false
+            - [7] AXLink expanded=false "BMW Forum - BimmerFest BMW Forums" url="https://www.bimmerfest.com/"
+              - [8] AXImage expanded=false "BMW Forum - BimmerFest BMW Forums" url="https://images.platforum.cloud/logos/bimmerfest_com.svg"
+          - [9] AXLink expanded=false "HPL" url="https://www.bimmerfest.com/misc/hpl?t=1797773418%2C0e401397963582453939bb2ecc2af729"
+            - [10] AXStaticText expanded=false = "HPL"
+          - [11] AXGroup subrole=AXLandmarkForm expanded=false
+            - [12] AXTextField subrole=AXSearchField expanded=false valueWritable=true selectionWritable=true "Search Community" value="" placeholder="Search Community" selection=[0,0]
+              - [13] AXGroup subrole=AXEmptyGroup expanded=false
+            - [14] AXStaticText expanded=false = ""
+          - [15] AXLink expanded=false "Create thread" url="https://www.bimmerfest.com/forums/-/create-thread?node_id=175"
+            - [16] AXImage expanded=false "Compose"
+              - [17] AXImage expanded=false
+            - [18] AXStaticText expanded=false = "Create thread"
+          - [19] AXLink expanded=false "What\'s New" url="https://www.bimmerfest.com/whats-new/posts/"
+            - [20] AXImage expanded=false "Whats-new"
+              - [21] AXImage expanded=false
+            - [22] AXStaticText expanded=false = "New"
+          - [23] AXLink expanded=false "Garage" url="https://www.bimmerfest.com/garage"
+            - [24] AXImage expanded=false "Garage"
+              - [25] AXImage expanded=false
+            - [26] AXStaticText expanded=false = "Garage"
+          - [27] AXLink expanded=false "Forums" url="https://www.bimmerfest.com/forums/"
+            - [28] AXImage expanded=false "Forum-list"
+              - [29] AXImage expanded=false
+            - [30] AXStaticText expanded=false = "Forums"
+          - [31] AXPopUpButton expanded=false "Site navigation"
+          - [32] AXLink expanded=false "User Login / Join" url="https://www.bimmerfest.com/login/"
+            - [33] AXImage expanded=false "User"
+              - [34] AXImage expanded=false
+            - [35] AXStaticText expanded=false = "Login / Join"
+        - [36] AXGroup subrole=AXApplicationGroup expanded=false
+          - [37] AXGroup expanded=false = ""
+            - [38] AXLink expanded=false "Home" url="https://www.bimmerfest.com/"
+              - [39] AXStaticText expanded=false = "Home"
+            - [40] AXStaticText expanded=false = ""
+          - [41] AXGroup expanded=false = ""
+            - [42] AXLink expanded=false "Forums" url="https://www.bimmerfest.com/forums/"
+              - [43] AXStaticText expanded=false = "Forums"
+            - [44] AXStaticText expanded=false = ""
+          - [45] AXGroup expanded=false = ""
+            - [46] AXLink expanded=false "The Best of Bimmerfest!" url="https://www.bimmerfest.com/forums/#the-best-of-bimmerfest.12"
+              - [47] AXStaticText expanded=false = "The Best of Bimmerfest!"
+            - [48] AXStaticText expanded=false = ""
+          - [49] AXGroup expanded=false = ""
+            - [50] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+              - [51] AXStaticText expanded=false = "BMW Coding and Programming."
+            - [52] AXStaticText expanded=false = ""
+        - [53] AXGroup subrole=AXLandmarkComplementary expanded=false
+          - [54] AXStaticText expanded=false = "If you buy from our links, we may earn a commission. "
+          - [55] AXLink expanded=false "Learn more" url="https://www.bimmerfest.com/help/terms"
+            - [56] AXStaticText expanded=false = "Learn more"
+          - [57] AXStaticText expanded=false = "."
+        - [58] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [59] AXHeading expanded=false "NBT, NBTevo, EntryNav1,EntryNav2 FlashXTool Reader v8" = "1"
+            - [60] AXStaticText expanded=false = "NBT, NBTevo, EntryNav1,EntryNav2 FlashXTool Reader v8"
+          - [61] AXGroup expanded=false
+            - [62] AXLink expanded=false "All BMWs" url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/?prefix_id=2"
+              - [63] AXStaticText expanded=false = "All BMWs"
+            - [64] AXList subrole=AXDescriptionList expanded=false
+              - [65] AXGroup subrole=AXTerm expanded=false
+                - [66] AXStaticText expanded=false = "Tags"
+              - [67] AXGroup subrole=AXDescription expanded=false
+                - [68] AXLink expanded=false "#entrynav2" url="https://www.bimmerfest.com/tags/entrynav2-2/"
+                  - [69] AXStaticText expanded=false = "#entrynav2"
+                - [70] AXLink expanded=false "#nbtevo" url="https://www.bimmerfest.com/tags/nbtevo-2/"
+                  - [71] AXStaticText expanded=false = "#nbtevo"
+                - [72] AXLink expanded=false "bmw" url="https://www.bimmerfest.com/tags/bmw/"
+                  - [73] AXStaticText expanded=false = "bmw"
+                - [74] AXLink expanded=false "carplay" url="https://www.bimmerfest.com/tags/carplay/"
+                  - [75] AXStaticText expanded=false = "carplay"
+                - [76] AXLink expanded=false "id4" url="https://www.bimmerfest.com/tags/id4/"
+                  - [77] AXStaticText expanded=false = "id4"
+          - [78] AXLink expanded=false "Jump-to-latest Jump to Latest" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/latest"
+            - [79] AXImage expanded=false "Jump-to-latest"
+              - [80] AXImage expanded=false
+            - [81] AXStaticText expanded=false = "Jump to Latest"
+          - [82] AXImage expanded=false "Views"
+            - [83] AXImage expanded=false
+          - [84] AXStaticText expanded=false = "9.5K views"
+          - [85] AXImage expanded=false "Replies"
+            - [86] AXImage expanded=false
+          - [87] AXStaticText expanded=false = "7 replies"
+          - [88] AXImage expanded=false "User"
+            - [89] AXImage expanded=false
+          - [90] AXLink expanded=false "4 participants" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/participants"
+            - [91] AXStaticText expanded=false = "4 participants"
+          - [92] AXImage expanded=false "Time"
+            - [93] AXImage expanded=false
+          - [94] AXStaticText expanded=false = "last post by "
+          - [95] AXLink expanded=false "FiniCode" url="https://www.bimmerfest.com/members/finicode.1166635/"
+            - [96] AXStaticText expanded=false = "FiniCode"
+          - [97] AXLink expanded=false "Jan 15, 2026" url="https://www.bimmerfest.com/posts/14063184/"
+            - [98] AXGroup subrole=AXTimeGroup expanded=false "Jan 15, 2026 at 9:13 AM"
+              - [99] AXStaticText expanded=false = "Jan 15, 2026"
+          - [100] AXGroup expanded=false
+            - [101] AXGroup expanded=false
+              - [102] AXLink expanded=false "Profile photo for dragosv6 user" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+          - [103] AXLink expanded=false "dragosv6" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+            - [104] AXStaticText expanded=false = "dragosv6"
+          - [105] AXGroup subrole=AXApplicationGroup expanded=false "This user originally posted the discussion"
+            - [106] AXStaticText expanded=false = "OP"
+          - [107] AXGroup expanded=false
+            - [108] AXStaticText expanded=false = "70 posts "
+            - [109] AXStaticText expanded=false = "·"
+            - [110] AXStaticText expanded=false = "Joined 2020"
+        - [111] AXLink expanded=false "#1" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13561738"
+          - [112] AXStaticText expanded=false = "#1 "
+        - [113] AXStaticText expanded=false = "·"
+        - [114] AXLink expanded=false "Jun 17, 2021 at 11:18 AM (Edited)" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13561738"
+          - [115] AXGroup subrole=AXTimeGroup expanded=false "Jun 17, 2021 at 11:18 AM"
+            - [116] AXStaticText expanded=false = "Jun 17, 2021"
+          - [117] AXStaticText expanded=false = " (Edited)"
+        - [118] AXGroup subrole=AXDocumentArticle expanded=false "File folder on MEGA"
+          - [119] AXStaticText expanded=false = "Hi"
+          - [120] AXStaticText expanded=false = "I\'ve created a tool that reads your car\'s unit and tells you important information about it like:"
+          - [121] AXStaticText expanded=false = "Update 10.01.2022"
+          - [122] AXStaticText expanded=false = "Tool Updated to version 2.2"
+          - [123] AXStaticText expanded=false = "-Read Faults button added"
+          - [124] AXStaticText expanded=false = "-Clear Faults button added"
+          - [125] AXStaticText expanded=false = "-Bug fixes"
+          - [126] AXStaticText expanded=false = "RAM Memory (2GB RAM for id4 and 4GB RAM for id6)."
+          - [127] AXStaticText expanded=false = "FSC Status."
+          - [128] AXStaticText expanded=false = "Unit Version - current i-level and version."
+          - [129] AXStaticText expanded=false = "Unit current files."
+          - [130] AXStaticText expanded=false = "Unit HWEL."
+          - [131] AXStaticText expanded=false = "Car IP, VIN, Port and MAC Address."
+          - [132] AXStaticText expanded=false = "Windows 8 and 10 supported."
+          - [133] AXStaticText expanded=false = "Disable antivirus. Don\'t worry the program doesn\'t have any viruses."
+          - [134] AXStaticText expanded=false = "Just connect your windows laptop to the car and press connect."
+          - [135] AXStaticText expanded=false = "After that click Read button and wait for 10-15 seconds."
+          - [136] AXHeading expanded=false "File folder on MEGA" = "3"
+            - [137] AXLink expanded=false "File folder on MEGA" url="https://mega.nz/folder/szBnzIQD#oQkK3DWg7Cxx1Olfmzchvg"
+              - [138] AXStaticText expanded=false = "File folder on MEGA"
+          - [139] AXGroup expanded=false
+            - [140] AXStaticText expanded=false = "mega.nz"
+          - [141] AXStaticText expanded=false = "Enjoy!!"
+          - [142] AXStaticText expanded=false = "If you have any questions please post here."
+          - [143] AXStaticText expanded=false = "Update 02.11.2023"
+          - [144] AXStaticText expanded=false = "Tool Updated to version 8.4"
+          - [145] AXGroup expanded=false
+            - [146] AXStaticText expanded=false = " "
+        - [147] AXGroup subrole=AXEmptyGroup expanded=false
+        - [148] AXButton expanded=false "See more"
+        - [149] AXButton expanded=false "Preview image for a collapsed post.  5"
+        - [150] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [151] AXGroup subrole=AXLandmarkComplementary expanded=false
+            - [152] AXGroup expanded=false
+              - [153] AXStaticText expanded=false = "Coding Means Responsibility!!! by Dragos"
+              - [154] AXStaticText expanded=false = "WhatsApp +40741888845"
+          - [155] AXGroup expanded=false
+            - [156] AXGroup subrole=AXApplicationGroup expanded=false
+              - [157] AXGroup expanded=false
+                - [158] AXImage expanded=false "Like" url="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+            - [159] AXStaticText expanded=false = "Reactions:"
+            - [160] AXLink expanded=false "tyrystor, .892077 and KGB_SSSR" url="https://www.bimmerfest.com/posts/13561738/reactions"
+              - [161] AXStaticText expanded=false = "tyrystor"
+              - [162] AXStaticText expanded=false = ", "
+              - [163] AXStaticText expanded=false = ".892077"
+              - [164] AXStaticText expanded=false = " and "
+              - [165] AXStaticText expanded=false = "KGB_SSSR"
+          - [166] AXLink expanded=false "Bookmark Save" url="https://www.bimmerfest.com/posts/13561738/bookmark"
+            - [167] AXImage expanded=false "Bookmark"
+              - [168] AXImage expanded=false
+            - [169] AXStaticText expanded=false = "Save"
+          - [170] AXButton expanded=false "Share Share" help="Share"
+          - [171] AXGroup expanded=false
+            - [172] AXLink expanded=false "Replies Reply" help="Reply, quoting this message" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/reply?quote=13561738"
+              - [173] AXImage expanded=false "Replies"
+                - [174] AXImage expanded=false
+              - [175] AXStaticText expanded=false = "Reply"
+            - [176] AXLink expanded=false "Like Like" url="https://www.bimmerfest.com/posts/13561738/react?clickoverlay=1&reaction_id=1"
+              - [177] AXImage expanded=false "Like"
+                - [178] AXImage expanded=false
+              - [179] AXStaticText expanded=false = "Like"
+        - [180] AXStaticText expanded=false = "Sort by"
+          - [181] AXStaticText expanded=false = "Sort by"
+        - [182] AXPopUpButton expanded=false "Oldest first"
+        - [183] AXGroup subrole=AXEmptyGroup expanded=false
+        - [184] AXGroup subrole=AXDocumentArticle expanded=false
+          - [185] AXGroup subrole=AXSectionHeader expanded=false
+            - [186] AXGroup expanded=false
+              - [187] AXGroup expanded=false
+                - [188] AXLink expanded=false "Profile photo for jackylooo user" url="https://www.bimmerfest.com/members/jackylooo.415320/"
+                  - [189] AXStaticText expanded=false = "J"
+            - [190] AXLink expanded=false "jackylooo" url="https://www.bimmerfest.com/members/jackylooo.415320/"
+              - [191] AXStaticText expanded=false = "jackylooo"
+            - [192] AXGroup expanded=false
+              - [193] AXStaticText expanded=false = "441 posts "
+              - [194] AXStaticText expanded=false = "·"
+              - [195] AXStaticText expanded=false = "Joined 2014"
+          - [196] AXLink expanded=false "#2" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13564265"
+            - [197] AXStaticText expanded=false = "#2 "
+          - [198] AXStaticText expanded=false = "·"
+          - [199] AXLink expanded=false "Jun 23, 2021 at 7:30 PM" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13564265"
+            - [200] AXGroup subrole=AXTimeGroup expanded=false "Jun 23, 2021 at 7:30 PM"
+              - [201] AXStaticText expanded=false = "Jun 23, 2021"
+          - [202] AXGroup subrole=AXDocumentArticle expanded=false
+            - [203] AXGroup expanded=false
+              - [204] AXStaticText expanded=false = "It would be great if this tool can have backup "
+              - [205] AXLink expanded=false "FSC" url="https://www.amazon.com/s?ascsubtag=v1-3d5a7e-1413299-89e93f6c6c-k&k=BMW+FSC+code&tag=vs-pl-bimmerfest-com-20&rel=nofollow"
+                - [206] AXStaticText expanded=false = "FSC"
+              - [207] AXStaticText expanded=false = " feature instead of just read them."
+            - [208] AXGroup expanded=false
+              - [209] AXStaticText expanded=false = " "
+          - [210] AXGroup subrole=AXSectionFooter expanded=false
+            - [211] AXGroup expanded=false
+              - [212] AXGroup subrole=AXApplicationGroup expanded=false
+                - [213] AXGroup expanded=false
+                  - [214] AXImage expanded=false "Like" url="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+              - [215] AXStaticText expanded=false = "Reactions:"
+              - [216] AXLink expanded=false "Schwarz31" url="https://www.bimmerfest.com/posts/13564265/reactions"
+                - [217] AXStaticText expanded=false = "Schwarz31"
+            - [218] AXLink expanded=false "Bookmark Save" url="https://www.bimmerfest.com/posts/13564265/bookmark"
+              - [219] AXImage expanded=false "Bookmark"
+                - [220] AXImage expanded=false
+              - [221] AXStaticText expanded=false = "Save"
+            - [222] AXButton expanded=false "Share Share" help="Share"
+            - [223] AXGroup expanded=false
+              - [224] AXLink expanded=false "Replies Reply" help="Reply, quoting this message" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/reply?quote=13564265"
+                - [225] AXImage expanded=false "Replies"
+                  - [226] AXImage expanded=false
+                - [227] AXStaticText expanded=false = "Reply"
+              - [228] AXLink expanded=false "Like Like" url="https://www.bimmerfest.com/posts/13564265/react?clickoverlay=1&reaction_id=1"
+                - [229] AXImage expanded=false "Like"
+                  - [230] AXImage expanded=false
+                - [231] AXStaticText expanded=false = "Like"
+          - [232] AXGroup subrole=AXEmptyGroup expanded=false
+        - [233] AXGroup subrole=AXEmptyGroup expanded=false
+        - [234] AXGroup subrole=AXDocumentArticle expanded=false
+          - [235] AXGroup subrole=AXSectionHeader expanded=false
+            - [236] AXGroup expanded=false
+              - [237] AXGroup expanded=false
+                - [238] AXLink expanded=false "Profile photo for dragosv6 user" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+            - [239] AXLink expanded=false "dragosv6" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+              - [240] AXStaticText expanded=false = "dragosv6"
+            - [241] AXGroup subrole=AXApplicationGroup expanded=false "This user originally posted the discussion"
+              - [242] AXStaticText expanded=false = "OP"
+            - [243] AXGroup expanded=false
+              - [244] AXStaticText expanded=false = "70 posts "
+              - [245] AXStaticText expanded=false = "·"
+              - [246] AXStaticText expanded=false = "Joined 2020"
+          - [247] AXLink expanded=false "#3" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13564341"
+            - [248] AXStaticText expanded=false = "#3 "
+          - [249] AXStaticText expanded=false = "·"
+          - [250] AXLink expanded=false "Jun 23, 2021 at 10:38 PM" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13564341"
+            - [251] AXGroup subrole=AXTimeGroup expanded=false "Jun 23, 2021 at 10:38 PM"
+              - [252] AXStaticText expanded=false = "Jun 23, 2021"
+          - [253] AXGroup subrole=AXDocumentArticle expanded=false
+            - [254] AXGroup expanded=false
+              - [255] AXStaticText expanded=false = "Thanks for the idea."
+              - [256] AXStaticText expanded=false = "I’ll think about it!"
+            - [257] AXGroup expanded=false
+              - [258] AXStaticText expanded=false = " "
+          - [259] AXGroup subrole=AXSectionFooter expanded=false
+            - [260] AXGroup expanded=false
+              - [261] AXGroup expanded=false
+                - [262] AXStaticText expanded=false = "Coding Means Responsibility!!! by Dragos"
+                - [263] AXStaticText expanded=false = "WhatsApp +40741888845"
+            - [264] AXLink expanded=false "Bookmark Save" url="https://www.bimmerfest.com/posts/13564341/bookmark"
+              - [265] AXImage expanded=false "Bookmark"
+                - [266] AXImage expanded=false
+              - [267] AXStaticText expanded=false = "Save"
+            - [268] AXButton expanded=false "Share Share" help="Share"
+            - [269] AXGroup expanded=false
+              - [270] AXLink expanded=false "Replies Reply" help="Reply, quoting this message" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/reply?quote=13564341"
+                - [271] AXImage expanded=false "Replies"
+                  - [272] AXImage expanded=false
+                - [273] AXStaticText expanded=false = "Reply"
+              - [274] AXLink expanded=false "Like Like" url="https://www.bimmerfest.com/posts/13564341/react?clickoverlay=1&reaction_id=1"
+                - [275] AXImage expanded=false "Like"
+                  - [276] AXImage expanded=false
+                - [277] AXStaticText expanded=false = "Like"
+          - [278] AXGroup subrole=AXEmptyGroup expanded=false
+        - [279] AXGroup subrole=AXEmptyGroup expanded=false
+        - [280] AXGroup subrole=AXDocumentArticle expanded=false
+          - [281] AXGroup subrole=AXSectionHeader expanded=false
+            - [282] AXGroup expanded=false
+              - [283] AXGroup expanded=false
+                - [284] AXLink expanded=false "Profile photo for dragosv6 user" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+            - [285] AXLink expanded=false "dragosv6" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+              - [286] AXStaticText expanded=false = "dragosv6"
+            - [287] AXGroup subrole=AXApplicationGroup expanded=false "This user originally posted the discussion"
+              - [288] AXStaticText expanded=false = "OP"
+            - [289] AXGroup expanded=false
+              - [290] AXStaticText expanded=false = "70 posts "
+              - [291] AXStaticText expanded=false = "·"
+              - [292] AXStaticText expanded=false = "Joined 2020"
+          - [293] AXLink expanded=false "#4" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13594492"
+            - [294] AXStaticText expanded=false = "#4 "
+          - [295] AXStaticText expanded=false = "·"
+          - [296] AXLink expanded=false "Sep 11, 2021 at 9:51 AM" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13594492"
+            - [297] AXGroup subrole=AXTimeGroup expanded=false "Sep 11, 2021 at 9:51 AM"
+              - [298] AXStaticText expanded=false = "Sep 11, 2021"
+          - [299] AXGroup subrole=AXDocumentArticle expanded=false
+            - [300] AXGroup expanded=false
+              - [301] AXStaticText expanded=false = "Tool Updated to version 1.4."
+              - [302] AXStaticText expanded=false = "Added Disable "
+              - [303] AXLink expanded=false "Windows" url="https://www.amazon.com/dp/B09V6R9QZZ?ascsubtag=v1-3d5a7e-1413299-340d600392-d&tag=vs-pl-bimmerfest-com-20&rel=nofollow"
+                - [304] AXStaticText expanded=false = "Windows"
+              - [305] AXStaticText expanded=false = " Firewall and Set Sleep "
+              - [306] AXLink expanded=false "Windows" url="https://www.amazon.com/dp/B09V6R9QZZ?ascsubtag=v1-3d5a7e-1413299-340d600392-d&tag=vs-pl-bimmerfest-com-20&rel=nofollow"
+                - [307] AXStaticText expanded=false = "Windows"
+              - [308] AXStaticText expanded=false = " to NEVER Scripts"
+              - [309] AXGroup expanded=false
+                - [310] AXImage expanded=false "Rectangle Font Line Parallel Screenshot"
+                - [311] AXGroup subrole=AXEmptyGroup expanded=false
+              - [312] AXStaticText expanded=false = "Also you can find the changelog "
+              - [313] AXLink expanded=false "here" url="https://mega.nz/folder/szBnzIQD#oQkK3DWg7Cxx1Olfmzchvg"
+                - [314] AXStaticText expanded=false = "here"
+              - [315] AXStaticText expanded=false = "."
+            - [316] AXGroup expanded=false
+              - [317] AXStaticText expanded=false = " "
+          - [318] AXGroup subrole=AXEmptyGroup expanded=false
+          - [319] AXGroup subrole=AXSectionFooter expanded=false
+            - [320] AXGroup expanded=false
+              - [321] AXGroup expanded=false
+                - [322] AXStaticText expanded=false = "Coding Means Responsibility!!! by Dragos"
+                - [323] AXStaticText expanded=false = "WhatsApp +40741888845"
+            - [324] AXGroup expanded=false
+              - [325] AXGroup subrole=AXApplicationGroup expanded=false
+                - [326] AXGroup expanded=false
+                  - [327] AXImage expanded=false "Like" url="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+              - [328] AXStaticText expanded=false = "Reactions:"
+              - [329] AXLink expanded=false "Minimoz and jjan" url="https://www.bimmerfest.com/posts/13594492/reactions"
+                - [330] AXStaticText expanded=false = "Minimoz"
+                - [331] AXStaticText expanded=false = " and "
+                - [332] AXStaticText expanded=false = "jjan"
+            - [333] AXLink expanded=false "Bookmark Save" url="https://www.bimmerfest.com/posts/13594492/bookmark"
+              - [334] AXImage expanded=false "Bookmark"
+                - [335] AXImage expanded=false
+              - [336] AXStaticText expanded=false = "Save"
+            - [337] AXButton expanded=false "Share Share" help="Share"
+            - [338] AXGroup expanded=false
+              - [339] AXLink expanded=false "Replies Reply" help="Reply, quoting this message" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/reply?quote=13594492"
+                - [340] AXImage expanded=false "Replies"
+                  - [341] AXImage expanded=false
+                - [342] AXStaticText expanded=false = "Reply"
+              - [343] AXLink expanded=false "Like Like" url="https://www.bimmerfest.com/posts/13594492/react?clickoverlay=1&reaction_id=1"
+                - [344] AXImage expanded=false "Like"
+                  - [345] AXImage expanded=false
+                - [346] AXStaticText expanded=false = "Like"
+          - [347] AXGroup subrole=AXEmptyGroup expanded=false
+        - [348] AXGroup subrole=AXEmptyGroup expanded=false
+        - [349] AXGroup subrole=AXEmptyGroup expanded=false
+        - [350] AXGroup subrole=AXDocumentArticle expanded=false
+          - [351] AXGroup subrole=AXSectionHeader expanded=false
+            - [352] AXGroup expanded=false
+              - [353] AXGroup expanded=false
+                - [354] AXLink expanded=false "Profile photo for dragosv6 user" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+            - [355] AXLink expanded=false "dragosv6" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+              - [356] AXStaticText expanded=false = "dragosv6"
+            - [357] AXGroup subrole=AXApplicationGroup expanded=false "This user originally posted the discussion"
+              - [358] AXStaticText expanded=false = "OP"
+            - [359] AXGroup expanded=false
+              - [360] AXStaticText expanded=false = "70 posts "
+              - [361] AXStaticText expanded=false = "·"
+              - [362] AXStaticText expanded=false = "Joined 2020"
+          - [363] AXLink expanded=false "#5" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13620868"
+            - [364] AXStaticText expanded=false = "#5 "
+          - [365] AXStaticText expanded=false = "·"
+          - [366] AXLink expanded=false "Nov 18, 2021 at 6:31 PM" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13620868"
+            - [367] AXGroup subrole=AXTimeGroup expanded=false "Nov 18, 2021 at 6:31 PM"
+              - [368] AXStaticText expanded=false = "Nov 18, 2021"
+          - [369] AXGroup subrole=AXDocumentArticle expanded=false
+            - [370] AXGroup expanded=false
+              - [371] AXLink expanded=false "NBT" url="https://www.amazon.com/dp/B0F1CN7JDS?ascsubtag=v1-3d5a7e-1413299-31612b0997-d&tag=vs-pl-bimmerfest-com-20&rel=nofollow"
+                - [372] AXStaticText expanded=false = "NBT"
+              - [373] AXStaticText expanded=false = ", "
+              - [374] AXLink expanded=false "NBTevo" url="https://www.amazon.com/s?ascsubtag=v1-3d5a7e-1413299-e86efc0bd8-k&k=BMW+NBTevo&tag=vs-pl-bimmerfest-com-20&rel=nofollow"
+                - [375] AXStaticText expanded=false = "NBTevo"
+              - [376] AXStaticText expanded=false = ", EntryNav1,"
+              - [377] AXLink expanded=false "EntryNav2" url="https://www.amazon.com/s?ascsubtag=v1-3d5a7e-1413299-f81b1ab652-k&k=BMW+EntryNav2+head+unit&tag=vs-pl-bimmerfest-com-20&rel=nofollow"
+                - [378] AXStaticText expanded=false = "EntryNav2"
+              - [379] AXStaticText expanded=false = " ToolKit Reader v2.0"
+              - [380] AXStaticText expanded=false = "Update 18.11.2021"
+              - [381] AXStaticText expanded=false = "Tool Updated to version 2.0"
+            - [382] AXGroup expanded=false
+              - [383] AXStaticText expanded=false = " "
+          - [384] AXGroup subrole=AXSectionFooter expanded=false
+            - [385] AXGroup expanded=false
+              - [386] AXGroup expanded=false
+                - [387] AXStaticText expanded=false = "Coding Means Responsibility!!! by Dragos"
+                - [388] AXStaticText expanded=false = "WhatsApp +40741888845"
+            - [389] AXGroup expanded=false
+              - [390] AXGroup subrole=AXApplicationGroup expanded=false
+                - [391] AXGroup expanded=false
+                  - [392] AXImage expanded=false "Like" url="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+              - [393] AXStaticText expanded=false = "Reactions:"
+              - [394] AXLink expanded=false "jjan" url="https://www.bimmerfest.com/posts/13620868/reactions"
+                - [395] AXStaticText expanded=false = "jjan"
+            - [396] AXLink expanded=false "Bookmark Save" url="https://www.bimmerfest.com/posts/13620868/bookmark"
+              - [397] AXImage expanded=false "Bookmark"
+                - [398] AXImage expanded=false
+              - [399] AXStaticText expanded=false = "Save"
+            - [400] AXButton expanded=false "Share Share" help="Share"
+            - [401] AXGroup expanded=false
+              - [402] AXLink expanded=false "Replies Reply" help="Reply, quoting this message" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/reply?quote=13620868"
+                - [403] AXImage expanded=false "Replies"
+                  - [404] AXImage expanded=false
+                - [405] AXStaticText expanded=false = "Reply"
+              - [406] AXLink expanded=false "Like Like" url="https://www.bimmerfest.com/posts/13620868/react?clickoverlay=1&reaction_id=1"
+                - [407] AXImage expanded=false "Like"
+                  - [408] AXImage expanded=false
+                - [409] AXStaticText expanded=false = "Like"
+          - [410] AXGroup subrole=AXEmptyGroup expanded=false
+        - [411] AXGroup subrole=AXEmptyGroup expanded=false
+        - [412] AXGroup subrole=AXDocumentArticle expanded=false
+          - [413] AXGroup subrole=AXSectionHeader expanded=false
+            - [414] AXGroup expanded=false
+              - [415] AXGroup expanded=false
+                - [416] AXLink expanded=false "Profile photo for dragosv6 user" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+            - [417] AXLink expanded=false "dragosv6" url="https://www.bimmerfest.com/members/dragosv6.888395/"
+              - [418] AXStaticText expanded=false = "dragosv6"
+            - [419] AXGroup subrole=AXApplicationGroup expanded=false "This user originally posted the discussion"
+              - [420] AXStaticText expanded=false = "OP"
+            - [421] AXGroup expanded=false
+              - [422] AXStaticText expanded=false = "70 posts "
+              - [423] AXStaticText expanded=false = "·"
+              - [424] AXStaticText expanded=false = "Joined 2020"
+          - [425] AXLink expanded=false "#6" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13641569"
+            - [426] AXStaticText expanded=false = "#6 "
+          - [427] AXStaticText expanded=false = "·"
+          - [428] AXLink expanded=false "Jan 13, 2022 at 9:38 AM" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13641569"
+            - [429] AXGroup subrole=AXTimeGroup expanded=false "Jan 13, 2022 at 9:38 AM"
+              - [430] AXStaticText expanded=false = "Jan 13, 2022"
+          - [431] AXGroup subrole=AXDocumentArticle expanded=false
+            - [432] AXGroup expanded=false
+              - [433] AXStaticText expanded=false = "Update 12.01.2022"
+              - [434] AXStaticText expanded=false = "Tool updated to version 2.2"
+            - [435] AXGroup expanded=false
+              - [436] AXStaticText expanded=false = " "
+          - [437] AXGroup subrole=AXSectionFooter expanded=false
+            - [438] AXGroup expanded=false
+              - [439] AXGroup expanded=false
+                - [440] AXStaticText expanded=false = "Coding Means Responsibility!!! by Dragos"
+                - [441] AXStaticText expanded=false = "WhatsApp +40741888845"
+            - [442] AXLink expanded=false "Bookmark Save" url="https://www.bimmerfest.com/posts/13641569/bookmark"
+              - [443] AXImage expanded=false "Bookmark"
+                - [444] AXImage expanded=false
+              - [445] AXStaticText expanded=false = "Save"
+            - [446] AXButton expanded=false "Share Share" help="Share"
+            - [447] AXGroup expanded=false
+              - [448] AXLink expanded=false "Replies Reply" help="Reply, quoting this message" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/reply?quote=13641569"
+                - [449] AXImage expanded=false "Replies"
+                  - [450] AXImage expanded=false
+                - [451] AXStaticText expanded=false = "Reply"
+              - [452] AXLink expanded=false "Like Like" url="https://www.bimmerfest.com/posts/13641569/react?clickoverlay=1&reaction_id=1"
+                - [453] AXImage expanded=false "Like"
+                  - [454] AXImage expanded=false
+                - [455] AXStaticText expanded=false = "Like"
+          - [456] AXGroup subrole=AXEmptyGroup expanded=false
+        - [457] AXGroup subrole=AXEmptyGroup expanded=false
+        - [458] AXGroup subrole=AXDocumentArticle expanded=false
+          - [459] AXGroup subrole=AXSectionHeader expanded=false
+            - [460] AXGroup expanded=false
+              - [461] AXGroup expanded=false
+                - [462] AXLink expanded=false "Profile photo for BabyFox user" url="https://www.bimmerfest.com/members/babyfox.964730/"
+                  - [463] AXStaticText expanded=false = "B"
+            - [464] AXLink expanded=false "BabyFox" url="https://www.bimmerfest.com/members/babyfox.964730/"
+              - [465] AXStaticText expanded=false = "BabyFox"
+            - [466] AXGroup expanded=false
+              - [467] AXStaticText expanded=false = "22 posts "
+              - [468] AXStaticText expanded=false = "·"
+              - [469] AXStaticText expanded=false = "Joined 2022"
+          - [470] AXLink expanded=false "#7" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13651807"
+            - [471] AXStaticText expanded=false = "#7 "
+          - [472] AXStaticText expanded=false = "·"
+          - [473] AXLink expanded=false "Feb 5, 2022 at 1:16 PM" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-13651807"
+            - [474] AXGroup subrole=AXTimeGroup expanded=false "Feb 5, 2022 at 1:16 PM"
+              - [475] AXStaticText expanded=false = "Feb 5, 2022"
+          - [476] AXGroup subrole=AXDocumentArticle expanded=false
+            - [477] AXGroup expanded=false
+              - [478] AXStaticText expanded=false = "Thanks for the toolkit, quite handy"
+            - [479] AXGroup expanded=false
+              - [480] AXStaticText expanded=false = " "
+          - [481] AXGroup subrole=AXSectionFooter expanded=false
+            - [482] AXLink expanded=false "Bookmark Save" url="https://www.bimmerfest.com/posts/13651807/bookmark"
+              - [483] AXImage expanded=false "Bookmark"
+                - [484] AXImage expanded=false
+              - [485] AXStaticText expanded=false = "Save"
+            - [486] AXButton expanded=false "Share Share" help="Share"
+            - [487] AXGroup expanded=false
+              - [488] AXLink expanded=false "Replies Reply" help="Reply, quoting this message" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/reply?quote=13651807"
+                - [489] AXImage expanded=false "Replies"
+                  - [490] AXImage expanded=false
+                - [491] AXStaticText expanded=false = "Reply"
+              - [492] AXLink expanded=false "Like Like" url="https://www.bimmerfest.com/posts/13651807/react?clickoverlay=1&reaction_id=1"
+                - [493] AXImage expanded=false "Like"
+                  - [494] AXImage expanded=false
+                - [495] AXStaticText expanded=false = "Like"
+          - [496] AXGroup subrole=AXEmptyGroup expanded=false
+        - [497] AXGroup subrole=AXEmptyGroup expanded=false
+        - [498] AXGroup subrole=AXDocumentArticle expanded=false
+          - [499] AXGroup subrole=AXSectionHeader expanded=false
+            - [500] AXGroup expanded=false
+              - [501] AXGroup expanded=false
+                - [502] AXLink expanded=false "Profile photo for FiniCode user" url="https://www.bimmerfest.com/members/finicode.1166635/"
+                  - [503] AXStaticText expanded=false = "F"
+            - [504] AXLink expanded=false "FiniCode" url="https://www.bimmerfest.com/members/finicode.1166635/"
+              - [505] AXStaticText expanded=false = "FiniCode"
+            - [506] AXGroup expanded=false
+              - [507] AXStaticText expanded=false = "4 posts "
+              - [508] AXStaticText expanded=false = "·"
+              - [509] AXStaticText expanded=false = "Joined 2026"
+          - [510] AXLink expanded=false "#8" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-14063184"
+            - [511] AXStaticText expanded=false = "#8 "
+          - [512] AXStaticText expanded=false = "·"
+          - [513] AXLink expanded=false "Jan 15, 2026 at 9:13 AM" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#post-14063184"
+            - [514] AXGroup subrole=AXTimeGroup expanded=false "Jan 15, 2026 at 9:13 AM"
+              - [515] AXStaticText expanded=false = "Jan 15, 2026"
+          - [516] AXGroup subrole=AXDocumentArticle expanded=false
+            - [517] AXGroup expanded=false
+              - [518] AXStaticText expanded=false = "Hi, do you still update this app regularly or there is completley new app?"
+              - [519] AXStaticText expanded=false = "I will download it later and check it out since i think its dope for basic stuff."
+            - [520] AXGroup expanded=false
+              - [521] AXStaticText expanded=false = " "
+          - [522] AXGroup subrole=AXSectionFooter expanded=false
+            - [523] AXLink expanded=false "Owns 2013 BMW F31 Modern" url="https://www.bimmerfest.com/product-ownership/2013-bmw-f31-modern.6530/view?showCommonActions=1"
+              - [524] AXStaticText expanded=false = "Owns"
+              - [525] AXStaticText expanded=false = "2013 BMW F31 Modern"
+            - [526] AXLink expanded=false "Bookmark Save" url="https://www.bimmerfest.com/posts/14063184/bookmark"
+              - [527] AXImage expanded=false "Bookmark"
+                - [528] AXImage expanded=false
+              - [529] AXStaticText expanded=false = "Save"
+            - [530] AXButton expanded=false "Share Share" help="Share"
+            - [531] AXGroup expanded=false
+              - [532] AXLink expanded=false "Replies Reply" help="Reply, quoting this message" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/reply?quote=14063184"
+                - [533] AXImage expanded=false "Replies"
+                  - [534] AXImage expanded=false
+                - [535] AXStaticText expanded=false = "Reply"
+              - [536] AXLink expanded=false "Like Like" url="https://www.bimmerfest.com/posts/14063184/react?clickoverlay=1&reaction_id=1"
+                - [537] AXImage expanded=false "Like"
+                  - [538] AXImage expanded=false
+                - [539] AXStaticText expanded=false = "Like"
+          - [540] AXGroup subrole=AXEmptyGroup expanded=false
+        - [541] AXGroup subrole=AXEmptyGroup expanded=false
+        - [542] AXGroup subrole=AXEmptyGroup expanded=false
+        - [543] AXGroup subrole=AXLandmarkForm expanded=false
+          - [544] AXGroup subrole=AXWebApplication expanded=false
+            - [545] AXTextArea expanded=false valueWritable=true selectionWritable=true = "\n" selection=[0,0]
+              - [546] AXGroup subrole=AXEmptyGroup expanded=false
+            - [547] AXStaticText expanded=false = "Write your reply..."
+            - [548] AXButton expanded=false "Remove formatting"
+            - [549] AXSplitter expanded=false
+            - [550] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Bold" = "0" help="Bold (⌘B)"
+            - [551] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Italic" = "0" help="Italic (⌘I)"
+            - [552] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Underline" = "0" help="Underline (⌘U)"
+            - [553] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Strike-through" = "0" help="Strike-through (⌘S)"
+            - [554] AXSplitter expanded=false
+            - [555] AXButton expanded=false "Text color"
+            - [556] AXPopUpButton expanded=false "Font family"
+            - [557] AXPopUpButton expanded=false "Font size"
+            - [558] AXSplitter expanded=false
+            - [559] AXButton expanded=false "Insert link" help="Insert link (⌘K)"
+            - [560] AXButton expanded=false "Insert image" help="Insert image (⌘P)"
+            - [561] AXButton expanded=false "Gallery embed"
+            - [562] AXButton expanded=false "Smilies"
+            - [563] AXPopUpButton expanded=false "Insert"
+            - [564] AXSplitter expanded=false
+            - [565] AXPopUpButton expanded=false "Alignment"
+            - [566] AXPopUpButton expanded=false "List"
+            - [567] AXButton expanded=false "Insert table"
+            - [568] AXSplitter expanded=false
+            - AXButton disabled expanded=false "Undo" help="Undo (⌘Z)"
+            - AXButton disabled expanded=false "Redo" help="Redo (⌘⇧Z)"
+            - [569] AXSplitter expanded=false
+            - [570] AXPopUpButton expanded=false "Drafts"
+            - [571] AXButton expanded=false "Toggle BB code"
+          - [572] AXGroup subrole=AXEmptyGroup expanded=false
+          - [573] AXLink expanded=false "Post Reply" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/quick-registration-modal"
+            - [574] AXStaticText expanded=false = "Post Reply"
+        - [575] AXGroup subrole=AXSectionHeader expanded=false
+          - [576] AXStaticText expanded=false = "Related Threads"
+        - [577] AXGroup subrole=AXApplicationGroup expanded=false
+          - [578] AXGroup expanded=false
+            - [579] AXGroup expanded=false = "·\n\nThis is my first post thread here. I benefited a lot from this forum and other similar forums and thought I should give something back so I recorded the NBT retrofit I did this week and uploaded it to YouTube for others who are considering this retrofit to watch. I have to admit that I was...\n184 Replies 129,477 Views replied"
+              - [580] AXGroup subrole=AXEmptyGroup expanded=false
+              - [581] AXGroup expanded=false
+                - [582] AXLink expanded=false "Profile photo for omaryanoo user" url="https://www.bimmerfest.com/members/omaryanoo.361826/"
+                  - [583] AXStaticText expanded=false = "O"
+              - [584] AXLink expanded=false "F30 / F31 / F32 / F33 / F34 / F36 (2013 - 2020)" url="https://www.bimmerfest.com/forums/f30-f31-f32-f33-f34-f36-2013-2020.153/"
+                - [585] AXStaticText expanded=false = "F30 / F31 / F32 / F33 / F34 / F36 (2013 - 2020)"
+              - [586] AXGroup expanded=false
+                - [587] AXLink expanded=false "Profile photo for omaryanoo user" url="https://www.bimmerfest.com/members/omaryanoo.361826/"
+                  - [588] AXStaticText expanded=false = "omaryanoo"
+                - [589] AXStaticText expanded=false = "·"
+                - [590] AXLink expanded=false "May 27, 2016 at 07:43 PM" url="https://www.bimmerfest.com/threads/nbt-retrofit-for-f30-the-complete-video-guide.914613/"
+                  - [591] AXGroup subrole=AXTimeGroup expanded=false "May 27, 2016 at 07:43 PM"
+                    - [592] AXStaticText expanded=false = "May 27, 2016"
+              - [593] AXLink expanded=false "NBT Retrofit for F30 (The complete Video Guide)" url="https://www.bimmerfest.com/threads/nbt-retrofit-for-f30-the-complete-video-guide.914613/"
+                - [594] AXStaticText expanded=false = "NBT Retrofit for F30 (The complete Video Guide)"
+              - [595] AXStaticText expanded=false = "This is my first post thread here. I benefited a lot from this forum and other similar forums and thought I should give something back so I recorded the NBT retrofit I did this week and uploaded it to YouTube for others who are considering this retrofit to watch. I have to admit that I was..."
+              - [596] AXImage expanded=false "184 Replies"
+                - [597] AXImage expanded=false "Replies"
+                  - [598] AXImage expanded=false
+                - [599] AXStaticText expanded=false = "184"
+              - [600] AXImage expanded=false "129,477 Views"
+                - [601] AXImage expanded=false "Views"
+                  - [602] AXImage expanded=false
+                - [603] AXStaticText expanded=false = "129K"
+              - [604] AXLink expanded=false "Profile photo for shawnsheridan user" url="https://www.bimmerfest.com/members/shawnsheridan.142175/"
+                - [605] AXStaticText expanded=false = "shawnsheridan"
+              - [606] AXStaticText expanded=false = " replied "
+              - [607] AXLink expanded=false "May 4, 2026 at 08:45 PM" url="https://www.bimmerfest.com/threads/nbt-retrofit-for-f30-the-complete-video-guide.914613/latest"
+                - [608] AXGroup subrole=AXTimeGroup expanded=false "May 4, 2026 at 08:45 PM"
+                  - [609] AXStaticText expanded=false = "May 4, 2026"
+          - [610] AXGroup subrole=AXEmptyGroup expanded=false
+          - [611] AXGroup expanded=false
+            - [612] AXGroup expanded=false = "·\n \nHi! I\'m trying to replace my NBT EVO id4 by one used id5. I have just the headunit and I\'ll use my id4 (probably Apix1) display. I\'ve installed navi activator to prevent locking the headunit and I already installed FSC\'s for my vin with USB drive. My only problem is that I don\'t have any signal...\n9 Replies 5,884 Views replied"
+              - [613] AXGroup subrole=AXEmptyGroup expanded=false
+              - [614] AXGroup expanded=false
+                - [615] AXLink expanded=false "Profile photo for Maskart user" url="https://www.bimmerfest.com/members/maskart.411326/"
+                  - [616] AXStaticText expanded=false = "M"
+              - [617] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [618] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [619] AXGroup expanded=false
+                - [620] AXLink expanded=false "Profile photo for Maskart user" url="https://www.bimmerfest.com/members/maskart.411326/"
+                  - [621] AXStaticText expanded=false = "Maskart"
+                - [622] AXStaticText expanded=false = "·"
+                - [623] AXLink expanded=false "Jul 30, 2017 at 09:36 PM" url="https://www.bimmerfest.com/threads/nbt-evo-id5-without-cafd-file.1032777/"
+                  - [624] AXGroup subrole=AXTimeGroup expanded=false "Jul 30, 2017 at 09:36 PM"
+                    - [625] AXStaticText expanded=false = "Jul 30, 2017"
+              - [626] AXLink expanded=false "F020 (F02x, F03x, F08x)" url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/?prefix_id=25"
+                - [627] AXStaticText expanded=false = "F020 (F02x, F03x, F08x)"
+              - [628] AXLink expanded=false "NBT-EVO id5 without CAFD file" url="https://www.bimmerfest.com/threads/nbt-evo-id5-without-cafd-file.1032777/"
+                - [629] AXStaticText expanded=false = "NBT-EVO id5 without CAFD file"
+              - [630] AXStaticText expanded=false = "Hi! I\'m trying to replace my NBT EVO id4 by one used id5. I have just the headunit and I\'ll use my id4 (probably Apix1) display. I\'ve installed navi activator to prevent locking the headunit and I already installed FSC\'s for my vin with USB drive. My only problem is that I don\'t have any signal..."
+              - [631] AXImage expanded=false "9 Replies"
+                - [632] AXImage expanded=false "Replies"
+                  - [633] AXImage expanded=false
+                - [634] AXStaticText expanded=false = "9"
+              - [635] AXImage expanded=false "5,884 Views"
+                - [636] AXImage expanded=false "Views"
+                  - [637] AXImage expanded=false
+                - [638] AXStaticText expanded=false = "5.9K"
+              - [639] AXLink expanded=false "Profile photo for killiand user" url="https://www.bimmerfest.com/members/killiand.1142901/"
+                - [640] AXStaticText expanded=false = "killiand"
+              - [641] AXStaticText expanded=false = " replied "
+              - [642] AXLink expanded=false "Mar 4, 2025 at 09:11 PM" url="https://www.bimmerfest.com/threads/nbt-evo-id5-without-cafd-file.1032777/latest"
+                - [643] AXGroup subrole=AXTimeGroup expanded=false "Mar 4, 2025 at 09:11 PM"
+                  - [644] AXStaticText expanded=false = "Mar 4, 2025"
+          - [645] AXGroup expanded=false
+            - [646] AXGroup expanded=false = "·\n \nHi, my friend had his car\'s NBT unit replaced on a 328i F30 2013 for a used one. The original NBT Unit has broken. He said everything is working fine except for NAV and Original Backup Camera. I\'m helping him. So I took a look at his BMW\'s VIN and it has 609 and 3AG on it. My question is: how...\n4 Replies 1,376 Views replied"
+              - [647] AXGroup subrole=AXEmptyGroup expanded=false
+              - [648] AXGroup expanded=false
+                - [649] AXLink expanded=false "Profile photo for matteis user" url="https://www.bimmerfest.com/members/matteis.452943/"
+                  - [650] AXStaticText expanded=false = "M"
+              - [651] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [652] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [653] AXGroup expanded=false
+                - [654] AXLink expanded=false "Profile photo for matteis user" url="https://www.bimmerfest.com/members/matteis.452943/"
+                  - [655] AXStaticText expanded=false = "matteis"
+                - [656] AXStaticText expanded=false = "·"
+                - [657] AXLink expanded=false "Dec 3, 2017 at 06:50 PM" url="https://www.bimmerfest.com/threads/nbt-unit-replaced-nav-not-working.1173081/"
+                  - [658] AXGroup subrole=AXTimeGroup expanded=false "Dec 3, 2017 at 06:50 PM"
+                    - [659] AXStaticText expanded=false = "Dec 3, 2017"
+              - [660] AXLink expanded=false "F020 (F02x, F03x, F08x)" url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/?prefix_id=25"
+                - [661] AXStaticText expanded=false = "F020 (F02x, F03x, F08x)"
+              - [662] AXLink expanded=false "NBT unit replaced - NAV not working" url="https://www.bimmerfest.com/threads/nbt-unit-replaced-nav-not-working.1173081/"
+                - [663] AXStaticText expanded=false = "NBT unit replaced - NAV not working"
+              - [664] AXStaticText expanded=false = "Hi, my friend had his car\'s NBT unit replaced on a 328i F30 2013 for a used one. The original NBT Unit has broken. He said everything is working fine except for NAV and Original Backup Camera. I\'m helping him. So I took a look at his BMW\'s VIN and it has 609 and 3AG on it. My question is: how..."
+              - [665] AXImage expanded=false "4 Replies"
+                - [666] AXImage expanded=false "Replies"
+                  - [667] AXImage expanded=false
+                - [668] AXStaticText expanded=false = "4"
+              - [669] AXImage expanded=false "1,376 Views"
+                - [670] AXImage expanded=false "Views"
+                  - [671] AXImage expanded=false
+                - [672] AXStaticText expanded=false = "1.4K"
+              - [673] AXLink expanded=false "Profile photo for Nikelis12 user" url="https://www.bimmerfest.com/members/nikelis12.1110606/"
+                - [674] AXStaticText expanded=false = "Nikelis12"
+              - [675] AXStaticText expanded=false = " replied "
+              - [676] AXLink expanded=false "Jul 24, 2024 at 04:59 AM" url="https://www.bimmerfest.com/threads/nbt-unit-replaced-nav-not-working.1173081/latest"
+                - [677] AXGroup subrole=AXTimeGroup expanded=false "Jul 24, 2024 at 04:59 AM"
+                  - [678] AXStaticText expanded=false = "Jul 24, 2024"
+          - [679] AXGroup expanded=false
+            - [680] AXGroup expanded=false = "·\n\nHello everyone. How do I get my CarPlay to go full screen via eSys or Bimmercode? What values do I change in which modules? I have a 2018 F30 with factory fitted professional navigation \"NBT-EVO\" (ID6) and CarPlay was officially purchased from the connecteddrive store. Thanks!\n171 Replies 76,799 Views replied"
+              - [681] AXGroup subrole=AXEmptyGroup expanded=false
+              - [682] AXGroup expanded=false
+                - [683] AXLink expanded=false "Profile photo for sunnydude959 user" url="https://www.bimmerfest.com/members/sunnydude959.50033/"
+                  - [684] AXStaticText expanded=false = "S"
+              - [685] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [686] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [687] AXGroup expanded=false
+                - [688] AXLink expanded=false "Profile photo for sunnydude959 user" url="https://www.bimmerfest.com/members/sunnydude959.50033/"
+                  - [689] AXStaticText expanded=false = "sunnydude959"
+                - [690] AXStaticText expanded=false = "·"
+                - [691] AXLink expanded=false "Feb 7, 2019 at 12:50 PM" url="https://www.bimmerfest.com/threads/nbt-evo-id6-carplay-full-screen.1316409/"
+                  - [692] AXGroup subrole=AXTimeGroup expanded=false "Feb 7, 2019 at 12:50 PM"
+                    - [693] AXStaticText expanded=false = "Feb 7, 2019"
+              - [694] AXLink expanded=false "NBT-EVO ID6 - CarPlay Full Screen?" url="https://www.bimmerfest.com/threads/nbt-evo-id6-carplay-full-screen.1316409/"
+                - [695] AXStaticText expanded=false = "NBT-EVO ID6 - CarPlay Full Screen?"
+              - [696] AXStaticText expanded=false = "Hello everyone. How do I get my CarPlay to go full screen via eSys or Bimmercode? What values do I change in which modules? I have a 2018 F30 with factory fitted professional navigation \"NBT-EVO\" (ID6) and CarPlay was officially purchased from the connecteddrive store. Thanks!"
+              - [697] AXImage expanded=false "171 Replies"
+                - [698] AXImage expanded=false "Replies"
+                  - [699] AXImage expanded=false
+                - [700] AXStaticText expanded=false = "171"
+              - [701] AXImage expanded=false "76,799 Views"
+                - [702] AXImage expanded=false "Views"
+                  - [703] AXImage expanded=false
+                - [704] AXStaticText expanded=false = "77K"
+              - [705] AXLink expanded=false "Profile photo for shawnsheridan user" url="https://www.bimmerfest.com/members/shawnsheridan.142175/"
+                - [706] AXStaticText expanded=false = "shawnsheridan"
+              - [707] AXStaticText expanded=false = " replied "
+              - [708] AXLink expanded=false "Sep 21, 2023 at 09:23 PM" url="https://www.bimmerfest.com/threads/nbt-evo-id6-carplay-full-screen.1316409/latest"
+                - [709] AXGroup subrole=AXTimeGroup expanded=false "Sep 21, 2023 at 09:23 PM"
+                  - [710] AXStaticText expanded=false = "Sep 21, 2023"
+          - [711] AXGroup subrole=AXEmptyGroup expanded=false
+          - [712] AXGroup expanded=false
+            - [713] AXGroup expanded=false = "·\n \nHello, have here an nbt with corrupted bootoader, cannot ping it over ethernet and it dioes not respond, only reboots itself. Is there a possibilty to flash bootloader over jtag or serial port ?? Have anybody some experience with that and can give some hints ? Thank you.\n8 Replies 4,914 Views replied"
+              - [714] AXGroup subrole=AXEmptyGroup expanded=false
+              - [715] AXGroup expanded=false
+                - [716] AXLink expanded=false "Profile photo for enzo80 user" url="https://www.bimmerfest.com/members/enzo80.474350/"
+                  - [717] AXStaticText expanded=false = "E"
+              - [718] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [719] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [720] AXGroup expanded=false
+                - [721] AXLink expanded=false "Profile photo for enzo80 user" url="https://www.bimmerfest.com/members/enzo80.474350/"
+                  - [722] AXStaticText expanded=false = "enzo80"
+                - [723] AXStaticText expanded=false = "·"
+                - [724] AXLink expanded=false "Nov 23, 2019 at 04:07 PM" url="https://www.bimmerfest.com/threads/nbt-hu-bootloader-repair-possible.1356367/"
+                  - [725] AXGroup subrole=AXTimeGroup expanded=false "Nov 23, 2019 at 04:07 PM"
+                    - [726] AXStaticText expanded=false = "Nov 23, 2019"
+              - [727] AXLink expanded=false "Fxx-/Ixx-/Gxx-series" url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/?prefix_id=6"
+                - [728] AXStaticText expanded=false = "Fxx-/Ixx-/Gxx-series"
+              - [729] AXLink expanded=false "NBT HU Bootloader Repair possible ?" url="https://www.bimmerfest.com/threads/nbt-hu-bootloader-repair-possible.1356367/"
+                - [730] AXStaticText expanded=false = "NBT HU Bootloader Repair possible ?"
+              - [731] AXStaticText expanded=false = "Hello, have here an nbt with corrupted bootoader, cannot ping it over ethernet and it dioes not respond, only reboots itself. Is there a possibilty to flash bootloader over jtag or serial port ?? Have anybody some experience with that and can give some hints ? Thank you."
+              - [732] AXImage expanded=false "8 Replies"
+                - [733] AXImage expanded=false "Replies"
+                  - [734] AXImage expanded=false
+                - [735] AXStaticText expanded=false = "8"
+              - [736] AXImage expanded=false "4,914 Views"
+                - [737] AXImage expanded=false "Views"
+                  - [738] AXImage expanded=false
+                - [739] AXStaticText expanded=false = "4.9K"
+              - [740] AXLink expanded=false "Profile photo for andikarre user" url="https://www.bimmerfest.com/members/andikarre.853085/"
+                - [741] AXStaticText expanded=false = "andikarre"
+              - [742] AXStaticText expanded=false = " replied "
+              - [743] AXLink expanded=false "Mar 17, 2023 at 01:48 PM" url="https://www.bimmerfest.com/threads/nbt-hu-bootloader-repair-possible.1356367/latest"
+                - [744] AXGroup subrole=AXTimeGroup expanded=false "Mar 17, 2023 at 01:48 PM"
+                  - [745] AXStaticText expanded=false = "Mar 17, 2023"
+          - [746] AXGroup expanded=false
+            - [747] AXGroup expanded=false = "·\n \nHi I bought an NBT EVO hw 4.1 ECE version, I can power on it on bench and connect it with esys to read out FSC status and VIN number, but the connection always disconnect, seems the evo always rebooting ? after sometime, it can access and read data again, it\'s a HW error or SW error ? seems I... Preview image\n18 Replies 9,335 Views replied"
+              - [748] AXGroup subrole=AXEmptyGroup expanded=false
+              - [749] AXGroup expanded=false
+                - [750] AXLink expanded=false "Profile photo for wuwentao user" url="https://www.bimmerfest.com/members/wuwentao.593018/"
+                  - [751] AXStaticText expanded=false = "W"
+              - [752] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [753] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [754] AXGroup expanded=false
+                - [755] AXLink expanded=false "Profile photo for wuwentao user" url="https://www.bimmerfest.com/members/wuwentao.593018/"
+                  - [756] AXStaticText expanded=false = "wuwentao"
+                - [757] AXStaticText expanded=false = "·"
+                - [758] AXLink expanded=false "Dec 29, 2019 at 03:08 PM" url="https://www.bimmerfest.com/threads/nbt-evo-hw4-1-always-rebooting.1361281/"
+                  - [759] AXGroup subrole=AXTimeGroup expanded=false "Dec 29, 2019 at 03:08 PM"
+                    - [760] AXStaticText expanded=false = "Dec 29, 2019"
+              - [761] AXLink expanded=false "Fxx-/Ixx-/Gxx-series" url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/?prefix_id=6"
+                - [762] AXStaticText expanded=false = "Fxx-/Ixx-/Gxx-series"
+              - [763] AXLink expanded=false "NBT EVO hw4.1 always rebooting" url="https://www.bimmerfest.com/threads/nbt-evo-hw4-1-always-rebooting.1361281/"
+                - [764] AXStaticText expanded=false = "NBT EVO hw4.1 always rebooting"
+              - [765] AXStaticText expanded=false = "Hi I bought an NBT EVO hw 4.1 ECE version, I can power on it on bench and connect it with esys to read out FSC status and VIN number, but the connection always disconnect, seems the evo always rebooting ? after sometime, it can access and read data again, it\'s a HW error or SW error ? seems I..."
+              - [766] AXLink expanded=false "Preview image" url="https://www.bimmerfest.com/threads/nbt-evo-hw4-1-always-rebooting.1361281/"
+                - [767] AXImage expanded=false "Preview image" url="https://www.bimmerfest.com/d1/attachments/876/876843-3480b7a1d72290e881b52611371e38f6.jpg"
+              - [768] AXImage expanded=false "18 Replies"
+                - [769] AXImage expanded=false "Replies"
+                  - [770] AXImage expanded=false
+                - [771] AXStaticText expanded=false = "18"
+              - [772] AXImage expanded=false "9,335 Views"
+                - [773] AXImage expanded=false "Views"
+                  - [774] AXImage expanded=false
+                - [775] AXStaticText expanded=false = "9.3K"
+              - [776] AXLink expanded=false "Profile photo for priitv8 user" url="https://www.bimmerfest.com/members/priitv8.876465/"
+                - [777] AXStaticText expanded=false = "priitv8"
+              - [778] AXStaticText expanded=false = " replied "
+              - [779] AXLink expanded=false "Sep 23, 2023 at 06:14 PM" url="https://www.bimmerfest.com/threads/nbt-evo-hw4-1-always-rebooting.1361281/latest"
+                - [780] AXGroup subrole=AXTimeGroup expanded=false "Sep 23, 2023 at 06:14 PM"
+                  - [781] AXStaticText expanded=false = "Sep 23, 2023"
+          - [782] AXGroup expanded=false
+            - [783] AXGroup expanded=false = "·\n\nHi, I have NBT retrofitted into E70. Initially FDL coded, but now I wish to enable some additional functions, like bmw apps. I have generated certificates by hu_tool (2.6 pre) and a bin file for USB. Knowing the process to load certificates via e-sys, I would like to know if the generated... Preview image\n13 Replies 20,516 Views replied"
+              - [784] AXGroup subrole=AXEmptyGroup expanded=false
+              - [785] AXGroup expanded=false
+                - [786] AXLink expanded=false "Profile photo for maciek.mr user" url="https://www.bimmerfest.com/members/maciek-mr.896344/"
+                  - [787] AXStaticText expanded=false = "M"
+              - [788] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [789] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [790] AXGroup expanded=false
+                - [791] AXLink expanded=false "Profile photo for maciek.mr user" url="https://www.bimmerfest.com/members/maciek-mr.896344/"
+                  - [792] AXStaticText expanded=false = "maciek.mr"
+                - [793] AXStaticText expanded=false = "·"
+                - [794] AXLink expanded=false "Aug 23, 2020 at 08:30 AM" url="https://www.bimmerfest.com/threads/nbt-and-hu-tool.1394834/"
+                  - [795] AXGroup subrole=AXTimeGroup expanded=false "Aug 23, 2020 at 08:30 AM"
+                    - [796] AXStaticText expanded=false = "Aug 23, 2020"
+              - [797] AXLink expanded=false "NBT and HU Tool" url="https://www.bimmerfest.com/threads/nbt-and-hu-tool.1394834/"
+                - [798] AXStaticText expanded=false = "NBT and HU Tool"
+              - [799] AXStaticText expanded=false = "Hi, I have NBT retrofitted into E70. Initially FDL coded, but now I wish to enable some additional functions, like bmw apps. I have generated certificates by hu_tool (2.6 pre) and a bin file for USB. Knowing the process to load certificates via e-sys, I would like to know if the generated..."
+              - [800] AXLink expanded=false "Preview image" url="https://www.bimmerfest.com/threads/nbt-and-hu-tool.1394834/"
+                - [801] AXImage expanded=false "Preview image"
+              - [802] AXImage expanded=false "13 Replies"
+                - [803] AXImage expanded=false "Replies"
+                  - [804] AXImage expanded=false
+                - [805] AXStaticText expanded=false = "13"
+              - [806] AXImage expanded=false "20,516 Views"
+                - [807] AXImage expanded=false "Views"
+                  - [808] AXImage expanded=false
+                - [809] AXStaticText expanded=false = "21K"
+              - [810] AXLink expanded=false "Profile photo for rivercrane user" url="https://www.bimmerfest.com/members/rivercrane.1032507/"
+                - [811] AXStaticText expanded=false = "rivercrane"
+              - [812] AXStaticText expanded=false = " replied "
+              - [813] AXLink expanded=false "Jan 26, 2023 at 04:14 PM" url="https://www.bimmerfest.com/threads/nbt-and-hu-tool.1394834/latest"
+                - [814] AXGroup subrole=AXTimeGroup expanded=false "Jan 26, 2023 at 04:14 PM"
+                  - [815] AXStaticText expanded=false = "Jan 26, 2023"
+          - [816] AXGroup expanded=false
+            - [817] AXGroup expanded=false = "·\n\nhi everybody, i have retrofitted NBT Evo and ATM into my F20. Right now, HU is flashed with my Car VIN and ATM with Donor VIN. Most of the CD services work (RTTI, Online, Remote Services) but some others don´t (Online Entertainment, send destination to car etc.). Like most of us would expect...\n10 Replies 10,905 Views replied"
+              - [818] AXGroup subrole=AXEmptyGroup expanded=false
+              - [819] AXGroup expanded=false
+                - [820] AXLink expanded=false "Profile photo for Tuerkay user" url="https://www.bimmerfest.com/members/tuerkay.899648/"
+                  - [821] AXStaticText expanded=false = "T"
+              - [822] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [823] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [824] AXGroup expanded=false
+                - [825] AXLink expanded=false "Profile photo for Tuerkay user" url="https://www.bimmerfest.com/members/tuerkay.899648/"
+                  - [826] AXStaticText expanded=false = "Tuerkay"
+                - [827] AXStaticText expanded=false = "·"
+                - [828] AXLink expanded=false "Sep 30, 2020 at 04:42 PM" url="https://www.bimmerfest.com/threads/nbt-evo-ssh-login-for-atm-experiments.1397017/"
+                  - [829] AXGroup subrole=AXTimeGroup expanded=false "Sep 30, 2020 at 04:42 PM"
+                    - [830] AXStaticText expanded=false = "Sep 30, 2020"
+              - [831] AXLink expanded=false "NBT Evo ssh login for ATM experiments" url="https://www.bimmerfest.com/threads/nbt-evo-ssh-login-for-atm-experiments.1397017/"
+                - [832] AXStaticText expanded=false = "NBT Evo ssh login for ATM experiments"
+              - [833] AXStaticText expanded=false = "hi everybody, i have retrofitted NBT Evo and ATM into my F20. Right now, HU is flashed with my Car VIN and ATM with Donor VIN. Most of the CD services work (RTTI, Online, Remote Services) but some others don´t (Online Entertainment, send destination to car etc.). Like most of us would expect..."
+              - [834] AXImage expanded=false "10 Replies"
+                - [835] AXImage expanded=false "Replies"
+                  - [836] AXImage expanded=false
+                - [837] AXStaticText expanded=false = "10"
+              - [838] AXImage expanded=false "10,905 Views"
+                - [839] AXImage expanded=false "Views"
+                  - [840] AXImage expanded=false
+                - [841] AXStaticText expanded=false = "11K"
+              - [842] AXLink expanded=false "Profile photo for veresbmw user" url="https://www.bimmerfest.com/members/veresbmw.978903/"
+                - [843] AXStaticText expanded=false = "veresbmw"
+              - [844] AXStaticText expanded=false = " replied "
+              - [845] AXLink expanded=false "Apr 14, 2022 at 10:58 PM" url="https://www.bimmerfest.com/threads/nbt-evo-ssh-login-for-atm-experiments.1397017/latest"
+                - [846] AXGroup subrole=AXTimeGroup expanded=false "Apr 14, 2022 at 10:58 PM"
+                  - [847] AXStaticText expanded=false = "Apr 14, 2022"
+          - [848] AXGroup subrole=AXEmptyGroup expanded=false
+          - [849] AXGroup expanded=false
+            - [850] AXGroup expanded=false = "·\n\nAnyone interested in NBT EVO EEPROM repair/board repacement? I can do EEPROM readout and write new EEPROM and also board replacement\n9 Replies 4,527 Views replied"
+              - [851] AXGroup subrole=AXEmptyGroup expanded=false
+              - [852] AXGroup expanded=false
+                - [853] AXLink expanded=false "Profile photo for babyk user" url="https://www.bimmerfest.com/members/babyk.357700/"
+                  - [854] AXStaticText expanded=false = "B"
+              - [855] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [856] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [857] AXGroup expanded=false
+                - [858] AXLink expanded=false "Profile photo for babyk user" url="https://www.bimmerfest.com/members/babyk.357700/"
+                  - [859] AXStaticText expanded=false = "babyk"
+                - [860] AXStaticText expanded=false = "·"
+                - [861] AXLink expanded=false "Mar 7, 2021 at 05:09 AM" url="https://www.bimmerfest.com/threads/nbt-evo-eeprom-repair.1407118/"
+                  - [862] AXGroup subrole=AXTimeGroup expanded=false "Mar 7, 2021 at 05:09 AM"
+                    - [863] AXStaticText expanded=false = "Mar 7, 2021"
+              - [864] AXLink expanded=false "NBT EVO EEPROM Repair" url="https://www.bimmerfest.com/threads/nbt-evo-eeprom-repair.1407118/"
+                - [865] AXStaticText expanded=false = "NBT EVO EEPROM Repair"
+              - [866] AXStaticText expanded=false = "Anyone interested in NBT EVO EEPROM repair/board repacement? I can do EEPROM readout and write new EEPROM and also board replacement"
+              - [867] AXImage expanded=false "9 Replies"
+                - [868] AXImage expanded=false "Replies"
+                  - [869] AXImage expanded=false
+                - [870] AXStaticText expanded=false = "9"
+              - [871] AXImage expanded=false "4,527 Views"
+                - [872] AXImage expanded=false "Views"
+                  - [873] AXImage expanded=false
+                - [874] AXStaticText expanded=false = "4.5K"
+              - [875] AXLink expanded=false "Profile photo for Scorpione13 user" url="https://www.bimmerfest.com/members/scorpione13.929635/"
+                - [876] AXStaticText expanded=false = "Scorpione13"
+              - [877] AXStaticText expanded=false = " replied "
+              - [878] AXLink expanded=false "Sep 11, 2021 at 05:55 AM" url="https://www.bimmerfest.com/threads/nbt-evo-eeprom-repair.1407118/latest"
+                - [879] AXGroup subrole=AXTimeGroup expanded=false "Sep 11, 2021 at 05:55 AM"
+                  - [880] AXStaticText expanded=false = "Sep 11, 2021"
+          - [881] AXGroup expanded=false
+            - [882] AXGroup expanded=false = "·\n\nBMW F10 530D NBT After recoding nbt, the ability to listen to music from the phone via bluetooth disappeared. Can someone suggest what should be changed to make this option available again? If I change the option from 6nf to 6ns, the phone option disappears in external devices. If it adds... Preview image\n1 Replies 894 Views replied"
+              - [883] AXGroup subrole=AXEmptyGroup expanded=false
+              - [884] AXGroup expanded=false
+                - [885] AXLink expanded=false "Profile photo for umachnacki user" url="https://www.bimmerfest.com/members/umachnacki.861221/"
+              - [886] AXLink expanded=false "F10 / F11 (2011 - 2016)" url="https://www.bimmerfest.com/forums/f10-f11-2011-2016.141/"
+                - [887] AXStaticText expanded=false = "F10 / F11 (2011 - 2016)"
+              - [888] AXGroup expanded=false
+                - [889] AXLink expanded=false "Profile photo for umachnacki user" url="https://www.bimmerfest.com/members/umachnacki.861221/"
+                  - [890] AXStaticText expanded=false = "umachnacki"
+                - [891] AXStaticText expanded=false = "·"
+                - [892] AXLink expanded=false "Mar 21, 2021 at 01:01 PM" url="https://www.bimmerfest.com/threads/nbt-music-from-your-phone-via-bluetooth.1408038/"
+                  - [893] AXGroup subrole=AXTimeGroup expanded=false "Mar 21, 2021 at 01:01 PM"
+                    - [894] AXStaticText expanded=false = "Mar 21, 2021"
+              - [895] AXLink expanded=false "NBT MUSIC FROM YOUR PHONE VIA BLUETOOTH" url="https://www.bimmerfest.com/threads/nbt-music-from-your-phone-via-bluetooth.1408038/"
+                - [896] AXStaticText expanded=false = "NBT MUSIC FROM YOUR PHONE VIA BLUETOOTH"
+              - [897] AXStaticText expanded=false = "BMW F10 530D NBT After recoding nbt, the ability to listen to music from the phone via bluetooth disappeared. Can someone suggest what should be changed to make this option available again? If I change the option from 6nf to 6ns, the phone option disappears in external devices. If it adds..."
+              - [898] AXLink expanded=false "Preview image" url="https://www.bimmerfest.com/threads/nbt-music-from-your-phone-via-bluetooth.1408038/"
+                - [899] AXImage expanded=false "Preview image" url="https://www.bimmerfest.com/d1/attachments/1026/1026713-7dead02f86ee35b93faea351902a2302.jpg"
+              - [900] AXImage expanded=false "1 Replies"
+                - [901] AXImage expanded=false "Replies"
+                  - [902] AXImage expanded=false
+                - [903] AXStaticText expanded=false = "1"
+              - [904] AXImage expanded=false "894 Views"
+                - [905] AXImage expanded=false "Views"
+                  - [906] AXImage expanded=false
+                - [907] AXStaticText expanded=false = "894"
+              - [908] AXLink expanded=false "Profile photo for umachnacki user" url="https://www.bimmerfest.com/members/umachnacki.861221/"
+                - [909] AXStaticText expanded=false = "umachnacki"
+              - [910] AXStaticText expanded=false = " replied "
+              - [911] AXLink expanded=false "Mar 22, 2021 at 03:54 PM" url="https://www.bimmerfest.com/threads/nbt-music-from-your-phone-via-bluetooth.1408038/latest"
+                - [912] AXGroup subrole=AXTimeGroup expanded=false "Mar 22, 2021 at 03:54 PM"
+                  - [913] AXStaticText expanded=false = "Mar 22, 2021"
+          - [914] AXGroup expanded=false
+            - [915] AXGroup expanded=false = "·\n\nHello all, i´m in some kind of tricky situation right now. First a bit of backstory. I retrofitted an Evo + ATM into my F20, added the donor ATM to my CD account and now have working Services like RTTI etc. About a year ago my girlfriend bought an X3 F25 with only Radio prof. which had and TCB...\n5 Replies 1,615 Views replied"
+              - [916] AXGroup subrole=AXEmptyGroup expanded=false
+              - [917] AXGroup expanded=false
+                - [918] AXLink expanded=false "Profile photo for Tuerkay user" url="https://www.bimmerfest.com/members/tuerkay.899648/"
+                  - [919] AXStaticText expanded=false = "T"
+              - [920] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [921] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [922] AXGroup expanded=false
+                - [923] AXLink expanded=false "Profile photo for Tuerkay user" url="https://www.bimmerfest.com/members/tuerkay.899648/"
+                  - [924] AXStaticText expanded=false = "Tuerkay"
+                - [925] AXStaticText expanded=false = "·"
+                - [926] AXLink expanded=false "Mar 30, 2021 at 08:28 PM" url="https://www.bimmerfest.com/threads/nbt-non-evo-cd-provisioning-after-deactivated-3g-network.1408700/"
+                  - [927] AXGroup subrole=AXTimeGroup expanded=false "Mar 30, 2021 at 08:28 PM"
+                    - [928] AXStaticText expanded=false = "Mar 30, 2021"
+              - [929] AXLink expanded=false "NBT (non Evo) CD provisioning after deactivated 3G Network." url="https://www.bimmerfest.com/threads/nbt-non-evo-cd-provisioning-after-deactivated-3g-network.1408700/"
+                - [930] AXStaticText expanded=false = "NBT (non Evo) CD provisioning after deactivated 3G Network."
+              - [931] AXStaticText expanded=false = "Hello all, i´m in some kind of tricky situation right now. First a bit of backstory. I retrofitted an Evo + ATM into my F20, added the donor ATM to my CD account and now have working Services like RTTI etc. About a year ago my girlfriend bought an X3 F25 with only Radio prof. which had and TCB..."
+              - [932] AXImage expanded=false "5 Replies"
+                - [933] AXImage expanded=false "Replies"
+                  - [934] AXImage expanded=false
+                - [935] AXStaticText expanded=false = "5"
+              - [936] AXImage expanded=false "1,615 Views"
+                - [937] AXImage expanded=false "Views"
+                  - [938] AXImage expanded=false
+                - [939] AXStaticText expanded=false = "1.6K"
+              - [940] AXLink expanded=false "Profile photo for Tuerkay user" url="https://www.bimmerfest.com/members/tuerkay.899648/"
+                - [941] AXStaticText expanded=false = "Tuerkay"
+              - [942] AXStaticText expanded=false = " replied "
+              - [943] AXLink expanded=false "Apr 1, 2021 at 07:46 AM" url="https://www.bimmerfest.com/threads/nbt-non-evo-cd-provisioning-after-deactivated-3g-network.1408700/latest"
+                - [944] AXGroup subrole=AXTimeGroup expanded=false "Apr 1, 2021 at 07:46 AM"
+                  - [945] AXStaticText expanded=false = "Apr 1, 2021"
+          - [946] AXGroup expanded=false
+            - [947] AXGroup expanded=false = "·\n\nHi guys, I\'m new here so i dont know much about coding BMW etc.. Just came from other car. I have BMW f31 09/2016 got my nbt evo Stolen so i bought an unit from eBay. I plugged in but doesnt turn on the screen says no signal.. so i\'ve tried to go Expert mode- fsc extended 0x63 and hu_nbt2 thats...\n1 Replies 2,248 Views replied"
+              - [948] AXGroup subrole=AXEmptyGroup expanded=false
+              - [949] AXGroup expanded=false
+                - [950] AXLink expanded=false "Profile photo for Bmwf31drw user" url="https://www.bimmerfest.com/members/bmwf31drw.922589/"
+              - [951] AXLink expanded=false "F30 / F31 / F32 / F33 / F34 / F36 (2013 - 2020)" url="https://www.bimmerfest.com/forums/f30-f31-f32-f33-f34-f36-2013-2020.153/"
+                - [952] AXStaticText expanded=false = "F30 / F31 / F32 / F33 / F34 / F36 (2013 - 2020)"
+              - [953] AXGroup expanded=false
+                - [954] AXLink expanded=false "Profile photo for Bmwf31drw user" url="https://www.bimmerfest.com/members/bmwf31drw.922589/"
+                  - [955] AXStaticText expanded=false = "Bmwf31drw"
+                - [956] AXStaticText expanded=false = "·"
+                - [957] AXLink expanded=false "May 11, 2021 at 11:06 AM" url="https://www.bimmerfest.com/threads/nbt-evo-vin-change.1411180/"
+                  - [958] AXGroup subrole=AXTimeGroup expanded=false "May 11, 2021 at 11:06 AM"
+                    - [959] AXStaticText expanded=false = "May 11, 2021"
+              - [960] AXLink expanded=false "Nbt evo vin change" url="https://www.bimmerfest.com/threads/nbt-evo-vin-change.1411180/"
+                - [961] AXStaticText expanded=false = "Nbt evo vin change"
+              - [962] AXStaticText expanded=false = "Hi guys, I\'m new here so i dont know much about coding BMW etc.. Just came from other car. I have BMW f31 09/2016 got my nbt evo Stolen so i bought an unit from eBay. I plugged in but doesnt turn on the screen says no signal.. so i\'ve tried to go Expert mode- fsc extended 0x63 and hu_nbt2 thats..."
+              - [963] AXImage expanded=false "1 Replies"
+                - [964] AXImage expanded=false "Replies"
+                  - [965] AXImage expanded=false
+                - [966] AXStaticText expanded=false = "1"
+              - [967] AXImage expanded=false "2,248 Views"
+                - [968] AXImage expanded=false "Views"
+                  - [969] AXImage expanded=false
+                - [970] AXStaticText expanded=false = "2.2K"
+              - [971] AXLink expanded=false "Profile photo for John MS user" url="https://www.bimmerfest.com/members/john-ms.408355/"
+                - [972] AXStaticText expanded=false = "John MS"
+              - [973] AXStaticText expanded=false = " replied "
+              - [974] AXLink expanded=false "May 11, 2021 at 02:41 PM" url="https://www.bimmerfest.com/threads/nbt-evo-vin-change.1411180/latest"
+                - [975] AXGroup subrole=AXTimeGroup expanded=false "May 11, 2021 at 02:41 PM"
+                  - [976] AXStaticText expanded=false = "May 11, 2021"
+          - [977] AXGroup subrole=AXEmptyGroup expanded=false
+          - [978] AXGroup expanded=false
+            - [979] AXGroup expanded=false = "·\n\nMy car vin: Wba3a56020np03534 I recently bought an nbt unit and screen that came of a donors car vin WBA00000000000000. I bought a activation emulator harness and installed the headunit and screen as soon as I finished installing it I tested the headunit and there was no sound and other issues...\n0 Replies 792 Views replied"
+              - [980] AXGroup subrole=AXEmptyGroup expanded=false
+              - [981] AXGroup expanded=false
+                - [982] AXLink expanded=false "Profile photo for AliBimmer2000 user" url="https://www.bimmerfest.com/members/alibimmer2000.919543/"
+              - [983] AXLink expanded=false "F30 / F31 / F32 / F33 / F34 / F36 (2013 - 2020)" url="https://www.bimmerfest.com/forums/f30-f31-f32-f33-f34-f36-2013-2020.153/"
+                - [984] AXStaticText expanded=false = "F30 / F31 / F32 / F33 / F34 / F36 (2013 - 2020)"
+              - [985] AXGroup expanded=false
+                - [986] AXLink expanded=false "Profile photo for AliBimmer2000 user" url="https://www.bimmerfest.com/members/alibimmer2000.919543/"
+                  - [987] AXStaticText expanded=false = "AliBimmer2000"
+                - [988] AXStaticText expanded=false = "·"
+                - [989] AXLink expanded=false "May 19, 2021 at 04:20 PM" url="https://www.bimmerfest.com/threads/nbt-retrofit-no-sound.1411687/"
+                  - [990] AXGroup subrole=AXTimeGroup expanded=false "May 19, 2021 at 04:20 PM"
+                    - [991] AXStaticText expanded=false = "May 19, 2021"
+              - [992] AXLink expanded=false "Nbt Retrofit no sound" url="https://www.bimmerfest.com/threads/nbt-retrofit-no-sound.1411687/"
+                - [993] AXStaticText expanded=false = "Nbt Retrofit no sound"
+              - [994] AXStaticText expanded=false = "My car vin: Wba3a56020np03534 I recently bought an nbt unit and screen that came of a donors car vin WBA00000000000000. I bought a activation emulator harness and installed the headunit and screen as soon as I finished installing it I tested the headunit and there was no sound and other issues..."
+              - [995] AXImage expanded=false "0 Replies"
+                - [996] AXImage expanded=false "Replies"
+                  - [997] AXImage expanded=false
+                - [998] AXStaticText expanded=false = "0"
+              - [999] AXImage expanded=false "792 Views"
+                - [1000] AXImage expanded=false "Views"
+                  - [1001] AXImage expanded=false
+                - [1002] AXStaticText expanded=false = "792"
+              - [1003] AXLink expanded=false "Profile photo for AliBimmer2000 user" url="https://www.bimmerfest.com/members/alibimmer2000.919543/"
+                - [1004] AXStaticText expanded=false = "AliBimmer2000"
+              - [1005] AXStaticText expanded=false = " replied "
+              - [1006] AXLink expanded=false "May 19, 2021 at 04:20 PM" url="https://www.bimmerfest.com/threads/nbt-retrofit-no-sound.1411687/latest"
+                - [1007] AXGroup subrole=AXTimeGroup expanded=false "May 19, 2021 at 04:20 PM"
+                  - [1008] AXStaticText expanded=false = "May 19, 2021"
+          - [1009] AXGroup expanded=false
+            - [1010] AXGroup expanded=false = "·\n\nHi guys, i have an nbt evo bought from eBay..i tried to try It in my car but i\'ve got no signal allert..so i tried to open esys, read fa>actvate fa> read ECU and It doesn\'t show me the nbt folder then i tried to read (VCM) and It shows me the hu_nbt2 folder so i tried read coding data and behind...\n0 Replies 1,430 Views replied"
+              - [1011] AXGroup subrole=AXEmptyGroup expanded=false
+              - [1012] AXGroup expanded=false
+                - [1013] AXLink expanded=false "Profile photo for Bmwf31drw user" url="https://www.bimmerfest.com/members/bmwf31drw.922589/"
+              - [1014] AXLink expanded=false "General BMW Questions." url="https://www.bimmerfest.com/forums/general-bmw-questions.2/"
+                - [1015] AXStaticText expanded=false = "General BMW Questions."
+              - [1016] AXGroup expanded=false
+                - [1017] AXLink expanded=false "Profile photo for Bmwf31drw user" url="https://www.bimmerfest.com/members/bmwf31drw.922589/"
+                  - [1018] AXStaticText expanded=false = "Bmwf31drw"
+                - [1019] AXStaticText expanded=false = "·"
+                - [1020] AXLink expanded=false "May 20, 2021 at 09:40 AM" url="https://www.bimmerfest.com/threads/nbt-evo-vin.1411732/"
+                  - [1021] AXGroup subrole=AXTimeGroup expanded=false "May 20, 2021 at 09:40 AM"
+                    - [1022] AXStaticText expanded=false = "May 20, 2021"
+              - [1023] AXLink expanded=false "Nbt evo vin" url="https://www.bimmerfest.com/threads/nbt-evo-vin.1411732/"
+                - [1024] AXStaticText expanded=false = "Nbt evo vin"
+              - [1025] AXStaticText expanded=false = "Hi guys, i have an nbt evo bought from eBay..i tried to try It in my car but i\'ve got no signal allert..so i tried to open esys, read fa>actvate fa> read ECU and It doesn\'t show me the nbt folder then i tried to read (VCM) and It shows me the hu_nbt2 folder so i tried read coding data and behind..."
+              - [1026] AXImage expanded=false "0 Replies"
+                - [1027] AXImage expanded=false "Replies"
+                  - [1028] AXImage expanded=false
+                - [1029] AXStaticText expanded=false = "0"
+              - [1030] AXImage expanded=false "1,430 Views"
+                - [1031] AXImage expanded=false "Views"
+                  - [1032] AXImage expanded=false
+                - [1033] AXStaticText expanded=false = "1.4K"
+              - [1034] AXLink expanded=false "Profile photo for Bmwf31drw user" url="https://www.bimmerfest.com/members/bmwf31drw.922589/"
+                - [1035] AXStaticText expanded=false = "Bmwf31drw"
+              - [1036] AXStaticText expanded=false = " replied "
+              - [1037] AXLink expanded=false "May 20, 2021 at 09:40 AM" url="https://www.bimmerfest.com/threads/nbt-evo-vin.1411732/latest"
+                - [1038] AXGroup subrole=AXTimeGroup expanded=false "May 20, 2021 at 09:40 AM"
+                  - [1039] AXStaticText expanded=false = "May 20, 2021"
+          - [1040] AXGroup expanded=false
+            - [1041] AXGroup expanded=false = "·\n\nTwo questions: 1) I have an NBT EVO that I need prepped for installation into my 2017 X1 that came with EntryNav. Where, or who can reassign the VIN at a reasonable cost? Also would like fullscreen carplay activated. What\'s the cost? 2) My car has a 6.5\" screen. If I were to replace it...\n0 Replies 628 Views replied"
+              - [1042] AXGroup subrole=AXEmptyGroup expanded=false
+              - [1043] AXGroup expanded=false
+                - [1044] AXLink expanded=false "Profile photo for stealth7 user" url="https://www.bimmerfest.com/members/stealth7.266072/"
+                  - [1045] AXStaticText expanded=false = "S"
+              - [1046] AXLink expanded=false "Car Navigation, Audio & Electronics" url="https://www.bimmerfest.com/forums/car-navigation-audio-electronics.53/"
+                - [1047] AXStaticText expanded=false = "Car Navigation, Audio & Electronics"
+              - [1048] AXGroup expanded=false
+                - [1049] AXLink expanded=false "Profile photo for stealth7 user" url="https://www.bimmerfest.com/members/stealth7.266072/"
+                  - [1050] AXStaticText expanded=false = "stealth7"
+                - [1051] AXStaticText expanded=false = "·"
+                - [1052] AXLink expanded=false "Jun 18, 2021 at 09:42 PM" url="https://www.bimmerfest.com/threads/nbt-evo-install-in-2017-x1.1413383/"
+                  - [1053] AXGroup subrole=AXTimeGroup expanded=false "Jun 18, 2021 at 09:42 PM"
+                    - [1054] AXStaticText expanded=false = "Jun 18, 2021"
+              - [1055] AXLink expanded=false "NBT EVO Install in 2017 X1" url="https://www.bimmerfest.com/threads/nbt-evo-install-in-2017-x1.1413383/"
+                - [1056] AXStaticText expanded=false = "NBT EVO Install in 2017 X1"
+              - [1057] AXStaticText expanded=false = "Two questions: 1) I have an NBT EVO that I need prepped for installation into my 2017 X1 that came with EntryNav. Where, or who can reassign the VIN at a reasonable cost? Also would like fullscreen carplay activated. What\'s the cost? 2) My car has a 6.5\" screen. If I were to replace it..."
+              - [1058] AXImage expanded=false "0 Replies"
+                - [1059] AXImage expanded=false "Replies"
+                  - [1060] AXImage expanded=false
+                - [1061] AXStaticText expanded=false = "0"
+              - [1062] AXImage expanded=false "628 Views"
+                - [1063] AXImage expanded=false "Views"
+                  - [1064] AXImage expanded=false
+                - [1065] AXStaticText expanded=false = "628"
+              - [1066] AXLink expanded=false "Profile photo for stealth7 user" url="https://www.bimmerfest.com/members/stealth7.266072/"
+                - [1067] AXStaticText expanded=false = "stealth7"
+              - [1068] AXStaticText expanded=false = " replied "
+              - [1069] AXLink expanded=false "Jun 18, 2021 at 09:42 PM" url="https://www.bimmerfest.com/threads/nbt-evo-install-in-2017-x1.1413383/latest"
+                - [1070] AXGroup subrole=AXTimeGroup expanded=false "Jun 18, 2021 at 09:42 PM"
+                  - [1071] AXStaticText expanded=false = "Jun 18, 2021"
+          - [1072] AXGroup expanded=false
+            - [1073] AXGroup expanded=false = "·\n\nHallo, Mijn 530d F11 uit 2013 heeft een zg. NBT (breedbeeldscherm) Idrive systeem. Nu gebeurt het de laatste tijd dat er bij het starten van de auto het scherm oranje wordt en dan uitgaat. Er werkt dan ook niets meer (geen radio, cd, dvd, navigatie, boordcomputer ect.) In het dashboard hoort je...\n2 Replies 3,155 Views replied"
+              - [1074] AXGroup subrole=AXEmptyGroup expanded=false
+              - [1075] AXGroup expanded=false
+                - [1076] AXLink expanded=false "Profile photo for Raymond Lemmens user" url="https://www.bimmerfest.com/members/raymond-lemmens.927572/"
+              - [1077] AXLink expanded=false "F10 / F11 (2011 - 2016)" url="https://www.bimmerfest.com/forums/f10-f11-2011-2016.141/"
+                - [1078] AXStaticText expanded=false = "F10 / F11 (2011 - 2016)"
+              - [1079] AXGroup expanded=false
+                - [1080] AXLink expanded=false "Profile photo for Raymond Lemmens user" url="https://www.bimmerfest.com/members/raymond-lemmens.927572/"
+                  - [1081] AXStaticText expanded=false = "Raymond Lemmens"
+                - [1082] AXStaticText expanded=false = "·"
+                - [1083] AXLink expanded=false "Jul 7, 2021 at 10:57 AM" url="https://www.bimmerfest.com/threads/nbt-idrive-start-niet-op.1414386/"
+                  - [1084] AXGroup subrole=AXTimeGroup expanded=false "Jul 7, 2021 at 10:57 AM"
+                    - [1085] AXStaticText expanded=false = "Jul 7, 2021"
+              - [1086] AXLink expanded=false "NBT/ IDRIVE start niet op!!!" url="https://www.bimmerfest.com/threads/nbt-idrive-start-niet-op.1414386/"
+                - [1087] AXStaticText expanded=false = "NBT/ IDRIVE start niet op!!!"
+              - [1088] AXStaticText expanded=false = "Hallo, Mijn 530d F11 uit 2013 heeft een zg. NBT (breedbeeldscherm) Idrive systeem. Nu gebeurt het de laatste tijd dat er bij het starten van de auto het scherm oranje wordt en dan uitgaat. Er werkt dan ook niets meer (geen radio, cd, dvd, navigatie, boordcomputer ect.) In het dashboard hoort je..."
+              - [1089] AXImage expanded=false "2 Replies"
+                - [1090] AXImage expanded=false "Replies"
+                  - [1091] AXImage expanded=false
+                - [1092] AXStaticText expanded=false = "2"
+              - [1093] AXImage expanded=false "3,155 Views"
+                - [1094] AXImage expanded=false "Views"
+                  - [1095] AXImage expanded=false
+                - [1096] AXStaticText expanded=false = "3.2K"
+              - [1097] AXLink expanded=false "Profile photo for Trian user" url="https://www.bimmerfest.com/members/trian.374402/"
+                - [1098] AXStaticText expanded=false = "Trian"
+              - [1099] AXStaticText expanded=false = " replied "
+              - [1100] AXLink expanded=false "Jul 7, 2021 at 01:12 PM" url="https://www.bimmerfest.com/threads/nbt-idrive-start-niet-op.1414386/latest"
+                - [1101] AXGroup subrole=AXTimeGroup expanded=false "Jul 7, 2021 at 01:12 PM"
+                  - [1102] AXStaticText expanded=false = "Jul 7, 2021"
+          - [1103] AXGroup subrole=AXEmptyGroup expanded=false
+          - [1104] AXGroup expanded=false
+            - [1105] AXGroup expanded=false = "·\n\nHi Have a quick question to \"all\" of you that have done a retrofit from a CCC based system to a NBT based system. What I would like to know is what happens if you install all the parts - but not the emulator box/unit? My current setup with my CCC TOP HiFi is not playing anything from the...\n1 Replies 2,103 Views replied"
+              - [1106] AXGroup subrole=AXEmptyGroup expanded=false
+              - [1107] AXGroup expanded=false
+                - [1108] AXLink expanded=false "Profile photo for Annolago user" url="https://www.bimmerfest.com/members/annolago.767769/"
+                  - [1109] AXStaticText expanded=false = "A"
+              - [1110] AXLink expanded=false "Car Navigation, Audio & Electronics" url="https://www.bimmerfest.com/forums/car-navigation-audio-electronics.53/"
+                - [1111] AXStaticText expanded=false = "Car Navigation, Audio & Electronics"
+              - [1112] AXGroup expanded=false
+                - [1113] AXLink expanded=false "Profile photo for Annolago user" url="https://www.bimmerfest.com/members/annolago.767769/"
+                  - [1114] AXStaticText expanded=false = "Annolago"
+                - [1115] AXStaticText expanded=false = "·"
+                - [1116] AXLink expanded=false "Aug 24, 2021 at 11:17 AM" url="https://www.bimmerfest.com/threads/nbt-retrofit-in-e60.1416945/"
+                  - [1117] AXGroup subrole=AXTimeGroup expanded=false "Aug 24, 2021 at 11:17 AM"
+                    - [1118] AXStaticText expanded=false = "Aug 24, 2021"
+              - [1119] AXLink expanded=false "NBT retrofit in E60" url="https://www.bimmerfest.com/threads/nbt-retrofit-in-e60.1416945/"
+                - [1120] AXStaticText expanded=false = "NBT retrofit in E60"
+              - [1121] AXStaticText expanded=false = "Hi Have a quick question to \"all\" of you that have done a retrofit from a CCC based system to a NBT based system. What I would like to know is what happens if you install all the parts - but not the emulator box/unit? My current setup with my CCC TOP HiFi is not playing anything from the..."
+              - [1122] AXImage expanded=false "1 Replies"
+                - [1123] AXImage expanded=false "Replies"
+                  - [1124] AXImage expanded=false
+                - [1125] AXStaticText expanded=false = "1"
+              - [1126] AXImage expanded=false "2,103 Views"
+                - [1127] AXImage expanded=false "Views"
+                  - [1128] AXImage expanded=false
+                - [1129] AXStaticText expanded=false = "2.1K"
+              - [1130] AXLink expanded=false "Profile photo for Annolago user" url="https://www.bimmerfest.com/members/annolago.767769/"
+                - [1131] AXStaticText expanded=false = "Annolago"
+              - [1132] AXStaticText expanded=false = " replied "
+              - [1133] AXLink expanded=false "Aug 27, 2021 at 03:33 PM" url="https://www.bimmerfest.com/threads/nbt-retrofit-in-e60.1416945/latest"
+                - [1134] AXGroup subrole=AXTimeGroup expanded=false "Aug 27, 2021 at 03:33 PM"
+                  - [1135] AXStaticText expanded=false = "Aug 27, 2021"
+          - [1136] AXGroup expanded=false
+            - [1137] AXGroup expanded=false = "·\n\nHello guys ! I have a NBT Evo retrofitted in my 2016 BMW F10 (previously with NBT). I use my old NBT screen with a voltage converter (set to 8.7V currently) and I have one problem. When I start the car sometimes the screen just doesn\'t power on and stays black. When I restart the unit (by...\n13 Replies 9,067 Views replied"
+              - [1138] AXGroup subrole=AXEmptyGroup expanded=false
+              - [1139] AXGroup expanded=false
+                - [1140] AXLink expanded=false "Profile photo for niksss0707 user" url="https://www.bimmerfest.com/members/niksss0707.918757/"
+              - [1141] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+                - [1142] AXStaticText expanded=false = "BMW Coding and Programming."
+              - [1143] AXGroup expanded=false
+                - [1144] AXLink expanded=false "Profile photo for niksss0707 user" url="https://www.bimmerfest.com/members/niksss0707.918757/"
+                  - [1145] AXStaticText expanded=false = "niksss0707"
+                - [1146] AXStaticText expanded=false = "·"
+                - [1147] AXLink expanded=false "Sep 7, 2021 at 12:09 PM" url="https://www.bimmerfest.com/threads/nbt-evo-downgrade-problem-with-screen.1417722/"
+                  - [1148] AXGroup subrole=AXTimeGroup expanded=false "Sep 7, 2021 at 12:09 PM"
+                    - [1149] AXStaticText expanded=false = "Sep 7, 2021"
+              - [1150] AXLink expanded=false "NBT Evo Downgrade / Problem with screen" url="https://www.bimmerfest.com/threads/nbt-evo-downgrade-problem-with-screen.1417722/"
+                - [1151] AXStaticText expanded=false = "NBT Evo Downgrade / Problem with screen"
+              - [1152] AXStaticText expanded=false = "Hello guys ! I have a NBT Evo retrofitted in my 2016 BMW F10 (previously with NBT). I use my old NBT screen with a voltage converter (set to 8.7V currently) and I have one problem. When I start the car sometimes the screen just doesn\'t power on and stays black. When I restart the unit (by..."
+              - [1153] AXImage expanded=false "13 Replies"
+                - [1154] AXImage expanded=false "Replies"
+                  - [1155] AXImage expanded=false
+                - [1156] AXStaticText expanded=false = "13"
+              - [1157] AXImage expanded=false "9,067 Views"
+                - [1158] AXImage expanded=false "Views"
+                  - [1159] AXImage expanded=false
+                - [1160] AXStaticText expanded=false = "9.1K"
+              - [1161] AXLink expanded=false "Profile photo for gylopl user" url="https://www.bimmerfest.com/members/gylopl.861215/"
+                - [1162] AXStaticText expanded=false = "gylopl"
+              - [1163] AXStaticText expanded=false = " replied "
+              - [1164] AXLink expanded=false "Jan 16, 2022 at 01:09 PM" url="https://www.bimmerfest.com/threads/nbt-evo-downgrade-problem-with-screen.1417722/latest"
+                - [1165] AXGroup subrole=AXTimeGroup expanded=false "Jan 16, 2022 at 01:09 PM"
+                  - [1166] AXStaticText expanded=false = "Jan 16, 2022"
+          - [1167] AXGroup expanded=false
+            - [1168] AXGroup expanded=false = "·\n\nHi I am starting the NBT retrofit shortly. Have all the parts, but I have realised that going with a new display behind the plastic cover in the E60 mount is a dumb idea. So first I got an extra CCC display and wanted to cut it, but the end result would still be a display too far away for easy... Preview image\n3 Replies 2,281 Views replied"
+              - [1169] AXGroup subrole=AXEmptyGroup expanded=false
+              - [1170] AXGroup expanded=false
+                - [1171] AXLink expanded=false "Profile photo for Annolago user" url="https://www.bimmerfest.com/members/annolago.767769/"
+                  - [1172] AXStaticText expanded=false = "A"
+              - [1173] AXLink expanded=false "E60 / E61 (2004 - 2010)" url="https://www.bimmerfest.com/forums/e60-e61-2004-2010.104/"
+                - [1174] AXStaticText expanded=false = "E60 / E61 (2004 - 2010)"
+              - [1175] AXGroup expanded=false
+                - [1176] AXLink expanded=false "Profile photo for Annolago user" url="https://www.bimmerfest.com/members/annolago.767769/"
+                  - [1177] AXStaticText expanded=false = "Annolago"
+                - [1178] AXStaticText expanded=false = "·"
+                - [1179] AXLink expanded=false "Sep 11, 2021 at 07:16 PM" url="https://www.bimmerfest.com/threads/nbt-retrofit-related-question-anyone-ever-tried-mounting-an-f10-touch-monitor-in-the-e60.1417930/"
+                  - [1180] AXGroup subrole=AXTimeGroup expanded=false "Sep 11, 2021 at 07:16 PM"
+                    - [1181] AXStaticText expanded=false = "Sep 11, 2021"
+              - [1182] AXLink expanded=false "NBT retrofit related question - Anyone ever tried mounting an F10 touch monitor in the E60?" url="https://www.bimmerfest.com/threads/nbt-retrofit-related-question-anyone-ever-tried-mounting-an-f10-touch-monitor-in-the-e60.1417930/"
+                - [1183] AXStaticText expanded=false = "NBT retrofit related question - Anyone ever tried mounting an F10 touch monitor in the E60?"
+              - [1184] AXStaticText expanded=false = "Hi I am starting the NBT retrofit shortly. Have all the parts, but I have realised that going with a new display behind the plastic cover in the E60 mount is a dumb idea. So first I got an extra CCC display and wanted to cut it, but the end result would still be a display too far away for easy..."
+              - [1185] AXLink expanded=false "Preview image" url="https://www.bimmerfest.com/threads/nbt-retrofit-related-question-anyone-ever-tried-mounting-an-f10-touch-monitor-in-the-e60.1417930/"
+                - [1186] AXImage expanded=false "Preview image" url="https://www.bimmerfest.com/d1/attachments/1040/1040586-c43917f4465f19a63071b88189e443a5.jpg"
+              - [1187] AXImage expanded=false "3 Replies"
+                - [1188] AXImage expanded=false "Replies"
+                  - [1189] AXImage expanded=false
+                - [1190] AXStaticText expanded=false = "3"
+              - [1191] AXImage expanded=false "2,281 Views"
+                - [1192] AXImage expanded=false "Views"
+                  - [1193] AXImage expanded=false
+                - [1194] AXStaticText expanded=false = "2.3K"
+              - [1195] AXLink expanded=false "Profile photo for Annolago user" url="https://www.bimmerfest.com/members/annolago.767769/"
+                - [1196] AXStaticText expanded=false = "Annolago"
+              - [1197] AXStaticText expanded=false = " replied "
+              - [1198] AXLink expanded=false "Sep 12, 2021 at 05:51 AM" url="https://www.bimmerfest.com/threads/nbt-retrofit-related-question-anyone-ever-tried-mounting-an-f10-touch-monitor-in-the-e60.1417930/latest"
+                - [1199] AXGroup subrole=AXTimeGroup expanded=false "Sep 12, 2021 at 05:51 AM"
+                  - [1200] AXStaticText expanded=false = "Sep 12, 2021"
+          - [1201] AXGroup expanded=false
+            - [1202] AXGroup expanded=false = "·\n\nSo, about to finally install my NBT retrofit and realize my display cable is to short. So I start looking for a new cable but realize the P/N I am looking for is not very available on eBay - so cost is pretty high. However the NBT EVO display cables are there many of and the price is low. So I...\n0 Replies 516 Views replied"
+              - [1203] AXGroup subrole=AXEmptyGroup expanded=false
+              - [1204] AXGroup expanded=false
+                - [1205] AXLink expanded=false "Profile photo for Annolago user" url="https://www.bimmerfest.com/members/annolago.767769/"
+                  - [1206] AXStaticText expanded=false = "A"
+              - [1207] AXLink expanded=false "Car Navigation, Audio & Electronics" url="https://www.bimmerfest.com/forums/car-navigation-audio-electronics.53/"
+                - [1208] AXStaticText expanded=false = "Car Navigation, Audio & Electronics"
+              - [1209] AXGroup expanded=false
+                - [1210] AXLink expanded=false "Profile photo for Annolago user" url="https://www.bimmerfest.com/members/annolago.767769/"
+                  - [1211] AXStaticText expanded=false = "Annolago"
+                - [1212] AXStaticText expanded=false = "·"
+                - [1213] AXLink expanded=false "Sep 22, 2021 at 09:40 PM" url="https://www.bimmerfest.com/threads/nbt-display-cable.1418501/"
+                  - [1214] AXGroup subrole=AXTimeGroup expanded=false "Sep 22, 2021 at 09:40 PM"
+                    - [1215] AXStaticText expanded=false = "Sep 22, 2021"
+              - [1216] AXLink expanded=false "NBT display cable" url="https://www.bimmerfest.com/threads/nbt-display-cable.1418501/"
+                - [1217] AXStaticText expanded=false = "NBT display cable"
+              - [1218] AXStaticText expanded=false = "So, about to finally install my NBT retrofit and realize my display cable is to short. So I start looking for a new cable but realize the P/N I am looking for is not very available on eBay - so cost is pretty high. However the NBT EVO display cables are there many of and the price is low. So I..."
+              - [1219] AXImage expanded=false "0 Replies"
+                - [1220] AXImage expanded=false "Replies"
+                  - [1221] AXImage expanded=false
+                - [1222] AXStaticText expanded=false = "0"
+              - [1223] AXImage expanded=false "516 Views"
+                - [1224] AXImage expanded=false "Views"
+                  - [1225] AXImage expanded=false
+                - [1226] AXStaticText expanded=false = "516"
+              - [1227] AXLink expanded=false "Profile photo for Annolago user" url="https://www.bimmerfest.com/members/annolago.767769/"
+                - [1228] AXStaticText expanded=false = "Annolago"
+              - [1229] AXStaticText expanded=false = " replied "
+              - [1230] AXLink expanded=false "Sep 22, 2021 at 09:40 PM" url="https://www.bimmerfest.com/threads/nbt-display-cable.1418501/latest"
+                - [1231] AXGroup subrole=AXTimeGroup expanded=false "Sep 22, 2021 at 09:40 PM"
+                  - [1232] AXStaticText expanded=false = "Sep 22, 2021"
+        - [1233] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [1234] AXStaticText expanded=false = "BMW Forum - BimmerFest BMW Forums"
+        - [1235] AXList subrole=AXDescriptionList expanded=false
+          - [1236] AXGroup subrole=AXTerm expanded=false
+            - [1237] AXStaticText expanded=false = "posts"
+            - [1238] AXStaticText expanded=false = "•"
+          - [1239] AXGroup subrole=AXDescription expanded=false "11,653,518"
+            - [1240] AXStaticText expanded=false = "12M"
+          - [1241] AXGroup subrole=AXTerm expanded=false
+            - [1242] AXStaticText expanded=false = "members"
+            - [1243] AXStaticText expanded=false = "•"
+          - [1244] AXGroup subrole=AXDescription expanded=false "818,227"
+            - [1245] AXStaticText expanded=false = "818K"
+          - [1246] AXGroup subrole=AXTerm expanded=false
+            - [1247] AXStaticText expanded=false = "Since"
+          - [1248] AXGroup subrole=AXDescription expanded=false
+            - [1249] AXStaticText expanded=false = "2001"
+        - [1250] AXGroup expanded=false
+          - [1251] AXStaticText expanded=false = "A forum community dedicated to BMW owners and enthusiasts. Come join the discussion about Bimmerfest events, BMW production numbers, programming, performance, modifications, classifieds, troubleshooting, maintenance, and more! Bringing the BMW community together."
+        - [1252] AXLink expanded=false "Full Forum Listing Arrow-right" url="https://www.bimmerfest.com/forums/"
+          - [1253] AXStaticText expanded=false = "Full Forum Listing"
+          - [1254] AXImage expanded=false "Arrow-right"
+            - [1255] AXImage expanded=false
+        - AXSplitter subrole=AXContentSeparator disabled expanded=false
+        - [1256] AXLink expanded=false "Google Add to Preferred Sources" url="https://www.google.com/preferences/source?q=bimmerfest.com"
+          - [1257] AXImage expanded=false "Google"
+            - [1258] AXImage expanded=false
+          - [1259] AXStaticText expanded=false = "Add to Preferred Sources"
+        - AXSplitter subrole=AXContentSeparator disabled expanded=false
+        - [1260] AXGroup expanded=false
+          - [1261] AXStaticText expanded=false = "Explore Our Forums"
+        - [1262] AXLink expanded=false "E90/E91/E92/E93 (2006 - 2012)" url="https://www.bimmerfest.com/forums/e90-e91-e92-e93-2006-2012.99/"
+          - [1263] AXStaticText expanded=false = "E90/E91/E92/E93 (2006 - 2012)"
+        - [1264] AXLink expanded=false "E39 (1997 - 2003)" url="https://www.bimmerfest.com/forums/e39-1997-2003.103/"
+          - [1265] AXStaticText expanded=false = "E39 (1997 - 2003)"
+        - [1266] AXLink expanded=false "E46 (1999 - 2006)" url="https://www.bimmerfest.com/forums/e46-1999-2006.98/"
+          - [1267] AXStaticText expanded=false = "E46 (1999 - 2006)"
+        - [1268] AXLink expanded=false "E36 (1991 - 1999)" url="https://www.bimmerfest.com/forums/e36-1991-1999.97/"
+          - [1269] AXStaticText expanded=false = "E36 (1991 - 1999)"
+        - [1270] AXLink expanded=false "E60 / E61 (2004 - 2010)" url="https://www.bimmerfest.com/forums/e60-e61-2004-2010.104/"
+          - [1271] AXStaticText expanded=false = "E60 / E61 (2004 - 2010)"
+        - [1272] AXHeading expanded=false "Brands in our community" = "3"
+          - [1273] AXStaticText expanded=false = "Brands in our community"
+        - [1274] AXLink expanded=false "View All Arrow-right" url="https://www.bimmerfest.com/business/directory"
+          - [1275] AXStaticText expanded=false = "View All"
+          - [1276] AXImage expanded=false "Arrow-right"
+            - [1277] AXImage expanded=false
+        - [1278] AXGroup subrole=AXApplicationGroup expanded=false
+          - [1279] AXGroup expanded=false
+            - [1280] AXLink expanded=false "Profile photo for BMW of Gwinnett Place BMW of Gwinnett Place Vendor-icon Premium vendor" url="https://www.bimmerfest.com/members/adrians-bmw.3576/?utm_source=sidebar-business#user-business"
+              - [1281] AXGroup expanded=false
+                - [1282] AXGroup subrole=AXApplicationGroup expanded=false "Profile photo for BMW of Gwinnett Place"
+                  - [1283] AXStaticText expanded=false = "B"
+              - [1284] AXGroup expanded=false
+                - [1285] AXStaticText expanded=false = "BMW of Gwinnett Place"
+              - [1286] AXGroup expanded=false
+                - [1287] AXImage expanded=false "Vendor-icon"
+                  - [1288] AXImage expanded=false
+                - [1289] AXStaticText expanded=false = "Premium vendor"
+        - [1290] AXLink expanded=false "Chevron-left"
+          - [1291] AXImage expanded=false "Chevron-left"
+            - [1292] AXImage expanded=false
+        - [1293] AXLink expanded=false "Chevron-right"
+          - [1294] AXImage expanded=false "Chevron-right"
+            - [1295] AXImage expanded=false
+        - [1296] AXLink expanded=false "Add Add your business" url="https://www.bimmerfest.com/business/?utm_source=sidebar-business"
+          - [1297] AXImage expanded=false "Add"
+            - [1298] AXImage expanded=false
+          - [1299] AXStaticText expanded=false = "Add your business"
+        - [1300] AXHeading expanded=false "Top Contributors this Month" = "3"
+          - [1301] AXStaticText expanded=false = "Top Contributors this Month"
+        - [1302] AXLink expanded=false "View All Arrow-right" url="https://www.bimmerfest.com/members/"
+          - [1303] AXStaticText expanded=false = "View All"
+          - [1304] AXImage expanded=false "Arrow-right"
+            - [1305] AXImage expanded=false
+        - [1306] AXGroup expanded=false
+          - [1307] AXLink expanded=false "Profile photo for shawnsheridan user" url="https://www.bimmerfest.com/members/shawnsheridan.142175/"
+          - [1308] AXImage expanded=false "Plus-background"
+            - [1309] AXImage expanded=false
+          - [1310] AXImage expanded=false "Plus-background"
+            - [1311] AXImage expanded=false
+          - [1312] AXImage expanded=false "Premium-icon"
+            - [1313] AXImage expanded=false
+        - [1314] AXLink expanded=false "shawnsheridan" url="https://www.bimmerfest.com/members/shawnsheridan.142175/"
+          - [1315] AXStaticText expanded=false = "shawnsheridan"
+        - [1316] AXStaticText expanded=false = "1K Replies"
+        - [1317] AXGroup expanded=false
+          - [1318] AXLink expanded=false "Profile photo for redram user" url="https://www.bimmerfest.com/members/redram.992493/"
+            - [1319] AXStaticText expanded=false = "R"
+        - [1320] AXLink expanded=false "redram" url="https://www.bimmerfest.com/members/redram.992493/"
+          - [1321] AXStaticText expanded=false = "redram"
+        - [1322] AXStaticText expanded=false = "506 Replies"
+        - [1323] AXGroup expanded=false
+          - [1324] AXLink expanded=false "Profile photo for HerbP user" url="https://www.bimmerfest.com/members/herbp.160003/"
+            - [1325] AXStaticText expanded=false = "H"
+          - [1326] AXImage expanded=false "Staff-background"
+            - [1327] AXImage expanded=false
+          - [1328] AXImage expanded=false "Staff-background"
+            - [1329] AXImage expanded=false
+          - [1330] AXImage expanded=false "Staff-icon"
+            - [1331] AXImage expanded=false
+        - [1332] AXLink expanded=false "HerbP" url="https://www.bimmerfest.com/members/herbp.160003/"
+          - [1333] AXStaticText expanded=false = "HerbP"
+        - [1334] AXStaticText expanded=false = "51 Replies"
+        - [1335] AXHeading expanded=false "Recommended Communities" = "3"
+          - [1336] AXStaticText expanded=false = "Recommended Communities"
+        - [1337] AXLink expanded=false "Community avatar for Jeep Enthusiast Forums" url="https://www.jeepforum.com/"
+          - [1338] AXImage expanded=false "Community avatar for Jeep Enthusiast Forums" url="https://images.platforum.cloud/logos/jeepforum_com_profile.png?auto=webp&fit=cover&format=pjpg&height=36&optimize=high&width=36"
+        - [1339] AXLink expanded=false "Jeep Enthusiast Forums 757K members" url="https://www.jeepforum.com/"
+          - [1340] AXGroup expanded=false
+            - [1341] AXStaticText expanded=false = "Jeep Enthusiast Forums"
+          - [1342] AXGroup expanded=false
+            - [1343] AXStaticText expanded=false = "757K members"
+        - [1344] AXLink expanded=false "Community avatar for Jaguar Forum" url="https://www.jaguarforum.com/"
+          - [1345] AXImage expanded=false "Community avatar for Jaguar Forum" url="https://images.platforum.cloud/logos/jaguarforum_com_profile.png?auto=webp&fit=cover&format=pjpg&height=36&optimize=high&width=36"
+        - [1346] AXLink expanded=false "Jaguar Forum 68K members" url="https://www.jaguarforum.com/"
+          - [1347] AXGroup expanded=false
+            - [1348] AXStaticText expanded=false = "Jaguar Forum"
+          - [1349] AXGroup expanded=false
+            - [1350] AXStaticText expanded=false = "68K members"
+        - [1351] AXLink expanded=false "Community avatar for BMW M5 Forum and M6 Forums" url="https://www.m5board.com/"
+          - [1352] AXImage expanded=false "Community avatar for BMW M5 Forum and M6 Forums" url="https://images.platforum.cloud/logos/m5board_com_profile.png?auto=webp&fit=cover&format=pjpg&height=36&optimize=high&width=36"
+        - [1353] AXLink expanded=false "BMW M5 Forum and M6 Forums 82K members" url="https://www.m5board.com/"
+          - [1354] AXGroup expanded=false
+            - [1355] AXStaticText expanded=false = "BMW M5 Forum and M6 Forums"
+          - [1356] AXGroup expanded=false
+            - [1357] AXStaticText expanded=false = "82K members"
+        - [1358] AXGroup subrole=AXApplicationGroup expanded=false
+          - [1359] AXGroup expanded=false = ""
+            - [1360] AXLink expanded=false "Home" url="https://www.bimmerfest.com/"
+              - [1361] AXStaticText expanded=false = "Home"
+            - [1362] AXStaticText expanded=false = ""
+          - [1363] AXGroup expanded=false = ""
+            - [1364] AXLink expanded=false "Forums" url="https://www.bimmerfest.com/forums/"
+              - [1365] AXStaticText expanded=false = "Forums"
+            - [1366] AXStaticText expanded=false = ""
+          - [1367] AXGroup expanded=false = ""
+            - [1368] AXLink expanded=false "The Best of Bimmerfest!" url="https://www.bimmerfest.com/forums/#the-best-of-bimmerfest.12"
+              - [1369] AXStaticText expanded=false = "The Best of Bimmerfest!"
+            - [1370] AXStaticText expanded=false = ""
+          - [1371] AXGroup expanded=false = ""
+            - [1372] AXLink expanded=false "BMW Coding and Programming." url="https://www.bimmerfest.com/forums/bmw-coding-and-programming.175/"
+              - [1373] AXStaticText expanded=false = "BMW Coding and Programming."
+            - [1374] AXStaticText expanded=false = ""
+        - [1375] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [1376] AXList subrole=AXContentList expanded=false
+            - [1377] AXGroup expanded=false
+              - [1378] AXLink expanded=false "Home" url="https://www.bimmerfest.com/"
+                - [1379] AXStaticText expanded=false = "Home"
+            - [1380] AXGroup expanded=false
+              - [1381] AXLink expanded=false "About Us" url="https://www.bimmerfest.com/about/"
+                - [1382] AXStaticText expanded=false = "About Us"
+            - [1383] AXGroup expanded=false
+              - [1384] AXLink expanded=false "Terms of Use" url="https://www.bimmerfest.com/help/terms"
+                - [1385] AXStaticText expanded=false = "Terms of Use"
+            - [1386] AXGroup expanded=false
+              - [1387] AXLink expanded=false "Privacy Policy" url="https://www.bimmerfest.com/help/privacy"
+                - [1388] AXStaticText expanded=false = "Privacy Policy"
+            - [1389] AXGroup expanded=false
+              - [1390] AXLink expanded=false "Help" url="https://www.bimmerfest.com/help/"
+                - [1391] AXStaticText expanded=false = "Help"
+            - [1392] AXGroup expanded=false
+              - [1393] AXLink expanded=false "Business Directory" url="https://www.bimmerfest.com/business/directory"
+                - [1394] AXStaticText expanded=false = "Business Directory"
+            - [1395] AXGroup expanded=false
+              - [1396] AXLink expanded=false "Contact Us" url="https://www.bimmerfest.com/help/contact"
+                - [1397] AXStaticText expanded=false = "Contact Us"
+            - [1398] AXGroup expanded=false
+              - [1399] AXStaticText expanded=false = "|"
+              - [1400] AXLink expanded=false "Grow Your Business" url="https://www.bimmerfest.com/business/"
+                - [1401] AXStaticText expanded=false = "Grow Your Business"
+            - [1402] AXGroup expanded=false
+              - [1403] AXStaticText expanded=false = "|"
+              - [1404] AXLink expanded=false "Get the Fora App" url="https://www.bimmerfest.com/app/"
+                - [1405] AXStaticText expanded=false = "Get the Fora App"
+            - [1406] AXGroup expanded=false
+              - [1407] AXLink expanded=false "RSS" url="https://www.bimmerfest.com/forums/-/index.rss"
+          - [1408] AXGroup subrole=AXApplicationGroup expanded=false
+            - [1409] AXGroup expanded=false
+              - [1410] AXStaticText expanded=false = "The Fora platform includes forum software by XenForo."
+            - [1411] AXGroup expanded=false
+              - [1412] AXStaticText expanded=false = "bimmerfest.com is an independent BMW enthusiast website owned and operated by VerticalScope Inc. Content on bimmerfest.com is generated by its users. bimmerfest.com is not in any way affiliated with Bayerische Motoren Werke AG."
+            - [1413] AXGroup expanded=false
+              - [1414] AXGroup expanded=false
+                - [1415] AXStaticText expanded=false = "VerticalScope Inc., 111 Peter Street, Suite 600, Toronto, Ontario, M5V 2H1, Canada"
+          - [1416] AXGroup expanded=false
+            - [1417] AXLink expanded=false "Fora" url="https://fora.com/communities"
+              - [1418] AXImage expanded=false "Fora"
+            - [1419] AXImage expanded=false "BBB accredited business"
+        - [1420] AXLink expanded=false "Arrow-up" help="Scroll to top" url="https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/#top"
+          - [1421] AXImage expanded=false "Arrow-up"
+            - [1422] AXImage expanded=false
+        - [1423] AXGroup subrole=AXEmptyGroup expanded=false
+      - [1424] AXScrollBar expanded=false = "0"
+  - [1425] AXToolbar
+    - [1426] AXButton "Seitenleiste einblenden"
+    - [1427] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [1428] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [1429] AXButton "AdGuard for Safari"
+    - [1430] AXButton "Seitenmenü"
+    - [1431] AXButton "Seite zur Leseliste hinzufügen"
+    - [1432] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://www.bimmerfest.com/threads/nbt-nbtevo-entrynav1-entrynav2-flashxtool-reader-v8.1413299/" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [1433] AXButton "Übersetzung verfügbar"
+    - [1434] AXButton "Diese Seite neu laden"
+    - [1435] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [1436] AXButton "hinzufügen" help="Neuer Tab"
+    - [1437] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [1438] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [1439] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1440] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [1441] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1442] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [1443] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1444] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [1445] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1446] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [1447] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1448] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [1449] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1450] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [1451] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1452] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [1453] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1454] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [1455] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1456] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [1457] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1458] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [1459] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1460] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [1461] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1462] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [1463] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [1464] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [1465] AXRadioButton subrole=AXTabButton valueWritable=false "NBT, NBTevo, EntryNav1,EntryNav2 FlashXTool Reader v8 | BMW Forum - BimmerFest BMW Forums" = "1" actions=["Tab schließen"]
+      - [1466] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [1467] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [1468] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [1469] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [1470] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [1471] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [1472] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [1473] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [1474] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [1475] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [1476] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [1477] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

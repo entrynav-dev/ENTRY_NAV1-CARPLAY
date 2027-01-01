@@ -1,0 +1,265 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "Reddit Chat" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=53243"
+    - [1] AXScrollArea focused expanded=false
+      - [2] AXWebArea focused expanded=false "Reddit Chat" url="https://www.reddit.com/chat/room/!O-z_z99PlNUN_HJYeKLLUwgp4TcZAM2zr98mQXoQzrY%3Areddit.com"
+        - [3] AXLink expanded=false "Skip to main content" url="https://www.reddit.com/chat/room/!O-z_z99PlNUN_HJYeKLLUwgp4TcZAM2zr98mQXoQzrY%3Areddit.com#main-content"
+          - [4] AXStaticText expanded=false = "Skip to main content"
+        - [5] AXGroup subrole=AXApplicationGroup expanded=false
+          - [6] AXStaticText expanded=false = "Reddit Chat"
+        - [7] AXGroup subrole=AXEmptyGroup expanded=false
+        - [8] AXLink expanded=false "Skip to main chat content" url="https://www.reddit.com/chat/room/!O-z_z99PlNUN_HJYeKLLUwgp4TcZAM2zr98mQXoQzrY%3Areddit.com#main-right-content"
+          - [9] AXStaticText expanded=false = "Skip to main chat content"
+        - [10] AXGroup subrole=AXApplicationGroup expanded=false
+          - [11] AXLink expanded=false "Go to Reddit home" url="https://www.reddit.com/"
+        - [12] AXStaticText expanded=false = "Chats"
+        - [13] AXGroup subrole=AXApplicationGroup expanded=false
+          - [14] AXButton expanded=false "Mark all messages as read"
+        - [15] AXGroup subrole=AXApplicationGroup expanded=false
+          - [16] AXLink expanded=false "Create new chat" url="https://www.reddit.com/room/create"
+        - [17] AXGroup subrole=AXApplicationGroup expanded=false
+          - [18] AXGroup subrole=AXApplicationGroup expanded=false
+            - [19] AXPopUpButton expanded=false "Filter chat inbox"
+        - [20] AXButton expanded=false "View reply threads"
+        - [21] AXGroup subrole=AXEmptyGroup expanded=false
+        - [22] AXLink expanded=false "Direct chat with its-tonyy" url="https://www.reddit.com/room/!O-z_z99PlNUN_HJYeKLLUwgp4TcZAM2zr98mQXoQzrY%3Areddit.com"
+          - [23] AXGroup expanded=false
+            - [24] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+          - [25] AXStaticText expanded=false = "its-tonyy"
+          - [26] AXStaticText expanded=false = "Yesterday"
+          - [27] AXGroup expanded=false
+            - [28] AXStaticText expanded=false = "its-tonyy: I sent you a message via WhatssApp"
+        - [29] AXLink expanded=false "Direct chat with mrblahhh" url="https://www.reddit.com/room/!HZsQmhvapqdmgNxs9R6o7ax3YYi7BSsgkYrFg-gJ7wE%3Areddit.com"
+          - [30] AXGroup expanded=false
+            - [31] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+          - [32] AXStaticText expanded=false = "mrblahhh"
+          - [33] AXStaticText expanded=false = "Dec 20"
+          - [34] AXGroup expanded=false
+            - [35] AXStaticText expanded=false = "mrblahhh: I don\'t think there is a solution for entrynav yet"
+        - [36] AXLink expanded=false "Direct chat with moreply11" url="https://www.reddit.com/room/!hxNYDN6m_n0YUNPftHn7pGFyP_HHW6oznBLWFYVesFc%3Areddit.com"
+          - [37] AXGroup expanded=false
+            - [38] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_0.png"
+          - [39] AXStaticText expanded=false = "moreply11"
+          - [40] AXStaticText expanded=false = "Dec 20"
+          - [41] AXGroup expanded=false
+            - [42] AXStaticText expanded=false = "You: Hey, saw your comment in the r/CarHacking MINI thread — you had Ethernet on the Quadlock but SSH was off, and were looking for UART pins near the MP227EI. Did you ever find them or get console access? I\'m looking at an EntryNav1 unit and there\'s a lead that SSH might come up over USB Ethernet (DUB-E100/AX88772B) in the HU USB port. Just wondered if you got any further. Thanks!"
+        - [43] AXLink expanded=false "Direct chat with _Blikje_Cola_" url="https://www.reddit.com/room/!RoDeP4XUOSBObOvxR1c67uTs2VHzbg5gbyDf8HJgJzc%3Areddit.com"
+          - [44] AXGroup expanded=false
+            - [45] AXImage expanded=false "User Avatar"
+          - [46] AXStaticText expanded=false = "_Blikje_Cola_"
+          - [47] AXStaticText expanded=false = "Dec 20"
+          - [48] AXGroup expanded=false
+            - [49] AXStaticText expanded=false = "You: Hey, saw your comment in the EntryNav1 thread saying you also had the SSH hash but no hardware to brute-force it. I\'m working on a 2018 F31 EntryNav1 too. Did you ever crack it, or find out whether it\'s for SSH or the UART login? There\'s a forum lead saying SSH may need a DUB-E100/AX88772B Ethernet adapter in the HU\'s USB port. Any luck with that? Thanks!"
+        - [50] AXLink expanded=false "Direct chat with Hefty-Elk-7435" url="https://www.reddit.com/room/!A4ka13FPAfr11an0pbimME6gjeWF7uSmbW3H1lq6sPg%3Areddit.com"
+          - [51] AXGroup expanded=false
+            - [52] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_6.png"
+          - [53] AXStaticText expanded=false = "Hefty-Elk-7435"
+          - [54] AXStaticText expanded=false = "Jul 30"
+          - [55] AXGroup expanded=false
+            - [56] AXStaticText expanded=false = "Hefty-Elk-7435: No worries. I did and they were really good. They video\'d the test and even photo-blogged packing them up. It was very sweet."
+        - [57] AXLink expanded=false "Why gets everything removed ???" url="https://www.reddit.com/room/!dWh24DbISMmLk_UJprbdaA%3Areddit.com"
+          - [58] AXGroup expanded=false
+            - [59] AXImage expanded=false "BambuLab channel icon" url="https://styles.redditmedia.com/t5_69mkea/styles/communityIcon_r59owl93g1ce1.png?width=64&frame=1&auto=webp&s=55d3ec597f8426c2dcfb2292ea5c6e1586092f98"
+          - [60] AXStaticText expanded=false = "Why gets everything removed ???"
+          - [61] AXStaticText expanded=false = "MOD"
+          - [62] AXStaticText expanded=false = "Feb 8"
+          - [63] AXGroup expanded=false
+            - [64] AXStaticText expanded=false = "You: https://www.reddit.com/r/BambuLab/s/4zhUVozg24"
+        - [65] AXLink expanded=false "Why was this removed ??" url="https://www.reddit.com/room/!wkpwSO2NTUmvmf9Dbvxkaw%3Areddit.com"
+          - [66] AXGroup expanded=false
+            - [67] AXImage expanded=false "BambuLab channel icon" url="https://styles.redditmedia.com/t5_69mkea/styles/communityIcon_r59owl93g1ce1.png?width=64&frame=1&auto=webp&s=55d3ec597f8426c2dcfb2292ea5c6e1586092f98"
+          - [68] AXStaticText expanded=false = "Why was this removed ??"
+          - [69] AXStaticText expanded=false = "MOD"
+          - [70] AXStaticText expanded=false = "Feb 8"
+          - [71] AXGroup expanded=false
+            - [72] AXStaticText expanded=false = "You: https://www.reddit.com/r/BambuLab/s/3rkOLr7kjq"
+        - [73] AXLink expanded=false "Direct chat with MartinNYHC" url="https://www.reddit.com/room/!C-G_beg3sXkcafW7BQVpIpnF9OCGa2LRZHH0Iuvz2-0%3Areddit.com"
+          - [74] AXGroup subrole=AXEmptyGroup expanded=false
+          - [75] AXStaticText expanded=false = "MartinNYHC"
+          - [76] AXStaticText expanded=false = "Feb 8"
+          - [77] AXGroup expanded=false
+            - [78] AXStaticText expanded=false = "You: Hey I love your project. I commented my advice and I looked up a way to improve it even more. A headless orca slicer with predefined parameters (through the 3rd file) would make it a way more exclusive experience. The user could easily use more than just makerworld but also printables and so on. Problem is how to integrate it. Given the fact that the project is self hosted we need a local application to know all parameters for the printer . My idea or suggestion would be to use a headless orca slicer , that is controlled by command line and then send the print shop directly through your software to the printer. My question is would it be fine if I branch your project and contribute to it ? I’m no real developer but I can give him a try with Claude opus. I know AI code is pretty much shit but if it works I guess it works. Would you be fine with that?"
+        - [79] AXLink expanded=false "Direct chat with SandyBouattick" url="https://www.reddit.com/room/!0xVitp6uLSmVhtRE1ZUCwnNMtHdn8QR5mm9xP_3Pqz4%3Areddit.com"
+          - [80] AXGroup expanded=false
+            - [81] AXImage expanded=false "User Avatar"
+          - [82] AXStaticText expanded=false = "SandyBouattick"
+          - [83] AXStaticText expanded=false = "Jan 11"
+          - [84] AXGroup expanded=false
+            - [85] AXStaticText expanded=false = "SandyBouattick: not yeah, someone ask quote, but not reply yet"
+        - [86] AXLink expanded=false "Direct chat with Barkbark69" url="https://www.reddit.com/room/!qTqhTL9eqWgj_kbDAQ5sodersQnjwC38ZynkjK5U94k%3Areddit.com"
+          - [87] AXGroup subrole=AXEmptyGroup expanded=false
+          - [88] AXStaticText expanded=false = "Barkbark69"
+          - [89] AXStaticText expanded=false = "Jan 10"
+          - [90] AXGroup expanded=false
+            - [91] AXStaticText expanded=false = "You: Haha thanks a lot very rare that people on Reddit are so helpful😅. I know reputable factories are important , I think vsf (or similar named) ist one of the best. As far as I know at least. Tbh my 150€ aqua terra held up 3 years and looks like new . It has fallen some times so I guess the vsf watches should be pretty good. Thanks a lot for the information 🙏"
+        - [92] AXLink expanded=false "Direct chat with Eshan2703" url="https://www.reddit.com/room/!YOdgicbJLYWR67gjG3YIAMXap49T0IGmRJS-gK_IyK8%3Areddit.com"
+          - [93] AXGroup expanded=false
+            - [94] AXImage expanded=false "User Avatar"
+          - [95] AXStaticText expanded=false = "Eshan2703"
+          - [96] AXStaticText expanded=false = "Nov 16, 2025"
+          - [97] AXGroup expanded=false
+            - [98] AXStaticText expanded=false = "You: hi sorry to bother you. I found that you solved a crack me. could you give me any advice on how to start ,it seems to not be so easy to get into cracking games. would be very helpful thanks."
+        - [99] AXLink expanded=false "Direct chat with LinixGuy" url="https://www.reddit.com/room/!3c5ztubeIibNehrRaa-M4tgQS5OVBXUC92hul_m99lw%3Areddit.com"
+          - [100] AXGroup expanded=false
+            - [101] AXImage expanded=false "User Avatar"
+          - [102] AXStaticText expanded=false = "LinixGuy"
+          - [103] AXGroup subrole=AXEmptyGroup expanded=false
+        - [104] AXLink expanded=false "[join] I would like to join r/ZimaOS" url="https://www.reddit.com/room/!K9LP6-f2RPCNVsmdcBB1Nw%3Areddit.com"
+          - [105] AXGroup subrole=AXEmptyGroup expanded=false
+          - [106] AXStaticText expanded=false = "[join] I would like to join r/ZimaOS"
+          - [107] AXStaticText expanded=false = "MOD"
+          - [108] AXStaticText expanded=false = "Oct 4, 2025"
+          - [109] AXGroup expanded=false
+            - [110] AXStaticText expanded=false = "You: I want to ask for help with my issue , I set up tailsacle vpn with my server and in my phone app as well as in my online Tailscale portal it says both devices acre connected , but zima os portal or dashboard doesn’t open , only if I’m in my local WiFi , everything works To approve this user, visit the approved users page for r/ZimaOS(https://www.reddit.com/r/ZimaOS/about/contributors?user=MastodonParty9065) and choose \"Add User\". Approving this user gives them permission to post. You can change these community restrictions from the community settings(/r/ZimaOS/about/edit) page. To get more information about this user, visit the profile page of u/MastodonParty9065 or reply to this message to start a conversation."
+        - [111] AXLink expanded=false "Direct chat with Archaedin" url="https://www.reddit.com/room/!7ML8VjCFQtiCpDH0o5odREglEZFV6FLmxEF0b4q6tGo%3Areddit.com"
+          - [112] AXGroup subrole=AXEmptyGroup expanded=false
+          - [113] AXStaticText expanded=false = "Archaedin"
+          - [114] AXStaticText expanded=false = "Dec 31, 2024"
+          - [115] AXGroup expanded=false
+            - [116] AXStaticText expanded=false = "Archaedin: No problem! Let me know if you have any other questions or requests to come - and happy upcoming new years!"
+        - [117] AXGroup subrole=AXEmptyGroup expanded=false
+        - [118] AXLink expanded=false "Skip to chat navigation bar" url="https://www.reddit.com/chat/room/!O-z_z99PlNUN_HJYeKLLUwgp4TcZAM2zr98mQXoQzrY%3Areddit.com#main-right-content"
+          - [119] AXStaticText expanded=false = "Skip to chat navigation bar"
+        - [120] AXGroup subrole=AXLandmarkMain expanded=false
+          - [121] AXGroup subrole=AXSectionHeader expanded=false
+            - [122] AXGroup expanded=false
+              - [123] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+            - [124] AXGroup expanded=false
+              - [125] AXGroup expanded=false "Current chat, Direct chat with its-tonyy" help="its-tonyy"
+                - [126] AXStaticText expanded=false = "its-tonyy"
+            - [127] AXButton expanded=false "Direct chat with its-tonyy settings"
+          - [128] AXGroup subrole=AXEmptyGroup expanded=false
+          - [129] AXLink expanded=false "User Avatar its-tonyy" url="https://www.reddit.com/user/its-tonyy/"
+            - [130] AXGroup expanded=false
+              - [131] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+            - [132] AXStaticText expanded=false = "its-tonyy"
+          - [133] AXStaticText expanded=false = "Redditor for 59d"
+          - [134] AXStaticText expanded=false = "  ·  "
+          - [135] AXStaticText expanded=false = "1 karma"
+          - [136] AXGroup subrole=AXEmptyGroup expanded=false
+          - [137] AXGroup expanded=false "Message date separator indicator: Dec 20"
+            - [138] AXStaticText expanded=false = "Dec 20"
+          - [139] AXGroup subrole=AXApplicationGroup expanded=false
+            - [140] AXGroup expanded=false "MastodonParty9065 said 2 days ago, Hey , I saw you also tried to reverse engineered the entry nav 1 head unit right ? I got on ein my bmw 3 series from 2018 and I need ssh and the hash or encrypted hash to get access. I use deepseek because it’s extremely cheap and since the new update so smart it can code the same as opus 5.5 and also has no real guardrails so it won’t complain. I can give you my findings if you want but I think yours are more valuable . Would you be willing to help me ?, 0 replies, 0 reactions"
+              - [141] AXLink expanded=false "View profile of user MastodonParty9065" url="https://www.reddit.com/user/MastodonParty9065/"
+                - [142] AXGroup expanded=false
+                  - [143] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+              - [144] AXLink expanded=false "View profile of user MastodonParty9065" url="https://www.reddit.com/user/MastodonParty9065/"
+                - [145] AXStaticText expanded=false = "MastodonParty9065"
+              - [146] AXGroup subrole=AXTimeGroup expanded=false "Sunday, December 20, 2026 at 3:38:17 PM GMT+1"
+                - [147] AXStaticText expanded=false = "3:38 PM"
+              - [148] AXStaticText expanded=false = "Hey , I saw you also tried to reverse engineered the entry nav 1 head unit right ? I got on ein my bmw 3 series from 2018 and I need ssh and the hash or encrypted hash to get access. I use deepseek because it’s extremely cheap and since the new update so smart it can code the same as opus 5.5 and also has no real guardrails so it won’t complain. I can give you my findings if you want but I think yours are more valuable . Would you be willing to help me ?"
+          - [149] AXGroup subrole=AXApplicationGroup expanded=false
+            - [150] AXGroup expanded=false "MastodonParty9065 said 2 days ago, Thanks in advance, 0 replies, 0 reactions"
+              - [151] AXStaticText expanded=false = "Thanks in advance"
+          - [152] AXGroup subrole=AXApplicationGroup expanded=false
+            - [153] AXGroup expanded=false "MastodonParty9065 said 2 days ago, 😆, 0 replies, 0 reactions"
+              - [154] AXStaticText expanded=false = "😆"
+          - [155] AXGroup expanded=false "Message date separator indicator: Yesterday"
+            - [156] AXStaticText expanded=false = "Yesterday"
+          - [157] AXGroup subrole=AXApplicationGroup expanded=false
+            - [158] AXGroup expanded=false "its-tonyy said 2 days ago, Hello, yes it would be very nice, can you give your number or instagram so i can call you and trade the info?, 0 replies, 0 reactions"
+              - [159] AXLink expanded=false "View profile of user its-tonyy" url="https://www.reddit.com/user/its-tonyy/"
+                - [160] AXGroup expanded=false
+                  - [161] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+              - [162] AXLink expanded=false "View profile of user its-tonyy" url="https://www.reddit.com/user/its-tonyy/"
+                - [163] AXStaticText expanded=false = "its-tonyy"
+              - [164] AXGroup subrole=AXTimeGroup expanded=false "Monday, December 21, 2026 at 12:33:31 AM GMT+1"
+                - [165] AXStaticText expanded=false = "12:33 AM"
+              - [166] AXStaticText expanded=false = "Hello, yes it would be very nice, can you give your number or instagram so i can call you and trade the info?"
+          - [167] AXGroup subrole=AXApplicationGroup expanded=false
+            - [168] AXGroup expanded=false "its-tonyy said 2 days ago, im reverse engineered almost the hole system to find something that help to enable ssh but it is a little bit dificult, 0 replies, 0 reactions"
+              - [169] AXStaticText expanded=false = "im reverse engineered almost the hole system to find something that help to enable ssh but it is a little bit dificult"
+          - [170] AXGroup subrole=AXApplicationGroup expanded=false
+            - [171] AXGroup expanded=false "MastodonParty9065 said 2 days ago, Wow thanks a lot my number is [Telefonnummer redigiert], 0 replies, 0 reactions"
+              - [172] AXLink expanded=false "View profile of user MastodonParty9065" url="https://www.reddit.com/user/MastodonParty9065/"
+                - [173] AXGroup expanded=false
+                  - [174] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+              - [175] AXGroup subrole=AXApplicationGroup expanded=false
+                - [176] AXLink expanded=false "View profile of user MastodonParty9065" url="https://www.reddit.com/user/MastodonParty9065/"
+                  - [177] AXStaticText expanded=false = "MastodonParty9065"
+              - [178] AXGroup subrole=AXTimeGroup expanded=false "Monday, December 21, 2026 at 12:49:32 AM GMT+1"
+                - [179] AXStaticText expanded=false = "12:49 AM"
+              - [180] AXStaticText expanded=false = "Wow thanks a lot my number is [Telefonnummer redigiert]"
+          - [181] AXGroup subrole=AXApplicationGroup expanded=false
+            - [182] AXGroup expanded=false "MastodonParty9065 said 2 days ago, WhatsApp is good if you use that too, otherwise I have I message too and I think telegram but I never use it, 0 replies, 0 reactions"
+              - [183] AXStaticText expanded=false = "WhatsApp is good if you use that too, otherwise I have I message too and I think telegram but I never use it"
+          - [184] AXGroup subrole=AXApplicationGroup expanded=false
+            - [185] AXGroup expanded=false "its-tonyy said 2 days ago, I sent you a message via WhatssApp, 0 replies, 0 reactions"
+              - [186] AXLink expanded=false "View profile of user its-tonyy" url="https://www.reddit.com/user/its-tonyy/"
+                - [187] AXGroup expanded=false
+                  - [188] AXImage expanded=false "User Avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+              - [189] AXLink expanded=false "View profile of user its-tonyy" url="https://www.reddit.com/user/its-tonyy/"
+                - [190] AXStaticText expanded=false = "its-tonyy"
+              - [191] AXGroup subrole=AXTimeGroup expanded=false "Monday, December 21, 2026 at 2:28:58 AM GMT+1"
+                - [192] AXStaticText expanded=false = "2:28 AM"
+              - [193] AXStaticText expanded=false = "I sent you a message via WhatssApp"
+          - [194] AXGroup subrole=AXEmptyGroup expanded=false
+          - [195] AXGroup expanded=false
+            - [196] AXGroup subrole=AXLandmarkForm expanded=false
+              - [197] AXGroup expanded=false
+                - [198] AXGroup subrole=AXEmptyGroup expanded=false
+              - [199] AXTextArea focused expanded=false valueWritable=true selectionWritable=true "Write message" value="" placeholder="Message" selection=[0,0] actions=["ShowWritingTools"]
+                - [200] AXGroup expanded=false
+                  - [201] AXStaticText expanded=false = "Message"
+              - [202] AXGroup subrole=AXApplicationGroup expanded=false
+                - [203] AXButton expanded=false "Send media"
+              - [204] AXGroup expanded=false
+                - [205] AXGroup subrole=AXApplicationGroup expanded=false
+                  - [206] AXButton expanded=false "Send an emoji"
+              - [207] AXGroup expanded=false
+                - [208] AXGroup subrole=AXApplicationGroup expanded=false
+                  - [209] AXButton expanded=false "Send a GIF"
+              - [210] AXGroup subrole=AXApplicationGroup expanded=false
+                - AXButton disabled expanded=false "Send message"
+        - [211] AXGroup subrole=AXEmptyGroup expanded=false
+  - [212] AXToolbar
+    - [213] AXButton "Seitenleiste einblenden"
+    - [214] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [215] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [216] AXButton "AdGuard for Safari"
+    - [217] AXButton "Seitenmenü"
+    - [218] AXButton "Seite zur Leseliste hinzufügen"
+    - [219] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://www.reddit.com/chat/room/!O-z_z99PlNUN_HJYeKLLUwgp4TcZAM2zr98mQXoQzrY%3Areddit.com" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [220] AXButton "Diese Seite neu laden"
+    - [221] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [222] AXButton "hinzufügen" help="Neuer Tab"
+    - [223] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 6 Tabs, 3 fixierte Tabs"
+    - [224] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [225] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [226] AXRadioButton subrole=AXTabButton valueWritable=false "Startseite" = "0" actions=["Tab schließen"]
+      - [227] AXButton "Tab schließen" description="Schließen"
+      - AXImage "Favorit"
+    - [228] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [229] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [230] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [231] AXRadioButton subrole=AXTabButton valueWritable=false "Reddit Chat" = "1" actions=["Tab schließen"]
+      - [232] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+  - [233] AXButton subrole=AXCloseButton
+  - [234] AXButton subrole=AXFullScreenButton help="mit dieser Taste wird auch das Fenster vergrößert" actions=["ZoomWindow"]
+  - [235] AXButton subrole=AXMinimizeButton
+- [236] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [237] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [238] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [239] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [240] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [241] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [242] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [243] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [244] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [245] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [246] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

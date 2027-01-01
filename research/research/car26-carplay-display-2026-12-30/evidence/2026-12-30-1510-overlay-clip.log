@@ -1,0 +1,27 @@
+  449.692 entry_carplay: 800x480 at 30 fps, state in /tmp/entry-cp/state
+  449.695 display: gst-launch 1950 started (fdsrc fd=0 blocksize=4096 ! video/x-h264,stream-format=byte-stream,alignment=au,width=800,height=480,framerate=30/1 ! nv_omx_h264dec ! nv_omx_overlaysink)
+  449.695 display: showing /tmp/entry-carplay/prova-schermo.h264 (52726 bytes) for 15 s
+
+** (gst-plugin-scanner:1951): WARNING **: could not find config file '/root/.config/gst-openmax.conf'.. using defaults!
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+Setting pipeline to PAUSED ...
+Pipeline is PREROLLING ...
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+BeginSequence 800x480
+pnvsi->nDecodeBuffers = 2 
+Display Resolution : (800x480) 
+Display Aspect Ratio : (800x480) 
+cbBeginSequence@431: SurfaceLayout = 2
+pStreamInfo->NumOfSurfaces = 6, MaxDPB = 24, InteraceStream = 0, InterlaceEnabled = 0 
+Allocating new output: 800x480 (x 8)
+Pipeline is PREROLLED ...
+Setting pipeline to PLAYING ...
+New clock: GstSystemClock
+  464.711 display: 456 pictures (16 key) shown in 4 pass(es) of the file
+NVMMLITE_TVMR: EOS detected
+  467.775 display: gst-launch ended after SIGTERM

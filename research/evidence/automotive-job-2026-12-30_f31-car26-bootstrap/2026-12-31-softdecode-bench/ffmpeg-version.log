@@ -1,0 +1,11 @@
+ffmpeg version 7.1.1 Copyright (c) 2000-2025 the FFmpeg developers
+built with clang version 22.1.8
+configuration: --target-os=linux --arch=arm --cpu=cortex-a9 --enable-cross-compile --cc=/tmp/ffmpeg-arm-bench/zig-cc-arm-musl --ar=/tmp/ffmpeg-arm-bench/zig-ar-arm-musl --ranlib=/tmp/ffmpeg-arm-bench/zig-ranlib-arm-musl --disable-asm --disable-neon --disable-vfp --disable-everything --enable-decoder=h264 --enable-decoder=hevc --enable-parser=h264 --enable-demuxer=h264 --enable-protocol=file --enable-encoder=wrapped_avframe --enable-muxer=null --enable-ffmpeg --disable-ffprobe --disable-ffplay --disable-doc --disable-network --disable-autodetect --disable-debug --disable-iconv --disable-zlib --disable-bzlib --disable-lzma --enable-static --disable-shared --extra-cflags=-O3 --extra-ldflags='-s -static'
+libavutil      59. 39.100 / 59. 39.100
+libavcodec     61. 19.101 / 61. 19.101
+libavformat    61.  7.100 / 61.  7.100
+===DECODERS===
+ VFS..D h264                 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10
+ VFS..D hevc                 HEVC (High Efficiency Video Coding)
+
+===STDERR===

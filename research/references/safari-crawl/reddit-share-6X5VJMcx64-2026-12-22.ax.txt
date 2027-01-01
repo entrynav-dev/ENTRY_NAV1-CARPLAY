@@ -1,0 +1,447 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "BMW EntryNav 1 CarPlay : r/hardwarehacking" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=54855"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "BMW EntryNav 1 CarPlay : r/hardwarehacking" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19uie1wkfxkyq/?context=3&share_id=2hq1HAVCoDQxlY-MQMJJY&utm_content=1&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1"
+        - [3] AXLink expanded=false "Skip to main content" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19uie1wkfxkyq/?context=3&share_id=2hq1HAVCoDQxlY-MQMJJY&utm_content=1&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1#main-content"
+          - [4] AXStaticText expanded=false = "Skip to main content"
+        - [5] AXGroup subrole=AXApplicationGroup expanded=false
+          - [6] AXStaticText expanded=false = "BMW EntryNav 1 CarPlay : r/hardwarehacking"
+        - [7] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [8] AXGroup subrole=AXLandmarkNavigation expanded=false
+            - [9] AXGroup subrole=AXApplicationGroup expanded=false
+              - [10] AXButton expanded=false "Open menu"
+              - [11] AXGroup subrole=AXEmptyGroup expanded=false
+            - [12] AXGroup subrole=AXApplicationGroup expanded=false
+              - [13] AXLink expanded=false "Home" url="https://www.reddit.com/"
+            - [14] AXGroup subrole=AXLandmarkForm expanded=false
+              - [15] AXGroup subrole=AXLandmarkSearch expanded=false placeholder="Search in ⁨r/hardwarehacking⁩"
+                - [16] AXGroup expanded=false
+                  - [17] AXGroup subrole=AXApplicationGroup expanded=false "Remove r/hardwarehacking filter and expand search to all of Reddit"
+                    - [18] AXCheckBox subrole=AXToggle expanded=false valueWritable=false = "1"
+                  - [19] AXTextArea expanded=false valueWritable=true selectionWritable=true "Remove r/hardwarehacking filter and expand search to all of Reddit" value="" placeholder="Search in ⁨r/hardwarehacking⁩" selection=[0,0]
+                    - [20] AXGroup expanded=false
+                      - [21] AXStaticText expanded=false = "Search in ⁨r/hardwarehacking⁩"
+            - [22] AXGroup expanded=false
+              - [23] AXGroup subrole=AXApplicationGroup expanded=false
+                - [24] AXButton expanded=false "Open chat"
+              - [25] AXGroup subrole=AXEmptyGroup expanded=false
+            - [26] AXGroup subrole=AXApplicationGroup expanded=false
+              - [27] AXLink expanded=false "Create post" url="https://www.reddit.com/r/hardwarehacking/submit/"
+                - [28] AXStaticText expanded=false = "Create"
+                - [29] AXStaticText expanded=false = "Create post"
+            - [30] AXGroup subrole=AXApplicationGroup expanded=false
+              - [31] AXLink expanded=false "Open inbox" url="https://www.reddit.com/notifications"
+                - [32] AXStaticText expanded=false = "Open inbox"
+            - [33] AXGroup subrole=AXApplicationGroup expanded=false
+              - [34] AXGroup subrole=AXApplicationGroup expanded=false
+                - [35] AXPopUpButton expanded=false "User Avatar Expand user menu"
+        - [36] AXGroup subrole=AXApplicationGroup expanded=false
+          - [37] AXGroup subrole=AXEmptyGroup expanded=false
+        - [38] AXGroup subrole=AXLandmarkMain expanded=false
+          - [39] AXButton expanded=false "Back"
+          - [40] AXLink expanded=false "Go to hardwarehacking" url="https://www.reddit.com/r/hardwarehacking/"
+            - [41] AXGroup subrole=AXEmptyGroup expanded=false
+            - [42] AXStaticText expanded=false = "Go to hardwarehacking"
+          - [43] AXGroup subrole=AXApplicationGroup expanded=false
+            - [44] AXGroup subrole=AXApplicationGroup expanded=false
+              - [45] AXLink expanded=false "r/hardwarehacking" url="https://www.reddit.com/r/hardwarehacking/"
+                - [46] AXStaticText expanded=false = "r/hardwarehacking"
+            - [47] AXGroup subrole=AXTimeGroup expanded=false "Sunday, December 20, 2026 at 9:59:27 PM GMT+1"
+              - [48] AXStaticText expanded=false = "2d ago"
+            - [49] AXGroup subrole=AXApplicationGroup expanded=false
+              - [50] AXLink expanded=false "Author: MastodonParty9065" url="https://www.reddit.com/user/MastodonParty9065/"
+                - [51] AXStaticText expanded=false = "u/MastodonParty9065"
+          - [52] AXGroup subrole=AXEmptyGroup expanded=false
+          - [53] AXGroup subrole=AXEmptyGroup expanded=false
+          - [54] AXGroup subrole=AXEmptyGroup expanded=false
+          - [55] AXGroup expanded=false
+            - [56] AXGroup subrole=AXApplicationGroup expanded=false
+              - [57] AXPopUpButton expanded=false "Open user actions"
+          - [58] AXGroup subrole=AXEmptyGroup expanded=false
+          - [59] AXHeading expanded=false "Post Title: BMW EntryNav 1 CarPlay" = "1"
+            - [60] AXStaticText expanded=false = "BMW EntryNav 1 CarPlay"
+          - [61] AXGroup subrole=AXEmptyGroup expanded=false
+          - [62] AXGroup expanded=false
+            - [63] AXStaticText expanded=false = "I have a 2018 BMW 3 series with HU_ENTRYNAV (EntryNav 1, ROUTE maps) and want to get CarPlay running. Research is done (Tegra, Linux, ARMv7 hard-float, I2C Apple auth at 0x10, offline HAL mock), but I am stuck on access."
+          - [64] AXGroup expanded=false
+            - [65] AXStaticText expanded=false = "What I need:"
+          - [66] AXList subrole=AXContentList expanded=false
+            - [67] AXGroup expanded=false = "A working way to run code or get root/SSH. ENET only gives diagnostics, all TCP ports closed. Is the DUB-E100 / AX88772B USB-Ethernet lead real? What is BOLO?"
+              - [68] AXListMarker expanded=false = "1"
+              - [69] AXGroup expanded=false
+                - [70] AXStaticText expanded=false = "A working way to run code or get root/SSH. ENET only gives diagnostics, all TCP ports closed. Is the DUB-E100 / AX88772B USB-Ethernet lead real? What is BOLO?"
+            - [71] AXGroup expanded=false = "Plaintext for the DES hash [REDACTED-ROOT-HASH]."
+              - [72] AXListMarker expanded=false = "2"
+              - [73] AXGroup expanded=false
+                - [74] AXStaticText expanded=false = "Plaintext for the DES hash [REDACTED-ROOT-HASH]."
+            - [75] AXGroup expanded=false = "SID/RID and SecurityAccess for the entrynav.prg Linux debug facility jobs."
+              - [76] AXListMarker expanded=false = "3"
+              - [77] AXGroup expanded=false
+                - [78] AXStaticText expanded=false = "SID/RID and SecurityAccess for the entrynav.prg Linux debug facility jobs."
+            - [79] AXGroup expanded=false = "A full flash dump, partition layout or working recovery."
+              - [80] AXListMarker expanded=false = "4"
+              - [81] AXGroup expanded=false
+                - [82] AXStaticText expanded=false = "A full flash dump, partition layout or working recovery."
+            - [83] AXGroup expanded=false = "Board photos or boot log: Apple auth chip, UART pads, Tegra RCM strap."
+              - [84] AXListMarker expanded=false = "5"
+              - [85] AXGroup expanded=false
+                - [86] AXStaticText expanded=false = "Board photos or boot log: Apple auth chip, UART pads, Tegra RCM strap."
+          - [87] AXGroup expanded=false
+            - [88] AXStaticText expanded=false = "Any thing is appreciated . Thanks a lot 🙏"
+          - [89] AXLink expanded=false "Repost to another community" url="https://www.reddit.com/submit/?source_id=t3_1ypowoe&composer_entry=crosspost_prompt"
+            - [90] AXStaticText expanded=false = "Repost to another community"
+          - [91] AXGroup expanded=false "Actions available for this post"
+            - [92] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Upvote" = "1"
+            - [93] AXStaticText expanded=false = "6"
+            - [94] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Downvote" = "0"
+            - [95] AXButton expanded=false "14 Go to comments"
+            - [96] AXGroup subrole=AXApplicationGroup expanded=false
+              - [97] AXPopUpButton expanded=false "1 Repost"
+            - [98] AXGroup subrole=AXApplicationGroup expanded=false
+              - [99] AXPopUpButton expanded=false "Share"
+            - [100] AXButton expanded=false "Promote Post"
+          - [101] AXStaticText expanded=false = "3.7K views"
+          - [102] AXLink expanded=false "See More Insights" url="https://www.reddit.com/poststats/1ypowoe/"
+            - [103] AXStaticText expanded=false = "See More Insights"
+          - [104] AXGroup subrole=AXApplicationGroup expanded=false placeholder="Join the conversation"
+            - [105] AXGroup expanded=false
+              - [106] AXTextArea expanded=false valueWritable=true selectionWritable=true value="" placeholder="Join the conversation" selection=[0,0]
+                - [107] AXGroup expanded=false
+                  - [108] AXStaticText expanded=false = "Join the conversation"
+            - [109] AXGroup subrole=AXApplicationGroup expanded=false
+              - [110] AXGroup subrole=AXEmptyGroup expanded=false
+          - [111] AXGroup subrole=AXApplicationGroup expanded=false
+            - [112] AXGroup subrole=AXApplicationGroup expanded=false
+              - [113] AXGroup subrole=AXApplicationGroup expanded=false
+                - [114] AXPopUpButton expanded=false "Sort by Best"
+          - [115] AXGroup expanded=false
+            - [116] AXButton expanded=false "Search Comments Expand comment search"
+          - [117] AXGroup subrole=AXEmptyGroup expanded=false
+          - [118] AXGroup subrole=AXLandmarkRegion expanded=false "Comments"
+            - [119] AXHeading expanded=false "Comments Section" = "1"
+              - [120] AXStaticText expanded=false = "Comments Section"
+            - [121] AXGroup subrole=AXDocumentArticle expanded=true "Comment from OwnedDiesel 11 hours ago"
+              - [122] AXDisclosureTriangle subrole=AXSummary expanded=true = "1"
+                - [123] AXLink expanded=false "OwnedDiesel\'s profile --- avatar" url="https://www.reddit.com/user/OwnedDiesel/"
+                  - [124] AXGroup subrole=AXEmptyGroup expanded=false
+                  - [125] AXGroup expanded=false
+                    - [126] AXImage expanded=false "u/OwnedDiesel avatar"
+                - [127] AXLink expanded=false "OwnedDiesel\'s profile" url="https://www.reddit.com/user/OwnedDiesel/"
+                  - [128] AXStaticText expanded=false = "OwnedDiesel"
+                - [129] AXLink expanded=false "11h ago" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19uhpbfy9woyt/"
+                  - [130] AXGroup subrole=AXTimeGroup expanded=false "Tuesday, December 22, 2026 at 6:06:41 AM GMT+1"
+                    - [131] AXStaticText expanded=false = "11h ago"
+              - [132] AXGroup subrole=AXEmptyGroup expanded=false
+              - [133] AXGroup expanded=false
+                - [134] AXStaticText expanded=false = "is this promising or fake? it says ssh port access activation for EntryNav also"
+              - [135] AXGroup expanded=false
+                - [136] AXLink expanded=false "https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518" url="https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518"
+                  - [137] AXStaticText expanded=false = "https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518"
+              - [138] AXGroup subrole=AXApplicationGroup expanded=false
+                - [139] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Upvote" = "0"
+                - [140] AXStaticText expanded=false = "1"
+                - [141] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Downvote" = "0"
+                - [142] AXButton expanded=false "Reply"
+                - [143] AXGroup subrole=AXApplicationGroup expanded=false
+                  - [144] AXPopUpButton expanded=false "Open user actions"
+              - [145] AXGroup subrole=AXDocumentArticle expanded=true "Comment thread level 1: Reply from MastodonParty9065 9 hours ago"
+                - [146] AXDisclosureTriangle subrole=AXSummary expanded=true "Comment distinguished as the original poster" = "1"
+                  - [147] AXLink expanded=false "MastodonParty9065\'s profile --- avatar" url="https://www.reddit.com/user/MastodonParty9065/"
+                    - [148] AXImage expanded=false "u/MastodonParty9065 avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+                  - [149] AXLink expanded=false "MastodonParty9065\'s profile" url="https://www.reddit.com/user/MastodonParty9065/"
+                    - [150] AXStaticText expanded=false = "MastodonParty9065"
+                  - [151] AXGroup subrole=AXApplicationGroup expanded=false "Comment distinguished as the original poster"
+                    - [152] AXStaticText expanded=false = "OP"
+                  - [153] AXLink expanded=false "9h ago" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19uhuc0yugig3/"
+                    - [154] AXGroup subrole=AXTimeGroup expanded=false "Tuesday, December 22, 2026 at 7:59:09 AM GMT+1"
+                      - [155] AXStaticText expanded=false = "9h ago"
+                - [156] AXGroup subrole=AXEmptyGroup expanded=false
+                - [157] AXGroup expanded=false
+                  - [158] AXStaticText expanded=false = "Well you can’t really tell but my guess is they only do entry nav 2 because this is a similar architecture to the nbt evo and also there are open source repos for getting ssh on them so I don’t think that helps but you could write and email and ask for entry nav 1. if they confirm it I think that would make sense"
+                - [159] AXGroup subrole=AXEmptyGroup expanded=false
+                - [160] AXGroup subrole=AXApplicationGroup expanded=false
+                  - [161] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Upvote" = "1"
+                  - [162] AXStaticText expanded=false = "1"
+                  - [163] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Downvote" = "0"
+                  - [164] AXButton expanded=false "Reply"
+                  - [165] AXGroup subrole=AXApplicationGroup expanded=false
+                    - [166] AXPopUpButton expanded=false "Open user actions"
+                - [167] AXLink expanded=false "More replies" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19uhuc0yugig3/?force-legacy-sct=1"
+                  - [168] AXStaticText expanded=false = "More replies"
+            - [169] AXGroup subrole=AXEmptyGroup expanded=false
+            - [170] AXGroup subrole=AXDocumentArticle expanded=true "Comment from NIDGE11 2 days ago"
+              - [171] AXDisclosureTriangle subrole=AXSummary expanded=true = "1"
+                - [172] AXLink expanded=false "NIDGE11\'s profile --- avatar" url="https://www.reddit.com/user/NIDGE11/"
+                  - [173] AXImage expanded=false "u/NIDGE11 avatar" url="https://styles.redditmedia.com/t5_24hs5x/styles/profileIcon_sq46j1q4tgth1.png?width=64&height=64&frame=1&auto=webp&crop=64%3A64%2Csmart&s=fa73a980c2dbb098f23bdbefff80eb2d70a3fd42"
+                - [174] AXLink expanded=false "NIDGE11\'s profile" url="https://www.reddit.com/user/NIDGE11/"
+                  - [175] AXStaticText expanded=false = "NIDGE11"
+                - [176] AXLink expanded=false "2d ago" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19ufhs5xilye8/"
+                  - [177] AXGroup subrole=AXTimeGroup expanded=false "Monday, December 21, 2026 at 12:23:29 AM GMT+1"
+                    - [178] AXStaticText expanded=false = "2d ago"
+              - [179] AXGroup subrole=AXEmptyGroup expanded=false
+              - [180] AXGroup expanded=false
+                - [181] AXStaticText expanded=false = "2018 is quite late for a ENTRY NAV maps. It shouldn\'t have the MFI I2C chip if it is an OG entrynav system you can use a file either way so that is not a blocker."
+              - [182] AXGroup expanded=false
+                - [183] AXStaticText expanded=false = "As for getting SSH into the system its not well documented as I could find I also wanted to do this for my car."
+              - [184] AXGroup expanded=false
+                - [185] AXStaticText expanded=false = "I\'d recommend getting your hands on PSdZData for the binary research. Also run and verify on QEMU rather than on your car....."
+              - [186] AXGroup subrole=AXEmptyGroup expanded=false
+              - [187] AXGroup subrole=AXDocumentArticle expanded=true "Comment thread level 1: Reply from MastodonParty9065 2 days ago"
+                - [188] AXDisclosureTriangle subrole=AXSummary expanded=true "Comment distinguished as the original poster" = "1"
+                  - [189] AXLink expanded=false "MastodonParty9065\'s profile --- avatar" url="https://www.reddit.com/user/MastodonParty9065/"
+                    - [190] AXImage expanded=false "u/MastodonParty9065 avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+                  - [191] AXLink expanded=false "MastodonParty9065\'s profile" url="https://www.reddit.com/user/MastodonParty9065/"
+                    - [192] AXStaticText expanded=false = "MastodonParty9065"
+                  - [193] AXGroup subrole=AXApplicationGroup expanded=false "Comment distinguished as the original poster"
+                    - [194] AXStaticText expanded=false = "OP"
+                  - [195] AXLink expanded=false "2d ago" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19ufj5h403jvm/"
+                    - [196] AXGroup subrole=AXTimeGroup expanded=false "Monday, December 21, 2026 at 12:54:12 AM GMT+1"
+                      - [197] AXStaticText expanded=false = "2d ago"
+                - [198] AXGroup subrole=AXEmptyGroup expanded=false
+                - [199] AXGroup expanded=false
+                  - [200] AXStaticText expanded=false = "I didn’t use my car as for now. I got someone that says he has reverse engineered the system completely and is willing to give me the files. We’ll see what this brings but I apreciate the input"
+                - [201] AXGroup subrole=AXEmptyGroup expanded=false
+                - [202] AXGroup subrole=AXEmptyGroup expanded=false
+                - [203] AXLink expanded=false "More replies" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19ufj5h403jvm/?force-legacy-sct=1"
+                  - [204] AXStaticText expanded=false = "More replies"
+              - [205] AXGroup subrole=AXDocumentArticle expanded=true "Comment thread level 1: Reply from Cosmic_Raymond 1 day ago"
+                - [206] AXDisclosureTriangle subrole=AXSummary expanded=true = "1"
+                  - [207] AXLink expanded=false "Cosmic_Raymond\'s profile --- avatar" url="https://www.reddit.com/user/Cosmic_Raymond/"
+                    - [208] AXImage expanded=false "u/Cosmic_Raymond avatar" url="https://styles.redditmedia.com/t5_1itnfk/styles/profileIcon_rvhxn2xrwem41.jpg?width=64&height=64&frame=1&auto=webp&crop=64%3A64%2Csmart&s=516d5bb1d7ccd797aadaaa33d3f8587837892c7a"
+                  - [209] AXLink expanded=false "Cosmic_Raymond\'s profile" url="https://www.reddit.com/user/Cosmic_Raymond/"
+                    - [210] AXStaticText expanded=false = "Cosmic_Raymond"
+                  - [211] AXLink expanded=false "1d ago" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19ug8awmdrkv4/"
+                    - [212] AXGroup subrole=AXTimeGroup expanded=false "Monday, December 21, 2026 at 10:18:05 AM GMT+1"
+                      - [213] AXStaticText expanded=false = "1d ago"
+                - [214] AXGroup subrole=AXEmptyGroup expanded=false
+                - [215] AXGroup expanded=false
+                  - [216] AXStaticText expanded=false = "If you have some QEMU tricks to share for emulating these kind of automotive system do not hesitate to share them"
+                - [217] AXGroup subrole=AXEmptyGroup expanded=false
+                - [218] AXLink expanded=false "More replies" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19ug8awmdrkv4/?force-legacy-sct=1"
+                  - [219] AXStaticText expanded=false = "More replies"
+            - [220] AXGroup subrole=AXDocumentArticle expanded=true "Comment from Cosmic_Raymond 2 days ago"
+              - [221] AXDisclosureTriangle subrole=AXSummary expanded=true = "1"
+                - [222] AXLink expanded=false "Cosmic_Raymond\'s profile --- avatar" url="https://www.reddit.com/user/Cosmic_Raymond/"
+                  - [223] AXImage expanded=false "u/Cosmic_Raymond avatar" url="https://styles.redditmedia.com/t5_1itnfk/styles/profileIcon_rvhxn2xrwem41.jpg?width=64&height=64&frame=1&auto=webp&crop=64%3A64%2Csmart&s=516d5bb1d7ccd797aadaaa33d3f8587837892c7a"
+                - [224] AXLink expanded=false "Cosmic_Raymond\'s profile" url="https://www.reddit.com/user/Cosmic_Raymond/"
+                  - [225] AXStaticText expanded=false = "Cosmic_Raymond"
+                - [226] AXLink expanded=false "2d ago" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19ufdefi8sns3/"
+                  - [227] AXGroup subrole=AXTimeGroup expanded=false "Sunday, December 20, 2026 at 10:45:15 PM GMT+1"
+                    - [228] AXStaticText expanded=false = "2d ago"
+              - [229] AXGroup subrole=AXEmptyGroup expanded=false
+              - [230] AXGroup expanded=false
+                - [231] AXStaticText expanded=false = "Is carplay even available on them as an option?"
+              - [232] AXGroup subrole=AXEmptyGroup expanded=false
+              - [233] AXGroup subrole=AXDocumentArticle expanded=true "Comment thread level 1: Reply from MastodonParty9065 2 days ago"
+                - [234] AXDisclosureTriangle subrole=AXSummary expanded=true "Comment distinguished as the original poster" = "1"
+                  - [235] AXLink expanded=false "MastodonParty9065\'s profile --- avatar" url="https://www.reddit.com/user/MastodonParty9065/"
+                    - [236] AXImage expanded=false "u/MastodonParty9065 avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_4.png"
+                  - [237] AXLink expanded=false "MastodonParty9065\'s profile" url="https://www.reddit.com/user/MastodonParty9065/"
+                    - [238] AXStaticText expanded=false = "MastodonParty9065"
+                  - [239] AXGroup subrole=AXApplicationGroup expanded=false "Comment distinguished as the original poster"
+                    - [240] AXStaticText expanded=false = "OP"
+                  - [241] AXLink expanded=false "2d ago" url="https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19ufh9l7b7n1d/"
+                    - [242] AXGroup subrole=AXTimeGroup expanded=false "Monday, December 21, 2026 at 12:11:55 AM GMT+1"
+                      - [243] AXStaticText expanded=false = "2d ago"
+                - [244] AXGroup subrole=AXEmptyGroup expanded=false
+                - [245] AXGroup expanded=false
+                  - [246] AXStaticText expanded=false = "No it’s not and one of the big problems are related to that. Actually there is the apple mfi fitted to them but for example no WiFi antenna. The reason they were no available with CarPlay makes it way more difficult as you need to find every port , uart connection and so on on your own."
+                - [247] AXGroup subrole=AXEmptyGroup expanded=false
+                - [248] AXGroup subrole=AXEmptyGroup expanded=false
+        - [249] AXGroup subrole=AXEmptyGroup expanded=false "Promotion"
+        - [250] AXGroup expanded=false
+          - [251] AXGroup subrole=AXLandmarkComplementary expanded=false "Community information"
+            - [252] AXHeading expanded=false "Community Info Section" = "1"
+              - [253] AXStaticText expanded=false = "Community Info Section"
+            - [254] AXLink expanded=false "r/hardwarehacking" url="https://www.reddit.com/r/hardwarehacking/"
+              - [255] AXGroup expanded=false
+                - [256] AXStaticText expanded=false = "r/hardwarehacking"
+            - [257] AXButton expanded=false "Joined"
+            - [258] AXGroup expanded=false
+              - [259] AXStaticText expanded=false = "Hardware Hacking"
+            - [260] AXStaticText expanded=false = "The intersection of DIY, electrical engineering, repurposing, and security. Posts or discussions about improving, repurposing, hacking, or creating new devices out of old things are all welcome."
+            - [261] AXButton expanded=false "Show more"
+            - [262] AXGroup subrole=AXApplicationGroup expanded=false
+              - [263] AXStaticText expanded=false = "Created Sep 18, 2013"
+            - [264] AXGroup subrole=AXApplicationGroup expanded=false
+              - [265] AXStaticText expanded=false = "Public"
+            - [266] AXStaticText expanded=false = "29K"
+            - [267] AXStaticText expanded=false = "Weekly visitors"
+            - [268] AXStaticText expanded=false = "369"
+            - [269] AXStaticText expanded=false = "Weekly contributions"
+            - AXSplitter subrole=AXContentSeparator disabled expanded=false
+            - [270] AXHeading expanded=false "COMMUNITY BOOKMARKS" = "2"
+              - [271] AXGroup expanded=false
+                - [272] AXStaticText expanded=false = "COMMUNITY BOOKMARKS"
+            - [273] AXLink expanded=false "Wiki" url="https://www.reddit.com/r/hardwarehacking/wiki"
+              - [274] AXStaticText expanded=false = "Wiki"
+            - AXSplitter subrole=AXContentSeparator disabled expanded=false
+            - [275] AXHeading expanded=false "R/HARDWAREHACKING RULES" = "2"
+              - [276] AXGroup expanded=false
+                - [277] AXStaticText expanded=false = "R/HARDWAREHACKING RULES"
+            - [278] AXGroup subrole=AXDetails expanded=false
+              - [279] AXDisclosureTriangle subrole=AXSummary expanded=false = "0"
+                - [280] AXGroup expanded=false
+                  - [281] AXStaticText expanded=false = "1"
+                  - [282] AXHeading expanded=false "Minimize tech support" = "2"
+                    - [283] AXStaticText expanded=false = "Minimize tech support"
+            - [284] AXGroup subrole=AXDetails expanded=false
+              - [285] AXDisclosureTriangle subrole=AXSummary expanded=false = "0"
+                - [286] AXGroup expanded=false
+                  - [287] AXStaticText expanded=false = "2"
+                  - [288] AXHeading expanded=false "Only post in English" = "2"
+                    - [289] AXStaticText expanded=false = "Only post in English"
+            - [290] AXGroup subrole=AXDetails expanded=false
+              - [291] AXDisclosureTriangle subrole=AXSummary expanded=false = "0"
+                - [292] AXGroup expanded=false
+                  - [293] AXStaticText expanded=false = "3"
+                  - [294] AXHeading expanded=false "Irrelevant content" = "2"
+                    - [295] AXStaticText expanded=false = "Irrelevant content"
+            - [296] AXGroup subrole=AXDetails expanded=false
+              - [297] AXDisclosureTriangle subrole=AXSummary expanded=false = "0"
+                - [298] AXGroup expanded=false
+                  - [299] AXStaticText expanded=false = "4"
+                  - [300] AXHeading expanded=false "No unethical behavior" = "2"
+                    - [301] AXStaticText expanded=false = "No unethical behavior"
+            - [302] AXGroup subrole=AXDetails expanded=false
+              - [303] AXDisclosureTriangle subrole=AXSummary expanded=false = "0"
+                - [304] AXGroup expanded=false
+                  - [305] AXStaticText expanded=false = "5"
+                  - [306] AXHeading expanded=false "No phishing" = "2"
+                    - [307] AXStaticText expanded=false = "No phishing"
+            - AXSplitter subrole=AXContentSeparator disabled expanded=false
+            - [308] AXHeading expanded=false "RELATED SUBREDDITS" = "2"
+              - [309] AXGroup expanded=false
+                - [310] AXStaticText expanded=false = "RELATED SUBREDDITS"
+            - [311] AXGroup expanded=false
+              - [312] AXLink expanded=false "r/arduino" url="https://www.reddit.com/r/arduino"
+                - [313] AXStaticText expanded=false = "r/arduino"
+            - [314] AXStaticText expanded=false = "795,807 members"
+            - [315] AXGroup expanded=false
+              - [316] AXLink expanded=false "r/AskElectronics" url="https://www.reddit.com/r/AskElectronics"
+                - [317] AXStaticText expanded=false = "r/AskElectronics"
+            - [318] AXStaticText expanded=false = "962,739 members"
+            - [319] AXGroup expanded=false
+              - [320] AXLink expanded=false "r/DIY" url="https://www.reddit.com/r/DIY"
+                - [321] AXStaticText expanded=false = "r/DIY"
+            - [322] AXStaticText expanded=false = "27,545,009 members"
+            - [323] AXGroup expanded=false
+              - [324] AXLink expanded=false "r/ECE" url="https://www.reddit.com/r/ECE"
+                - [325] AXStaticText expanded=false = "r/ECE"
+            - [326] AXStaticText expanded=false = "252,969 members"
+            - [327] AXGroup expanded=false
+              - [328] AXLink expanded=false "r/electronics" url="https://www.reddit.com/r/electronics"
+                - [329] AXStaticText expanded=false = "r/electronics"
+            - [330] AXStaticText expanded=false = "1,436,319 members"
+            - [331] AXGroup expanded=false
+              - [332] AXLink expanded=false "r/maker" url="https://www.reddit.com/r/maker"
+                - [333] AXStaticText expanded=false = "r/maker"
+            - [334] AXStaticText expanded=false = "81,995 members"
+            - [335] AXGroup expanded=false
+              - [336] AXLink expanded=false "r/openhardware" url="https://www.reddit.com/r/openhardware"
+                - [337] AXStaticText expanded=false = "r/openhardware"
+            - [338] AXStaticText expanded=false = "1,991 members"
+            - [339] AXGroup expanded=false
+              - [340] AXLink expanded=false "r/repurpose" url="https://www.reddit.com/r/repurpose"
+                - [341] AXStaticText expanded=false = "r/repurpose"
+            - [342] AXStaticText expanded=false = "40,484 members"
+            - [343] AXGroup expanded=false
+              - [344] AXLink expanded=false "r/ReverseEngineering" url="https://www.reddit.com/r/ReverseEngineering"
+                - [345] AXStaticText expanded=false = "r/ReverseEngineering"
+            - [346] AXStaticText expanded=false = "189,074 members"
+            - [347] AXGroup expanded=false
+              - [348] AXLink expanded=false "r/netsec" url="https://www.reddit.com/r/netsec"
+                - [349] AXStaticText expanded=false = "r/netsec"
+            - [350] AXStaticText expanded=false = "581,795 members"
+            - AXSplitter subrole=AXContentSeparator disabled expanded=false
+            - [351] AXHeading expanded=false "MODERATORS" = "2"
+              - [352] AXGroup expanded=false
+                - [353] AXStaticText expanded=false = "MODERATORS"
+            - [354] AXLink expanded=false "Message Mods" url="https://www.reddit.com/message/compose?to=r/hardwarehacking"
+              - [355] AXStaticText expanded=false = "Message Mods"
+            - [356] AXImage expanded=false "u/Gavekort avatar"
+            - [357] AXLink expanded=false "u/Gavekort" url="https://www.reddit.com/user/Gavekort/"
+              - [358] AXStaticText expanded=false = "u/Gavekort"
+            - [359] AXImage expanded=false "u/Fuck_Birches avatar" url="https://www.redditstatic.com/avatars/defaults/v2/avatar_default_7.png"
+            - [360] AXLink expanded=false "u/Fuck_Birches" url="https://www.reddit.com/user/Fuck_Birches/"
+              - [361] AXStaticText expanded=false = "u/Fuck_Birches"
+            - [362] AXLink expanded=false "View All Moderators" url="https://www.reddit.com/mod/hardwarehacking/moderators/"
+              - [363] AXStaticText expanded=false = "View All Moderators"
+        - [364] AXGroup subrole=AXApplicationGroup expanded=false
+          - [365] AXGroup expanded=false
+            - [366] AXLink expanded=false "Reddit Rules" url="https://www.redditinc.com/policies/content-policy"
+              - [367] AXStaticText expanded=false = "Reddit Rules"
+          - [368] AXGroup expanded=false
+            - [369] AXLink expanded=false "Privacy Policy" url="https://www.reddit.com/policies/privacy-policy"
+              - [370] AXStaticText expanded=false = "Privacy Policy"
+          - [371] AXGroup expanded=false
+            - [372] AXLink expanded=false "User Agreement" url="https://www.redditinc.com/policies/user-agreement"
+              - [373] AXStaticText expanded=false = "User Agreement"
+          - [374] AXGroup expanded=false
+            - [375] AXLink expanded=false "Accessibility" url="https://support.reddithelp.com/hc/sections/38303584022676-Accessibility"
+              - [376] AXStaticText expanded=false = "Accessibility"
+          - [377] AXGroup expanded=false
+            - [378] AXLink expanded=false "Impressum" url="https://www.redditinc.com/policies/impressum"
+              - [379] AXStaticText expanded=false = "Impressum"
+          - [380] AXGroup expanded=false
+            - [381] AXLink expanded=false "Reddit, Inc. © 2026. All rights reserved." url="https://redditinc.com/"
+              - [382] AXStaticText expanded=false = "Reddit, Inc. © 2026. All rights reserved."
+        - [383] AXGroup subrole=AXEmptyGroup expanded=false "Entity Highlight Panel"
+        - [384] AXGroup subrole=AXEmptyGroup expanded=false
+      - [385] AXScrollBar expanded=false = "0"
+      - [386] AXScrollBar expanded=false = "0.3914657"
+  - [387] AXToolbar
+    - [388] AXButton "Seitenleiste einblenden"
+    - [389] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [390] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [391] AXButton "AdGuard for Safari"
+    - [392] AXButton "Seitenmenü"
+    - AXButton disabled "Seite zur Leseliste hinzufügen"
+    - [393] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://www.reddit.com/r/hardwarehacking/comments/1ypowoe/comment/19uie1wkfxkyq/?context=3&share_id=2hq1HAVCoDQxlY-MQMJJY&utm_content=1&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [394] AXButton "Übersetzung verfügbar"
+    - [395] AXButton "Diese Seite neu laden"
+    - [396] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [397] AXButton "hinzufügen" help="Neuer Tab"
+    - [398] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 7 Tabs, 3 fixierte Tabs"
+    - [399] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [400] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [401] AXRadioButton subrole=AXTabButton valueWritable=false "Startseite" = "0" actions=["Tab schließen"]
+      - [402] AXButton "Tab schließen" description="Schließen"
+      - AXImage "Favorit"
+    - [403] AXRadioButton subrole=AXTabButton valueWritable=false "overview for ClassicLawReader" = "0" actions=["Tab schließen"]
+      - [404] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [405] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [406] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [407] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [408] AXRadioButton subrole=AXTabButton valueWritable=false "BMW EntryNav 1 CarPlay : r/hardwarehacking" = "1" actions=["Tab schließen"]
+      - [409] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+  - [410] AXButton subrole=AXCloseButton
+  - [411] AXButton subrole=AXFullScreenButton help="mit dieser Taste wird auch das Fenster vergrößert" actions=["ZoomWindow"]
+  - [412] AXButton subrole=AXMinimizeButton
+- [413] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [414] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [415] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [416] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [417] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [418] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [419] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [420] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [421] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [422] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [423] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

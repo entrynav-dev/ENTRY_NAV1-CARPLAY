@@ -1,0 +1,346 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "\"AX88772B\" \"EntryNav\" - Google Suche" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99662"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "\"AX88772B\" \"EntryNav\" - Google Suche" url="https://www.google.com/search?client=safari&rls=en&q=%22AX88772B%22+%22EntryNav%22&ie=UTF-8&oe=UTF-8"
+        - [3] AXLink expanded=false "Zu den Hauptinhalten springen"
+          - [4] AXStaticText expanded=false = "Zu den Hauptinhalten springen"
+        - [5] AXLink expanded=false "Hilfe zur Barrierefreiheit" url="https://support.google.com/websearch/answer/181196?hl=de"
+          - [6] AXStaticText expanded=false = "Hilfe zur Barrierefreiheit"
+        - [7] AXButton expanded=false "Seitenleiste öffnen"
+        - [8] AXButton expanded=false "Neuer Thread"
+        - [9] AXButton expanded=false "Einstellungen"
+        - [10] AXGroup expanded=false
+          - [11] AXLink expanded=false "Weiter zur Google‑Startseite" url="https://www.google.com/webhp?hl=de&ictx=0&sa=X&ved=2ahUKEwi687GqjOKYAxUqRvEDHS9xG1UQPHoECAcQBA"
+        - [12] AXGroup subrole=AXLandmarkSearch expanded=false
+          - [13] AXGroup expanded=false
+            - [14] AXGroup expanded=false
+              - [15] AXGroup subrole=AXEmptyGroup expanded=false
+              - [16] AXGroup subrole=AXEmptyGroup expanded=false
+          - [17] AXGroup subrole=AXEmptyGroup expanded=false
+          - [18] AXComboBox expanded=false valueWritable=true selectionWritable=true "Suche" = "\"AX88772B\" \"EntryNav\"" selection=[0,0]
+            - [19] AXGroup expanded=false
+              - [20] AXStaticText expanded=false = "\"AX88772B\" \"EntryNav\""
+            - [21] AXUnknown expanded=false
+              - [22] AXGroup subrole=AXEmptyGroup expanded=false
+              - [23] AXUnknown expanded=false
+          - [24] AXButton expanded=false "Löschen"
+          - [25] AXButton expanded=false "Sprachsuche"
+          - [26] AXButton expanded=false "Suche anhand von Bildern"
+          - [27] AXGroup subrole=AXEmptyGroup expanded=false
+          - [28] AXGroup subrole=AXEmptyGroup expanded=false
+          - [29] AXGroup subrole=AXEmptyGroup expanded=false
+        - [30] AXButton expanded=false "Teilen"
+        - [31] AXGroup expanded=false
+          - [32] AXGroup expanded=false
+            - [33] AXButton expanded=false "Google-Apps"
+        - [34] AXPopUpButton expanded=false "Google-Konto: Operator FPV ([email-redacted])"
+        - [35] AXGroup subrole=AXLandmarkNavigation expanded=false
+          - [36] AXGroup expanded=false
+            - [37] AXList subrole=AXContentList expanded=false
+              - [38] AXGroup expanded=false
+                - [39] AXLink expanded=false "KI‑Modus" url="https://www.google.com/search?q=%22AX88772B%22+%22EntryNav%22&client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDj8wvqStN7kokij7ol6y2VEPy8Ncw%3A1797773541022&udm=50&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwi687GqjOKYAxUqRvEDHS9xG1UQ2J8OegQIEhAD&atvm=2"
+                  - [40] AXStaticText expanded=false = "KI‑Modus"
+              - [41] AXGroup expanded=false
+                - AXLink disabled expanded=false "Alle"
+                  - AXGroup disabled expanded=false
+                    - AXStaticText disabled expanded=false = "Alle"
+              - [42] AXGroup expanded=false
+                - [43] AXLink expanded=false "Bilder" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDj8wvqStN7kokij7ol6y2VEPy8Ncw:1797773541022&udm=2&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22AX88772B%22+%22EntryNav%22&sa=X&ved=2ahUKEwi687GqjOKYAxUqRvEDHS9xG1UQtKgLegQIFRAB"
+                  - [44] AXStaticText expanded=false = "Bilder"
+              - [45] AXGroup expanded=false
+                - [46] AXLink expanded=false "Videos" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDj8wvqStN7kokij7ol6y2VEPy8Ncw:1797773541022&udm=vids&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22AX88772B%22+%22EntryNav%22&sa=X&ved=2ahUKEwi687GqjOKYAxUqRvEDHS9xG1UQtKgLegQIGBAB"
+                  - [47] AXStaticText expanded=false = "Videos"
+              - [48] AXGroup expanded=false
+                - [49] AXLink expanded=false "Kurze Videos" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDj8wvqStN7kokij7ol6y2VEPy8Ncw:1797773541022&udm=short_vids&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22AX88772B%22+%22EntryNav%22&sa=X&ved=2ahUKEwi687GqjOKYAxUqRvEDHS9xG1UQs6gLegQIFhAB"
+                  - [50] AXStaticText expanded=false = "Kurze Videos"
+              - [51] AXGroup expanded=false
+                - [52] AXLink expanded=false "News" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDj8wvqStN7kokij7ol6y2VEPy8Ncw:1797773541022&q=%22AX88772B%22+%22EntryNav%22&tbm=nws&source=lnms&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&sa=X&ved=2ahUKEwi687GqjOKYAxUqRvEDHS9xG1UQ0pQJegQIGRAB"
+                  - [53] AXStaticText expanded=false = "News"
+              - [54] AXGroup expanded=false
+                - [55] AXLink expanded=false "Web" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDj8wvqStN7kokij7ol6y2VEPy8Ncw:1797773541022&udm=web&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22AX88772B%22+%22EntryNav%22&sa=X&ved=2ahUKEwi687GqjOKYAxUqRvEDHS9xG1UQs6gLegQIFxAB"
+                  - [56] AXStaticText expanded=false = "Web"
+              - [57] AXGroup expanded=false
+                - [58] AXButton expanded=false "Weitere Filter"
+            - [59] AXButton expanded=false "Suchfilter"
+            - [60] AXGroup subrole=AXEmptyGroup expanded=false
+          - [61] AXGroup subrole=AXEmptyGroup expanded=false
+          - [62] AXGroup subrole=AXEmptyGroup expanded=false
+        - [63] AXGroup subrole=AXEmptyGroup expanded=false
+        - [64] AXHeading expanded=false "Suchergebnisse" = "1"
+          - [65] AXStaticText expanded=false = "Suchergebnisse"
+        - [66] AXGroup subrole=AXEmptyGroup expanded=false
+        - [67] AXGroup subrole=AXLandmarkMain expanded=false
+          - [68] AXGroup subrole=AXEmptyGroup expanded=false
+          - [69] AXGroup subrole=AXEmptyGroup expanded=false
+          - [70] AXGroup subrole=AXEmptyGroup expanded=false
+          - [71] AXGroup subrole=AXEmptyGroup expanded=false
+          - [72] AXGroup subrole=AXEmptyGroup expanded=false
+          - [73] AXGroup expanded=false
+            - [74] AXGroup subrole=AXEmptyGroup expanded=false
+          - [75] AXGroup subrole=AXEmptyGroup expanded=false
+          - [76] AXGroup subrole=AXEmptyGroup expanded=false
+          - [77] AXGroup subrole=AXEmptyGroup expanded=false
+          - [78] AXGroup expanded=false
+            - [79] AXGroup expanded=false
+              - [80] AXHeading expanded=false "Übersicht mit KI" = "2"
+                - [81] AXStaticText expanded=false = "Übersicht mit KI"
+              - [82] AXGroup subrole=AXEmptyGroup expanded=false
+              - [83] AXButton expanded=false "Weitere Optionen"
+            - [84] AXGroup expanded=false
+              - [85] AXGroup subrole=AXEmptyGroup expanded=false
+            - [86] AXGroup expanded=false
+              - [87] AXGroup expanded=false
+                - [88] AXGroup expanded=false
+                  - [89] AXStaticText expanded=false = "[Beginn der Markierung]"
+                  - [90] AXStaticText expanded=false = "Der "
+                  - [91] AXStaticText expanded=false = "ASIX AX88772B ist ein USB-2.0-zu-Fast-Ethernet-Controller-Chip"
+                  - [92] AXStaticText expanded=false = " (10/100 Mbit/s), der in Kombination mit einer "
+                  - [93] AXStaticText expanded=false = "BMW EntryNav-Headunit"
+                  - [94] AXStaticText expanded=false = " genutzt wird, um über den USB-Anschluss des Fahrzeugs eine kabelgebundene Netzwerkverbindung herzustellen"
+                  - [95] AXStaticText expanded=false = "[Ende der Markierung]"
+                - [96] AXStaticText expanded=false = "."
+                - [97] AXLink expanded=false "ASIX Electronics Corporation" url="https://asix.com.tw/en/news/News/79"
+                - [98] AXButton expanded=false "ASIX Electronics Corporation – ähnliche Ergebnisse"
+              - [99] AXHeading expanded=false "Verwendungszweck bei BMW EntryNav" = "3"
+                - [100] AXStaticText expanded=false = "Verwendungszweck bei BMW EntryNav"
+              - [101] AXList subrole=AXContentList expanded=false
+                - [102] AXGroup expanded=false
+                  - [103] AXGroup subrole=AXEmptyGroup expanded=false
+                - [104] AXGroup expanded=false = "Direkter Netzwerkzugang. Der Chipsatz wird in speziellen USB-auf-RJ45-Adaptern verbaut, da die Firmware bzw. das QNX/Linux-System der BMW-Headunits (wie EntryNav, EntryNav2 oder NBT) Treiber für genau diese ASIX-Controller integriert hat."
+                  - [105] AXListMarker expanded=false = "•"
+                  - [106] AXStaticText expanded=false = "Direkter Netzwerkzugang."
+                  - [107] AXStaticText expanded=false = " Der Chipsatz wird in speziellen USB-auf-RJ45-Adaptern verbaut, da die Firmware bzw. das QNX/Linux-System der BMW-Headunits (wie EntryNav, EntryNav2 oder NBT) Treiber für genau diese ASIX-Controller integriert hat."
+                  - [108] AXGroup subrole=AXEmptyGroup expanded=false
+                - [109] AXGroup expanded=false = "Codierung & Debugging. Über diesen Adapter lässt sich per Laptop eine direkte Ethernet-Verbindung zur Headunit aufbauen (z. B. für SSH-/Telnet-Zugriff, E-Sys, Tool32 oder zum Einspielen von FSC-Freischaltcodes), falls kein herkömmliches OBD-ENET-Kabel verwendet wird oder ein direkter Zugriff auf die Unit außerhalb des Fahrzeugs auf dem Schreibtisch (Bench-Setup) erfolgt."
+                  - [110] AXListMarker expanded=false = "•"
+                  - [111] AXStaticText expanded=false = "Codierung & Debugging."
+                  - [112] AXStaticText expanded=false = " Über diesen Adapter lässt sich per Laptop eine direkte Ethernet-Verbindung zur Headunit aufbauen (z. B. für SSH-/Telnet-Zugriff, E-Sys, Tool32 oder zum Einspielen von FSC-Freischaltcodes), falls kein herkömmliches OBD-ENET-Kabel verwendet wird oder ein direkter Zugriff auf die Unit außerhalb des Fahrzeugs auf dem Schreibtisch (Bench-Setup) erfolgt."
+                  - [113] AXGroup subrole=AXEmptyGroup expanded=false
+                - [114] AXGroup expanded=false = "Hardware-Kompatibilität. Andere USB-LAN-Chipsätze (wie Realtek oder Gigabit-Adapter) werden vom System der Headunit in der Regel nicht erkannt, weshalb explizit ein Adapter mit dem AX88772 / AX88772B erforderlich ist."
+                  - [115] AXListMarker expanded=false = "•"
+                  - [116] AXStaticText expanded=false = "Hardware-Kompatibilität."
+                  - [117] AXStaticText expanded=false = " Andere USB-LAN-Chipsätze (wie Realtek oder Gigabit-Adapter) werden vom System der Headunit in der Regel nicht erkannt, weshalb explizit ein Adapter mit dem "
+                  - [118] AXStaticText expanded=false = "AX88772 / AX88772B"
+                  - [119] AXStaticText expanded=false = " erforderlich ist."
+                  - [120] AXGroup subrole=AXEmptyGroup expanded=false
+                - [121] AXGroup expanded=false
+                  - [122] AXGroup subrole=AXEmptyGroup expanded=false
+              - [123] AXHeading expanded=false "Wichtige Hinweise zur Nutzung" = "3"
+                - [124] AXStaticText expanded=false = "Wichtige Hinweise zur Nutzung"
+              - [125] AXList subrole=AXContentList expanded=false
+                - [126] AXGroup expanded=false
+                  - [127] AXGroup subrole=AXEmptyGroup expanded=false
+                - [128] AXGroup expanded=false = "USB-Port. Der Adapter muss am primären USB-Anschluss der Headunit (meist Mittelkonsole oder Handschuhfach, je nach Fahrzeugmodell) angeschlossen werden."
+                  - [129] AXListMarker expanded=false = "•"
+                  - [130] AXStaticText expanded=false = "USB-Port."
+                  - [131] AXStaticText expanded=false = " Der Adapter muss am primären USB-Anschluss der Headunit (meist Mittelkonsole oder Handschuhfach, je nach Fahrzeugmodell) angeschlossen werden."
+                  - [132] AXGroup subrole=AXEmptyGroup expanded=false
+                - [133] AXGroup expanded=false = "Stromversorgung & Pinout. Bei einem Aufbau außerhalb des Fahrzeugs (Bench) muss die EntryNav-Einheit korrekt mit 12 V sowie Wake-up-Signal (oder CAN-Bus-Emulator) versorgt werden, damit der USB-Host aktiv wird und den Netzwerkchip initialisiert."
+                  - [134] AXListMarker expanded=false = "•"
+                  - [135] AXStaticText expanded=false = "Stromversorgung & Pinout."
+                  - [136] AXStaticText expanded=false = " Bei einem Aufbau außerhalb des Fahrzeugs (Bench) muss die EntryNav-Einheit korrekt mit 12 V sowie Wake-up-Signal (oder CAN-Bus-Emulator) versorgt werden, damit der USB-Host aktiv wird und den Netzwerkchip initialisiert."
+                  - [137] AXGroup subrole=AXEmptyGroup expanded=false
+                - [138] AXGroup expanded=false
+                  - [139] AXGroup subrole=AXEmptyGroup expanded=false
+              - [140] AXGroup expanded=false
+                - [141] AXStaticText expanded=false = "Worum geht es dir bei dieser Kombination genau? Nenne mir gerne:"
+              - [142] AXList subrole=AXContentList expanded=false
+                - [143] AXGroup expanded=false = "Dein Vorhaben (z. B. Bench-Setup, SSH-Zugriff, CarPlay/FSC-Freischaltung oder Treiberprobleme)"
+                  - [144] AXListMarker expanded=false = "•"
+                  - [145] AXStaticText expanded=false = "Dein "
+                  - [146] AXStaticText expanded=false = "Vorhaben"
+                  - [147] AXStaticText expanded=false = " (z. B. Bench-Setup, SSH-Zugriff, CarPlay/FSC-Freischaltung oder Treiberprobleme)"
+                - [148] AXGroup expanded=false = "Die genaue Hardware-Version (EntryNav 1 oder EntryNav2 / Evo)"
+                  - [149] AXListMarker expanded=false = "•"
+                  - [150] AXStaticText expanded=false = "Die genaue "
+                  - [151] AXStaticText expanded=false = "Hardware-Version"
+                  - [152] AXStaticText expanded=false = " (EntryNav 1 oder EntryNav2 / Evo)"
+              - [153] AXGroup expanded=false
+                - [154] AXStaticText expanded=false = "Dann kann ich dir gezielt mit Pinouts, IP-Adressen oder passenden Schritten weiterhelfen."
+              - [155] AXGroup expanded=false
+                - [156] AXGroup expanded=false
+                  - [157] AXStaticText expanded=false = "KI-Antworten können Fehler enthalten. "
+                  - [158] AXLink expanded=false "Weitere Informationen zum KI-Modus" url="https://support.google.com/websearch?p=ai_overviews"
+                    - [159] AXStaticText expanded=false = "Weitere Informationen"
+              - [160] AXGroup subrole=AXEmptyGroup expanded=false
+              - [161] AXButton expanded=false "Text kopieren"
+              - [162] AXGroup expanded=false
+                - [163] AXButton expanded=false "Teilen"
+                - [164] AXGroup subrole=AXEmptyGroup expanded=false
+              - [165] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Gute Antwort" = "0"
+              - [166] AXCheckBox subrole=AXToggle expanded=false valueWritable=false "Schlechte Antwort" = "0"
+              - [167] AXButton expanded=false "Weitere Optionen für die Antwort: \"AX88772B\" \"EntryNav\""
+              - [168] AXButton expanded=false "1 Website"
+              - [169] AXGroup subrole=AXEmptyGroup expanded=false
+              - [170] AXGroup subrole=AXEmptyGroup expanded=false
+              - [171] AXGroup expanded=false
+                - [172] AXGroup subrole=AXEmptyGroup expanded=false
+            - [173] AXGroup subrole=AXEmptyGroup expanded=false
+            - [174] AXGroup subrole=AXEmptyGroup expanded=false
+            - [175] AXGroup expanded=false
+              - [176] AXGroup subrole=AXEmptyGroup expanded=false
+              - [177] AXGroup subrole=AXApplicationGroup expanded=false
+                - [178] AXGroup expanded=false
+                  - [179] AXLink expanded=false "ASIX Launches Low-Power USB to Ethernet Controller" url="https://asix.com.tw/en/news/News/79"
+                  - [180] AXStaticText expanded=false = "ASIX Electronics Corporation"
+                  - [181] AXButton expanded=false "Informationen zu diesem Ergebnis"
+                  - [182] AXStaticText expanded=false = "ASIX Launches Low-Power USB to Ethernet Controller"
+                  - [183] AXStaticText expanded=false = "Features of the AX88772B include: * **USB interface** Communicates with a USB Host Controller * **Low-power features** Wake-on-LAN..."
+                  - [184] AXGroup subrole=AXEmptyGroup expanded=false
+            - [185] AXGroup subrole=AXEmptyGroup expanded=false
+            - [186] AXGroup subrole=AXEmptyGroup expanded=false
+            - [187] AXGroup expanded=false
+              - [188] AXGroup subrole=AXEmptyGroup expanded=false
+          - [189] AXGroup expanded=false
+            - [190] AXGroup expanded=false
+              - [191] AXUnknown expanded=false
+          - [192] AXGroup subrole=AXEmptyGroup expanded=false
+          - [193] AXGroup expanded=false
+            - [194] AXGroup subrole=AXEmptyGroup expanded=false
+          - [195] AXGroup expanded=false
+            - [196] AXGroup subrole=AXEmptyGroup expanded=false
+            - [197] AXGroup expanded=false
+              - [198] AXUnknown expanded=false
+                - [199] AXGroup subrole=AXEmptyGroup expanded=false
+              - [200] AXGroup expanded=false
+                - [201] AXGroup expanded=false
+                  - [202] AXGroup expanded=false
+                    - [203] AXGroup subrole=AXLandmarkMain expanded=false
+                      - [204] AXGroup subrole=AXEmptyGroup expanded=false
+                      - [205] AXGroup subrole=AXEmptyGroup expanded=false
+                      - [206] AXGroup expanded=false
+                        - [207] AXGroup subrole=AXEmptyGroup expanded=false
+                        - [208] AXGroup subrole=AXEmptyGroup expanded=false
+                        - [209] AXGroup expanded=false
+                          - [210] AXTextArea expanded=false valueWritable=true selectionWritable=true value="" placeholder="Frage stellen" selection=[0,0]
+                            - [211] AXGroup expanded=false
+                              - [212] AXStaticText expanded=false = "Frage stellen"
+                        - [213] AXGroup expanded=false
+                          - [214] AXPopUpButton expanded=false "Dateien und Tools hinzufügen und Modell auswählen"
+                        - [215] AXGroup expanded=false
+                          - [216] AXButton expanded=false "Mikrofon"
+                        - [217] AXGroup subrole=AXEmptyGroup expanded=false
+                        - [218] AXGroup subrole=AXEmptyGroup expanded=false
+                      - [219] AXGroup subrole=AXEmptyGroup expanded=false
+              - [220] AXGroup subrole=AXEmptyGroup expanded=false
+          - [221] AXGroup subrole=AXEmptyGroup expanded=false
+          - [222] AXGroup subrole=AXEmptyGroup expanded=false
+          - [223] AXGroup subrole=AXEmptyGroup expanded=false
+          - [224] AXGroup subrole=AXEmptyGroup expanded=false
+          - [225] AXGroup subrole=AXEmptyGroup expanded=false
+          - [226] AXGroup subrole=AXEmptyGroup expanded=false
+          - [227] AXGroup subrole=AXEmptyGroup expanded=false
+          - [228] AXGroup subrole=AXEmptyGroup expanded=false
+          - [229] AXGroup subrole=AXEmptyGroup expanded=false
+          - [230] AXGroup subrole=AXEmptyGroup expanded=false
+          - [231] AXGroup subrole=AXEmptyGroup expanded=false
+          - [232] AXGroup subrole=AXEmptyGroup expanded=false
+        - [233] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [234] AXHeading expanded=false "Fußzeilenlinks" = "1"
+            - [235] AXStaticText expanded=false = "Fußzeilenlinks"
+          - [236] AXStaticText expanded=false = "Ergebnisse sind personalisiert"
+          - [237] AXStaticText expanded=false = "-"
+          - [238] AXLink expanded=false "Ohne Personalisierung ausprobieren" url="https://www.google.com/search?client=safari&rls=en&q=%22AX88772B%22+%22EntryNav%22&ie=UTF-8&oe=UTF-8&peek_pws=0&sxsrf=AKL5yDj8wvqStN7kokij7ol6y2VEPy8Ncw:1797773541022"
+            - [239] AXStaticText expanded=false = "Ohne Personalisierung ausprobieren"
+          - [240] AXGroup expanded=false
+            - [241] AXStaticText expanded=false = "Deutschland"
+            - [242] AXGroup expanded=false
+              - [243] AXButton expanded=false "Bräuningshof, Langensendelbach  - Basierend auf deinen Orten (Zuhause)"
+              - [244] AXGroup subrole=AXEmptyGroup expanded=false
+              - [245] AXStaticText expanded=false = " - "
+              - [246] AXButton expanded=false "Standort aktualisieren"
+          - [247] AXGroup expanded=false
+            - [248] AXLink expanded=false "Hilfe" url="https://support.google.com/websearch/?p=ws_results_help&hl=de&fg=1"
+              - [249] AXStaticText expanded=false = "Hilfe"
+            - [250] AXButton expanded=false "Feedback geben"
+            - [251] AXGroup subrole=AXEmptyGroup expanded=false
+            - [252] AXLink expanded=false "Über Google" url="https://about.google/?utm_source=google-DE&utm_medium=referral&utm_campaign=hp-footer&fg=1"
+              - [253] AXStaticText expanded=false = "Über Google"
+            - [254] AXLink expanded=false "Datenschutzerklärung" url="https://policies.google.com/privacy?hl=de&fg=1"
+              - [255] AXStaticText expanded=false = "Datenschutzerklärung"
+            - [256] AXLink expanded=false "Nutzungsbedingungen" url="https://policies.google.com/terms?hl=de&fg=1"
+              - [257] AXStaticText expanded=false = "Nutzungsbedingungen"
+        - [258] AXGroup subrole=AXEmptyGroup expanded=false
+        - [259] AXGroup subrole=AXEmptyGroup expanded=false
+        - [260] AXGroup subrole=AXEmptyGroup expanded=false
+        - [261] AXGroup subrole=AXEmptyGroup expanded=false
+      - [262] AXScrollBar expanded=false = "0"
+  - [263] AXToolbar
+    - [264] AXButton "Seitenleiste einblenden"
+    - [265] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [266] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [267] AXButton "AdGuard for Safari"
+    - [268] AXButton "Seitenmenü"
+    - [269] AXButton "Seite zur Leseliste hinzufügen"
+    - [270] AXButton "Suchmenü einblenden"
+    - [271] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "\"AX88772B\" \"EntryNav\"" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [272] AXButton "Diese Seite neu laden"
+    - [273] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [274] AXButton "hinzufügen" help="Neuer Tab"
+    - [275] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [276] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [277] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [278] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [279] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [280] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [281] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [282] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [283] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [284] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [285] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [286] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [287] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [288] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [289] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [290] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [291] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [292] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [293] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [294] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [295] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [296] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [297] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [298] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [299] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [300] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [301] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [302] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [303] AXRadioButton subrole=AXTabButton valueWritable=false "\"AX88772B\" \"EntryNav\" - Google Suche" = "1" actions=["Tab schließen"]
+      - [304] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [305] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [306] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [307] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [308] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [309] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [310] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [311] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [312] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [313] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [314] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [315] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

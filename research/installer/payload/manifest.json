@@ -1,0 +1,52 @@
+{
+  "version": "0.1.1",
+  "build": "2026-12-30",
+  "product": "F31 CarPlay Installer / EntryNav1",
+  "hu": {
+    "hw": "HU_ENTRYNAV",
+    "sw": [
+      "130.026.001"
+    ],
+    "board": "F31 LCI 2018",
+    "map": "ROUTE"
+  },
+  "notes": "Installation unter /var/local/data/EntryCarPlay (rw,noexec); Startkopie nach /tmp/entry-carplay; Dienst /etc/systemd/system/entry-carplay.service. Build 0.1.1: non-NEON Cortex-A9 (Tegra 2), valid display caps, fdsrc blocksize 4096.",
+  "files": [
+    {
+      "id": "entry_carplay",
+      "source": "en1_carplay",
+      "target": "/var/local/data/EntryCarPlay/en1_carplay",
+      "mode": "0755",
+      "bytes": 5575204,
+      "sha256": "1a48c6c0df9a7a993648ae59ec374eaf3bab5de21330095e3a717eef833da953"
+    },
+    {
+      "id": "supervisor",
+      "source": "entry-carplay-supervisor",
+      "target": "/var/local/data/EntryCarPlay/entry-carplay-supervisor",
+      "mode": "0755",
+      "bytes": 7191,
+      "sha256": "5247b03ef3808fcac322e52d575c256965f6ad8f56f27badadb6e7551d0f6024"
+    },
+    {
+      "id": "cleanup",
+      "source": "entry-carplay-cleanup",
+      "target": "/var/local/data/EntryCarPlay/entry-carplay-cleanup",
+      "mode": "0755",
+      "bytes": 1583,
+      "sha256": "4495b6a8881ac454d909abf586c3ac7db5f64257c17daef8f94960f56ec46bf7"
+    },
+    {
+      "id": "service",
+      "source": "entry-carplay.service",
+      "target": "/etc/systemd/system/entry-carplay.service",
+      "mode": "0644",
+      "bytes": 573,
+      "sha256": "0ce10f64e6d4aa3441e648b07d2fa807122162e07984026b64d55317a8f7cfc3"
+    }
+  ],
+  "hostkey": {
+    "source": "ssh_host_rsa_key.pub",
+    "sha256": "d3656bf8c38872574705d55a7371d3a75bc86f8a7bad2c2f2fad98486c58b2da"
+  }
+}

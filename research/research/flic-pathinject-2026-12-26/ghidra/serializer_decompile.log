@@ -1,0 +1,135 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1733 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3667 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/re-scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/ghidra/serializer/serializer (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/ghidra/serializer/serializer (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/ghidra/serializer/serializer (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/lib/libauxin-serializer.so.0.0.1 (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (ProgramLoader)  
+INFO  Using Language/Compiler: ARM:LE:32:v8:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 0001db30 (External Location = _ZTVN10__cxxabiv117__class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 0001dbe8 (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+INFO  Additional info:
+Loading file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/lib/libauxin-serializer.so.0.0.1?MD5=bcaf5fee8f43c02c86cb4df0f36d52d5...
+------------------------------------------------
+
+Linking the External Programs of 'libauxin-serializer.so.0.0.1' to imported libraries...
+  [libglib-2.0.so.0] -> not found in project
+  [libauxin-generic.so.0] -> not found in project
+  [libauxin-generic-dlt.so.0] -> not found in project
+  [libauxin-generic-proxies.so.0] -> not found in project
+  [libauxin-generic-language.so.0] -> not found in project
+  [libxml2.so.2] -> not found in project
+  [libjansson.so.4] -> not found in project
+  [libstdc++.so.6] -> not found in project
+  [libm.so.6] -> not found in project
+  [libc.so.6] -> not found in project
+  [libgcc_s.so.1] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/libauxin-serializer.so.0.0.1] - 71 unresolved symbols, no external libraries configured - skipping
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/lib/libauxin-serializer.so.0.0.1 (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: [BuildIdDebugInfo [buildId=[43, -87, -13, 115, -75, 58, -14, -12, -18, 101, 58, 79, -35, -70, -116, -105, 10, -67, 55, 53], objectType=DEBUGINFO, ], DebugLinkDebugInfo [filename=libauxin-serializer.so.0.0.1.debug, crc=-868049803]] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+WARN  Unable to fully apply external demangled Address Table at 0001e05c: __cxxabiv1::__class_type_info::vtable (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0001e0bc: __cxxabiv1::__si_class_type_info::vtable (DemangledAddressTable)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer            0.571 secs
+    ARM Symbol                                 0.002 secs
+    ASCII Strings                              0.710 secs
+    Apply Data Archives                        0.777 secs
+    Call Convention ID                         1.583 secs
+    Call-Fixup Installer                       0.010 secs
+    Create Address Tables                      0.013 secs
+    Create Address Tables - One Time           0.015 secs
+    Create Function                            0.329 secs
+    DWARF                                      0.012 secs
+    Data Reference                             0.078 secs
+    Decompiler Switch Analysis                 0.382 secs
+    Demangler GNU                              0.292 secs
+    Disassemble                                0.004 secs
+    Disassemble Entry Points                   0.592 secs
+    Embedded Media                             0.008 secs
+    External Entry References                  0.002 secs
+    Function ID                                0.033 secs
+    Function Start Pre Search                  0.013 secs
+    Function Start Search                      0.184 secs
+    Function Start Search After Code           0.058 secs
+    Function Start Search After Data           0.068 secs
+    Non-Returning Functions - Discovered       0.020 secs
+    Non-Returning Functions - Known            0.003 secs
+    Reference                                  0.085 secs
+    Shared Return Calls                        0.031 secs
+    Source Language Support                    0.004 secs
+    Stack                                      0.252 secs
+    Subroutine References                      0.043 secs
+    Variadic Function Signature Override       0.046 secs
+-----------------------------------------------------
+     Total Time   6 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/lib/libauxin-serializer.so.0.0.1 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileAt.java '0x00002f68' '0x00003144' '0x000031dc' '0x00003974' '0x00003c20'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /opt/re-scripts/DecompileAt.java (HeadlessAnalyzer)  
+INFO  DecompileAt.java> ===== FUNCTION @ 00002f68 ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 00003144 ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000031dc ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 00003974 ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 00003c20 ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/lib/libauxin-serializer.so.0.0.1 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/lib/libauxin-serializer.so.0.0.1 (HeadlessAnalyzer)  
+INFO  /libauxin-serializer.so.0.0.1: file created (root) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /libauxin-serializer.so.0.0.1 (serializer:/libauxin-serializer.so.0.0.1) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  
+EXIT=0

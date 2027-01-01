@@ -1,0 +1,108 @@
+GStreamer unlinked-pad blocker - excerpts used in the car26 analysis
+=============================================================
+
+Sources downloaded 2026-12-28 from gstreamer.freedesktop.org:
+  gstreamer-0.10.36.tar.xz
+  gst-plugins-base-0.10.36.tar.xz
+  gst-plugins-good-0.10.31.tar.gz
+Target libraries: libgstreamer-0.10.so.0.30.0 version 0.10.36; libgstflxdec.so plugin 0.10.31.
+
+--- gst-plugins-good-0.10.31/gst/flx/gstflxdec.c:559-619 ---
+  } else if (flxdec->state == GST_FLXDEC_PLAYING) {
+    GstBuffer *out;
+
+    /* while we have enough data in the adapter */
+    while (avail >= FlxFrameChunkSize) {
+      FlxFrameChunk flxfh;
+      guchar *chunk;
+      const guint8 *data;
+
+      chunk = NULL;
+      data = gst_adapter_peek (flxdec->adapter, FlxFrameChunkSize);
+      memcpy (&flxfh, data, FlxFrameChunkSize);
+      FLX_FRAME_CHUNK_FIX_ENDIANNESS (&flxfh);
+
+      switch (flxfh.id) {
+        case FLX_FRAME_TYPE:
+          /* check if we have the complete frame */
+          if (avail < flxfh.size)
+            goto need_more_data;
+
+          /* flush header */
+          gst_adapter_flush (flxdec->adapter, FlxFrameChunkSize);
+
+          chunk = gst_adapter_take (flxdec->adapter,
+              flxfh.size - FlxFrameChunkSize);
+          FLX_FRAME_TYPE_FIX_ENDIANNESS ((FlxFrameType *) chunk);
+          if (((FlxFrameType *) chunk)->chunks == 0)
+            break;
+
+          /* create 32 bits output frame */
+          res = gst_pad_alloc_buffer_and_set_caps (flxdec->srcpad,
+              GST_BUFFER_OFFSET_NONE,
+              flxdec->size * 4, GST_PAD_CAPS (flxdec->srcpad), &out);
+          if (res != GST_FLOW_OK)
+            break;
+
+          /* decode chunks */
+          flx_decode_chunks (flxdec,
+              ((FlxFrameType *) chunk)->chunks,
+              chunk + FlxFrameTypeSize, GST_BUFFER_DATA (flxdec->frame));
+
+          /* save copy of the current frame for possible delta. */
+          memcpy (GST_BUFFER_DATA (flxdec->delta),
+              GST_BUFFER_DATA (flxdec->frame), GST_BUFFER_SIZE (flxdec->delta));
+
+          /* convert current frame. */
+          flx_colorspace_convert (flxdec->converter,
+              GST_BUFFER_DATA (flxdec->frame), GST_BUFFER_DATA (out));
+
+          GST_BUFFER_TIMESTAMP (out) = flxdec->next_time;
+          flxdec->next_time += flxdec->frame_time;
+
+          gst_pad_push (flxdec->srcpad, out);
+          break;
+      }
+
+      if (chunk)
+        g_free (chunk);
+
+      avail = gst_adapter_available (flxdec->adapter);
+    }
+
+--- gstreamer-0.10.36/gst/gstpad.c: gst_pad_alloc_buffer_full no-peer path ---
+2411:no_peer:
+2454:no_peer:
+2682:no_peer:
+2929:no_peer:
+2965:  if (G_UNLIKELY ((peer = GST_PAD_PEER (pad)) == NULL))
+2980:no_peer:
+3093:  if (G_UNLIKELY ((peer = GST_PAD_PEER (pad)) == NULL))
+3137:no_peer:
+3143:    return GST_FLOW_NOT_LINKED;
+3817:no_peer:
+4499:  if (G_UNLIKELY ((peer = GST_PAD_PEER (pad)) == NULL))
+4565:    return GST_FLOW_NOT_LINKED;
+4894:  if (G_UNLIKELY ((peer = GST_PAD_PEER (pad)) == NULL))
+5116:  if (G_UNLIKELY ((peer = GST_PAD_PEER (pad)) == NULL))
+5160:    return GST_FLOW_NOT_LINKED;
+  {
+    GST_CAT_DEBUG_OBJECT (GST_CAT_PADS, pad, "pad block stopped by flush");
+    GST_OBJECT_UNLOCK (pad);
+    return ret;
+  }
+no_peer:
+  {
+    /* pad has no peer */
+    GST_CAT_DEBUG_OBJECT (GST_CAT_PADS, pad,
+        "called bufferallocfunc but had no peer");
+    GST_OBJECT_UNLOCK (pad);
+    return GST_FLOW_NOT_LINKED;
+  }
+peer_error:
+  {
+    GST_CAT_LOG_OBJECT (GST_CAT_SCHEDULING, pad,
+
+The player pad-added handler links only audio/x-raw* caps. With no peer, the
+FLIC decoder gets GST_FLOW_NOT_LINKED from gst_pad_alloc_buffer_and_set_caps()
+before flx_decode_chunks() runs, so no exploit writes occur.

@@ -1,0 +1,59 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (5758 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (12210 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/ghidra/vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/ghidra/vmostAuxInUSB (HeadlessProject)  
+INFO  REPORT: Processing project file: /vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RefsTo.java '0x1624a4' '0x177874' '0x177e84' '0x177ff0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/scripts/RefsTo.java (HeadlessAnalyzer)  
+INFO  RefsTo.java> REFS 001624a4 from vmostAuxInUSB (GhidraScript)  
+INFO  RefsTo.java>   REF from 000c9fcc type=PARAM (GhidraScript)  
+INFO  RefsTo.java> REFS 00177874 from vmostAuxInUSB (GhidraScript)  
+INFO  RefsTo.java>   REF from 0014dc04 type=DATA (GhidraScript)  
+INFO  RefsTo.java>   REF from 0014dc38 type=DATA (GhidraScript)  
+INFO  RefsTo.java> REFS 00177e84 from vmostAuxInUSB (GhidraScript)  
+INFO  RefsTo.java>   REF from 0014ef80 type=DATA (GhidraScript)  
+INFO  RefsTo.java>   REF from 0014efbc type=DATA (GhidraScript)  
+INFO  RefsTo.java> REFS 00177ff0 from vmostAuxInUSB (GhidraScript)  
+INFO  RefsTo.java>   REF from 0014f7ec type=DATA (GhidraScript)  
+INFO  RefsTo.java>   REF from 0014f828 type=DATA (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /vmostAuxInUSB (HeadlessAnalyzer)  

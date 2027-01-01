@@ -1,0 +1,327 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2414 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (10210 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/re-scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///workspace/carplay-f31-entrynav/research/f028-crypto/bin/btld_va.bin (HeadlessAnalyzer)  
+INFO  Using Loader: Raw Binary (ProgramLoader)  
+INFO  Using Language/Compiler: PowerPC:BE:64:VLE-32addr:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///workspace/carplay-f31-entrynav/research/f028-crypto/bin/btld_va.bin (HeadlessAnalyzer)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              1.271 secs
+    Apply Data Archives                        1.901 secs
+    Create Address Tables                      0.482 secs
+    Create Address Tables - One Time           0.904 secs
+    Create Function                            0.001 secs
+    Data Reference                             0.114 secs
+    Decompiler Switch Analysis                 0.003 secs
+    Demangler GNU                              0.001 secs
+    Disassemble Entry Points                   0.001 secs
+    Embedded Media                             0.057 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.476 secs
+    Function Start Pre Search                  0.197 secs
+    Function Start Search                      0.077 secs
+    Function Start Search After Code           0.035 secs
+    Function Start Search After Data           0.011 secs
+    Non-Returning Functions - Discovered       0.010 secs
+    PowerPC Constant Reference Analyzer        0.088 secs
+    Reference                                  0.149 secs
+    Shared Return Calls                        0.019 secs
+    Source Language Support                    0.002 secs
+    Subroutine References                      0.009 secs
+-----------------------------------------------------
+     Total Time   5 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///workspace/carplay-f31-entrynav/research/f028-crypto/bin/btld_va.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileVle.java '0xC1378' '0xC12F8' '0xC1A00' '0xC1860' '0xC19BC' '0x6D850'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /opt/re-scripts/DecompileVle.java (HeadlessAnalyzer)  
+INFO  DecompileVle.java> vle register: vle (GhidraScript)  
+INFO  DecompileVle.java> ===== FUNCTION @ 000c1378 ===== (GhidraScript)  
+INFO  DecompileVle.java> 
+undefined8 FUN_000c1378(void)
+
+{
+  undefined8 uVar1;
+  undefined8 in_r6;
+  undefined8 in_r7;
+  uint *in_r8;
+  char *in_r9;
+  undefined1 auStack_48 [4];
+  undefined1 auStack_44 [12];
+  undefined1 auStack_38 [56];
+  
+  if (in_r9 == (char *)0x0) {
+    if (*in_r8 < 0x21) {
+      func_0x000c1fbc(0,3,auStack_44,auStack_38,0x4000001c,0);
+      uVar1 = func_0x000c12f8(in_r7,in_r6,in_r8,0);
+    }
+    else {
+      uVar1 = 4;
+    }
+  }
+  else {
+    if (*in_r9 == '\0') {
+      if (0x20 < *in_r8) {
+        return 4;
+      }
+      func_0x000c1fbc(0,3,auStack_44,auStack_38,0x4000001c,0);
+      in_r9[4] = '\0';
+    }
+    else {
+      func_0x000c2210(auStack_48,in_r9,4);
+    }
+    uVar1 = func_0x000c12f8(in_r7,in_r6,in_r8,in_r9 + 4);
+    if ((int)uVar1 == 1) {
+      func_0x000c2210(in_r9,auStack_48,4);
+      uVar1 = 1;
+    }
+    else {
+      *in_r9 = '\0';
+    }
+  }
+  return uVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompileVle.java> ===== FUNCTION @ 000c12f8 ===== (GhidraScript)  
+INFO  DecompileVle.java> 
+undefined8 FUN_000c12f8(int param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4)
+
+{
+  undefined8 uVar1;
+  
+  if (param_1 == 3) {
+    uVar1 = func_0x000c1a00(param_2,0x4000001c,param_3,0x1faf00,0x1faf84,param_4);
+  }
+  else if (param_1 == 4) {
+    uVar1 = func_0x000c1a00(param_2,0x4000001c,param_3,0x1faf8c,0x1fb010,param_4);
+  }
+  else if (param_1 == 5) {
+    uVar1 = func_0x000c1a00(param_2,0x4000001c,param_3,0x1fb018,0x1fb09c,param_4);
+  }
+  else {
+    uVar1 = 3;
+  }
+  return uVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompileVle.java> ===== FUNCTION @ 000c1a00 ===== (GhidraScript)  
+INFO  DecompileVle.java> 
+undefined8
+FUN_000c1a00(undefined8 param_1,undefined8 param_2,undefined8 param_3,undefined8 param_4,
+            undefined8 param_5,char *param_6)
+
+{
+  int iVar2;
+  undefined8 uVar1;
+  undefined1 auStack_28 [40];
+  
+  if (param_6 == (char *)0x0) {
+    func_0x000c1860(param_1,param_3,param_5,0x4000002c,param_4,0x4000014c,0);
+    if (iRam4000002c != 4) {
+      return 4;
+    }
+    uVar1 = func_0x000c19bc(0x4000002c,param_2);
+  }
+  else {
+    if (*param_6 == '\0') {
+      param_6[4] = '\0';
+    }
+    else {
+      func_0x000c2210(auStack_28,param_6,4);
+    }
+    iVar2 = func_0x000c1860(param_1,param_3,param_5,0x4000002c,param_4,0x4000014c,param_6 + 4);
+    if (iVar2 == 1) {
+      func_0x000c2210(param_6,auStack_28,4);
+      uVar1 = 1;
+    }
+    else {
+      if (iRam4000002c == 4) {
+        uVar1 = func_0x000c19bc(0x4000002c,param_2);
+      }
+      else {
+        uVar1 = 4;
+      }
+      *param_6 = '\0';
+    }
+  }
+  return uVar1;
+}
+
+ (GhidraScript)  
+INFO  DecompileVle.java> ===== FUNCTION @ 000c1860 ===== (GhidraScript)  
+INFO  DecompileVle.java> 
+undefined8
+FUN_000c1860(undefined8 param_1,undefined8 param_2,int param_3,undefined8 param_4,undefined8 param_5
+            ,undefined8 param_6,char *param_7)
+
+{
+  undefined8 uVar1;
+  char *pcVar2;
+  undefined8 uVar3;
+  char acStack_38 [4];
+  uint uStack_34;
+  undefined1 auStack_2e [46];
+  
+  uVar3 = 0;
+  pcVar2 = (char *)0x0;
+  if ((param_7 == (char *)0x0) || (*param_7 == '\0')) {
+    acStack_38[0] = '\0';
+    uVar1 = param_4;
+    uStack_34 = func_0x000c1530(param_3);
+    *(undefined4 *)uVar1 = 1;
+    ((undefined4 *)uVar1)[1] = 1;
+  }
+  else {
+    func_0x000c2210(acStack_38,param_7,8);
+  }
+  while ((uStack_34 != 0 || ((param_7 != (char *)0x0 && (acStack_38[0] != '\0'))))) {
+    if ((param_7 == (char *)0x0) || (acStack_38[0] == '\0')) {
+      uStack_34 = uStack_34 - 1;
+      uVar3 = func_0x000c1558(param_4,param_4,param_6);
+    }
+    if (param_7 != (char *)0x0) {
+      if (acStack_38[0] == '\0') {
+        param_7[8] = '\0';
+      }
+      if (acStack_38[0] != '\x02') {
+        pcVar2 = param_7 + 8;
+      }
+    }
+    if (((param_7 == (char *)0x0) || (acStack_38[0] != '\x02')) &&
+       (uVar3 = func_0x000c1650(auStack_2e,param_6,param_4,param_5,pcVar2), param_7 != (char *)0x0))
+    {
+      if (param_7[8] != '\0') {
+        func_0x000c2210(param_7,acStack_38,8);
+        return 1;
+      }
+      acStack_38[0] = '\0';
+    }
+    if ((*(uint *)((uStack_34 >> 5) * 4 + param_3 + 4) >> ((byte)uStack_34 & 0x1f) & 1) != 0) {
+      if ((param_7 == (char *)0x0) || (acStack_38[0] != '\x02')) {
+        func_0x000c1558(param_2,param_4,param_6);
+      }
+      if ((param_7 != (char *)0x0) && (acStack_38[0] == '\0')) {
+        param_7[8] = '\0';
+      }
+      if (param_7 != (char *)0x0) {
+        pcVar2 = param_7 + 8;
+      }
+      uVar3 = func_0x000c1650(auStack_2e,param_6,param_4,param_5,pcVar2);
+      if (param_7 != (char *)0x0) {
+        if (param_7[8] != '\0') {
+          func_0x000c2210(param_7,acStack_38,8);
+          return 1;
+        }
+        acStack_38[0] = '\0';
+      }
+    }
+  }
+  if (param_7 != (char *)0x0) {
+    *param_7 = '\0';
+  }
+  return uVar3;
+}
+
+ (GhidraScript)  
+INFO  DecompileVle.java> ===== FUNCTION @ 000c19bc ===== (GhidraScript)  
+INFO  DecompileVle.java> 
+undefined8 FUN_000c19bc(int param_1,int param_2)
+
+{
+  int iVar1;
+  byte *pbVar2;
+  uint uVar3;
+  int iVar4;
+  
+  iVar1 = 0;
+  do {
+    uVar3 = *(uint *)(param_1 + iVar1 * 4 + 4);
+    iVar4 = 0;
+    pbVar2 = (byte *)(iVar1 * 4 + param_2 + -1);
+    do {
+      pbVar2 = pbVar2 + 1;
+      if ((uint)*pbVar2 != (uVar3 & 0xff)) {
+        return 4;
+      }
+      uVar3 = uVar3 >> 8;
+      iVar4 = iVar4 + 1;
+    } while (iVar4 != 4);
+    iVar1 = iVar1 + 1;
+  } while (iVar1 != 4);
+  return 0;
+}
+
+ (GhidraScript)  
+INFO  DecompileVle.java> ===== FUNCTION @ 0006d850 ===== (GhidraScript)  
+INFO  DecompileVle.java> 
+undefined8 FUN_0006d850(undefined8 param_1,int param_2,undefined8 param_3)
+
+{
+  int iVar1;
+  
+  if (param_2 == 0x84) {
+    func_0x000c2210(0x400047a0,param_3,0x84);
+    iVar1 = FUN_000c1378(0x400023cc,0x400023d4,0x1ffe45,0,3,0x400047a0,0);
+    if (iVar1 == 0) {
+      uRam40002c9c = 2;
+      return 0;
+    }
+  }
+  return 1;
+}
+
+ (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///workspace/carplay-f31-entrynav/research/f028-crypto/bin/btld_va.bin (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///workspace/carplay-f31-entrynav/research/f028-crypto/bin/btld_va.bin (HeadlessAnalyzer)  
+INFO  /btld_va.bin: file created (root) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /btld_va.bin (btldvle:/btld_va.bin) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

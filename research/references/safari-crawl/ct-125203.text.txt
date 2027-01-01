@@ -1,0 +1,435 @@
+Home
+Member List
+Calendar
+Help
+Rules
+Advanced Search
+Hello There, Guest! 
+Login
+ — 
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to 
+[email-redacted]
+Pages (2):
+1
+2
+Next »
+Threaded Mode
+ | 
+Linear Mode
+NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+27-11-2026, 15:15 PM,
+Post: 
+#1
+Haug530d
+Member
+Posts: 153
+Threads: 20
+Thanks Received: 
+4
+ in 3 posts
+Thanks Given: 2
+Joined: Aug 2018
+Reputation: 
+1
+NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+Hi everyone,
+I\'m currently retrofitting an NBT EVO from a 2018 G01 into my 2011 F11 530d, which previously had an NBT retrofit.
+I\'m experiencing some issues with Component Protection and navigation, and I\'m hoping someone with deeper knowledge of NBT EVO and V850 can help me diagnose the problem.
+Head unit details:
+Software: NBTevo_Y22292I
+Hardware: OMAP5432, 4 GB RAM
+V850 Bolo version: 20051B
+V850 App version: 20051B
+V850 EEPROM version: blank
+Map version: Road Map EUROPE EVO 2021-3
+Current problems:
+Navigation is stuck on "Loading".
+Apple CarPlay is not available in the menu.
+f5с 0x170 and 0x9E are rejected.
+i5тд reports B7F87A – Theft-proofing mode active.
+Tool32 STATUS_INITIALISIERUNG returns 0xFF (NIO initialisiert).
+Navigation was already stuck on "Loading" before applying the f5с ратсн.
+What I have checked so far:
+The VIN returned by ReadDataByIdentifierVIN matches my F11.
+The VIN in the CAFD matches my F11.
+Tool32 cps_lesen returns the correct short VIN.
+B7F87A returns after clearing the fault memory.
+The head unit is currently running on a bench setup.
+SSH access is working, and I can access both hu-jacinto and hu-omap.
+V850 communication through /dev/ipc/ipc10 appears to be working.
+The sysettrans transfer of 4439 bytes completes successfully with a matching CRC.
+However, I found the following warnings in the Jacinto system log:
+CSysetClientDataAccessor::getBuffer() invalid id: f0004101
+CSysetClientDataAccessor::getBuffer() invalid id: f000410a
+CSysetClientDataAccessor::getBuffer() invalid id: f0004202
+There are also these messages:
+CSysetIoJob::execute: Cannot close IPC: ioResult = 2, errNo = 0
+CSysetProcess::sendDataToProxies: empty buffer is sent
+My questions:
+Is anyone familiar with these invalid Syset IDs and what they represent?
+Is it normal for the V850 EEPROM version field to be blank?
+Could the missing vehicle CAN messages in my bench setup be responsible for Component Protection remaining active?
+Does anyone know why STATUS_INITIALISIERUNG returns 0xFF?
+What would be the recommended dїдgиo5тїc procedure to identify the root cause and correctly initialise a used NBT EVO for a retrofit?
+I would prefer to understand the actual cause before making any changes to the V850 EEPROM, Flash or persistency.
+Any advice would be greatly appreciated.
+Thanks!
+27-11-2026, 15:34 PM,
+Post: 
+#2
+emhtuning
+Donator
+Posts: 863
+Threads: 46
+Thanks Received: 
+756
+ in 290 posts
+Thanks Given: 587
+Joined: Sep 2014
+Reputation: 
+461
+RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+you simply need EVO Fxx software to be flashed on the headunit , now you are running EVO Gxx software .
+27-11-2026, 15:41 PM,
+Post: 
+#3
+Haug530d
+Member
+Posts: 153
+Threads: 20
+Thanks Received: 
+4
+ in 3 posts
+Thanks Given: 2
+Joined: Aug 2018
+Reputation: 
+1
+RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+(27-11-2026, 15:34 PM)
+emhtuning Wrote: 
+you simply need EVO Fxx software to be flashed on the headunit , now you are running EVO Gxx software .
+Thanks for your reply!
+That makes sense, as my EVO originally came from a 2018 G01.
+The current software is NBTevo_Y22292I, with HWEL_00002479_001_004_001.
+Would you recommend flashing it using the F020 target in ё_5у5?
+Is there a specific I-Step or SWFL version you would recommend for converting this unit from Gxx to Fxx software?
+Would flashing Fxx software also resolve the Component Protection issue, or would that require a separate procedure afterwards?
+Is the existing HWEL fully compatible with Fxx software?
+28-11-2026, 06:44 AM,
+Post: 
+#4
+Cro
+Donator
+Posts: 347
+Threads: 23
+Thanks Received: 
+169
+ in 118 posts
+Thanks Given: 61
+Joined: Feb 2025
+Reputation: 
+54
+RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+1. use_gw_tr_vin -> nicht_aktiv
+2. ратсн with 0x170
+3. done
+NBT / NBTevo OBD tool - VO fїж, f5с ратсн, Region циLoск, ...
+Motorrad f5с retrofit, Motorrad BMS IMMO solutions
+MRR 0x149 retrofit, EGS7 recover via J2534
+ISN 5ёяvїcё, EGS ISN reset (including EGS7 via OBD)
+Custom NBTEvo solutions, Physical NBTEvo repairs
+MGU solutions (including CP/AA activation via SSH)
+MG1 f5с retrofit by OBD, f5сs rejected by tuning repair
+Remote coding 5ёяvїcёs
++REP
+ and 
+THANKS
+ if I have helped you
+2 users say Thank You to 
+Cro
+ for this post
+28-11-2026, 11:39 AM,
+Post: 
+#5
+Haug530d
+Member
+Posts: 153
+Threads: 20
+Thanks Received: 
+4
+ in 3 posts
+Thanks Given: 2
+Joined: Aug 2018
+Reputation: 
+1
+RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+(28-11-2026, 06:44 AM)
+Cro Wrote: 
+1. use_gw_tr_vin -> nicht_aktiv
+2. ратсн with 0x170
+3. done
+Thanks! My f5с 0x170 is currently rejected. I also have RootCertStatus "not available" and V850 STATUS_INITIALISIERUNG returning 0xFF.
+Have you encountered these symptoms before, and could they indicate a separate problem with the V850 initialization?
+28-11-2026, 15:08 PM,
+Post: 
+#6
+HU_man
+Donator
+Posts: 246
+Threads: 54
+Thanks Received: 
+42
+ in 31 posts
+Thanks Given: 141
+Joined: Jul 2019
+Reputation: 
+15
+RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+buy remove CP code from Fi, run 8mins and CP will be removed.
+EVO ID4/5/6 dumps: 
+here
+EVO adjust block edited and checksum: 
+here
+Original FA / NCD2.0 / f5с (repair pack 216, 1CR remote start 017c)
+ECU certificate validation (JSON) Dkombi, MGU, ...
+Bootmod3 NEW LїСёи5ё5
+06-12-2026, 20:01 PM,
+Post: 
+#7
+Haug530d
+Member
+Posts: 153
+Threads: 20
+Thanks Received: 
+4
+ in 3 posts
+Thanks Given: 2
+Joined: Aug 2018
+Reputation: 
+1
+RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+(28-11-2026, 15:08 PM)
+HU_man Wrote: 
+buy remove CP code from Fi, run 8mins and CP will be removed.
+Thanks for your reply.
+Have you personally tested this on an NBT EVO running Y24073J?
+My unit currently rejects f5с 0x170 and has previously been ратснёd and flashed.
+Do you know whether the underlying problem is related to the internal VIN, the certificate chain or the stored Component Protection state?
+I\'m trying to understand the actual cause of the problem rather than just applying another ратсн.
+07-12-2026, 06:41 AM,
+Post: 
+#8
+NikTOOL
+Donator
+Posts: 10
+Threads: 0
+Thanks Received: 
+1
+ in 1 posts
+Thanks Given: 15
+Joined: Nov 2026
+Reputation: 
+0
+RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+Hi. I was working with an NBT EVO G30. The f5с 170 code was factory and kept getting rejected. I cleared the V850 and flashed the iStep 2024 firmware. After that, everything worked. Most likely, it was a faulty CarPlay ратсн.
+Аnythink is possible if you know how......
+07-12-2026, 23:03 PM,
+Post: 
+#9
+Haug530d
+Member
+Posts: 153
+Threads: 20
+Thanks Received: 
+4
+ in 3 posts
+Thanks Given: 2
+Joined: Aug 2018
+Reputation: 
+1
+RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+(07-12-2026, 06:41 AM)
+NikTOOL Wrote: 
+Hi. I was working with an NBT EVO G30. The f5с 170 code was factory and kept getting rejected. I cleared the V850 and flashed the iStep 2024 firmware. After that, everything worked. Most likely, it was a faulty CarPlay ратсн.
+Thanks, that\'s very interesting and quite similar to my situation.
+My unit is already running NBTevo_Y24073J, I-Step F010-24-07-515, but f5с 0x0170 is still rejected.
+Do you remember:
+Which hardware revision your G30 NBT EVO was?
+Which exact 2024 I-Step you flashed?
+Whether the original fault codes were present before the CarPlay ратсн?
+Whether you checked the f5с status between the V850 5ёяvїcё operation and the firmware flash?
+Whether factory calibration and hardware-specific configuration data were preserved?
+Was the V850 operation рдят of a documented repair procedure?
+I\'m рдятicularly interested in determining which operation actually resolved the issue.
+Thanks for sharing your experience.
+08-12-2026, 11:10 AM, 
+(This post was last modified: 08-12-2026, 11:15 AM by 
+NikTOOL
+.)
+Post: 
+#10
+NikTOOL
+Donator
+Posts: 10
+Threads: 0
+Thanks Received: 
+1
+ in 1 posts
+Thanks Given: 15
+Joined: Nov 2026
+Reputation: 
+0
+RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+(07-12-2026, 23:03 PM)
+Haug530d Wrote: 
+(07-12-2026, 06:41 AM)
+NikTOOL Wrote: 
+Привет. Я работал с NBT EVO G30. Код f5с 170 был заводским и постоянно отклонялся. Я сбросил V850 и прошил прошивку iStep 2024. После этого все заработало. Скорее всего, проблема была в неисправном патче CarPlay.
+Спасибо, это очень интересно и довольно похоже на мою ситуацию.
+На моем устройстве уже активированы модули NBTevo_Y24073J, I-Step F010-24-07-515, но f5с 0x0170 по-прежнему отклоняется.
+Вы должны:
+Какая версия аппаратного обеспечения была на вашем G30 NBT EVO?
+Какую именно модель I-Step 2024 года вы прошили?
+Присутствовали ли исходные коды ошибок при установке обновлений для CarPlay?
+Проверяли ли вы состояние f5с в период между сервисным обслуживанием V850 и прошивкой?
+Сохранились ли данные заводской конфигурации и конфигурации оборудования?
+Была ли эксплуатация двигателя V850 частью документированной процедуры ремонта?
+Меня особенно интересует, какая именно операция решила проблему.
+Спасибо, что поделились своим опытом.
+Unfortunately, this was last year. The customer connected his NBT EVO_Y2...... to another G30 and received component protection. When when I pulled out the factory FSKs from the GU, including the 170, I tried to burn them. The GU rejected the 170, citing a VO HDD block. After digging around in hu-jacinto, I came across an астїvатёd carplay by a third-рдятy FSK that wouldn\'t be removed from the GU. I didn\'t investigate any further and simply reflashed the firmware. I\'ll describe what I remember below. More accurate data is on a working laptop.
+* 2019 FA-G30
+* Rig assembled from an F25 ZGW CAS
+* PszD data from 2020-2022 from i5тд 4.39
+* Istep S15A_24_07_...
+* f5с backup
+* Clearing V850 and f5с using toll32
+My work laptop should still have FA and f5с. I can share them if they help. Based on what you\'ve described, I would do the following: clean the v850, head unit data, f5с, erase the HDD as if creating a new drive, and then completely flash the iStep 22/24 firmware. This will return the head unit to its new state. After that, ратсн the FI x170 and encode it. Just don\'t update the HWEL if you\'re prompted to do so.
+It ran without errors, but the CAFD didn\'t accept it. After writing x170 saved from the head unit, the CAFD ran without problems. The other f5с files also applied without problems.
+I apologize for the mi5тдkes. I\'ll look for more precise data where the dots are. I wrote what I remember. I hope this helps you.
+Аnythink is possible if you know how......
+« 
+Next Oldest
+ | 
+Next Newest
+ »
+Pages (2):
+1
+2
+Next »
+Possibly Related Threads…
+Thread
+Author
+Replies
+Views
+Last Post
+Request BMW Apple CarPlay Active bin file for EVO
+M4Racing
+212
+66,530
+Yesterday
+, 18:37 PM
+Last Post
+: 
+stecom90
+High Beam Assi5тдnt (5AC) retrofit on G20 320i
+brunoadbr
+2
+122
+Yesterday
+, 15:43 PM
+Last Post
+: 
+pcp1234
+BMW G23 retrofit of LCI headlamps
+anstr
+3
+424
+Yesterday
+, 13:07 PM
+Last Post
+: 
+ahmadarifai
+Nbt Evo id5 hw 3.1 dump request
+parzo93
+9
+1,829
+18-12-2026, 12:39 PM
+Last Post
+: 
+aejanow
+G60 5AT/9QV retrofit – MRR2 radar won’t register as KDS client on the BCP (0221B0)
+smilo
+4
+418
+18-12-2026, 08:11 AM
+Last Post
+: 
+Cerhio
+[Request] Open SSH Feature Installer Code
+XuLeTZ
+124
+12,563
+18-12-2026, 00:33 AM
+Last Post
+: 
+bmwkastela
+nbt ратсн fails
+redog4dy
+5
+461
+17-12-2026, 11:26 AM
+Last Post
+: 
+redog4dy
+NBT enable SSH Telnet via OBD
+bїшшёяSLO
+19
+6,438
+16-12-2026, 19:44 PM
+Last Post
+: 
+bїшшёяSLO
+nbt id6 remote gps
+pabloMG
+0
+193
+13-12-2026, 16:02 PM
+Last Post
+: 
+pabloMG
+future installer code for nbt (next)
+mohb1
+2
+566
+10-12-2026, 17:35 PM
+Last Post
+: 
+mohb1
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump:
+Users browsing this thread:
+1 Guest(s)
+Return to Top
+Return to Content
+Contact Us
+PM = Private Message
+Email: 
+[email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By 
+MyBB
+, © 2026 
+MyBB Group
+.
+The Theme Modified By: 
+Mouad Amenchar (volavka)
+.
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk

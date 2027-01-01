@@ -1,0 +1,97 @@
+UPD07041|SWUP_00001E44_110_005_011.bin|META|0|0o750|451|beschreibungstabelle.sgbm
+UPD07041|SWUP_00001E44_110_005_011.bin|META|0|0o644|1016749|multimedia_0315_payload.tar.gz
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|5|0o755|0|fisdb
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o644|7293|fisdb/18414D.xml
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|5|0o775|0|media
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|5|0o775|0|media/bin
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o755|1603048|media/bin/vmostAuxInUSB
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o755|838432|media/bin/vmostMMP
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|5|0o775|0|media/lib
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o755|72252|media/lib/libtracker-sparql-0.9.so.0.919.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|2|0o777|0|media/lib/libtracker-miner-0.9.so.0 -> libtracker-miner-0.9.so.0.919.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|2|0o777|0|media/lib/libtag.so.1 -> libtag.so.1.14.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o755|68136|media/lib/libtracker-client-0.9.so.0.919.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o644|12884|media/lib/libtag_c.so.0.0.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o644|867312|media/lib/libtag.so.1.14.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|2|0o777|0|media/lib/libtracker-extract-0.9.so.0 -> libtracker-extract-0.9.so.0.919.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|2|0o777|0|media/lib/libtracker-client-0.9.so.0 -> libtracker-client-0.9.so.0.919.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|2|0o777|0|media/lib/libtracker-sparql-0.9.so.0 -> libtracker-sparql-0.9.so.0.919.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|2|0o777|0|media/lib/libtag_c.so.0 -> libtag_c.so.0.0.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o755|237492|media/lib/libtracker-miner-0.9.so.0.919.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o755|22748|media/lib/libtracker-extract-0.9.so.0.919.0
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|5|0o775|0|media/lib/tracker-0.9
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|5|0o775|0|media/lib/tracker-0.9/extract-modules
+UPD07041|SWUP_00001E44_110_005_011.bin|multimedia_0315_payload.tar.gz|0|0o755|69844|media/lib/tracker-0.9/extract-modules/libextract-mp3.so
+UPD07041|SWUP_00001E45_110_005_030.bin|META|0|0o750|451|beschreibungstabelle.sgbm
+UPD07041|SWUP_00001E45_110_005_030.bin|META|0|0o644|713087|connectivity_0315_payload.tar.gz
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|5|0o755|0|conn
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|5|0o755|0|conn/data
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|0|0o644|25|conn/data/label.txt
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|5|0o755|0|conn/WiCoME
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|5|0o755|0|conn/WiCoME/subsystem
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|0|0o755|1051520|conn/WiCoME/subsystem/libphoneservice.so
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|0|0o755|1093064|conn/WiCoME/subsystem/libdsiservice.so
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|0|0o755|35480|conn/WiCoME/subsystem/libdmlservice.so
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|5|0o755|0|fisdb
+UPD07041|SWUP_00001E45_110_005_030.bin|connectivity_0315_payload.tar.gz|0|0o644|2315|fisdb/18414B.xml
+UPD07041|SWUP_0000244D_110_005_011.bin|META|0|0o750|451|beschreibungstabelle.sgbm
+UPD07041|SWUP_0000244D_110_005_011.bin|META|0|0o644|838821|ceconn_0315_payload.tar.gz
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|5|0o755|0|ceconn
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|5|0o755|0|ceconn/bin
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o755|1170800|ceconn/bin/ceconn
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|5|0o755|0|ceconn/etc
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|3200|ceconn/etc/custom.conf
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|3140|ceconn/etc/platform.conf
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|5|0o755|0|ceconn/lib
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|5|0o755|0|ceconn/lib/ceconn
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|5|0o644|0|ceconn/lib/ceconn/add-ons
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|18928|ceconn/lib/ceconn/add-ons/libcodingdataproxy.so.0.0.0
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|452220|ceconn/lib/ceconn/add-ons/libglueaddoninterface.so.0.0.0
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/add-ons/libglueaddoninterface.so -> libglueaddoninterface.so.0.0.0
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/add-ons/libcodingdataproxy.so.0 -> libcodingdataproxy.so.0.0.0
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/add-ons/libglueaddoninterface.so.0 -> libglueaddoninterface.so.0.0.0
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/add-ons/libcodingdataproxy.so -> libcodingdataproxy.so.0.0.0
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|0|ceconn/lib/ceconn/logo.bmp
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|5|0o755|0|ceconn/lib/ceconn/plugins
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libAndroid_plugin.so -> libAndroid_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|52432|ceconn/lib/ceconn/plugins/libAndroid_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libAndroid_plugin.so.0 -> libAndroid_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libMtp_plugin.so -> libMtp_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o755|206732|ceconn/lib/ceconn/plugins/libApple_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libApple_plugin.so -> libApple_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o755|601196|ceconn/lib/ceconn/plugins/libBMWiAP.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libMassStorage_plugin.so -> libMassStorage_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libApple_plugin.so.0 -> libApple_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libDummy_plugin.so.0 -> libDummy_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libDummy_plugin.so -> libDummy_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libMassStorage_plugin.so.0 -> libMassStorage_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libBMWiAP.so.0 -> libBMWiAP.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libMtp_plugin.so.0 -> libMtp_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|31252|ceconn/lib/ceconn/plugins/libDummy_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|2|0o777|0|ceconn/lib/ceconn/plugins/libBMWiAP.so -> libBMWiAP.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|123540|ceconn/lib/ceconn/plugins/libMtp_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|39580|ceconn/lib/ceconn/plugins/libMassStorage_plugin.so.0.0.1
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|5|0o755|0|fisdb
+UPD07041|SWUP_0000244D_110_005_011.bin|ceconn_0315_payload.tar.gz|0|0o644|4981|fisdb/18414A.xml
+UPD07041|SWUP_00002450_130_017_032.bin|META|0|0o750|451|beschreibungstabelle.sgbm
+UPD07041|SWUP_00002450_130_017_032.bin|META|0|0o644|140800|hmi-license_0315_payload.tar.gz
+UPD07041|SWUP_00002450_130_017_032.bin|hmi-license_0315_payload.tar.gz|5|0o755|0|fisdb
+UPD07041|SWUP_00002450_130_017_032.bin|hmi-license_0315_payload.tar.gz|0|0o644|1426|fisdb/18414C.xml
+UPD07041|SWUP_00002450_130_017_032.bin|hmi-license_0315_payload.tar.gz|5|0o770|0|hmi
+UPD07041|SWUP_00002450_130_017_032.bin|hmi-license_0315_payload.tar.gz|5|0o770|0|hmi/data
+UPD07041|SWUP_00002450_130_017_032.bin|hmi-license_0315_payload.tar.gz|5|0o770|0|hmi/data/ro
+UPD07041|SWUP_00002450_130_017_032.bin|hmi-license_0315_payload.tar.gz|0|0o770|814237|hmi/data/ro/license.txt
+UPD07041|SWUP_00002452_110_005_010.bin|META|0|0o100777|451|beschreibungstabelle.sgbm
+UPD07041|SWUP_00002452_110_005_010.bin|META|0|0o100777|17365|boot_conf-kisu.tar.gz
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|5|0o755|0|bin
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|5|0o755|0|fisdb
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|5|0o755|0|lib
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|5|0o755|0|lib/systemd
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|5|0o755|0|lib/systemd/scripts
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|5|0o755|0|lib/systemd/system
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|0|0o755|45176|bin/earlystarter
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|0|0o644|2249|fisdb/15034A.xml
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|0|0o755|198|lib/systemd/scripts/wait_start_bootwart.sh
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|0|0o644|364|lib/systemd/system/load-cddriver.service
+UPD07041|SWUP_00002452_110_005_010.bin|boot_conf-kisu.tar.gz|0|0o644|246|lib/systemd/system/bootwart-vmost-signal.service
+UPD07041|SWUP_00002452_110_005_010.bin|META|0|0o100777|5088|post_inst.scr

@@ -1,0 +1,945 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "Cheap and easy 1b file from CIC - Page 16" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99677"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "Cheap and easy 1b file from CIC - Page 16" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16"
+        - [3] AXLink expanded=false "Bimmerpost" url="https://www.bimmerpost.com/"
+          - [4] AXGroup expanded=false
+            - [5] AXStaticText expanded=false = "Bimmerpost"
+        - [6] AXGroup subrole=AXLandmarkNavigation expanded=false
+          - [7] AXList subrole=AXContentList expanded=false
+            - [8] AXGroup expanded=false
+              - [9] AXLink expanded=false "1" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [10] AXStaticText expanded=false = "1"
+            - [11] AXGroup expanded=false
+              - [12] AXLink expanded=false "2" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [13] AXStaticText expanded=false = "2"
+            - [14] AXGroup expanded=false
+              - [15] AXLink expanded=false "3/i3" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [16] AXStaticText expanded=false = "3/i3"
+            - [17] AXGroup expanded=false
+              - [18] AXLink expanded=false "4" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [19] AXStaticText expanded=false = "4"
+            - [20] AXGroup expanded=false
+              - [21] AXLink expanded=false "5/i5" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [22] AXStaticText expanded=false = "5/i5"
+            - [23] AXGroup expanded=false
+              - [24] AXLink expanded=false "6" url="https://www.6post.com/forums"
+                - [25] AXStaticText expanded=false = "6"
+            - [26] AXGroup expanded=false
+              - [27] AXLink expanded=false "7" url="https://www.7post.com/forums"
+                - [28] AXStaticText expanded=false = "7"
+            - [29] AXGroup expanded=false
+              - [30] AXLink expanded=false "8" url="https://f92.bimmerpost.com/forums"
+                - [31] AXStaticText expanded=false = "8"
+            - [32] AXGroup expanded=false
+              - [33] AXLink expanded=false "M2" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [34] AXStaticText expanded=false = "M2"
+            - [35] AXGroup expanded=false
+              - [36] AXLink expanded=false "M3" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [37] AXStaticText expanded=false = "M3"
+            - [38] AXGroup expanded=false
+              - [39] AXLink expanded=false "M4" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [40] AXStaticText expanded=false = "M4"
+            - [41] AXGroup expanded=false
+              - [42] AXLink expanded=false "M5" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [43] AXStaticText expanded=false = "M5"
+            - [44] AXGroup expanded=false
+              - [45] AXLink expanded=false "M6" url="https://www.6post.com/forums"
+                - [46] AXStaticText expanded=false = "M6"
+            - [47] AXGroup expanded=false
+              - [48] AXLink expanded=false "M8" url="https://f92.bimmerpost.com/forums"
+                - [49] AXStaticText expanded=false = "M8"
+            - [50] AXGroup expanded=false
+              - [51] AXLink expanded=false "Z4" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [52] AXStaticText expanded=false = "Z4"
+            - [53] AXGroup expanded=false
+              - [54] AXLink expanded=false "X1.X2" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [55] AXStaticText expanded=false = "X1.X2"
+            - [56] AXGroup expanded=false
+              - [57] AXLink expanded=false "X3.X4.iX3" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [58] AXStaticText expanded=false = "X3.X4.iX3"
+            - [59] AXGroup expanded=false
+              - [60] AXLink expanded=false "X5.X6" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#"
+                - [61] AXStaticText expanded=false = "X5.X6"
+            - [62] AXGroup expanded=false
+              - [63] AXLink expanded=false "X7.XM" url="https://g07.bimmerpost.com/forums"
+                - [64] AXStaticText expanded=false = "X7.XM"
+            - [65] AXGroup expanded=false
+              - [66] AXLink expanded=false "i3 / i4 / i8 / iX" url="https://bmwi.bimmerpost.com/forums"
+                - [67] AXStaticText expanded=false = "i3 / i4 / i8 / iX"
+        - [68] AXGroup expanded=false
+          - [69] AXStaticText expanded=false = "Login"
+        - [70] AXGroup expanded=false
+          - [71] AXLink expanded=false "Register" url="https://www.e90post.com/forums/register.php"
+            - [72] AXStaticText expanded=false = "Register"
+        - [73] AXGroup expanded=false
+          - [74] AXStaticText expanded=false = "Try out the "
+          - [75] AXLink expanded=false "new beta site for E90Post" url="https://www.e90post.com/beta"
+            - [76] AXStaticText expanded=false = "new beta site for E90Post"
+          - [77] AXStaticText expanded=false = ". You can read more about what\'s happening "
+          - [78] AXLink expanded=false "here" url="https://www.e90post.com/forums/showthread.php?t=2228481"
+            - [79] AXStaticText expanded=false = "here"
+        - [80] AXGroup expanded=false
+          - [81] AXStaticText expanded=false = " "
+        - [82] AXLink expanded=false "E90Post" url="https://www.e90post.com/forums/index.php?"
+          - [83] AXImage expanded=false "E90Post" url="https://www.e90post.com/forums/multisite-style/e90post/logo.gif"
+        - [84] AXGroup expanded=false
+          - [85] AXStaticText expanded=false = " "
+        - [86] AXGroup subrole=AXEmptyGroup expanded=false
+        - [87] AXGroup expanded=false
+          - [88] AXLink expanded=false "TNT Racewerks" url="http://tntracewerks.com/"
+            - [89] AXImage expanded=false "TNT Racewerks" url="https://www.e90post.com/forums/images/banners/tnt468x60.jpg"
+        - [90] AXGroup expanded=false
+          - [91] AXStaticText expanded=false = " "
+        - [92] AXGroup subrole=AXLandmarkForm expanded=false
+          - [93] AXGroup expanded=false
+            - [94] AXStaticText expanded=false = "User Name"
+              - [95] AXStaticText expanded=false = "User Name"
+          - [96] AXGroup expanded=false
+            - [97] AXTextField expanded=false valueWritable=true selectionWritable=true "User Name" = "User Name" selection=[0,0]
+          - [98] AXGroup expanded=false
+            - [99] AXGroup expanded=false
+              - [100] AXCheckBox expanded=false valueWritable=false "Remember Me? Remember Me?" = "0"
+              - [101] AXStaticText expanded=false = "Remember Me?"
+          - [102] AXGroup expanded=false
+            - [103] AXStaticText expanded=false = "Password"
+              - [104] AXStaticText expanded=false = "Password"
+          - [105] AXGroup expanded=false
+            - [106] AXTextField subrole=AXSecureTextField expanded=false valueWritable=true selectionWritable=true "Password" value="" selection=[0,0]
+          - [107] AXGroup expanded=false
+            - [108] AXButton expanded=false "Log in" help="Enter your username and password in the boxes provided to login, or click the \'register\' button to create a profile for yourself."
+        - [109] AXGroup expanded=false
+          - [110] AXStaticText expanded=false = " "
+        - [111] AXGroup expanded=false
+          - [112] AXLink expanded=false "BMW GARAGE" url="https://www.e90post.com/forums/bpgarage.php"
+            - [113] AXStaticText expanded=false = "BMW GARAGE"
+        - [114] AXGroup expanded=false
+          - [115] AXLink expanded=false "BMW MEETS" url="https://www.e90post.com/forums/calendar.php"
+            - [116] AXStaticText expanded=false = "BMW MEETS"
+        - [117] AXGroup expanded=false
+          - [118] AXLink expanded=false "REGISTER" url="https://www.e90post.com/forums/register.php"
+            - [119] AXStaticText expanded=false = "REGISTER"
+        - [120] AXGroup expanded=false
+          - [121] AXLink expanded=false "TODAY\'S POSTS" url="https://www.e90post.com/forums/search.php?do=getdaily"
+            - [122] AXStaticText expanded=false = "TODAY\'S POSTS"
+        - [123] AXGroup expanded=false
+          - [124] AXLink expanded=false "SEARCH" url="https://www.e90post.com/forums/search.php"
+            - [125] AXStaticText expanded=false = "SEARCH"
+        - [126] AXGroup expanded=false
+          - [127] AXLink expanded=false "BMW 3-Series (E90 E92) Forum" url="https://www.e90post.com/forums/index.php?"
+            - [128] AXStaticText expanded=false = "BMW 3-Series (E90 E92) Forum"
+          - [129] AXStaticText expanded=false = "> "
+          - [130] AXLink expanded=false "E90 / E92 / E93 3-series Technical Forums" url="https://www.e90post.com/forums/forumdisplay.php?f=16"
+            - [131] AXStaticText expanded=false = "E90 / E92 / E93 3-series Technical Forums"
+          - [132] AXStaticText expanded=false = "> "
+          - [133] AXLink expanded=false "ConnectedDrive / I-Drive / Navigation Related Discussion" url="https://www.e90post.com/forums/forumdisplay.php?f=122"
+            - [134] AXStaticText expanded=false = "ConnectedDrive / I-Drive / Navigation Related Discussion"
+          - [135] AXStaticText expanded=false = ">"
+          - [136] AXStaticText expanded=false = "Cheap and easy 1b file from CIC"
+        - [137] AXGroup subrole=AXEmptyGroup expanded=false
+        - [138] AXGroup expanded=false
+          - [139] AXLink expanded=false "Reply" url="https://www.e90post.com/forums/newreply.php?do=newreply&noquote=1&p=26261306"
+            - [140] AXImage expanded=false "Reply" url="https://www.e90post.com/forums/multisite-style/e90post/buttons/reply.gif"
+        - [141] AXGroup expanded=false
+          - [142] AXStaticText expanded=false = "Page 16 of 16"
+        - [143] AXGroup expanded=false
+          - [144] AXLink expanded=false "« First" help="First Page - Results 1 to 22 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524"
+            - [145] AXStaticText expanded=false = "«"
+            - [146] AXStaticText expanded=false = " First"
+        - [147] AXGroup expanded=false
+          - [148] AXLink expanded=false "<" help="Prev Page - Results 309 to 330 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=15"
+            - [149] AXStaticText expanded=false = "<"
+        - [150] AXGroup expanded=false
+          - [151] AXLink expanded=false "6" help="Show results 111 to 132 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=6"
+            - [152] AXStaticText expanded=false = "6"
+        - [153] AXGroup expanded=false
+          - [154] AXLink expanded=false "12" help="Show results 243 to 264 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=12"
+            - [155] AXStaticText expanded=false = "12"
+        - [156] AXGroup expanded=false
+          - [157] AXLink expanded=false "13" help="Show results 265 to 286 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=13"
+            - [158] AXStaticText expanded=false = "13"
+        - [159] AXGroup expanded=false
+          - [160] AXLink expanded=false "14" help="Show results 287 to 308 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=14"
+            - [161] AXStaticText expanded=false = "14"
+        - [162] AXGroup expanded=false
+          - [163] AXLink expanded=false "15" help="Show results 309 to 330 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=15"
+            - [164] AXStaticText expanded=false = "15"
+        - [165] AXGroup expanded=false
+          - [166] AXStaticText expanded=false = "16"
+        - [167] AXGroup subrole=AXEmptyGroup expanded=false
+        - [168] AXGroup expanded=false
+          - [169] AXStaticText expanded=false = " "
+        - [170] AXGroup expanded=false
+          - [171] AXLink expanded=false "Thread Tools" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16&nojs=1#goto_threadtools"
+            - [172] AXStaticText expanded=false = "Thread Tools"
+        - [173] AXTable expanded=false
+          - [174] AXRow expanded=false
+            - [175] AXCell expanded=false
+              - [176] AXStaticText expanded=false = "      "
+              - [177] AXStaticText expanded=false = "06-03-2020, 03:21 AM"
+            - [178] AXCell expanded=false
+              - [179] AXStaticText expanded=false = "  #"
+              - [180] AXLink expanded=false "331" url="https://www.e90post.com/forums/showpost.php?p=26261306&postcount=331"
+                - [181] AXStaticText expanded=false = "331"
+          - [182] AXRow expanded=false
+            - [183] AXCell expanded=false
+              - [184] AXGroup expanded=false
+                - [185] AXLink expanded=false "Takfarinas" url="https://www.e90post.com/forums/member.php?u=499135"
+                  - [186] AXStaticText expanded=false = "Takfarinas"
+              - [187] AXGroup expanded=false
+                - [188] AXStaticText expanded=false = "Private"
+              - [189] AXGroup expanded=false help="Reputation Score"
+                - [190] AXStaticText expanded=false = "0"
+                - [191] AXGroup expanded=false
+                  - [192] AXStaticText expanded=false = "REP"
+              - [193] AXGroup expanded=false help="Post Count"
+                - [194] AXStaticText expanded=false = "10"
+                - [195] AXGroup expanded=false
+                  - [196] AXStaticText expanded=false = "POSTS"
+              - [197] AXStaticText expanded=false = "Drives: E90"
+              - [198] AXGroup expanded=false
+                - [199] AXStaticText expanded=false = "Join Date: Jun 2020"
+              - [200] AXGroup expanded=false
+                - [201] AXStaticText expanded=false = "Location: BE"
+              - [202] AXGroup expanded=false
+                - [203] AXStaticText expanded=false = "iTrader: ("
+                - [204] AXLink expanded=false "0" url="https://www.e90post.com/forums/itrader.php?u=499135"
+                  - [205] AXStaticText expanded=false = "0"
+                - [206] AXStaticText expanded=false = ")"
+            - [207] AXCell expanded=false
+              - [208] AXGroup expanded=false
+                - [209] AXStaticText expanded=false = "Quote:"
+              - [210] AXGroup expanded=false
+                - [211] AXStaticText expanded=false = "Originally Posted by "
+                - [212] AXStaticText expanded=false = "shawnsheridan"
+                - [213] AXLink expanded=false "View Post" url="https://www.e90post.com/forums/showthread.php?p=26256571#post26256571"
+                  - [214] AXImage expanded=false "View Post" url="https://www.e90post.com/forums/multisite-style/e90post/buttons/viewpost.gif"
+              - [215] AXGroup expanded=false
+                - [216] AXStaticText expanded=false = "ENTRYNAV (ROUTE) Head Unit does not even have a 1B File, and there is no working ROUTE FSC Generator in public domain."
+              - [217] AXStaticText expanded=false = "Many thanks for your answer ! Any solutions to update my maps ? "
+              - [218] AXStaticText expanded=false = "I\'ve seen in anothier thread that a FSC Generator with Route can be send by PM ?"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [219] AXStaticText expanded=false = "Last edited by Takfarinas; 06-03-2020 at "
+              - [220] AXStaticText expanded=false = "03:22 AM"
+              - [221] AXStaticText expanded=false = ".. Reason: -"
+          - [222] AXRow expanded=false
+            - [223] AXCell expanded=false
+            - [224] AXCell expanded=false
+              - [225] AXGroup expanded=false
+                - [226] AXStaticText expanded=false = "Appreciate"
+                - [227] AXStaticText expanded=false = "0"
+              - [228] AXLink expanded=false "QUOTE" help="Reply with Quote" url="https://www.e90post.com/forums/newreply.php?do=newreply&p=26261306"
+                - [229] AXStaticText expanded=false = "QUOTE"
+          - [230] AXColumn expanded=false
+          - [231] AXColumn expanded=false
+          - [232] AXGroup subrole=AXEmptyGroup expanded=false
+        - [233] AXTable expanded=false
+          - [234] AXRow expanded=false
+            - [235] AXCell expanded=false
+              - [236] AXStaticText expanded=false = "      "
+              - [237] AXStaticText expanded=false = "06-03-2020, 08:53 AM"
+            - [238] AXCell expanded=false
+              - [239] AXStaticText expanded=false = "  #"
+              - [240] AXLink expanded=false "332" url="https://www.e90post.com/forums/showpost.php?p=26261825&postcount=332"
+                - [241] AXStaticText expanded=false = "332"
+          - [242] AXRow expanded=false
+            - [243] AXCell expanded=false
+              - [244] AXGroup expanded=false
+                - [245] AXLink expanded=false "shawnsheridan" url="https://www.e90post.com/forums/member.php?u=84303"
+                  - [246] AXStaticText expanded=false = "shawnsheridan"
+              - [247] AXGroup expanded=false
+                - [248] AXStaticText expanded=false = "General"
+              - [249] AXGroup expanded=false
+                - [250] AXLink expanded=false "shawnsheridan\'s Avatar" url="https://www.e90post.com/forums/member.php?u=84303"
+                  - [251] AXImage expanded=false "shawnsheridan\'s Avatar" url="https://www.e90post.com/forums/customavatars/avatar84303_3.gif"
+              - [252] AXGroup expanded=false
+                - [253] AXImage expanded=false "United_States" url="https://www.e90post.com/forums/flags/United_States.gif"
+              - [254] AXGroup expanded=false help="Reputation Score"
+                - [255] AXStaticText expanded=false = "13949"
+                - [256] AXGroup expanded=false
+                  - [257] AXStaticText expanded=false = "REP"
+              - [258] AXGroup expanded=false help="Post Count"
+                - [259] AXStaticText expanded=false = "53,045"
+                - [260] AXGroup expanded=false
+                  - [261] AXStaticText expanded=false = "POSTS"
+              - [262] AXStaticText expanded=false = "Drives: 2018 Alpina B6 650ix GC"
+              - [263] AXGroup expanded=false
+                - [264] AXStaticText expanded=false = "Join Date: Feb 2010"
+              - [265] AXGroup expanded=false
+                - [266] AXStaticText expanded=false = "Location: Houston, TX"
+              - [267] AXGroup expanded=false
+                - [268] AXStaticText expanded=false = "iTrader: ("
+                - [269] AXLink expanded=false "0" url="https://www.e90post.com/forums/itrader.php?u=84303"
+                  - [270] AXStaticText expanded=false = "0"
+                - [271] AXStaticText expanded=false = ")"
+              - [272] AXStaticText expanded=false = "Garage List"
+              - [273] AXGroup expanded=false
+                - [274] AXLink expanded=false "2018 F06 Alpina B6 ..." url="https://www.e90post.com/forums/bpgarage.php?do=view&id=6265"
+                  - [275] AXStaticText expanded=false = "2018 F06 Alpina B6 ..."
+                - [276] AXStaticText expanded=false = "  [9.06]"
+            - [277] AXCell expanded=false
+              - [278] AXGroup expanded=false
+                - [279] AXStaticText expanded=false = "Quote:"
+              - [280] AXGroup expanded=false
+                - [281] AXStaticText expanded=false = "Originally Posted by "
+                - [282] AXStaticText expanded=false = "Takfarinas"
+                - [283] AXLink expanded=false "View Post" url="https://www.e90post.com/forums/showthread.php?p=26261306#post26261306"
+                  - [284] AXImage expanded=false "View Post" url="https://www.e90post.com/forums/multisite-style/e90post/buttons/viewpost.gif"
+              - [285] AXGroup expanded=false
+                - [286] AXStaticText expanded=false = "Many thanks for your answer ! Any solutions to update my maps ? "
+                - [287] AXStaticText expanded=false = "I\'ve seen in anothier thread that a FSC Generator with Route can be send by PM ?"
+              - [288] AXStaticText expanded=false = "No. There is no Public ROUTE Generator. PM sent."
+              - [289] AXStaticText expanded=false = "__________________"
+              - [290] AXGroup expanded=false
+                - [291] AXStaticText expanded=false = "2018 F06 Alpina B6 650ix GC; Space Grey; Vermillion Red Nappa Leather; Executive; B&O; Driving Assistant"
+                - [292] AXStaticText expanded=false = "2017 F15 X5 xDrive50i MSport; Glacier Silver Metallic; Black Dakota Leather; Executive; B&O; Driving Assistant; RSE"
+          - [293] AXRow expanded=false
+            - [294] AXCell expanded=false
+            - [295] AXCell expanded=false
+              - [296] AXGroup expanded=false
+                - [297] AXStaticText expanded=false = "Appreciate"
+                - [298] AXStaticText expanded=false = "0"
+              - [299] AXLink expanded=false "QUOTE" help="Reply with Quote" url="https://www.e90post.com/forums/newreply.php?do=newreply&p=26261825"
+                - [300] AXStaticText expanded=false = "QUOTE"
+          - [301] AXColumn expanded=false
+          - [302] AXColumn expanded=false
+          - [303] AXGroup subrole=AXEmptyGroup expanded=false
+        - [304] AXTable expanded=false
+          - [305] AXRow expanded=false
+            - [306] AXCell expanded=false
+              - [307] AXStaticText expanded=false = "      "
+              - [308] AXStaticText expanded=false = "06-16-2020, 09:18 AM"
+            - [309] AXCell expanded=false
+              - [310] AXStaticText expanded=false = "  #"
+              - [311] AXLink expanded=false "333" url="https://www.e90post.com/forums/showpost.php?p=26317856&postcount=333"
+                - [312] AXStaticText expanded=false = "333"
+          - [313] AXRow expanded=false
+            - [314] AXCell expanded=false
+              - [315] AXGroup expanded=false
+                - [316] AXLink expanded=false "nplasko" url="https://www.e90post.com/forums/member.php?u=501197"
+                  - [317] AXStaticText expanded=false = "nplasko"
+              - [318] AXGroup expanded=false
+                - [319] AXStaticText expanded=false = "New Member"
+              - [320] AXGroup expanded=false
+                - [321] AXLink expanded=false "nplasko\'s Avatar" url="https://www.e90post.com/forums/member.php?u=501197"
+                  - [322] AXImage expanded=false "nplasko\'s Avatar" url="https://www.e90post.com/forums/customavatars/avatar501197_1.gif"
+              - [323] AXGroup expanded=false help="Reputation Score"
+                - [324] AXStaticText expanded=false = "0"
+                - [325] AXGroup expanded=false
+                  - [326] AXStaticText expanded=false = "REP"
+              - [327] AXGroup expanded=false help="Post Count"
+                - [328] AXStaticText expanded=false = "9"
+                - [329] AXGroup expanded=false
+                  - [330] AXStaticText expanded=false = "POSTS"
+              - [331] AXStaticText expanded=false = "Drives: BMW 320d Touring E91 2009 A"
+              - [332] AXGroup expanded=false
+                - [333] AXStaticText expanded=false = "Join Date: Jun 2020"
+              - [334] AXGroup expanded=false
+                - [335] AXStaticText expanded=false = "Location: Finland"
+              - [336] AXGroup expanded=false
+                - [337] AXStaticText expanded=false = "iTrader: ("
+                - [338] AXLink expanded=false "0" url="https://www.e90post.com/forums/itrader.php?u=501197"
+                  - [339] AXStaticText expanded=false = "0"
+                - [340] AXStaticText expanded=false = ")"
+            - [341] AXCell expanded=false
+              - [342] AXGroup expanded=false
+                - [343] AXStaticText expanded=false = "Will this procedure work on S606 Business edition? Because the USB process didnt work for me. I never got the file generated by that process."
+              - [344] AXStaticText expanded=false = "__________________"
+              - [345] AXGroup expanded=false
+                - [346] AXStaticText expanded=false = "---"
+                - [347] AXStaticText expanded=false = "Driving BMW 320d 2009 E91 Touring (Germany)"
+                - [348] AXStaticText expanded=false = "iDRIVE with no Bluetooth / no USB"
+          - [349] AXRow expanded=false
+            - [350] AXCell expanded=false
+            - [351] AXCell expanded=false
+              - [352] AXGroup expanded=false
+                - [353] AXStaticText expanded=false = "Appreciate"
+                - [354] AXStaticText expanded=false = "0"
+              - [355] AXLink expanded=false "QUOTE" help="Reply with Quote" url="https://www.e90post.com/forums/newreply.php?do=newreply&p=26317856"
+                - [356] AXStaticText expanded=false = "QUOTE"
+          - [357] AXColumn expanded=false
+          - [358] AXColumn expanded=false
+          - [359] AXGroup subrole=AXEmptyGroup expanded=false
+        - [360] AXTable expanded=false
+          - [361] AXRow expanded=false
+            - [362] AXCell expanded=false
+              - [363] AXStaticText expanded=false = "      "
+              - [364] AXStaticText expanded=false = "06-16-2020, 02:22 PM"
+            - [365] AXCell expanded=false
+              - [366] AXStaticText expanded=false = "  #"
+              - [367] AXLink expanded=false "334" url="https://www.e90post.com/forums/showpost.php?p=26319363&postcount=334"
+                - [368] AXStaticText expanded=false = "334"
+          - [369] AXRow expanded=false
+            - [370] AXCell expanded=false
+              - [371] AXGroup expanded=false
+                - [372] AXLink expanded=false "opjose" url="https://www.e90post.com/forums/member.php?u=313096"
+                  - [373] AXStaticText expanded=false = "opjose"
+              - [374] AXGroup expanded=false
+                - [375] AXStaticText expanded=false = "Second Lieutenant"
+              - [376] AXGroup expanded=false
+                - [377] AXLink expanded=false "opjose\'s Avatar" url="https://www.e90post.com/forums/member.php?u=313096"
+                  - [378] AXImage expanded=false "opjose\'s Avatar" url="https://www.e90post.com/forums/customavatars/avatar313096_1.gif"
+              - [379] AXGroup expanded=false help="Reputation Score"
+                - [380] AXStaticText expanded=false = "259"
+                - [381] AXGroup expanded=false
+                  - [382] AXStaticText expanded=false = "REP"
+              - [383] AXGroup expanded=false help="Post Count"
+                - [384] AXStaticText expanded=false = "1,393"
+                - [385] AXGroup expanded=false
+                  - [386] AXStaticText expanded=false = "POSTS"
+              - [387] AXStaticText expanded=false = "Drives: 335xi"
+              - [388] AXGroup expanded=false
+                - [389] AXStaticText expanded=false = "Join Date: May 2016"
+              - [390] AXGroup expanded=false
+                - [391] AXStaticText expanded=false = "Location: Md"
+              - [392] AXGroup expanded=false
+                - [393] AXStaticText expanded=false = "iTrader: ("
+                - [394] AXLink expanded=false "0" url="https://www.e90post.com/forums/itrader.php?u=313096"
+                  - [395] AXStaticText expanded=false = "0"
+                - [396] AXStaticText expanded=false = ")"
+            - [397] AXCell expanded=false
+              - [398] AXGroup expanded=false
+                - [399] AXStaticText expanded=false = "No, this only works for CIC Premium."
+          - [400] AXRow expanded=false
+            - [401] AXCell expanded=false
+            - [402] AXCell expanded=false
+              - [403] AXGroup expanded=false
+                - [404] AXStaticText expanded=false = "Appreciate"
+                - [405] AXStaticText expanded=false = "0"
+              - [406] AXLink expanded=false "QUOTE" help="Reply with Quote" url="https://www.e90post.com/forums/newreply.php?do=newreply&p=26319363"
+                - [407] AXStaticText expanded=false = "QUOTE"
+          - [408] AXColumn expanded=false
+          - [409] AXColumn expanded=false
+          - [410] AXGroup subrole=AXEmptyGroup expanded=false
+        - [411] AXTable expanded=false
+          - [412] AXRow expanded=false
+            - [413] AXCell expanded=false
+              - [414] AXStaticText expanded=false = "      "
+              - [415] AXStaticText expanded=false = "08-04-2021, 03:56 AM"
+            - [416] AXCell expanded=false
+              - [417] AXStaticText expanded=false = "  #"
+              - [418] AXLink expanded=false "335" url="https://www.e90post.com/forums/showpost.php?p=27880317&postcount=335"
+                - [419] AXStaticText expanded=false = "335"
+          - [420] AXRow expanded=false
+            - [421] AXCell expanded=false
+              - [422] AXGroup expanded=false
+                - [423] AXLink expanded=false "aohus" url="https://www.e90post.com/forums/member.php?u=80798"
+                  - [424] AXStaticText expanded=false = "aohus"
+              - [425] AXGroup expanded=false
+                - [426] AXStaticText expanded=false = "First Lieutenant "
+                - [427] AXImage expanded=false url="https://www.e90post.com/forums/titles/lieut.gif"
+                - [428] AXImage expanded=false url="https://www.e90post.com/forums/titles/lieut.gif"
+              - [429] AXGroup expanded=false
+                - [430] AXLink expanded=false "aohus\'s Avatar" url="https://www.e90post.com/forums/member.php?u=80798"
+                  - [431] AXImage expanded=false "aohus\'s Avatar" url="https://www.e90post.com/forums/customavatars/avatar80798_3.gif"
+              - [432] AXGroup expanded=false help="Reputation Score"
+                - [433] AXStaticText expanded=false = "184"
+                - [434] AXGroup expanded=false
+                  - [435] AXStaticText expanded=false = "REP"
+              - [436] AXGroup expanded=false help="Post Count"
+                - [437] AXStaticText expanded=false = "376"
+                - [438] AXGroup expanded=false
+                  - [439] AXStaticText expanded=false = "POSTS"
+              - [440] AXStaticText expanded=false = "Drives: 2010 Monaco Blue 335i"
+              - [441] AXGroup expanded=false
+                - [442] AXStaticText expanded=false = "Join Date: Dec 2009"
+              - [443] AXGroup expanded=false
+                - [444] AXStaticText expanded=false = "Location: Northern California"
+              - [445] AXGroup expanded=false
+                - [446] AXStaticText expanded=false = "iTrader: ("
+                - [447] AXLink expanded=false "0" url="https://www.e90post.com/forums/itrader.php?u=80798"
+                  - [448] AXStaticText expanded=false = "0"
+                - [449] AXStaticText expanded=false = ")"
+            - [450] AXCell expanded=false
+              - [451] AXGroup expanded=false
+                - [452] AXLink expanded=false "https://www.e90post.com/forums/showthread.php?t=1154524" url="https://www.e90post.com/forums/showthread.php?t=1154524"
+                  - [453] AXStaticText expanded=false = "https://www.e90post.com/forums/showthread.php?t=1154524"
+                - [454] AXStaticText expanded=false = "I got 2021 premium maps working through the guide posted above. at first i was receiving an invalid fsc code but once i was able to retrieve the right one and used the fsc code generator things went smoothly. thank you community for the guide! i went from 2009 to 2021!!"
+              - [455] AXGroup subrole=AXFieldset expanded=false "Attached Images"
+                - [456] AXStaticText expanded=false = "Attached Images"
+                - [457] AXGroup expanded=false
+                  - [458] AXStaticText expanded=false = " "
+                  - [459] AXStaticText expanded=false = " "
+              - [460] AXStaticText expanded=false = "__________________"
+              - [461] AXGroup expanded=false
+                - [462] AXStaticText expanded=false = "2010 E92 Monaco Blue 335i / Gray Dakota Leather / Steptronic / Sport / Premium / Navi / L7 / 18\" Performance Wheels / HPFP fail @ 8400 miles (replaced with #933 pump) // MODS: Mishimoto OCC | VRSF CP + Turbosmart Dual Port BOV | RB PCV Valve // Maintenance: Walnut Blast @ 56k | Spark Plugs Replaced @ 56k | Addons: BN2000 Combox // Andream Carplay // Rear Camera // Spark Plugs (.022 gap) and Coils Replaced 73.1k"
+                - [463] AXStaticText expanded=false = "2019 G01 Carbon Black X3 M40i / Premium / Driver Assist / 21\" on Bridgestone Alienza RFT"
+          - [464] AXRow expanded=false
+            - [465] AXCell expanded=false
+            - [466] AXCell expanded=false
+              - [467] AXGroup expanded=false
+                - [468] AXStaticText expanded=false = "Appreciate"
+                - [469] AXStaticText expanded=false = "0"
+              - [470] AXLink expanded=false "QUOTE" help="Reply with Quote" url="https://www.e90post.com/forums/newreply.php?do=newreply&p=27880317"
+                - [471] AXStaticText expanded=false = "QUOTE"
+          - [472] AXColumn expanded=false
+          - [473] AXColumn expanded=false
+          - [474] AXGroup subrole=AXEmptyGroup expanded=false
+        - [475] AXTable expanded=false
+          - [476] AXRow expanded=false
+            - [477] AXCell expanded=false
+              - [478] AXStaticText expanded=false = "      "
+              - [479] AXStaticText expanded=false = "04-21-2022, 01:22 PM"
+            - [480] AXCell expanded=false
+              - [481] AXStaticText expanded=false = "  #"
+              - [482] AXLink expanded=false "336" url="https://www.e90post.com/forums/showpost.php?p=28823151&postcount=336"
+                - [483] AXStaticText expanded=false = "336"
+          - [484] AXRow expanded=false
+            - [485] AXCell expanded=false
+              - [486] AXGroup expanded=false
+                - [487] AXLink expanded=false "nn42day" url="https://www.e90post.com/forums/member.php?u=316808"
+                  - [488] AXStaticText expanded=false = "nn42day"
+              - [489] AXGroup expanded=false
+                - [490] AXStaticText expanded=false = "New Member"
+              - [491] AXGroup expanded=false
+                - [492] AXImage expanded=false "United Kingdom" url="https://www.e90post.com/forums/flags/United%20Kingdom.gif"
+              - [493] AXGroup expanded=false help="Reputation Score"
+                - [494] AXStaticText expanded=false = "1"
+                - [495] AXGroup expanded=false
+                  - [496] AXStaticText expanded=false = "REP"
+              - [497] AXGroup expanded=false help="Post Count"
+                - [498] AXStaticText expanded=false = "6"
+                - [499] AXGroup expanded=false
+                  - [500] AXStaticText expanded=false = "POSTS"
+              - [501] AXStaticText expanded=false = "Drives: BMW 320d LCI"
+              - [502] AXGroup expanded=false
+                - [503] AXStaticText expanded=false = "Join Date: Jul 2016"
+              - [504] AXGroup expanded=false
+                - [505] AXStaticText expanded=false = "Location: Manchester UK"
+              - [506] AXGroup expanded=false
+                - [507] AXStaticText expanded=false = "iTrader: ("
+                - [508] AXLink expanded=false "0" url="https://www.e90post.com/forums/itrader.php?u=316808"
+                  - [509] AXStaticText expanded=false = "0"
+                - [510] AXStaticText expanded=false = ")"
+            - [511] AXCell expanded=false
+              - [512] AXGroup expanded=false
+                - [513] AXStaticText expanded=false = "I have a quick message for Opjose, hope you dont me asking, but i was following the thread posted by portalseo on using a usb drive to generate the hex file, however I am not having much luck, in one of your replies you have asked asked a member \"Does your CIC show the check mark?\""
+                - [514] AXStaticText expanded=false = "Where would I find this?"
+                - [515] AXStaticText expanded=false = "for reference car is a 2009 E90 LCI build date: 2009-06-02 and I have S609 Navigation System Professional (wide screen)."
+                - [516] AXStaticText expanded=false = "current maps version is ECE 401143.2.10 - Europe WEST Premium 2015-2."
+                - [517] AXStaticText expanded=false = "Do i need to get CIC updated? if so any information on this would be much appreciated."
+                - [518] AXStaticText expanded=false = "I have used ISTA and have an OBD to USB cable but from reading the threads sounds like i need the one OBD adaptor to Ethernet."
+          - [519] AXRow expanded=false
+            - [520] AXCell expanded=false
+            - [521] AXCell expanded=false
+              - [522] AXGroup expanded=false
+                - [523] AXStaticText expanded=false = "Appreciate"
+                - [524] AXStaticText expanded=false = "0"
+              - [525] AXLink expanded=false "QUOTE" help="Reply with Quote" url="https://www.e90post.com/forums/newreply.php?do=newreply&p=28823151"
+                - [526] AXStaticText expanded=false = "QUOTE"
+          - [527] AXColumn expanded=false
+          - [528] AXColumn expanded=false
+          - [529] AXGroup subrole=AXEmptyGroup expanded=false
+        - [530] AXTable expanded=false
+          - [531] AXRow expanded=false
+            - [532] AXCell expanded=false
+              - [533] AXStaticText expanded=false = "      "
+              - [534] AXStaticText expanded=false = "04-25-2022, 02:12 PM"
+            - [535] AXCell expanded=false
+              - [536] AXStaticText expanded=false = "  #"
+              - [537] AXLink expanded=false "337" url="https://www.e90post.com/forums/showpost.php?p=28835541&postcount=337"
+                - [538] AXStaticText expanded=false = "337"
+          - [539] AXRow expanded=false
+            - [540] AXCell expanded=false
+              - [541] AXGroup expanded=false
+                - [542] AXLink expanded=false "opjose" url="https://www.e90post.com/forums/member.php?u=313096"
+                  - [543] AXStaticText expanded=false = "opjose"
+              - [544] AXGroup expanded=false
+                - [545] AXStaticText expanded=false = "Second Lieutenant"
+              - [546] AXGroup expanded=false
+                - [547] AXLink expanded=false "opjose\'s Avatar" url="https://www.e90post.com/forums/member.php?u=313096"
+                  - [548] AXImage expanded=false "opjose\'s Avatar" url="https://www.e90post.com/forums/customavatars/avatar313096_1.gif"
+              - [549] AXGroup expanded=false help="Reputation Score"
+                - [550] AXStaticText expanded=false = "259"
+                - [551] AXGroup expanded=false
+                  - [552] AXStaticText expanded=false = "REP"
+              - [553] AXGroup expanded=false help="Post Count"
+                - [554] AXStaticText expanded=false = "1,393"
+                - [555] AXGroup expanded=false
+                  - [556] AXStaticText expanded=false = "POSTS"
+              - [557] AXStaticText expanded=false = "Drives: 335xi"
+              - [558] AXGroup expanded=false
+                - [559] AXStaticText expanded=false = "Join Date: May 2016"
+              - [560] AXGroup expanded=false
+                - [561] AXStaticText expanded=false = "Location: Md"
+              - [562] AXGroup expanded=false
+                - [563] AXStaticText expanded=false = "iTrader: ("
+                - [564] AXLink expanded=false "0" url="https://www.e90post.com/forums/itrader.php?u=313096"
+                  - [565] AXStaticText expanded=false = "0"
+                - [566] AXStaticText expanded=false = ")"
+            - [567] AXCell expanded=false
+              - [568] AXGroup expanded=false
+                - [569] AXStaticText expanded=false = "Quote:"
+              - [570] AXGroup expanded=false
+                - [571] AXStaticText expanded=false = "Originally Posted by "
+                - [572] AXStaticText expanded=false = "nn42day"
+                - [573] AXLink expanded=false "View Post" url="https://www.e90post.com/forums/showthread.php?p=28823151#post28823151"
+                  - [574] AXImage expanded=false "View Post" url="https://www.e90post.com/forums/multisite-style/e90post/buttons/viewpost.gif"
+              - [575] AXGroup expanded=false
+                - [576] AXStaticText expanded=false = "I have a quick message for Opjose, hope you dont me asking, but i was following the thread posted by portalseo on using a usb drive to generate the hex file, however I am not having much luck, in one of your replies you have asked asked a member \"Does your CIC show the check mark?\""
+                - [577] AXStaticText expanded=false = "Where would I find this?"
+              - [578] AXStaticText expanded=false = "See: "
+              - [579] AXLink expanded=false "https://www.bimmerfest.com/attachmen...pg-jpg.486701/" url="https://www.bimmerfest.com/attachments/img_6924-jpg-jpg.486701/"
+                - [580] AXStaticText expanded=false = "https://www.bimmerfest.com/attachmen...pg-jpg.486701/"
+              - [581] AXStaticText expanded=false = "Lower left red check mark..."
+          - [582] AXRow expanded=false
+            - [583] AXCell expanded=false
+            - [584] AXCell expanded=false
+              - [585] AXGroup expanded=false
+                - [586] AXStaticText expanded=false = "Appreciate"
+                - [587] AXStaticText expanded=false = "0"
+              - [588] AXLink expanded=false "QUOTE" help="Reply with Quote" url="https://www.e90post.com/forums/newreply.php?do=newreply&p=28835541"
+                - [589] AXStaticText expanded=false = "QUOTE"
+          - [590] AXColumn expanded=false
+          - [591] AXColumn expanded=false
+          - [592] AXGroup subrole=AXEmptyGroup expanded=false
+        - [593] AXTable expanded=false
+          - [594] AXRow expanded=false
+            - [595] AXCell expanded=false
+              - [596] AXStaticText expanded=false = "      "
+              - [597] AXStaticText expanded=false = "02-10-2023, 01:15 AM"
+            - [598] AXCell expanded=false
+              - [599] AXStaticText expanded=false = "  #"
+              - [600] AXLink expanded=false "338" url="https://www.e90post.com/forums/showpost.php?p=29827875&postcount=338"
+                - [601] AXStaticText expanded=false = "338"
+          - [602] AXRow expanded=false
+            - [603] AXCell expanded=false
+              - [604] AXGroup expanded=false
+                - [605] AXLink expanded=false "nuwaus" url="https://www.e90post.com/forums/member.php?u=554056"
+                  - [606] AXStaticText expanded=false = "nuwaus"
+              - [607] AXGroup expanded=false
+                - [608] AXStaticText expanded=false = "Enlisted Member "
+                - [609] AXImage expanded=false url="https://www.e90post.com/forums/titles/enlisted.gif"
+              - [610] AXGroup expanded=false help="Reputation Score"
+                - [611] AXStaticText expanded=false = "16"
+                - [612] AXGroup expanded=false
+                  - [613] AXStaticText expanded=false = "REP"
+              - [614] AXGroup expanded=false help="Post Count"
+                - [615] AXStaticText expanded=false = "40"
+                - [616] AXGroup expanded=false
+                  - [617] AXStaticText expanded=false = "POSTS"
+              - [618] AXStaticText expanded=false = "Drives: BMW e90"
+              - [619] AXGroup expanded=false
+                - [620] AXStaticText expanded=false = "Join Date: Jan 2021"
+              - [621] AXGroup expanded=false
+                - [622] AXStaticText expanded=false = "Location: colombo"
+              - [623] AXGroup expanded=false
+                - [624] AXStaticText expanded=false = "iTrader: ("
+                - [625] AXLink expanded=false "0" url="https://www.e90post.com/forums/itrader.php?u=554056"
+                  - [626] AXStaticText expanded=false = "0"
+                - [627] AXStaticText expanded=false = ")"
+            - [628] AXCell expanded=false
+              - [629] AXGroup expanded=false
+                - [630] AXStaticText expanded=false = "Quote:"
+              - [631] AXGroup expanded=false
+                - [632] AXStaticText expanded=false = "Originally Posted by "
+                - [633] AXStaticText expanded=false = "vespa"
+                - [634] AXLink expanded=false "View Post" url="https://www.e90post.com/forums/showthread.php?p=18314028#post18314028"
+                  - [635] AXImage expanded=false "View Post" url="https://www.e90post.com/forums/multisite-style/e90post/buttons/viewpost.gif"
+              - [636] AXGroup expanded=false
+                - [637] AXStaticText expanded=false = "UPDATE:"
+                - [638] AXStaticText expanded=false = " A simple automated method has been developed by portalseo. Just put his program on a USB stick, plug it into the glovebox, and your 1b file will appear on the stick:"
+                - [639] AXLink expanded=false "http://www.e90post.com/forums/showthread.php?t=1461515" url="http://www.e90post.com/forums/showthread.php?t=1461515"
+                  - [640] AXStaticText expanded=false = "http://www.e90post.com/forums/showthread.php?t=1461515"
+                - [641] AXStaticText expanded=false = "Many thanks to Rotary Rasp and many others for developing these tools and techniques, I just combined several approaches to find a 12 step program. Here goes:"
+                - [642] AXStaticText expanded=false = "1. Get a ENET cable (yes, even though e9x doesn\'t normally use ENET). These typically end up costing about $5 by the time you pay for shipping and everything, but you can certainly save some money by making your own. Search eBay for \"bmw enet\", "
+                - [643] AXLink expanded=false "see this example" url="http://www.ebay.com/itm/For-BMW-ENET-Ethernet-to-OBD-2-Connector-E-SYS-ICOM-Coding-F-series-Car-Adapter-/271742771778"
+                  - [644] AXStaticText expanded=false = "see this example"
+                - [645] AXStaticText expanded=false = " for pre-made cables, or make your own with "
+                - [646] AXLink expanded=false "these instructions" url="http://www.bimmerfest.com/forums/showthread.php?t=625302"
+                  - [647] AXStaticText expanded=false = "these instructions"
+                - [648] AXStaticText expanded=false = "."
+                - [649] AXStaticText expanded=false = "2. Set your PC/Android/Mac ethernet port to IP: 203.0.113.98, subnet: 255.255.255.0, Gateway: 203.0.113.99, any DNS"
+                - [650] AXStaticText expanded=false = "3. Connect the cable and turn on the car (acc mode is fine)"
+                - [651] AXStaticText expanded=false = "4. In your web browser go to: "
+                - [652] AXLink expanded=false "ftp://203.0.113.99" url="ftp://203.0.113.99/"
+                  - [653] AXStaticText expanded=false = "ftp://203.0.113.99"
+                - [654] AXStaticText expanded=false = "5. It should prompt for a login, user name is \"root\", password is either \"Hm83stN)\" or \"cic0803\""
+                - [655] AXStaticText expanded=false = "6. Click the link to go up a directory a couple of times then browse to /HBpersistence/normal and download the file \"generalPersistencyData_DiagnosticSWTControlle r\""
+                - [656] AXStaticText expanded=false = "7. Disconnect from the car and get that file into Windows"
+                - [657] AXStaticText expanded=false = "8. Open the file in a hex editor like Hxd "
+                - [658] AXLink expanded=false "http://mh-nexus.de/downloads/HxDSetupEN.zip" url="http://mh-nexus.de/downloads/HxDSetupEN.zip"
+                  - [659] AXStaticText expanded=false = "http://mh-nexus.de/downloads/HxDSetupEN.zip"
+                - [660] AXStaticText expanded=false = "9. Press CTRL-F to search, change the search mode to \"Hex\" and then search for \"01 01 00 1B”. Note that the data just before this should read \"3F 01 00 00\", otherwise see 9a below."
+                - [661] AXStaticText expanded=false = "10. Highlight and delete everything prior to \"01 01 00 1B”"
+                - [662] AXStaticText expanded=false = "11. Go to line (offset) 130 and delete the last block and everything after. The data to be deleted should begin with \"3F 01\", otherwise see 11a below."
+                - [663] AXStaticText expanded=false = "12. Save the file as \"a.hex\", which should be exactly 319 bytes"
+                - [664] AXStaticText expanded=false = "Alternative options:"
+                - [665] AXStaticText expanded=false = "1a. Use a very particular "
+                - [666] AXLink expanded=false "USB-Ethernet adapter" url="https://www.amazon.co.uk/gp/product/B00CBD2X5E/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1"
+                  - [667] AXStaticText expanded=false = "USB-Ethernet adapter"
+                - [668] AXStaticText expanded=false = " per a thread on the other board titled \"showthread.php?11728-Get-1B-file-from-Exx-CIC-WITHOUT-ICOM\" In this case the address settings may be:"
+                - [669] AXStaticText expanded=false = "Static IP:160.48.199.98 Mask:198.51.100.128 Gateway/CIC IP:160.48.199.99"
+                - [670] AXStaticText expanded=false = "or: Static IP:198.51.100.1 Mask:255.255.0.0 Gateway/CIC IP:198.51.100.2"
+                - [671] AXStaticText expanded=false = "2a. Use "
+                - [672] AXLink expanded=false "tftp32" url="http://tftpd32.jounin.net/"
+                  - [673] AXStaticText expanded=false = "tftp32"
+                - [674] AXStaticText expanded=false = " to turn your computer into the host and force the CIC to the IP address of your choosing. Set your PC to a static IP address (e.g. 198.51.100.10/255.255.255.0) Launch TFTD32 and bind it to your wired adapter. Under the options tab, set the start address to 198.51.100.11 with at least 2 for the pool size. Reboot your CIC by pressing the VOLUME button for about 30 seconds. The CIC will now be accessible at the address you specified, 198.51.100.11 in this case. "
+                - [675] AXLink expanded=false "See post #200" url="http://www.e90post.com/forums/showpost.php?p=21544957&postcount=200"
+                  - [676] AXStaticText expanded=false = "See post #200"
+                - [677] AXStaticText expanded=false = " for more details."
+                - [678] AXStaticText expanded=false = "4a. Use tftp32, WinSCP, or similar to make the FTP connection. You can check the \"anonymous\" box to login without a password. In this case the file will be called \"data03\" and located at “/mnt/hbdebug/”"
+                - [679] AXStaticText expanded=false = "9a. Sometimes the 1b file is not 319 bytes. The data that you cut in step 10 should end with \"...01 3F 01 00 00\" where \"01 3F\" is big endian hex for 319. If you have something different you need to translate it and cut the file accordingly. Note that most online hex-decimal converters expect little endian so to translate 01 3F, enter 3F01."
+                - [680] AXStaticText expanded=false = "11a. Sometimes the download process inserts extra carriage returns (hex \"0D\") into the file and fsc.exe will give an error \"Version after create () = 0xD1\". It seems normal files have only one instance of \"0D\" near the end so try deleting any earlier instances until you get to 319 bytes. See more advanced detail in the bmw coding thread \"get 1b file from Exx CIC without ICOM\" starting at post #296."
+              - [681] AXStaticText expanded=false = "Hi guys,"
+              - [682] AXStaticText expanded=false = "Unfortunately, non of these methods worked for me."
+              - [683] AXStaticText expanded=false = "I\'m not sure if it\'s something wrong with my car or PC configuration."
+              - [684] AXStaticText expanded=false = "My car is E90 with CIC business navigation."
+              - [685] AXStaticText expanded=false = "Since my windows tablet does not have a physical ethernet port, I\'m using this adapter to connect the ENET cable to the tablet."
+              - [686] AXLink expanded=false "https://www.aliexpress.com/item/1005004088370544.html" url="https://www.aliexpress.com/item/1005004088370544.html"
+                - [687] AXStaticText expanded=false = "https://www.aliexpress.com/item/1005004088370544.html"
+              - [688] AXStaticText expanded=false = "However, it seems not connecting."
+              - [689] AXStaticText expanded=false = "Is there anyone who got succeed by using one of these adapters? if please, please guide me on how to."
+              - [690] AXStaticText expanded=false = "Resources I have for the task."
+              - [691] AXStaticText expanded=false = "ENET Cable"
+              - [692] AXStaticText expanded=false = "DCAN Cable"
+              - [693] AXStaticText expanded=false = "Ethernet to Type C adapter"
+              - [694] AXStaticText expanded=false = "Windows 11 laptop/tablet"
+              - [695] AXStaticText expanded=false = "MacBook Air"
+              - [696] AXStaticText expanded=false = "Thanks and best regards,"
+              - [697] AXStaticText expanded=false = "Nuwan"
+          - [698] AXRow expanded=false
+            - [699] AXCell expanded=false
+            - [700] AXCell expanded=false
+              - [701] AXGroup expanded=false
+                - [702] AXStaticText expanded=false = "Appreciate"
+                - [703] AXStaticText expanded=false = "0"
+              - [704] AXLink expanded=false "QUOTE" help="Reply with Quote" url="https://www.e90post.com/forums/newreply.php?do=newreply&p=29827875"
+                - [705] AXStaticText expanded=false = "QUOTE"
+          - [706] AXColumn expanded=false
+          - [707] AXColumn expanded=false
+          - [708] AXGroup subrole=AXEmptyGroup expanded=false
+        - [709] AXGroup expanded=false
+          - [710] AXLink expanded=false "Reply" url="https://www.e90post.com/forums/newreply.php?do=newreply&noquote=1&p=29827875"
+            - [711] AXImage expanded=false "Reply" url="https://www.e90post.com/forums/multisite-style/e90post/buttons/reply.gif"
+        - [712] AXGroup expanded=false
+          - [713] AXStaticText expanded=false = "Page 16 of 16"
+        - [714] AXGroup expanded=false
+          - [715] AXLink expanded=false "« First" help="First Page - Results 1 to 22 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524"
+            - [716] AXStaticText expanded=false = "«"
+            - [717] AXStaticText expanded=false = " First"
+        - [718] AXGroup expanded=false
+          - [719] AXLink expanded=false "<" help="Prev Page - Results 309 to 330 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=15"
+            - [720] AXStaticText expanded=false = "<"
+        - [721] AXGroup expanded=false
+          - [722] AXLink expanded=false "6" help="Show results 111 to 132 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=6"
+            - [723] AXStaticText expanded=false = "6"
+        - [724] AXGroup expanded=false
+          - [725] AXLink expanded=false "12" help="Show results 243 to 264 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=12"
+            - [726] AXStaticText expanded=false = "12"
+        - [727] AXGroup expanded=false
+          - [728] AXLink expanded=false "13" help="Show results 265 to 286 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=13"
+            - [729] AXStaticText expanded=false = "13"
+        - [730] AXGroup expanded=false
+          - [731] AXLink expanded=false "14" help="Show results 287 to 308 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=14"
+            - [732] AXStaticText expanded=false = "14"
+        - [733] AXGroup expanded=false
+          - [734] AXLink expanded=false "15" help="Show results 309 to 330 of 338" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=15"
+            - [735] AXStaticText expanded=false = "15"
+        - [736] AXGroup expanded=false
+          - [737] AXStaticText expanded=false = "16"
+        - [738] AXGroup subrole=AXEmptyGroup expanded=false
+        - [739] AXGroup expanded=false
+          - [740] AXStaticText expanded=false = "Bookmarks"
+        - [741] AXGroup subrole=AXApplicationGroup expanded=false
+          - [742] AXGroup expanded=false
+            - [743] AXLink expanded=false "Submit Thread to twitter" url="http://twitter.com/home?status=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524"
+              - [744] AXImage expanded=false "Submit Thread to twitter" url="https://www.e90post.com/forums/multisite-style/e90post/misc/bookmarksite_twitter.gif"
+            - [745] AXLink expanded=false "twitter" url="http://twitter.com/home?status=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524"
+              - [746] AXStaticText expanded=false = "twitter"
+          - [747] AXGroup expanded=false
+            - [748] AXLink expanded=false "Submit Thread to Facebook" url="http://www.facebook.com/share.php?u=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524"
+              - [749] AXImage expanded=false "Submit Thread to Facebook" url="https://www.e90post.com/forums/multisite-style/e90post/misc/bookmarksite_facebook.gif"
+            - [750] AXLink expanded=false "Facebook" url="http://www.facebook.com/share.php?u=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524"
+              - [751] AXStaticText expanded=false = "Facebook"
+          - [752] AXGroup expanded=false
+            - [753] AXLink expanded=false "Submit Thread to Digg" url="http://digg.com/submit?phrase=2&url=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524&title=Cheap+and+easy+1b+file+from+CIC"
+              - [754] AXImage expanded=false "Submit Thread to Digg" url="https://www.e90post.com/forums/multisite-style/e90post/misc/bookmarksite_digg.gif"
+            - [755] AXLink expanded=false "Digg" url="http://digg.com/submit?phrase=2&url=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524&title=Cheap+and+easy+1b+file+from+CIC"
+              - [756] AXStaticText expanded=false = "Digg"
+          - [757] AXGroup expanded=false
+            - [758] AXLink expanded=false "Submit Thread to Google" url="http://www.google.com/bookmarks/mark?op=edit&output=popup&bkmk=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524&title=Cheap+and+easy+1b+file+from+CIC"
+              - [759] AXImage expanded=false "Submit Thread to Google" url="https://www.e90post.com/forums/multisite-style/e90post/misc/bookmarksite_google.gif"
+            - [760] AXLink expanded=false "Google" url="http://www.google.com/bookmarks/mark?op=edit&output=popup&bkmk=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524&title=Cheap+and+easy+1b+file+from+CIC"
+              - [761] AXStaticText expanded=false = "Google"
+          - [762] AXGroup expanded=false
+            - [763] AXLink expanded=false "Submit Thread to StumbleUpon" url="http://www.stumbleupon.com/submit?url=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524&title=Cheap+and+easy+1b+file+from+CIC"
+              - [764] AXImage expanded=false "Submit Thread to StumbleUpon" url="https://www.e90post.com/forums/multisite-style/e90post/misc/bookmarksite_stumbleupon.gif"
+            - [765] AXLink expanded=false "StumbleUpon" url="http://www.stumbleupon.com/submit?url=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524&title=Cheap+and+easy+1b+file+from+CIC"
+              - [766] AXStaticText expanded=false = "StumbleUpon"
+          - [767] AXGroup expanded=false
+            - [768] AXLink expanded=false "Submit Thread to del.icio.us" url="http://del.icio.us/post?url=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524&title=Cheap+and+easy+1b+file+from+CIC"
+              - [769] AXImage expanded=false "Submit Thread to del.icio.us" url="https://www.e90post.com/forums/multisite-style/e90post/misc/bookmarksite_delicious.gif"
+            - [770] AXLink expanded=false "del.icio.us" url="http://del.icio.us/post?url=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524&title=Cheap+and+easy+1b+file+from+CIC"
+              - [771] AXStaticText expanded=false = "del.icio.us"
+          - [772] AXGroup expanded=false
+            - [773] AXLink expanded=false "Submit Thread to My Yahoo!" url="http://myweb2.search.yahoo.com/myresults/bookmarklet?t=Cheap+and+easy+1b+file+from+CIC&u=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524"
+              - [774] AXImage expanded=false "Submit Thread to My Yahoo!" url="https://www.e90post.com/forums/multisite-style/e90post/misc/bookmarksite_myyahoo.gif"
+            - [775] AXLink expanded=false "My Yahoo!" url="http://myweb2.search.yahoo.com/myresults/bookmarklet?t=Cheap+and+easy+1b+file+from+CIC&u=https%3A%2F%2Fwww.e90post.com%2Fforums%2Fshowthread.php%3Ft%3D1154524"
+              - [776] AXStaticText expanded=false = "My Yahoo!"
+        - [777] AXGroup expanded=false
+          - [778] AXStaticText expanded=false = "«"
+          - [779] AXLink expanded=false "Previous Thread" url="https://www.e90post.com/forums/showthread.php?t=1154524&goto=nextoldest"
+            - [780] AXStaticText expanded=false = "Previous Thread"
+          - [781] AXStaticText expanded=false = " | "
+          - [782] AXLink expanded=false "Next Thread" url="https://www.e90post.com/forums/showthread.php?t=1154524&goto=nextnewest"
+            - [783] AXStaticText expanded=false = "Next Thread"
+          - [784] AXStaticText expanded=false = "»"
+        - [785] AXTable expanded=false
+          - [786] AXRow expanded=false
+            - [787] AXCell expanded=false
+              - [788] AXLink expanded=false url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#top"
+              - [789] AXStaticText expanded=false = "Posting Rules"
+          - [790] AXRow expanded=false
+            - [791] AXCell expanded=false
+              - [792] AXGroup expanded=false
+                - [793] AXStaticText expanded=false = "You "
+                - [794] AXStaticText expanded=false = "may not"
+                - [795] AXStaticText expanded=false = " post new threads"
+              - [796] AXGroup expanded=false
+                - [797] AXStaticText expanded=false = "You "
+                - [798] AXStaticText expanded=false = "may not"
+                - [799] AXStaticText expanded=false = " post replies"
+              - [800] AXGroup expanded=false
+                - [801] AXStaticText expanded=false = "You "
+                - [802] AXStaticText expanded=false = "may not"
+                - [803] AXStaticText expanded=false = " post attachments"
+              - [804] AXGroup expanded=false
+                - [805] AXStaticText expanded=false = "You "
+                - [806] AXStaticText expanded=false = "may not"
+                - [807] AXStaticText expanded=false = " edit your posts"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [808] AXGroup expanded=false
+                - [809] AXLink expanded=false "BB code" url="https://www.e90post.com/forums/misc.php?do=bbcode"
+                  - [810] AXStaticText expanded=false = "BB code"
+                - [811] AXStaticText expanded=false = " is "
+                - [812] AXStaticText expanded=false = "On"
+              - [813] AXGroup expanded=false
+                - [814] AXLink expanded=false "Smilies" url="https://www.e90post.com/forums/misc.php?do=showsmilies"
+                  - [815] AXStaticText expanded=false = "Smilies"
+                - [816] AXStaticText expanded=false = " are "
+                - [817] AXStaticText expanded=false = "On"
+              - [818] AXGroup expanded=false
+                - [819] AXLink expanded=false "[IMG]" url="https://www.e90post.com/forums/misc.php?do=bbcode#imgcode"
+                  - [820] AXStaticText expanded=false = "[IMG]"
+                - [821] AXStaticText expanded=false = " code is "
+                - [822] AXStaticText expanded=false = "On"
+              - [823] AXGroup expanded=false
+                - [824] AXStaticText expanded=false = "HTML code is "
+                - [825] AXStaticText expanded=false = "Off"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [826] AXGroup expanded=false
+                - [827] AXLink expanded=false "Forum Rules" url="https://www.e90post.com/forums/misc.php?do=showrules"
+                  - [828] AXStaticText expanded=false = "Forum Rules"
+          - [829] AXColumn expanded=false
+          - [830] AXGroup expanded=false
+        - [831] AXGroup expanded=false
+          - [832] AXStaticText expanded=false = "All times are GMT -5. The time now is "
+          - [833] AXStaticText expanded=false = "08:31 AM"
+          - [834] AXStaticText expanded=false = "."
+        - [835] AXGroup subrole=AXLandmarkForm expanded=false
+          - [836] AXGroup expanded=false
+            - [837] AXLink expanded=false "Contact Us" url="https://www.e90post.com/forums/sendmessage.php"
+              - [838] AXStaticText expanded=false = "Contact Us"
+            - [839] AXStaticText expanded=false = " - "
+            - [840] AXLink expanded=false "BIMMERPOST - BMW Forums" url="http://www.bimmerpost.com/"
+              - [841] AXStaticText expanded=false = "BIMMERPOST - BMW Forums"
+            - [842] AXStaticText expanded=false = " - "
+            - [843] AXLink expanded=false "Top" url="https://www.e90post.com/forums/showthread.php?t=1154524&page=16#top"
+              - [844] AXStaticText expanded=false = "Top"
+          - [845] AXLink expanded=false "e90post" url="http://www.bimmerpost.com/"
+            - [846] AXImage expanded=false "e90post" url="https://www.e90post.com/forums/multisite-style/bplogo.png"
+          - [847] AXGroup expanded=false
+            - [848] AXStaticText expanded=false = "Powered by vBulletin® Version 3.8.11"
+            - [849] AXStaticText expanded=false = "Copyright ©2000 - 2026, vBulletin Solutions Inc."
+          - [850] AXGroup expanded=false
+            - [851] AXStaticText expanded=false = "1Addicts.com, BIMMERPOST.com, E90Post.com, F30Post.com, M3Post.com, ZPost.com, 5Post.com, 6Post.com, 7Post.com, XBimmers.com logo and trademark are properties of BIMMERPOST"
+          - [852] AXGroup expanded=false
+            - [853] AXLink expanded=false "Privacy Policy" url="http://www.bimmerpost.com/privacy.php"
+              - [854] AXStaticText expanded=false = "Privacy Policy"
+            - [855] AXStaticText expanded=false = " - "
+            - [856] AXLink expanded=false "Terms of Service / DMCA Policy" url="http://www.bimmerpost.com/tos.php"
+              - [857] AXStaticText expanded=false = "Terms of Service / DMCA Policy"
+            - [858] AXStaticText expanded=false = " - "
+            - [859] AXLink expanded=false "Personal Data Portal" url="https://www.e90post.com/forums/mydata.php"
+              - [860] AXStaticText expanded=false = "Personal Data Portal"
+      - [861] AXScrollBar expanded=false = "0"
+  - [862] AXToolbar
+    - [863] AXButton "Seitenleiste einblenden"
+    - [864] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [865] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [866] AXButton "AdGuard for Safari"
+    - [867] AXButton "Seitenmenü"
+    - [868] AXButton "Seite zur Leseliste hinzufügen"
+    - [869] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://www.e90post.com/forums/showthread.php?t=1154524&page=16" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [870] AXButton "Übersetzung verfügbar"
+    - [871] AXButton "Diese Seite neu laden"
+    - [872] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [873] AXButton "hinzufügen" help="Neuer Tab"
+    - [874] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [875] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [876] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [877] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [878] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [879] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [880] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [881] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [882] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [883] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [884] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [885] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [886] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [887] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [888] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [889] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [890] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [891] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [892] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [893] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [894] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [895] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [896] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [897] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [898] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [899] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [900] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [901] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [902] AXRadioButton subrole=AXTabButton valueWritable=false "Cheap and easy 1b file from CIC - Page 16" = "1" actions=["Tab schließen"]
+      - [903] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [904] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [905] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [906] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [907] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [908] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [909] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [910] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [911] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [912] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [913] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [914] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

@@ -1,0 +1,72 @@
+Skip to main content
+Reddit Chat
+Skip to main chat content
+Chats
+its-tonyy
+Yesterday
+its-tonyy: I sent you a message via WhatssApp
+mrblahhh
+Dec 20
+mrblahhh: I don\'t think there is a solution for entrynav yet
+moreply11
+Dec 20
+You: Hey, saw your comment in the r/CarHacking MINI thread — you had Ethernet on the Quadlock but SSH was off, and were looking for UART pins near the MP227EI. Did you ever find them or get console access? I\'m looking at an EntryNav1 unit and there\'s a lead that SSH might come up over USB Ethernet (DUB-E100/AX88772B) in the HU USB port. Just wondered if you got any further. Thanks!
+_Blikje_Cola_
+Dec 20
+You: Hey, saw your comment in the EntryNav1 thread saying you also had the SSH hash but no hardware to brute-force it. I\'m working on a 2018 F31 EntryNav1 too. Did you ever crack it, or find out whether it\'s for SSH or the UART login? There\'s a forum lead saying SSH may need a DUB-E100/AX88772B Ethernet adapter in the HU\'s USB port. Any luck with that? Thanks!
+Hefty-Elk-7435
+Jul 30
+Hefty-Elk-7435: No worries. I did and they were really good. They video\'d the test and even photo-blogged packing them up. It was very sweet.
+Why gets everything removed ???
+MOD
+Feb 8
+You: https://www.reddit.com/r/BambuLab/s/4zhUVozg24
+Why was this removed ??
+MOD
+Feb 8
+You: https://www.reddit.com/r/BambuLab/s/3rkOLr7kjq
+MartinNYHC
+Feb 8
+You: Hey I love your project. I commented my advice and I looked up a way to improve it even more. A headless orca slicer with predefined parameters (through the 3rd file) would make it a way more exclusive experience. The user could easily use more than just makerworld but also printables and so on. Problem is how to integrate it. Given the fact that the project is self hosted we need a local application to know all parameters for the printer . My idea or suggestion would be to use a headless orca slicer , that is controlled by command line and then send the print shop directly through your software to the printer. My question is would it be fine if I branch your project and contribute to it ? I’m no real developer but I can give him a try with Claude opus. I know AI code is pretty much shit but if it works I guess it works. Would you be fine with that?
+SandyBouattick
+Jan 11
+SandyBouattick: not yeah, someone ask quote, but not reply yet
+Barkbark69
+Jan 10
+You: Haha thanks a lot very rare that people on Reddit are so helpful😅. I know reputable factories are important , I think vsf (or similar named) ist one of the best. As far as I know at least. Tbh my 150€ aqua terra held up 3 years and looks like new . It has fallen some times so I guess the vsf watches should be pretty good. Thanks a lot for the information 🙏
+Eshan2703
+Nov 16, 2025
+You: hi sorry to bother you. I found that you solved a crack me. could you give me any advice on how to start ,it seems to not be so easy to get into cracking games. would be very helpful thanks.
+LinixGuy
+[join] I would like to join r/ZimaOS
+MOD
+Oct 4, 2025
+You: I want to ask for help with my issue , I set up tailsacle vpn with my server and in my phone app as well as in my online Tailscale portal it says both devices acre connected , but zima os portal or dashboard doesn’t open , only if I’m in my local WiFi , everything works To approve this user, visit the approved users page for r/ZimaOS(https://www.reddit.com/r/ZimaOS/about/contributors?user=MastodonParty9065) and choose "Add User". Approving this user gives them permission to post. You can change these community restrictions from the community settings(/r/ZimaOS/about/edit) page. To get more information about this user, visit the profile page of u/MastodonParty9065 or reply to this message to start a conversation.
+Archaedin
+Dec 31, 2024
+Archaedin: No problem! Let me know if you have any other questions or requests to come - and happy upcoming new years!
+Skip to chat navigation bar
+its-tonyy
+its-tonyy
+Redditor for 59d
+  ·  
+1 karma
+Dec 20
+MastodonParty9065
+3:38 PM
+Hey , I saw you also tried to reverse engineered the entry nav 1 head unit right ? I got on ein my bmw 3 series from 2018 and I need ssh and the hash or encrypted hash to get access. I use deepseek because it’s extremely cheap and since the new update so smart it can code the same as opus 5.5 and also has no real guardrails so it won’t complain. I can give you my findings if you want but I think yours are more valuable . Would you be willing to help me ?
+Thanks in advance
+😆
+Yesterday
+its-tonyy
+12:33 AM
+Hello, yes it would be very nice, can you give your number or instagram so i can call you and trade the info?
+im reverse engineered almost the hole system to find something that help to enable ssh but it is a little bit dificult
+MastodonParty9065
+12:49 AM
+Wow thanks a lot my number is [Telefonnummer redigiert]
+WhatsApp is good if you use that too, otherwise I have I message too and I think telegram but I never use it
+its-tonyy
+2:28 AM
+I sent you a message via WhatssApp
+Message

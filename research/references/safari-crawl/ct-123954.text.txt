@@ -1,0 +1,236 @@
+Home
+Member List
+Calendar
+Help
+Rules
+Advanced Search
+Hello There, Guest! 
+Login
+ — 
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to 
+[email-redacted]
+Threaded Mode
+ | 
+Linear Mode
+BMW Entrynav 1 dump files
+19-10-2026, 15:35 PM, 
+(This post was last modified: 19-10-2026, 15:36 PM by 
+sammy3502
+.)
+Post: 
+#1
+sammy3502
+Member
+Posts: 77
+Threads: 15
+Thanks Received: 
+26
+ in 4 posts
+Thanks Given: 41
+Joined: Dec 2015
+Reputation: 
+13
+BMW Entrynav 1 dump files
+Hi everyone
+Anyone have dump files for Entrynav 1 to repair the unit?
+It‘s the first generation. Not Entry Evo.
+19-10-2026, 20:28 PM,
+Post: 
+#2
+Airbus
+Member
+Posts: 246
+Threads: 47
+Thanks Received: 
+20
+ in 14 posts
+Thanks Given: 44
+Joined: Jan 2022
+Reputation: 
+3
+RE: BMW Entrynav 1 dump files
+much more interesting would be a way to open SSH 
+20-10-2026, 06:39 AM,
+Post: 
+#3
+Vias
+Member
+Posts: 59
+Threads: 1
+Thanks Received: 
+71
+ in 26 posts
+Thanks Given: 9
+Joined: Sep 2015
+Reputation: 
+18
+RE: BMW Entrynav 1 dump files
+If you don\'t have an OEM private key or don\'t want to public key 185558C-185560B with your own, you can also enable DebugMode directly through the NOR by modifying the first 4 bytes in copies:
+    DebugMode, Copy 1: 0x03EC0100–0x03EC0103
+    DebugMode, Copy 2: 0x03FC0100–0x03FC0103
+    Enabled state bytes: BD 4A C3 A6
+Important: After making the changes, you must recalculate the checksums for the corresponding blocks. The checksum fields are located at 0x03EC0008 and 0x03FC000
+21-10-2026, 03:12 AM,
+Post: 
+#4
+sammy3502
+Member
+Posts: 77
+Threads: 15
+Thanks Received: 
+26
+ in 4 posts
+Thanks Given: 41
+Joined: Dec 2015
+Reputation: 
+13
+RE: BMW Entrynav 1 dump files
+(20-10-2026, 06:39 AM)
+Vias Wrote: 
+If you don\'t have an OEM private key or don\'t want to public key 185558C-185560B with your own, you can also enable DebugMode directly through the NOR by modifying the first 4 bytes in copies:
+    DebugMode, Copy 1: 0x03EC0100–0x03EC0103
+    DebugMode, Copy 2: 0x03FC0100–0x03FC0103
+    Enabled state bytes: BD 4A C3 A6
+Important: After making the changes, you must recalculate the checksums for the corresponding blocks. The checksum fields are located at 0x03EC0008 and 0x03FC000
+I don‘t understand. What for is this???
+23-10-2026, 03:14 AM,
+Post: 
+#5
+Vias
+Member
+Posts: 59
+Threads: 1
+Thanks Received: 
+71
+ in 26 posts
+Thanks Given: 9
+Joined: Sep 2015
+Reputation: 
+18
+RE: BMW Entrynav 1 dump files
+Sorry, I thought we were talking about Enavevo, not EntryNav.
+I also need to take a look at the firmware to see if this is even possible.
+« 
+Next Oldest
+ | 
+Next Newest
+ »
+Possibly Related Threads…
+Thread
+Author
+Replies
+Views
+Last Post
+BMW MARS2 US to ECE coding problem
+mamut103
+8
+446
+2 hours ago
+Last Post
+: 
+Xeid51
+Native Android Auto for BMW CIC HU
+iCstyle
+40
+7,021
+5 hours ago
+Last Post
+: 
+masa52
+Request BMW Apple CarPlay Active bin file for EVO
+M4Racing
+212
+66,530
+Yesterday
+, 18:37 PM
+Last Post
+: 
+stecom90
+BMW G23 retrofit of LCI headlamps
+anstr
+3
+424
+Yesterday
+, 13:07 PM
+Last Post
+: 
+ahmadarifai
+BMW E70 E90 E84 E60 Mod_Programmer BIN & WinKFP OPA Pack
+flint77
+67
+9,732
+Yesterday
+, 11:55 AM
+Last Post
+: 
+APStuning
+bmw cic
+JaVlk
+4
+242
+Yesterday
+, 09:09 AM
+Last Post
+: 
+Snejk
+BMW i5тд lдциcнёя Modified Offline Version
+Bmwboss
+77
+11,395
+Yesterday
+, 06:55 AM
+Last Post
+: 
+hnamanh
+bmw 5ёяvїcё history by vin
+bmt_hr
+8,853
+1,272,517
+18-12-2026, 19:59 PM
+Last Post
+: 
+lexuuuu
+BMW BDC2
+ltujustas
+1
+224
+18-12-2026, 18:53 PM
+Last Post
+: 
+djdum
+BMW MD1/MG1 ISN Extractor from EEPROM Dump
+Czozen
+109
+27,950
+18-12-2026, 13:09 PM
+Last Post
+: 
+Daniel171
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump:
+Users browsing this thread:
+2 Guest(s)
+Return to Top
+Return to Content
+Contact Us
+PM = Private Message
+Email: 
+[email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By 
+MyBB
+, © 2026 
+MyBB Group
+.
+The Theme Modified By: 
+Mouad Amenchar (volavka)
+.
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk

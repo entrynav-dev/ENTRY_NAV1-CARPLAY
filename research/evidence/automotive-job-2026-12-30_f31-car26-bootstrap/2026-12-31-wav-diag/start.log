@@ -1,0 +1,44 @@
+DAEMON_PID=2591
+DAEMON_ALIVE=1
+-rw-r--r-- 1 root root 5 Dec 31 02:41 daemon.pid
+===LOG_HEAD===
+[entrynav_carplayd] mfi: hardware ACP open on /dev/i2c-0 (proto=2.0)
+swomx: GetHandle -> 0xdc010
+swomx: SendCommand cmd=0 p1=2 state=1
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: SendCommand cmd=0 p1=3 state=2
+swomx: helper started pid=2596 800x480
+[entrynav_carplayd] video: backend=1 ready (800x480)
+[entrynav_carplayd] audio: backend=2 started
+[entrynav_carplayd] airplay: airplay: generated persistent identity [UUID-REDACTED]
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:7000
+[entrynav_carplayd] rhmi: listening on /tmp/entrynav-rhmi.sock
+DbusIpcmodule: using system bus
+ENTRYNAV_CARPLAYD_READY port=7000
+[entrynav_carplayd] ready mode=usb port=7000 fps=30 kombi_target=REAL_HW
+[entrynav_carplayd] usb: Apple 0x05ac:0x12a8 sending 0x52 switch
+[entrynav_carplayd] usb: NCM ready on usb0 (ifindex=5)
+[entrynav_carplayd] airplay: airplay: rebound to 2001:db8::1
+[entrynav_carplayd] mdns: mdns: started on ifindex 5 port 5353
+[entrynav_carplayd] usbmux: usb_mux: version 2
+===SHIM_MAP===
+2ab7c000-2ab7d000 r--p 00000000 00:0e 33492      /tmp/carplay130-sw/libnvomx.so
+2ab7d000-2ab8c000 ---p 00001000 00:0e 33492      /tmp/carplay130-sw/libnvomx.so
+2ab8c000-2ab8f000 r-xp 00000000 00:0e 33492      /tmp/carplay130-sw/libnvomx.so
+===HELPERS===
+  PID=2596 COMM=h264sb
+
+=== STDERR ===

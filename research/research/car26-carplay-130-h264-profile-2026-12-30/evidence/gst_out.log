@@ -1,0 +1,47 @@
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+Setting pipeline to PAUSED ...
+Pipeline is PREROLLING ...
+/GstPipeline:pipeline0/GstCapsFilter:capsfilter0.GstPad:src: caps = video/x-h264, stream-format=(string)byte-stream, alignment=(string)au, width=(int)800, height=(int)480, framerate=(fraction)30/1
+/GstPipeline:pipeline0/GstOmxH264Dec:omxh264dec0.GstPad:sink: caps = video/x-h264, stream-format=(string)byte-stream, alignment=(string)au, width=(int)800, height=(int)480, framerate=(fraction)30/1
+/GstPipeline:pipeline0/GstOmxH264Dec:omxh264dec0.GstPad:sink: caps = video/x-h264, stream-format=(string)byte-stream, alignment=(string)au, width=(int)800, height=(int)480, framerate=(fraction)30/1
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+BeginSequence 800x480
+pnvsi->nDecodeBuffers = 5 
+Display Resolution : (800x480) 
+Display Aspect Ratio : (800x480) 
+cbBeginSequence@431: SurfaceLayout = 2
+pStreamInfo->NumOfSurfaces = 9, MaxDPB = 24, InteraceStream = 0, InterlaceEnabled = 0 
+Allocating new output: 800x480 (x 11)
+NVMMLITE_TVMR: EOS detected
+TVMR: Processing of EOS 
+TVMR: Sending Stream End Event 
+TVMR: Processing of EOS Done
+/GstPipeline:pipeline0/GstOmxH264Dec:omxh264dec0.GstPad:src: caps = video/x-raw-yuv, width=(int)800, height=(int)480, format=(fourcc)I420, framerate=(fraction)30/1, pixel-aspect-ratio=(fraction)1/1
+/GstPipeline:pipeline0/GstCapsFilter:capsfilter1.GstPad:src: caps = video/x-raw-yuv, width=(int)800, height=(int)480, format=(fourcc)I420, framerate=(fraction)30/1, pixel-aspect-ratio=(fraction)1/1
+/GstPipeline:pipeline0/GstCapsFilter:capsfilter1.GstPad:sink: caps = video/x-raw-yuv, width=(int)800, height=(int)480, format=(fourcc)I420, framerate=(fraction)30/1, pixel-aspect-ratio=(fraction)1/1
+/GstPipeline:pipeline0/GstFileSink:filesink0.GstPad:sink: caps = video/x-raw-yuv, width=(int)800, height=(int)480, format=(fourcc)I420, framerate=(fraction)30/1, pixel-aspect-ratio=(fraction)1/1
+Pipeline is PREROLLED ...
+Setting pipeline to PLAYING ...
+New clock: GstSystemClock
+Got EOS from element "pipeline0".
+Execution ended after 4006000 ns.
+Setting pipeline to PAUSED ...
+Setting pipeline to READY ...
+/GstPipeline:pipeline0/GstFileSink:filesink0.GstPad:sink: caps = NULL
+/GstPipeline:pipeline0/GstCapsFilter:capsfilter1.GstPad:src: caps = NULL
+/GstPipeline:pipeline0/GstCapsFilter:capsfilter1.GstPad:sink: caps = NULL
+/GstPipeline:pipeline0/GstOmxH264Dec:omxh264dec0.GstPad:src: caps = NULL
+/GstPipeline:pipeline0/GstOmxH264Dec:omxh264dec0.GstPad:sink: caps = NULL
+NvMMDecTVMRDestroyParser Begin 
+--------- Closing TVMR Frame Delivery Thread -------------
+------- NvAvpClose -------
+NvMMDecTVMRDestroyParser Done 
+NvMMLiteTVMRDecPrivateClose Done 
+/GstPipeline:pipeline0/GstCapsFilter:capsfilter0.GstPad:src: caps = NULL
+Setting pipeline to NULL ...
+Freeing pipeline ...

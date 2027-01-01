@@ -1,0 +1,66 @@
+Zu den Hauptinhalten springen
+Hilfe zur Barrierefreiheit
+"DUB-E100" "EntryNav"
+KI‑Modus
+Alle
+Bilder
+Videos
+Kurze Videos
+News
+Web
+Suchergebnisse
+Web results
+OrangeTool for BMW HU - Printable Version
+CarTechnoloGY
+https://cartechnology.co.uk › prin...
+·
+Diese Seite übersetzen
+16.10.2025
+ — 
+EntryNav
+ doesn\'t work over Enet cable, it wants USB<->Ethernet (
+DUB-E100
+, for example) for SSH. RE: OrangeTool for BMW HU - pRoxxxDD - 21-10 ...
+Übersicht mit KI
+Der 
+D-Link DUB-E100
+ (
+[Beginn der Markierung]
+USB-zu-Ethernet-Adapter
+[Ende der Markierung]
+) wird bei BMW 
+EntryNav-Headunits
+ (HU_ENTRYNAV) verwendet, um eine 
+direkte SSH- oder Telnet-Netzwerkverbindung
+ über den USB-Anschluss des Fahrzeugs aufzubauen.
+Warum dieser Adapter benötigt wird
+Kein Ethernet über OBD/ENET.
+ Im Gegensatz zu größeren Headunits (wie NBT oder NBT Evo) unterstützt das EntryNav-System keinen direkten SSH-Zugriff über ein normales ENET-Kabel an der OBD-Buchse.
+Treiber-Kompatibilität.
+ Das Betriebssystem der BMW Headunit (QNX) verfügt ab Werk über integrierte Treiber für den spezifischen Chipsatz (ASIX AX88772) des D-Link DUB-E100.
+Web results
+Mib1, mib2 audi, Skoda, vw and Porsche firmwares | ADS Forum
+automotivediagsolutions.com
+https://www.automotivediagsolutions.com › ...
+·
+Diese Seite übersetzen
+... 
+EntryNav
+ Navigation Map Update --- S&amp;V Edit 1.1.38 ... I can help to make single unit via TeamViewer you need only d-link 
+dub-e100
+ or rs232 adapter.
+Hinweise zu gefilterten Ergebnissen
+Damit du nur die relevantesten Ergebnisse erhältst, wurden einige Einträge ausgelassen, die den 2 angezeigten Treffern sehr ähnlich sind.
+Du kannst bei Bedarf die 
+Suche unter Einbeziehung der übersprungenen Ergebnisse wiederholen
+.
+Fußzeilenlinks
+Ergebnisse sind personalisiert
+-
+Ohne Personalisierung ausprobieren
+Deutschland
+ - 
+Hilfe
+Über Google
+Datenschutzerklärung
+Nutzungsbedingungen

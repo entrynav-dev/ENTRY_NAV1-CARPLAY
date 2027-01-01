@@ -1,0 +1,114 @@
+Set name for thread 0x2aea0460 to 'jack'
+Set name for thread 0x2af20460 to 'jack'
+Jack: JackClient::SetupDriverSync driver sem in flush mode
+Jack: JackPosixSemaphore::Connect name = jack_sem.default_lsp
+Jack: JackPosixSemaphore::Connect: jack_sem.default_lsp sem_getvalue=0
+Jack: Clock source : system clock via clock_gettime
+Jack: JackLibClient::Open name = lsp refnum = 10
+system:capture_1
+system:capture_2
+system:capture_3
+system:capture_4
+system:capture_5
+system:capture_6
+system:capture_7
+system:capture_8
+system:playback_1
+system:playback_2
+system:playback_3
+system:playback_4
+system:playback_5
+system:playback_6
+system:playback_7
+system:playback_8
+alsa-jack.J_a4aP.6423.0:out_000
+alsa-jack.J_a4aP.6423.0:out_001
+alsa-jack.J_a4a_mixP.6423.1:out_000
+alsa-jack.J_a4a_mixP.6423.1:out_001
+alsa-jack.J_micC.6423.2:in_000
+alsa-jack.J_micC.6423.2:in_001
+Jack: jack_client_close
+Jack: JackClient::Close ref = 10
+Jack: JackClient::Deactivate
+Jack: JackSocketClientChannel::Stop
+Jack: JackPosixThread::Kill
+Jack: JackClientSocket::Close
+Jack: JackClientSocket::Close
+Jack: JackPosixSemaphore::Disconnect name = jack_sem.default_lsp
+Jack: JackLibClient::~JackLibClient
+Jack: JackShmReadWritePtr1::~JackShmReadWritePtr1 6
+Jack: Succeeded in unlocking 384 byte memory area
+Jack: JackLibGlobals Destroy 12028
+Jack: ~JackLibGlobals
+Jack: JackPosixSemaphore::Disconnect name = jack_sem.default_system
+Jack: JackPosixSemaphore::Disconnect name = jack_sem.default_freewheel
+Jack: JackPosixSemaphore::Disconnect name = jack_sem.default_AudioRoutingManager
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect name = jack_sem.default_alsa-jack.J_a4aP.6423.0
+Jack: JackPosixSemaphore::Disconnect name = jack_sem.default_alsa-jack.J_a4a_mixP.6423.1
+Jack: JackPosixSemaphore::Disconnect name = jack_sem.default_alsa-jack.J_micC.6423.2
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore jack_sem.default_lsp
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: JackPosixSemaphore::Disconnect: attempt to close empty semaphore 
+Jack: no message buffer overruns
+Jack: ThreadHandler: exit
+Jack: JackPosixThread::Stop
+Jack: JackShmReadWritePtr::~JackShmReadWritePtr 1
+Jack: Succeeded in unlocking 1064 byte memory area
+Jack: JackShmReadWritePtr::~JackShmReadWritePtr 0
+Jack: Succeeded in unlocking 3890336 byte memory area
+Jack: jack_client_close res = 0

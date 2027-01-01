@@ -1,0 +1,12 @@
+BEFORE_UPTIME=136.68
+HMI=active
+X default depth=24 root=0x66
+XCreateSimpleWindow -> 0xe00001
+eglGetDisplay -> 0x1
+eglInitialize -> 1 (1.4) err=0x3000
+Illegal instruction (core dumped)
+EGL_RC=132
+AFTER_UPTIME=137.01
+HMI=active
+CECONN=active
+CLEANED

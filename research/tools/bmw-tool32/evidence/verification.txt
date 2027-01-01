@@ -1,0 +1,28 @@
+Tool32 workspace verification - 2026-12-28 17:14 CET
+Host: macOS 15.7.3 arm64, Parallels Desktop 20.4.1
+VM: "Windows 11", running, user $USER, session 1 (console)
+
+Workspace bundle: $WORKSPACE/tools/bmw-tool32
+VM-visible path: \\Mac\Home\Documents\deepseek-harness\default-workspace\tools\bmw-tool32
+
+SHA-256:
+c1f7db786c5c2df16a17749fdd61756f68f30258a617bd3826f7b9f7cd7ccc3f  Tool32.exe (also VM C:\EDIABAS\BIN\Tool32.exe)
+8d8cba189b973f0dee8c8b906e1aa86ec376d5152527c4f5895547937fec63fb  SGBD/entrynav.prg (also VM C:\EDIABAS\ECU\entrynav.prg)
+27cb98b35bdc2641c802522225c490b9e951e94c3b224a961803ba96be0f7ac1  config/EDIABAS.INI
+b7f517681a2856e5684ca85ec65405e2fbc6b0b46fa26f3c1d1af09bc7bc2065  config/TOOL32.ini
+ded7c627f1c032f8553df5bcedde9b5436462a7f02b6b118bc9cd4786eaf9e19  config/obd.ini
+
+Live check after launch:
+- Process: Tool32, SessionId 1, Responding True
+- MainWindowTitle: Toolset_32
+- Path: \\Mac\Home\Documents\deepseek-harness\default-workspace\tools\bmw-tool32\Tool32.exe
+- Version shown in UI: EDIABAS ToolSet 32 4.0.3, BMW AG
+
+Workspace EDIABAS.INI overrides:
+EcuPath        = Z:\Documents\deepseek-harness\default-workspace\tools\bmw-tool32\SGBD
+SimulationPath = Z:\Documents\deepseek-harness\default-workspace\tools\bmw-tool32\SIM
+TracePath      = Z:\Documents\deepseek-harness\default-workspace\tools\bmw-tool32\evidence\trace
+
+Not yet verified:
+- GUI loading of entrynav SGBD via File menu (command-line argument did not load it).
+- EDIABAS ENET/HSFZ connection to the car; current Interface=STD:OBD.

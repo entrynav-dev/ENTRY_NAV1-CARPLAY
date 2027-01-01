@@ -1,0 +1,88 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1678 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4256 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts
+    /workspace/carplay-f31-entrynav/research/f028-crypto/scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /btld_va.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: LinearDump.java '0xC9A00' '40'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /workspace/carplay-f31-entrynav/research/f028-crypto/scripts/LinearDump.java (HeadlessAnalyzer)  
+INFO  LinearDump.java> LIN: 000c9a00  se_stb r31,0x0(r29) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a02  se_li r27,0x1 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a04  se_b 0x000c9a32 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a06  se_li r7,0x0 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a08  se_stb r7,0x0(r29) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a0a  se_lbz r6,0x5(r28) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a0c  se_cmpi r6,0x0 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a0e  se_ble cr0,0x000c9a30 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a10  se_li r31,0x0 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a12  se_li r27,0x0 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a14  se_lwz r7,0x8(r26) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a16  e_rlwinm r6,r31,0x0,0x18,0x1f (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a1a  se_add r7,r6 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a1c  se_stb r27,0x1(r7) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a1e  e_addi r30,r31,0x1 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a22  se_addi r31,0x1 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a24  se_lbz r7,0x5(r28) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a26  e_rlwinm r6,r30,0x0,0x18,0x1f (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a2a  se_cmp r6,r7 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a2c  se_blt cr0,0x000c9a14 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a2e  se_stb r30,0x0(r29) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a30  se_li r27,0x0 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a32  se_stb r27,0x0(r29) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a34  se_lwz r7,0x0(r26) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a36  se_lwz r6,0x8(r26) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a38  se_lbz r7,0x0(r7) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a3a  se_stb r7,0x0(r6) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a3c  se_lbz r7,0x5(r28) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a3e  se_addi r7,0x1 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a40  se_sth r7,0xc(r26) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a42  se_mr r3,r26 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a44  e_bl 0x000c8a4c (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a48  se_b 0x000c9afa (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a4a  se_lbz r3,0x1(r29) (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a4c  se_slwi r3,0x3 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a4e  add r31,r3,r27 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a52  lbzx r3,r3,r27 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a56  subf r6,r3,r28 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a5a  se_cmpi r6,0x1 (GhidraScript)  
+INFO  LinearDump.java> LIN: 000c9a5c  se_bne cr0,0x000c9aee (GhidraScript)  
+INFO  REPORT: Discarding changes to the following read-only file: /btld_va.bin (HeadlessAnalyzer)  

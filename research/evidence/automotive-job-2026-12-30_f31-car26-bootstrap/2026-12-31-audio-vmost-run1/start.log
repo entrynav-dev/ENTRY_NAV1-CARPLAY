@@ -1,0 +1,38 @@
+DAEMON_PID=2192
+DAEMON_ALIVE=0
+-rw-r--r-- 1 root root 5 Dec 31 02:08 daemon.pid
+===LOG_HEAD===
+[entrynav_carplayd] mfi: hardware ACP open on /dev/i2c-0 (proto=2.0)
+swomx: GetHandle -> 0xdc060
+swomx: SendCommand cmd=0 p1=2 state=1
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: SendCommand cmd=0 p1=3 state=2
+swomx: helper started pid=2197 800x480
+[entrynav_carplayd] video: backend=1 ready (800x480)
+DbusIpcmodule: using system bus
+Set name for thread 0x2d589470 to 'jack'
+Set name for thread 0x2df2d470 to 'jack'
+Jack: JackClient::SetupDriverSync driver sem in flush mode
+Jack: JackPosixSemaphore::Connect name = jack_sem.default_alsa-jack.J_a4aP.2192.0
+Jack: JackPosixSemaphore::Connect: jack_sem.default_alsa-jack.J_a4aP.2192.0 sem_getvalue=0
+Jack: Clock source : system clock via clock_gettime
+Jack: JackLibClient::Open name = alsa-jack.J_a4aP.2192.0 refnum = 22
+Jack: JackClient::PortRegister ref = 22 name = alsa-jack.J_a4aP.2192.0:out_000 type = 16 bit signed integer mono audio port_index = 17
+Jack: JackClient::PortRegister ref = 22 name = alsa-jack.J_a4aP.2192.0:out_001 type = 16 bit signed integer mono audio port_index = 18
+[entrynav_carplayd] audio: backend=3 started
+[entrynav_carplayd] vmost: backend=1 started
+
+=== STDERR ===

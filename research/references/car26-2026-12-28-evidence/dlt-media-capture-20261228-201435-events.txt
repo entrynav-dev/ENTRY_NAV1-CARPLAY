@@ -1,0 +1,50 @@
+raw_capture: dlt-media-capture-20261228-201435.raw.gz
+raw_bytes: 16483910
+frames_scanned: 166577
+keyword_counts:
+  playTrack: 2 (frames containing term)
+  onPadAdded: 3 (frames containing term)
+  new pad: 1 (frames containing term)
+  video pad: 1 (frames containing term)
+  setSourceFile: 1 (frames containing term)
+  createPipeline: 2 (frames containing term)
+  buildCurrentPlayingDirectoryPath: 1 (frames containing term)
+  PC_SetCurrentTrack: 4 (frames containing term)
+  PC_Play: 2 (frames containing term)
+  GST error: 4 (frames containing term)
+  GST_STREAM_ERROR: 2 (frames containing term)
+  not-linked: 2 (frames containing term)
+  Could not decode: 1 (frames containing term)
+  MMStatusError: 4 (frames containing term)
+  ExtractAlbumCover: 3 (frames containing term)
+  CreateNewUser: 0 (frames containing term)
+  FLIC_CAR26: 0 (frames containing term)
+  flic_stock: 0 (frames containing term)
+normal_media_path_logs: 1
+armed_command_literal_logs: 0
+
+=== decisive frames (stream offset | text) ===
+   7126892 |  8 [tid=628 I: createPipeline @ 734] device = 'dev_es_usb'
+   7127677 |  D [tid=628 I: createPipeline @ 758] MTP pipeline. source name:msd_src
+   7133121 |  = [tid=628 I: playTrack @ 2496] trackPosition = 0, fromEnd = 0
+   7133301 |  W [tid=628 I: pushCommand @ 622] PC_SetCurrentTrack, 0 queued, m_runningCommand = (none)
+   7133416 |  _ [tid=628 I: playTrack @ 2577] m_currentPlayingObjectID is trk:4b87d39a4d97e86ca76370360d519f51
+   7133539 |  v [tid=628 I: buildCurrentPlayingDirectoryPath @ 2815] Build Current playing directory path from /media/284E-634B/p.mp4
+   7133738 |  X [tid=628 I: pushCommand @ 622] PC_Play, 0 queued, m_runningCommand = PC_SetCurrentTrack
+   7135685 |  5 [tid=628 I: start @ 47] PC_SetCurrentTrack starting
+   7142418 |  D [tid=628 I: setSourceFile @ 599] file path = /media/284E-634B/p.mp4
+   7157131 |  b [tid=628 I: ExtractAlbumCoverAsync @ 394] media path: /media/284E-634B/p.mp4 width 300 height 300
+   7157257 |  @ [tid=2055 I: onPadAdded @ 1290] new pad 'src0' from msd_decoder
+   7157455 |  A [tid=2055 I: onPadAdded @ 1297] caps struct 0: video/x-raw-rgb
+   7157682 |  D [tid=2055 I: onPadAdded @ 1322] video pad 'video/x-raw-rgb' ignored
+   7161985 |  b [tid=1661 I: ExtractAlbumCoverSync @ 582] media path: /media/284E-634B/p.mp4 width 300 height 300
+   7162111 |  W [tid=1661 I: ExtractAlbumCoverSync @ 922] Extract cover art for:/media/284E-634B/p.mp4
+   7164874 |  � [tid=628 E: parseError @ 1100] GST error from msd_src: 'Internal data flow error.' (debug info: gstbasesrc.c(2627): gst_base_src_loop (): /GstPipeline:pipeline/GstFileSrc:msd_src: streaming task paused, reason not-linked (-1))
+   7165129 |  ` [tid=628 E: parseError @ 1104] GST error message: GStreamer encountered a general stream error.
+   7165895 |  j [tid=628 I: finish @ 77] PC_SetCurrentTrack failed, error -1 (GST stream error: GST_STREAM_ERROR_FAILED)
+   7166029 |  f [tid=628 E: setError @ 1141] errorCode = -1, errorDetails = GST stream error: GST_STREAM_ERROR_FAILED
+   7168941 |  I [tid=628 I: setPlayState @ 857] old = MMStatusReady, new = MMStatusError
+   7169042 |  H [tid=628 W: scheduleCommand @ 648] PC_Play ignored due to MMStatusError
+   7169725 |  g [tid=628 I: publishPlayState @ 1056] m_publishedPlayState = MMStatusUnknown, playState = MMStatusError
+   7169856 |  8 [tid=628 I: MMOnNewStatus @ 880] status = MMStatusError
+   7170059 |  ? [tid=628 E: MMOnNewStatus @ 932] Could not decode media source

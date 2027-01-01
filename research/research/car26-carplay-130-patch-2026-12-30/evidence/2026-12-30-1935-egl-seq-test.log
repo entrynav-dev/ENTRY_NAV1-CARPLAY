@@ -1,0 +1,20 @@
+BEFORE_UPTIME=153.56
+HMI=active
+X default depth=24 root=0x66
+XCreateSimpleWindow -> 0xe00001
+eglGetDisplay -> 0x1
+eglInitialize -> 1 (1.4) err=0x3000
+eglChooseConfig -> 1 n=1 err=0x3000
+config native visual=0x21 depth=0
+eglCreateContext -> 0xe60ba253 err=0x3000
+eglCreateWindowSurface(simple window) -> 0x9b9b21ef err=0x3000
+XCreateWindow(config visual) -> 0xe00004 depth=24
+eglCreateWindowSurface(config visual window) -> 0x7d5d00cd err=0x3000
+eglMakeCurrent -> 1 err=0x3000
+GL_VERSION=OpenGL ES 2.0 NVIDIA 15.13.04-3527320
+done
+EGL_RC=0
+AFTER_UPTIME=153.69
+HMI=active
+CECONN=active
+CLEANED

@@ -1,0 +1,165 @@
+Skip to main content
+Hacking 2016 F56 MINI Head Unit : r/CarHacking
+Search in ⁨r/CarHacking⁩
+Advertise on Reddit
+Create
+Create post
+Open inbox
+6
+Skip to Navigation
+Skip to Right Sidebar
+Go to CarHacking
+r/CarHacking
+2mo ago
+u/alfiestutoring
+Hacking 2016 F56 MINI Head Unit
+Community
+Hey guys,
+I\'m looking to see if its possible to hack the stock head unit on a 2016 F56 MINI to write my own custom infotainment software (GUI, apps etc.).
+I\'ve considered a few options. Building a custom interface was one option with a raspberry PI that interfaces the LVDS screen, but it would be too expensive and probably over complicated, it would probably be cheaper and easier to buy an Android interface and mod that instead.
+I looked into the PSDZData and pretty sure its running Linux/X Server, so this could be used for scripting, rendering to the screen etc. Claude has had a look at the files and found two methods to the shell, both by attaching a UART/USB-TTL adapter to the stock board.
+U-Boot init=/bin/sh, no password needed, but would only work if the bootloader is interruptible. I doubt it is interruptible as everything is very locked down (assuming that bootdelay=0), but I may be wrong.
+Serial login - COM Port 57600 baud. However, password is needed to enter the shell. Claude found the hash. Tried cracking with hashcat with digits/lowercase however both of these exhausted. I can\'t find the password anywhere online. It looks like if I have the password, that\'s the last thing needed to get shell access.
+I have the password hash, I just need to decrypt.
+Any help on this appreciated :)
+1
+Join the conversation
+Comments Section
+moreply11
+2mo ago
+Hi only made an account to write you. The unit runs a special version of Linux simmilar to BMW CIC and Champ2 / CIC Mid unit. There is also Ethernet available via the Quadlock but SSH is not active. I am also into getting Access to that unit. Since the Entry units are the last unsolved mystery of BMW Headunits. Did you find UART on the Quadlock? I am only finding the RIN Pin of the MP227EI RS232 Chip. Or did you solder directly to the Chip? Maybe you want to share some knowledge.
+alfiestutoring
+OP
+2mo ago
+hey! we managed to crack the shell password from the Psdzdata but also struggling to get SSH. Currently trying to get access via Ethernet and E-Sys but haven’t been to do it so far. We were going to try UART next if we couldn’t find an Ethernet route. Just need to find a way to open up port 22 on Ethernet.
+Alfa147x
+2mo ago
+Is that a BIS headunit? When I was tinkering with a nbt evo for 2016 bmw retrofit. I found that it ran QNX 6.5.0
+alfiestutoring
+OP
+2mo ago
+Edited 
+2mo ago
+Ah it might be, I haven\'t had chance to take the unit out and look yet. I know its called \'Visual Boost\' and the images seem to match BIS on google. Mine doesn\'t have navigation but online it seems to also be called EntryNav, which I did think was weird. I\'ll look into that
+Edit: I looked into the firmware for the software version of my head unit and it references "EntryNav" and it definitely seems to run Linux with NVIDIA Tegra 2
+alfiestutoring
+OP
+2mo ago
+Update: Got shell root password
+its-tonyy
+2mo ago
+Hello bro, can I talk to you via dm? I want to do the same thing for my bmw f30 with entrynav
+_Blikje_Cola_
+2mo ago
+Hey 
+u/alfiestutoring
+ I am working on exactly this for my bmw.
+I also got the ssh hash but am stuck as i do not have the hardware to brute force it.
+Could you please send me an dm on how you got the ssh password? Hopefully you can atleast point me in the right direction.
+And hopefully we can help eachother in the future with this project!
+Community Info Section
+r/CarHacking
+Car Hacking: Hacks on CAN, OBD2, UDS, J1939, ECU, TCU,...
+Car Hacking - The ECU and protocols like CANbus have become the heart and brain of most modern cars, but it has also become a locked down black box. This is a place for people interested in taking back control of the car they bought. New age hot rodders, ECOmodders, Security researchers, the curious, the paranoid, and the tinkerers are all welcome. We encourage the use of open source solutions and tools like arduino and rasberry pi.
+Created Feb 25, 2015
+Public
+25K
+Weekly visitors
+402
+Weekly contributions
+USER FLAIR
+R/CARHACKING RULES
+1
+Allowed posts
+2
+Reposting limitations
+3
+No fear mongering
+4
+Be civil
+5
+Be Smart
+MODERATORS
+Message Mods
+u/ScuderiaMacchina
+u/CANBUSHOBO
+Security Researcher
+View all moderators
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Impressum
+Reddit, Inc. © 2026. All rights reserved.
+Home
+Popular
+News
+Explore
+GAMES ON REDDIT
+Hexa Stack
+Winter Magic Event
+137K
+ monthly players
+Auto Forge
+Death by AI
+Romantish
+Discover More
+CUSTOM FEEDS
+RECENT
+r/F30
+r/opencode
+r/ClaudeWorkflows
+r/selfhosted
+r/Piracy
+COMMUNITIES
+Manage Communities
+r/AirReps
+r/announcements
+r/ArchaedinsWatchBox
+r/BambuLab
+r/buildapc
+r/CarHacking
+r/ChinaTime
+r/CoutureReps
+r/DecorReps
+r/DeepSeek
+r/DeepSeekHarness
+r/DesignerReps
+r/FashionReps
+r/fpv
+r/fragranceclones
+r/Kennzeichensammler
+r/lepin
+r/LocalLLaMA
+r/meshtastic
+r/Piracy
+r/PiratedGames
+r/QualityReps
+r/RepTime
+r/RLREPS
+r/SeikoMods
+r/selfhosted
+r/sideloaded
+r/SteamDeck
+r/SteamDeckPirates
+r/stocks
+r/Stremio
+r/StremioAddons
+r/wallstreetbets
+RESOURCES
+About Reddit
+Advertise
+Developer Platform
+Reddit Pro
+BETA
+Help
+Blog
+Careers
+Press
+Best of Reddit
+Impressum
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Reddit, Inc. © 2026. All rights reserved.

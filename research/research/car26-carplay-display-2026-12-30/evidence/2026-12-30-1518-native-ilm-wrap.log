@@ -1,0 +1,32 @@
+[entrynav_carplayd] mfi: mock oracle enabled
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[wrap] ilm_init -> 0
+[wrap] getScreenResolution(0) -> 0 800x480
+[wrap] ilm_init -> 0
+[wrap] getScreenResolution(0) -> 0 800x480
+[wrap] layerCreateWithDimension(in=0x800A0000,w=800,h=480) -> 0 id=0x800A0000
+[wrap] layerSetSourceRectangle(0x800A0000,0,0,800,480) -> 0
+[wrap] layerSetDestinationRectangle(0x800A0000,0,0,800,480) -> 0
+[wrap] layerSetOpacity(0x800A0000,1.00) -> 0
+[wrap] layerSetVisibility(0x800A0000,0) -> 0
+[wrap] surfaceCreate(nh=0xE00001,w=800,h=480,fmt=2) -> 0 sid=0x000A0000
+[wrap] surfaceSetSourceRectangle(0x000A0000,0,0,800,480) -> 0
+[wrap] surfaceSetDestinationRectangle(0x000A0000,0,0,800,480) -> 0
+[wrap] surfaceSetOpacity(0x000A0000,1.00) -> 0
+[wrap] surfaceSetVisibility(0x000A0000,1) -> 0
+[wrap] layerAddSurface(layer=0x800A0000,surface=0x000A0000) -> 0
+[wrap] layerSetRenderOrder(0x800A0000,count=1) -> 0
+[wrap] ilm_commitChanges -> 0
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[wrap] surfaceRemove(0x000A0000) -> 0
+[wrap] layerRemove(0x800A0000) -> 0
+[entrynav_carplayd] video: backend unavailable (rc=-4), continuing headless
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: generated persistent identity [UUID-REDACTED]
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:39749
+[entrynav_carplayd] rhmi: listening on /tmp/native-cp/rhmi2.sock
+DbusIpcmodule: using system bus
+ilm_init() was called, but ilmClientLib is already initialized. returning success, but initialization was skipped this time.
+ENTRYNAV_CARPLAYD_READY port=39749
+[entrynav_carplayd] ready mode=tcp port=39749 fps=30 kombi_target=REAL_HW

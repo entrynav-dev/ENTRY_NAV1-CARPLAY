@@ -1,0 +1,52 @@
+BEFORE_UPTIME=482.62
+lib=0x31028 init=0x2ada01b0 get=0x2ada0e00
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+OMX_Init -> 0x0
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+OMX_GetHandle -> 0x0 h=0x37738
+word[00] @0x00 = 0x00000058
+word[01] @0x04 = 0x00010101
+word[02] @0x08 = 0x0003cdb8
+word[03] @0x0c = 0x00000000
+word[04] @0x10 = 0x2ada3204
+word[05] @0x14 = 0x2ada3a40
+word[06] @0x18 = 0x2ada1c0c
+word[07] @0x1c = 0x2ada1c5c
+word[08] @0x20 = 0x2ada1d6c
+word[09] @0x24 = 0x2ada38d8
+word[10] @0x28 = 0x2ada1dbc
+word[11] @0x2c = 0x2ada1e18
+word[12] @0x30 = 0x2ada26c0
+word[13] @0x34 = 0x2ada48f0
+word[14] @0x38 = 0x2ada4654
+word[15] @0x3c = 0x2ada3574
+word[16] @0x40 = 0x2ada33e4
+word[17] @0x44 = 0x2ada3268
+word[18] @0x48 = 0x2ada3874
+word[19] @0x4c = 0x2ada42a4
+word[20] @0x50 = 0x2ada4ac0
+word[21] @0x54 = 0x2ada31ac
+word[22] @0x58 = 0x00000060
+word[23] @0x5c = 0x00000029
+word[04] -> /usr/lib/libnvomx.so+0xe204 (base 0x2ad95000)
+word[05] -> /usr/lib/libnvomx.so+0xea40 (base 0x2ad95000)
+word[06] -> /usr/lib/libnvomx.so+0xcc0c (base 0x2ad95000)
+word[07] -> /usr/lib/libnvomx.so+0xcc5c (base 0x2ad95000)
+word[08] -> /usr/lib/libnvomx.so+0xcd6c (base 0x2ad95000)
+word[09] -> /usr/lib/libnvomx.so+0xe8d8 (base 0x2ad95000)
+word[10] -> /usr/lib/libnvomx.so+0xcdbc (base 0x2ad95000)
+word[11] -> /usr/lib/libnvomx.so+0xce18 (base 0x2ad95000)
+word[12] -> /usr/lib/libnvomx.so+0xd6c0 (base 0x2ad95000)
+word[13] -> /usr/lib/libnvomx.so+0xf8f0 (base 0x2ad95000)
+word[14] -> /usr/lib/libnvomx.so+0xf654 (base 0x2ad95000)
+word[15] -> /usr/lib/libnvomx.so+0xe574 (base 0x2ad95000)
+word[16] -> /usr/lib/libnvomx.so+0xe3e4 (base 0x2ad95000)
+word[17] -> /usr/lib/libnvomx.so+0xe268 (base 0x2ad95000)
+word[18] -> /usr/lib/libnvomx.so+0xe874 (base 0x2ad95000)
+word[19] -> /usr/lib/libnvomx.so+0xf2a4 (base 0x2ad95000)
+word[20] -> /usr/lib/libnvomx.so+0xfac0 (base 0x2ad95000)
+word[21] -> /usr/lib/libnvomx.so+0xe1ac (base 0x2ad95000)
+RC=0
+AFTER_UPTIME=482.71
+HMI=active

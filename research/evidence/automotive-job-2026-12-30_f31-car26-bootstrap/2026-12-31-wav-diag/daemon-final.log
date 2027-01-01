@@ -1,0 +1,90 @@
+[entrynav_carplayd] mfi: hardware ACP open on /dev/i2c-0 (proto=2.0)
+swomx: GetHandle -> 0xdc010
+swomx: SendCommand cmd=0 p1=2 state=1
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: SendCommand cmd=0 p1=3 state=2
+swomx: helper started pid=2596 800x480
+[entrynav_carplayd] video: backend=1 ready (800x480)
+[entrynav_carplayd] audio: backend=2 started
+[entrynav_carplayd] airplay: airplay: generated persistent identity [UUID-REDACTED]
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:7000
+[entrynav_carplayd] rhmi: listening on /tmp/entrynav-rhmi.sock
+DbusIpcmodule: using system bus
+ENTRYNAV_CARPLAYD_READY port=7000
+[entrynav_carplayd] ready mode=usb port=7000 fps=30 kombi_target=REAL_HW
+[entrynav_carplayd] usb: Apple 0x05ac:0x12a8 sending 0x52 switch
+[entrynav_carplayd] usb: NCM ready on usb0 (ifindex=5)
+[entrynav_carplayd] airplay: airplay: rebound to 2001:db8::1
+[entrynav_carplayd] mdns: mdns: started on ifindex 5 port 5353
+[entrynav_carplayd] usbmux: usb_mux: version 2
+[entrynav_carplayd] lockdown: pair: waiting for Trust confirmation on iPhone
+[entrynav_carplayd] lockdown: pair: dialog pending on iPhone
+[entrynav_carplayd] lockdown: pair: paired successfully (saved to hashed dir)
+[entrynav_carplayd] lockdown: lockdown: iPhone forgot host, pairing again
+[entrynav_carplayd] usbmux: usb_mux tcp 62078: reset by peer
+[entrynav_carplayd] lockdown: pair: waiting for Trust confirmation on iPhone
+[entrynav_carplayd] lockdown: pair: paired successfully (saved to hashed dir)
+[entrynav_carplayd] usbmux: usb_mux tcp 62078: reset by peer
+[entrynav_carplayd] usb: device session ended, retrying
+[entrynav_carplayd] usb: NCM ready on usb0 (ifindex=5)
+[entrynav_carplayd] airplay: airplay: rebound to 2001:db8::1
+[entrynav_carplayd] mdns: mdns: started on ifindex 5 port 5353
+[entrynav_carplayd] usbmux: usb_mux: version 2
+[entrynav_carplayd] lockdown: carkit: service port 50501 (TLS)
+[entrynav_carplayd] lockdown: carkit: connected
+[entrynav_carplayd] iap2: iap2: starting wired link
+[entrynav_carplayd] iap2: iap2: link up
+[entrynav_carplayd] iap2: iap2: sent MFi certificate (908 bytes)
+[entrynav_carplayd] iap2: iap2: sent MFi signature (128 bytes, proto 2)
+[entrynav_carplayd] iap2: iap2: authentication succeeded
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+swomx: helper stdout read failed/EOF: Success
+swomx: helper started pid=3555 800x480
+swomx: flush: fresh helper, returned in=0 out=4
+swomx: frames 300
+swomx: frames 600
+swomx: frames 900
+swomx: frames 1200
+swomx: frames 1500
+swomx: frames 1800
+swomx: frames 2100
+swomx: frames 2400
+swomx: frames 2700
+swomx: frames 3000
+swomx: frames 3300
+swomx: frames 3600
+swomx: frames 3900
+swomx: frames 4200
+swomx: frames 4500
+swomx: frames 4800
+swomx: frames 5100
+swomx: frames 5400
+swomx: frames 5700
+swomx: frames 6000
+swomx: frames 6300
+swomx: frames 6600
+swomx: frames 6900
+swomx: frames 7200
+swomx: frames 7500
+[entrynav_carplayd] usbmux: usb_mux tcp 50501: reset by peer
+[entrynav_carplayd] usbmux: usb_mux tcp 62078: reset by peer
+[entrynav_carplayd] usb: device session ended, retrying
+swomx: SendCommand cmd=0 p1=2 state=3
+swomx: helper stdout read failed/EOF: Success
+swomx: worker stopped, frames=7771
+swomx: SendCommand cmd=0 p1=1 state=2
+swomx: FreeHandle state=1

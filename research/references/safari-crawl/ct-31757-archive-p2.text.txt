@@ -1,0 +1,96 @@
+CarTechnoloGY
+CarTechnoloGY
+ > 
+Discussions All about Software and Hardware
+ > 
+Automotive Help & Discussions / Software and Hardware
+ > 
+BMW - Mini - Rolls Royce
+ > NBT ssh access
+Full Version:
+NBT ssh access
+You\'re currently viewing a stripped down version of our content. 
+View the full version
+ with proper formatting.
+Pages:
+1
+2
+3
+jararak
+21-01-2018, 13:28 PM
+Yestedray I manage to enable console access - as SёяїдL consoel still need cross signal - you need connect Tx to Rx and vice versa, unfortunately on this picture, there is location, where you need connect Tx and Rx - so if I know this, this will works for me much earlyier 
+@jartsa - some more info about this debug mode? how to enable it?
+I find file with циLoск passwrd - mac, bt mac and SёяїдL number, unfortunately hdd security don\'t work because dependency hell with lot of required libraries, I found lot of those libraries in nbt, but with different number so it looks like it does not work as it should 
+i\'m few miles far away from first post, but no real end till now
+pshoey
+21-01-2018, 17:52 PM
+@jararak to fїж the dependencies of hddsecurity, create links of the libraries you have to the names required - generally as long as the library name is the same, the number doesn\'t matter (especially if the number of the one you have is higher).
+anees27
+21-01-2018, 18:29 PM
+Here is a .4 library.
+Like Pshoey says, create a .3 symbolic link to the .4 library
+jararak
+21-01-2018, 21:46 PM
+Anees27 - thanks a lot - where do you have this file from? before - I have lot of error messages, now I have just core dump error, I don\'t know where to get those files from when I don\'t have access to nbt console, now I\'m able to download it but! as you can see, 3 files with different size
+hu-jacinto:/> ls -la /opt/sys/lib/libsys_colibry.so.4
+-r-xr-xr-x 1 root 0 241664 Jan 01 00:00 /opt/sys/lib/libsys_colibry.so.4
+hu-jacinto:/> ls -la /net/hu-intel/fs/sda0/repository/istep/opt/sys/lib/libsys_colibry.so.4
+-rwxrwxr-x 2 root 0 227432 Jan 01 2000 /net/hu-intel/fs/sda0/repository/istep /opt/sys/lib/libsys_colibry.so.4
+hu-jacinto:/> ls -la /net/hu-intel/fs/sda0/opt/sys/lib/libsys_colibry.so.4
+-rwxrwxr-x 2 root 0 227432 Jan 01 2000 /net/hu-intel/fs/sda0/opt/sys/lib/libs
+anees27
+22-01-2018, 08:46 AM
+From the 3.56.5 Р5dZDата.
+What version is the NBT on ? And just to make sure...you are running this on a QNX o/s ?
+Actually, maybe you can try to рдятition the drive correctly in QNX, then plug the drive back into the NBT.
+Then flash the NBT as you normally would. This could work.
+(22-01-2018, 08:46 AM)
+anees27 Wrote: 
+[ -> ]
+From the 3.56.5 Р5dZDата.
+What version is the NBT on ? And just to make sure...you are running this on a QNX o/s ?
+X0ayham0x
+18-11-2018, 21:21 PM
+Can anyone please share the way to enable telnet or ssh on nbt?
+smercki
+19-11-2018, 12:38 PM
+(18-11-2018, 21:21 PM)
+X0ayham0x Wrote: 
+[ -> ]
+Can anyone please share the way to enable telnet or ssh on nbt?
+I\'m interested too
+bmw0510
+08-12-2018, 04:59 AM
+(16-01-2018, 22:05 PM)
+anees27 Wrote: 
+[ -> ]
+I forgot to mention that the NBT uses hddsecurity.
+Check in the attached file for it.
+EVO uses hddsecurity2
+(16-01-2018, 19:35 PM)
+anees27 Wrote: 
+[ -> ]
+Here you go...but this for the EVO.
+Can you tell me the location of this document(sysetshell-i) in NBT?
+ivannw
+07-02-2019, 12:12 PM
+do you know where are the pins on EntryNav?
+Matthew53
+01-05-2022, 15:12 PM
+Is there a way to copy some files like hddsecurity to /net/hu-intel/fs/sda0/repository/istep /opt/sys/lib with SёяїдL connection? Or do I need to have an access to SSH by the IP address on port 22 instead of SёяїдL connection to copy something?
+Pages:
+1
+2
+3
+CarTechnoloGY
+ > 
+Discussions All about Software and Hardware
+ > 
+Automotive Help & Discussions / Software and Hardware
+ > 
+BMW - Mini - Rolls Royce
+ > NBT ssh access
+Powered By 
+MyBB
+, © 2002-2026 
+MyBB Group

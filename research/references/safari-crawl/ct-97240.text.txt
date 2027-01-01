@@ -1,0 +1,344 @@
+Home
+Member List
+Calendar
+Help
+Rules
+Advanced Search
+Hello There, Guest! 
+Login
+ — 
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to 
+[email-redacted]
+Pages (2):
+1
+2
+Next »
+Threaded Mode
+ | 
+Linear Mode
+Anybody dump V850 D70F3366GJ CIC E-series?
+21-09-2024, 16:05 PM,
+Post: 
+#1
+maksymw
+Donator
+Posts: 227
+Threads: 45
+Thanks Received: 
+149
+ in 36 posts
+Thanks Given: 162
+Joined: Mar 2014
+Reputation: 
+90
+Anybody dump V850 D70F3366GJ CIC E-series?
+Hi
+Does anyone have a dump for NEC V850ES/SJ3 D70F3366GJ(A) from a CIC e-series headunit? I\'m experimenting with headunit using VVDI and I\'ve erased all the content from the V850. I need reflash v850 on bench.
+I\'d appreciate your help!
+ NCD 2.0 Secure Code (with change typecode, fa)
+ | CARPLAY activation ENTRYNAV2,E
+VO,MGU
+ | remote coding BMW & Mini| FeatureInstaller Code
+s  | KAFAS 2 f5с | KAFAS 3/4 VIRGIN | RAM VIRGIN | MRR VIRGIN
+21-09-2024, 19:01 PM,
+Post: 
+#2
+pRoxxxDD
+Donator
+Posts: 119
+Threads: 11
+Thanks Received: 
+76
+ in 31 posts
+Thanks Given: 57
+Joined: Aug 2022
+Reputation: 
+28
+RE: Anybody dump V850 D70F3366GJ CIC E-series?
+I am also interested in it, feel free to send a PM to me if someone has it.
+22-09-2024, 19:31 PM,
+Post: 
+#3
+johann74270
+Member
+Posts: 1,012
+Threads: 211
+Thanks Received: 
+362
+ in 184 posts
+Thanks Given: 355
+Joined: Sep 2018
+Reputation: 
+196
+RE: Anybody dump V850 D70F3366GJ CIC E-series?
+I too am interested in this work I have a CIC blocking after bad flash
+Soft import extract PSDZ Data
+https://cartechnology.co.uk/showthread.php?tid=108169
+I hope I helped you
+23-09-2024, 13:55 PM,
+Post: 
+#4
+destroyer
+Donator
+Posts: 65
+Threads: 0
+Thanks Received: 
+64
+ in 29 posts
+Thanks Given: 60
+Joined: Sep 2016
+Reputation: 
+29
+RE: Anybody dump V850 D70F3366GJ CIC E-series?
+For someone who is a real electronics engineer, such a dump is not a problem. The question is what does it mean and how will it help you?
+04-04-2025, 07:07 AM,
+Post: 
+#5
+Romas002
+Donator
+Posts: 4
+Threads: 1
+Thanks Received: 
+0
+ in 0 posts
+Thanks Given: 3
+Joined: Nov 2024
+Reputation: 
+0
+RE: Anybody dump V850 D70F3366GJ CIC E-series?
+Hi, im also looking for good dump of cic e series.
+04-04-2025, 16:18 PM,
+Post: 
+#6
+Yersisi58
+Donator
+Posts: 48
+Threads: 0
+Thanks Received: 
+4
+ in 3 posts
+Thanks Given: 24
+Joined: Sep 2023
+Reputation: 
+1
+RE: Anybody dump V850 D70F3366GJ CIC E-series?
+The chip is protected for reading. Unfortunately it is not possible to make a dump backup
+04-04-2025, 17:23 PM,
+Post: 
+#7
+pRoxxxDD
+Donator
+Posts: 119
+Threads: 11
+Thanks Received: 
+76
+ in 31 posts
+Thanks Given: 57
+Joined: Aug 2022
+Reputation: 
+28
+RE: Anybody dump V850 D70F3366GJ CIC E-series?
+(04-04-2025, 16:18 PM)
+Yersisi58 Wrote: 
+The chip is protected for reading. Unfortunately it is not possible to make a dump backup
+Possible, it\'s locked only for reading, but not for erasing or writing.
+04-04-2025, 19:20 PM,
+Post: 
+#8
+BSBBMW
+Donator
+Posts: 436
+Threads: 34
+Thanks Received: 
+74
+ in 69 posts
+Thanks Given: 211
+Joined: Sep 2015
+Reputation: 
+5
+RE: Anybody dump V850 D70F3366GJ CIC E-series?
+(04-04-2025, 17:23 PM)
+pRoxxxDD Wrote: 
+(04-04-2025, 16:18 PM)
+Yersisi58 Wrote: 
+The chip is protected for reading. Unfortunately it is not possible to make a dump backup
+Possible, it\'s locked only for reading, but not for erasing or writing.
+how do you want to make a dump if you can`t read ?
+04-04-2025, 19:40 PM,
+Post: 
+#9
+pRoxxxDD
+Donator
+Posts: 119
+Threads: 11
+Thanks Received: 
+76
+ in 31 posts
+Thanks Given: 57
+Joined: Aug 2022
+Reputation: 
+28
+RE: Anybody dump V850 D70F3366GJ CIC E-series?
+(04-04-2025, 19:20 PM)
+BSBBMW Wrote: 
+(04-04-2025, 17:23 PM)
+pRoxxxDD Wrote: 
+(04-04-2025, 16:18 PM)
+Yersisi58 Wrote: 
+The chip is protected for reading. Unfortunately it is not possible to make a dump backup
+Possible, it\'s locked only for reading, but not for erasing or writing.
+how do you want to make a dump if you can`t read ?
+I won\'t provide you with step-by-step instructions. I\'ve given you a hint, and now you\'ll need to do a little thinking.
+04-04-2025, 20:17 PM,
+Post: 
+#10
+BSBBMW
+Donator
+Posts: 436
+Threads: 34
+Thanks Received: 
+74
+ in 69 posts
+Thanks Given: 211
+Joined: Sep 2015
+Reputation: 
+5
+RE: Anybody dump V850 D70F3366GJ CIC E-series?
+(04-04-2025, 19:40 PM)
+pRoxxxDD Wrote: 
+(04-04-2025, 19:20 PM)
+BSBBMW Wrote: 
+(04-04-2025, 17:23 PM)
+pRoxxxDD Wrote: 
+(04-04-2025, 16:18 PM)
+Yersisi58 Wrote: 
+The chip is protected for reading. Unfortunately it is not possible to make a dump backup
+Possible, it\'s locked only for reading, but not for erasing or writing.
+how do you want to make a dump if you can`t read ?
+I won\'t provide you with step-by-step instructions. I\'ve given you a hint, and now you\'ll need to do a little thinking.
+I do not need it , i was just wandering...
+« 
+Next Oldest
+ | 
+Next Newest
+ »
+Pages (2):
+1
+2
+Next »
+Possibly Related Threads…
+Thread
+Author
+Replies
+Views
+Last Post
+Native Android Auto for BMW CIC HU
+iCstyle
+40
+7,020
+5 hours ago
+Last Post
+: 
+masa52
+OwlDrive: free, open-source iDrive 6 apps for G series MG1 cars
+Mygse
+11
+1,347
+Yesterday
+, 12:45 PM
+Last Post
+: 
+Mygse
+bmw cic
+JaVlk
+4
+242
+Yesterday
+, 09:09 AM
+Last Post
+: 
+Snejk
+BMW MD1/MG1 ISN Extractor from EEPROM Dump
+Czozen
+109
+27,950
+18-12-2026, 13:09 PM
+Last Post
+: 
+Daniel171
+Nbt Evo id5 hw 3.1 dump request
+parzo93
+9
+1,829
+18-12-2026, 12:39 PM
+Last Post
+: 
+aejanow
+BMW LG GEN1.0 Battery Reset SPC5746C dump
+BUPA
+5
+546
+13-12-2026, 10:38 AM
+Last Post
+: 
+BUPA
+How to reset 6WB cluster from G-Series?
+Airbus
+25
+4,514
+08-12-2026, 11:30 AM
+Last Post
+: 
+PUMUKY1
+E90 cic to E60 front panel lighting not working
+Fx82
+4
+1,341
+06-12-2026, 17:09 PM
+Last Post
+: 
+DPE57
+e70 reset ISN EGS 8HP (GSB233 E series) looking for WinKFP files
+NickMayer
+2
+451
+05-12-2026, 02:35 AM
+Last Post
+: 
+bruce68
+bmw 5 series 2024 ecu validation
+technoguy
+2
+149
+19-11-2026, 12:47 PM
+Last Post
+: 
+blax123
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump:
+Users browsing this thread:
+1 Guest(s)
+Return to Top
+Return to Content
+Contact Us
+PM = Private Message
+Email: 
+[email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By 
+MyBB
+, © 2026 
+MyBB Group
+.
+The Theme Modified By: 
+Mouad Amenchar (volavka)
+.
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk

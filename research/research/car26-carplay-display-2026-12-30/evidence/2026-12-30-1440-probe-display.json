@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-30T13:38:51.829969+00:00",
+  "hu_ip": "203.0.113.127",
+  "gates": [
+    {
+      "gate": "display",
+      "command": "/tmp/entry-carplay/en1_carplay --no-audio --show /tmp/entry-carplay/prova-schermo.h264 --seconds 10",
+      "exit": 0,
+      "stdout": "  870.620 entry_carplay: 800x480 at 30 fps, state in /tmp/entry-cp/state\n  870.623 display: gst-launch 2116 started (fdsrc fd=0 blocksize=4096 ! video/x-h264,stream-format=byte-stream,alignment=au,width=800,height=480,framerate=30/1 ! nv_omx_h264dec ! nv_gl_eglimagesink)\n  870.623 display: showing /tmp/entry-carplay/prova-schermo.h264 (52726 bytes) for 10 s\nSetting pipeline to PAUSED ...\nPipeline is PREROLLING ...\nPipeline is PREROLLED ...\nSetting pipeline to PLAYING ...\nNew clock: GstSystemClock\n  880.624 display: 304 pictures (11 key) shown in 3 pass(es) of the file\n  883.693 display: gst-launch ended after SIGTERM\n",
+      "stderr": "\n** (gst-plugin-scanner:2117): WARNING **: could not find config file '/root/.config/gst-openmax.conf'.. using defaults!\nNvxLiteH264DecoderInit : Opening TVMR H264 block \nNvxLiteH264DecoderInit : Opening TVMR H264 block \nNvxLiteH264DecoderInit : Opening TVMR H264 block \nNvMMLiteOpen : Block : BlockType = 261 \n++++++ NvAvpOpen +++++++\n++++++++++++ TVMRFrameDelivery +++++++++++++++\nNvMMLiteBlockCreate : Block : BlockType = 261 \nBeginSequence 800x480\npnvsi->nDecodeBuffers = 2 \nDisplay Resolution : (800x480) \nDisplay Aspect Ratio : (800x480) \ncbBeginSequence@431: SurfaceLayout = 2\npStreamInfo->NumOfSurfaces = 6, MaxDPB = 24, InteraceStream = 0, InterlaceEnabled = 0 \nAllocating new output: 800x480 (x 8)\nNVMMLITE_TVMR: EOS detected\n"
+    }
+  ]
+}

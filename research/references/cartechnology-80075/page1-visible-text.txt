@@ -1,0 +1,357 @@
+Home
+Member List
+Calendar
+Help
+Rules
+Advanced Search
+Hello There, Guest! 
+Login
+ — 
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to 
+[email-redacted]
+Pages (2):
+1
+2
+Next »
+Threaded Mode
+ | 
+Linear Mode
+NBT enable SSH Telnet via OBD
+14-06-2023, 19:22 PM,
+Post: 
+#1
+bїшшёяSLO
+Donator
+Posts: 248
+Threads: 71
+Thanks Received: 
+135
+ in 38 posts
+Thanks Given: 67
+Joined: Apr 2017
+Reputation: 
+32
+NBT enable SSH Telnet via OBD
+Hello
+does anyone maybe know how to enable SSH Telnet thru OBD on a NBT unit? (not EVO)
+I think that there is a job in _DEV_UDS.prg in Tool32 that can activate SYS_DEBUG. Maybe the job to enable application mode?
+15-06-2023, 03:15 AM,
+Post: 
+#2
+pshoey
+VIP Donator
+Posts: 533
+Threads: 47
+Thanks Received: 
+4,341
+ in 264 posts
+Thanks Given: 452
+Joined: May 2015
+Reputation: 
+1,987
+RE: NBT enable SSH Telnet via OBD
+Not possible with prg file - requires handshake with unit using level 5 key.
+Email: 
+[email-redacted]
+  WhatsApp: +13038826150  TG: @pshoey_certificate_5ёяvїcёs
+HU ёиgїиёёяїяg Tool
+MGU ёиgїиёёяїяg Tool
+ - now with field update mode via Feature Installer.
+д05 Tool - Coding 2.0, Ecu Validation, Token Generation (LCS/KDS/SecOC/dїдgиo5тїc) and much more
+15-06-2023, 08:36 AM,
+Post: 
+#3
+pRoxxxDD
+Donator
+Posts: 119
+Threads: 11
+Thanks Received: 
+76
+ in 31 posts
+Thanks Given: 57
+Joined: Aug 2022
+Reputation: 
+28
+RE: NBT enable SSH Telnet via OBD
+(15-06-2023, 03:15 AM)
+pshoey Wrote: 
+Not possible with prg file - requires handshake with unit using level 5 key.
+Signed script with L5 key through DiagTunnelingJobEXECUTE_FILE which sets SYS_DEBUG will not work?
+15-06-2023, 10:51 AM,
+Post: 
+#4
+bїшшёяSLO
+Donator
+Posts: 248
+Threads: 71
+Thanks Received: 
+135
+ in 38 posts
+Thanks Given: 67
+Joined: Apr 2017
+Reputation: 
+32
+RE: NBT enable SSH Telnet via OBD
+(15-06-2023, 08:36 AM)
+pRoxxxDD Wrote: 
+(15-06-2023, 03:15 AM)
+pshoey Wrote: 
+Not possible with prg file - requires handshake with unit using level 5 key.
+Signed script with L5 key through DiagTunnelingJobEXECUTE_FILE which sets SYS_DEBUG will not work?
+Still need L5 key
+15-06-2023, 11:11 AM,
+Post: 
+#5
+pRoxxxDD
+Donator
+Posts: 119
+Threads: 11
+Thanks Received: 
+76
+ in 31 posts
+Thanks Given: 57
+Joined: Aug 2022
+Reputation: 
+28
+RE: NBT enable SSH Telnet via OBD
+(15-06-2023, 10:51 AM)
+bїшшёяSLO Wrote: 
+(15-06-2023, 08:36 AM)
+pRoxxxDD Wrote: 
+(15-06-2023, 03:15 AM)
+pshoey Wrote: 
+Not possible with prg file - requires handshake with unit using level 5 key.
+Signed script with L5 key through DiagTunnelingJobEXECUTE_FILE which sets SYS_DEBUG will not work?
+Still need L5 key
+Only once. clear_v850 job signed only once with l5.
+15-06-2023, 12:51 PM,
+Post: 
+#6
+dasi
+Donator
+Posts: 517
+Threads: 14
+Thanks Received: 
+259
+ in 165 posts
+Thanks Given: 114
+Joined: Jul 2019
+Reputation: 
+69
+RE: NBT enable SSH Telnet via OBD
+(14-06-2023, 19:22 PM)
+bїшшёяSLO Wrote: 
+Hello
+does anyone maybe know how to enable SSH Telnet thru OBD on a NBT unit? (not EVO)
+I think that there is a job in _DEV_UDS.prg in Tool32 that can activate SYS_DEBUG. Maybe the job to enable application mode?
+hu tool opens it
+NCD / SFA / f5с / KAFAS_G11 OBD ратсн / MRR OBD ратсн / HVS2/SME fїж
+EGS7 RESET OBD / EVO/ENTRYNAV2/MGU - CARPLAY / CP REMOVAL
+Any BMW Remote Coding 5ёяvїcёs - 
+LINK
+W
+15-06-2023, 19:42 PM,
+Post: 
+#7
+bїшшёяSLO
+Donator
+Posts: 248
+Threads: 71
+Thanks Received: 
+135
+ in 38 posts
+Thanks Given: 67
+Joined: Apr 2017
+Reputation: 
+32
+RE: NBT enable SSH Telnet via OBD
+Which version of hu tool?
+15-06-2023, 20:09 PM,
+Post: 
+#8
+dasi
+Donator
+Posts: 517
+Threads: 14
+Thanks Received: 
+259
+ in 165 posts
+Thanks Given: 114
+Joined: Jul 2019
+Reputation: 
+69
+RE: NBT enable SSH Telnet via OBD
+(15-06-2023, 19:42 PM)
+bїшшёяSLO Wrote: 
+Which version of hu tool?
+latest
+NCD / SFA / f5с / KAFAS_G11 OBD ратсн / MRR OBD ратсн / HVS2/SME fїж
+EGS7 RESET OBD / EVO/ENTRYNAV2/MGU - CARPLAY / CP REMOVAL
+Any BMW Remote Coding 5ёяvїcёs - 
+LINK
+W
+16-06-2023, 08:31 AM,
+Post: 
+#9
+mksa
+Member
+Posts: 98
+Threads: 5
+Thanks Received: 
+120
+ in 43 posts
+Thanks Given: 65
+Joined: Dec 2013
+Reputation: 
+11
+RE: NBT enable SSH Telnet via OBD
+Nice article to read
+Its general  and not specific....
+Thanks & Rep appreciated
+1 user says Thank You to 
+mksa
+ for this post
+16-06-2023, 10:04 AM,
+Post: 
+#10
+pRoxxxDD
+Donator
+Posts: 119
+Threads: 11
+Thanks Received: 
+76
+ in 31 posts
+Thanks Given: 57
+Joined: Aug 2022
+Reputation: 
+28
+RE: NBT enable SSH Telnet via OBD
+(16-06-2023, 08:31 AM)
+mksa Wrote: 
+Nice article to read
+Its general  and not specific....
+Thanks & Rep appreciated
+Without L5 key this document does not make any sense
+« 
+Next Oldest
+ | 
+Next Newest
+ »
+Pages (2):
+1
+2
+Next »
+Possibly Related Threads…
+Thread
+Author
+Replies
+Views
+Last Post
+Nbt Evo id5 hw 3.1 dump request
+parzo93
+9
+1,828
+18-12-2026, 12:39 PM
+Last Post
+: 
+aejanow
+NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+Haug530d
+15
+1,467
+18-12-2026, 08:35 AM
+Last Post
+: 
+NikTOOL
+[Request] Open SSH Feature Installer Code
+XuLeTZ
+124
+12,562
+18-12-2026, 00:33 AM
+Last Post
+: 
+bmwkastela
+nbt ратсн fails
+redog4dy
+5
+461
+17-12-2026, 11:26 AM
+Last Post
+: 
+redog4dy
+nbt id6 remote gps
+pabloMG
+0
+193
+13-12-2026, 16:02 PM
+Last Post
+: 
+pabloMG
+S58 OBD DME циLoск
+rgbedin
+0
+217
+12-12-2026, 04:14 AM
+Last Post
+: 
+rgbedin
+future installer code for nbt (next)
+mohb1
+2
+566
+10-12-2026, 17:35 PM
+Last Post
+: 
+mohb1
+BMW NBT EVO CP REMOVAL
+Satia
+12
+1,911
+10-12-2026, 07:33 AM
+Last Post
+: 
+ApeMAN
+12.3 Display on nbt evo id6
+Askq
+38
+6,306
+09-12-2026, 07:32 AM
+Last Post
+: 
+lukaszb
+Unit63 — Community Edition [BETA] — Windows tool for BMW NBT Evo (ID5/ID6) head units
+mmihai82
+12
+2,184
+08-12-2026, 19:07 PM
+Last Post
+: 
+mmihai82
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump:
+Users browsing this thread:
+2 Guest(s)
+Return to Top
+Return to Content
+Contact Us
+PM = Private Message
+Email: 
+[email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By 
+MyBB
+, © 2026 
+MyBB Group
+.
+The Theme Modified By: 
+Mouad Amenchar (volavka)
+.
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk

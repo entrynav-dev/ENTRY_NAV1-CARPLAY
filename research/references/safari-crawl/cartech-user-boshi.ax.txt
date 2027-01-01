@@ -1,0 +1,173 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "CarTechnoloGY" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=98798"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/member.php?action=profile&uid=99232"
+        - [3] AXGroup expanded=false
+          - [4] AXLink expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/index.php"
+            - [5] AXImage expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/logo.png"
+        - [6] AXGroup subrole=AXApplicationGroup expanded=false
+          - [7] AXGroup expanded=false
+            - [8] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=register"
+          - [9] AXGroup expanded=false
+            - [10] AXStaticText expanded=false = " "
+          - [11] AXGroup expanded=false
+            - [12] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=login"
+        - [13] AXGroup subrole=AXApplicationGroup expanded=false
+          - [14] AXGroup expanded=false
+            - [15] AXLink expanded=false "Home" url="https://cartechnology.co.uk/"
+              - [16] AXStaticText expanded=false = "Home"
+          - [17] AXGroup expanded=false
+            - [18] AXLink expanded=false "Member List" url="https://cartechnology.co.uk/memberlist.php"
+              - [19] AXStaticText expanded=false = "Member List"
+          - [20] AXGroup expanded=false
+            - [21] AXLink expanded=false "Calendar" url="https://cartechnology.co.uk/calendar.php"
+              - [22] AXStaticText expanded=false = "Calendar"
+          - [23] AXGroup expanded=false
+            - [24] AXLink expanded=false "Help" url="https://cartechnology.co.uk/misc.php?action=help"
+              - [25] AXStaticText expanded=false = "Help"
+          - [26] AXGroup expanded=false
+            - [27] AXLink expanded=false "Rules" url="https://cartechnology.co.uk/announcements.php?aid=3"
+              - [28] AXStaticText expanded=false = "Rules"
+        - [29] AXGroup subrole=AXLandmarkForm expanded=false
+          - [30] AXTextField subrole=AXSearchField expanded=false valueWritable=true selectionWritable=true "Enter your search keywords" value="" selection=[0,0]
+          - [31] AXButton subrole=AXSearchField expanded=false
+        - [32] AXGroup expanded=false
+          - [33] AXGroup expanded=false
+            - [34] AXLink expanded=false "Advanced Search" url="https://cartechnology.co.uk/search.php"
+              - [35] AXStaticText expanded=false = "Advanced Search"
+          - [36] AXStaticText expanded=false = "Hello There, Guest! "
+          - [37] AXLink expanded=false "Login" url="https://cartechnology.co.uk/member.php?action=login"
+            - [38] AXStaticText expanded=false = "Login"
+          - [39] AXStaticText expanded=false = " — "
+          - [40] AXLink expanded=false "Register" url="https://cartechnology.co.uk/member.php?action=register"
+            - [41] AXStaticText expanded=false = "Register"
+        - [42] AXGroup expanded=false
+          - [43] AXStaticText expanded=false = "Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to "
+          - [44] AXStaticText expanded=false = "[email-redacted]"
+        - [45] AXGroup expanded=false
+          - [46] AXStaticText expanded=false = "CarTechnoloGY"
+        - [47] AXGroup expanded=false
+          - [48] AXStaticText expanded=false = "Sorry the specified thread does not exist or already deleted by admins."
+        - [49] AXLink expanded=false "Return to Top" url="https://cartechnology.co.uk/member.php?action=profile&uid=99232#top"
+          - [50] AXStaticText expanded=false = "Return to Top"
+        - [51] AXLink expanded=false "Return to Content" url="https://cartechnology.co.uk/member.php?action=profile&uid=99232#content"
+          - [52] AXStaticText expanded=false = "Return to Content"
+        - [53] AXHeading expanded=false "Contact Us" = "2"
+          - [54] AXStaticText expanded=false = "Contact Us"
+        - [55] AXGroup subrole=AXApplicationGroup expanded=false
+          - [56] AXGroup expanded=false
+            - [57] AXLink expanded=false "PM = Private Message" url="https://cartechnology.co.uk/private.php?action=send&uid=7"
+              - [58] AXStaticText expanded=false = "PM = Private Message"
+          - [59] AXGroup expanded=false
+            - [60] AXLink expanded=false "Email: [email-redacted]" url="mailto:[email-redacted]"
+              - [61] AXStaticText expanded=false = "Email: "
+              - [62] AXStaticText expanded=false = "[email-redacted]"
+          - [63] AXGroup expanded=false
+            - [64] AXLink expanded=false "Skype ID:" url="https://cartechnology.co.uk/member.php?action=profile&uid=99232"
+              - [65] AXStaticText expanded=false = "Skype ID:"
+          - [66] AXGroup expanded=false
+            - [67] AXLink expanded=false "Facebook Fan Page" url="https://www.facebook.com/VolavkaOfficialPage"
+              - [68] AXStaticText expanded=false = "Facebook Fan Page"
+          - [69] AXGroup expanded=false
+            - [70] AXLink expanded=false "subscribe me on youtube" url="https://www.youtube.com/channel/UC6zbZHt0UUKOPJm1hKzdEwQ"
+              - [71] AXStaticText expanded=false = "subscribe me on youtube"
+          - [72] AXGroup expanded=false
+            - [73] AXLink expanded=false "Follow Us on Twitter" url="https://twitter.com/cartechnology1"
+              - [74] AXStaticText expanded=false = "Follow Us on Twitter"
+        - [75] AXGroup expanded=false
+          - [76] AXStaticText expanded=false = "All content © Copyright CarTechnoloGY 2013 - 2022"
+        - [77] AXStaticText expanded=false = "Powered By "
+        - [78] AXLink expanded=false "MyBB" url="https://mybb.com/"
+          - [79] AXStaticText expanded=false = "MyBB"
+        - [80] AXStaticText expanded=false = ", © 2026 "
+        - [81] AXLink expanded=false "MyBB Group" url="https://mybb.com/"
+          - [82] AXStaticText expanded=false = "MyBB Group"
+        - [83] AXStaticText expanded=false = "."
+        - [84] AXStaticText expanded=false = "The Theme Modified By: "
+        - [85] AXLink expanded=false "Mouad Amenchar (volavka)" help="Mouad Amenchar" url="https://cartechnology.co.uk/member.php?action=profile&uid=7"
+          - [86] AXStaticText expanded=false = "Mouad Amenchar (volavka)"
+        - [87] AXStaticText expanded=false = "."
+        - [88] AXStaticText expanded=false = "CarTechnoloGY does not condone any illegal operations."
+        - [89] AXStaticText expanded=false = "CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk"
+        - [90] AXGroup expanded=false
+          - [91] AXLink expanded=false "Back to Top" url="https://cartechnology.co.uk/member.php?action=profile&uid=99232#top"
+            - [92] AXImage expanded=false url="https://cartechnology.co.uk/images/CarTechnologyTheCure/top.png"
+  - [93] AXToolbar
+    - [94] AXButton "Seitenleiste einblenden"
+    - [95] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [96] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [97] AXButton "AdGuard for Safari"
+    - [98] AXButton "Seitenmenü"
+    - [99] AXButton "Seite zur Leseliste hinzufügen"
+    - [100] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://cartechnology.co.uk/member.php?action=profile&uid=99232" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [101] AXButton "Übersetzung verfügbar"
+    - [102] AXButton "Diese Seite neu laden"
+    - [103] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [104] AXButton "hinzufügen" help="Neuer Tab"
+    - [105] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [106] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [107] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [108] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [109] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [110] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [111] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [112] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [113] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [114] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [115] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [116] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [117] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [118] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [119] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [120] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [121] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [122] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [123] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [124] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [125] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [126] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [127] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [128] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [129] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [130] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [131] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [132] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [133] AXRadioButton subrole=AXTabButton valueWritable=false "CarTechnoloGY" = "1" actions=["Tab schließen"]
+      - [134] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [135] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [136] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [137] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [138] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [139] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [140] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [141] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [142] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [143] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [144] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [145] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

@@ -1,0 +1,8 @@
+BEFORE_UPTIME=1500.42
+===DAEMON_LOG===
+===NET_LOG===
+AFTER_UPTIME=1502.46
+HMI=active
+CECONN=active
+===USB===
+/sys/bus/usb/devices/1-1 05ac:12a8 cfg=5

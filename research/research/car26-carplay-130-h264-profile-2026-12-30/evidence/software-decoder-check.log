@@ -1,0 +1,60 @@
+===CPU===
+Processor	: ARMv7 Processor rev 0 (v7l)
+Features	: swp half thumb fastmult vfp edsp vfpv3 vfpv3d16 tls 
+===MEM===
+MemTotal:         859632 kB
+MemFree:           31220 kB
+===DECODER_LIBS===
+===GST_SW_DECODERS===
+libgstavi.so
+libgstffmpegcolorspace.so
+libgstinterleave.so
+libgstnavigationtest.so
+libgstomx.so
+libgstwavenc.so
+libgstwavparse.so
+libheadersaver.so
+===OMX_COMPONENTS_STRINGS===
+OMX.Nvidia.aac.decoder
+OMX.Nvidia.aac.encoder
+OMX.Nvidia.aac.read
+OMX.Nvidia.adts.decoder
+OMX.Nvidia.amr.decoder
+OMX.Nvidia.amr.encoder
+OMX.Nvidia.amr.read
+OMX.Nvidia.amr.write
+OMX.Nvidia.amrwb.decoder
+OMX.Nvidia.amrwb.encoder
+OMX.Nvidia.asf.read
+OMX.Nvidia.audio.capturer
+OMX.Nvidia.audio.read
+OMX.Nvidia.audio.render
+OMX.Nvidia.audio.renderer
+OMX.Nvidia.audio.write
+OMX.Nvidia.avi.read
+OMX.Nvidia.awb.read
+OMX.Nvidia.bsac.decoder
+OMX.Nvidia.bypass.decoder
+OMX.Nvidia.camera
+OMX.Nvidia.clock.component
+OMX.Nvidia.eaacp.decoder
+OMX.Nvidia.flv.read
+OMX.Nvidia.format.bytestream
+OMX.Nvidia.h263.decode
+OMX.Nvidia.h263.encoder
+OMX.Nvidia.h264.decode
+OMX.Nvidia.h264.decode.secure
+OMX.Nvidia.h264.encoder
+===DAEMON_ALIVE===
+===HMI===
+active
+active
+===PLUGIN_DIR===
+ls: cannot access /var/opt/hmi/data/rw/Plugins/EntryNavCarPlay: No such file or directory
+===FW===
+NO_USB_INPUT
+NO_USB_OUTPUT
+===DF===
+tmp                    32M  7.6M   25M  24% /tmp
+
+===STDERR===

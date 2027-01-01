@@ -1,0 +1,1010 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3200 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (6435 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/re-scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/ghidra/vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/ghidra/vmostAuxInUSB (HeadlessProject)  
+INFO  REPORT: Processing project file: /vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileAt.java '0xbe8e8' '0xbd7b4' '0xbd6c0' '0xbe0b4' '0xbeeb0' '0xbd6c0' '0xbee74' '0xbebfc' '0xd0e40' '0xd0f74' '0x14d0bc' '0xc34bc' '0xc3bb4'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /opt/re-scripts/DecompileAt.java (HeadlessAnalyzer)  
+===== FUNCTION @ 000be8e8 ===== (GhidraScript)  
+
+/* CSimAuxiliaryInput::MMOnFinishedPlayingTrack() */
+
+void __thiscall CSimAuxiliaryInput::MMOnFinishedPlayingTrack(CSimAuxiliaryInput *this)
+
+{
+  bool bVar1;
+  int iVar2;
+  int *piVar3;
+  CTrackInfo *pCVar4;
+  CTrackInfo *pCVar5;
+  CTrackInfo *pCVar6;
+  int local_1c;
+  
+  if (fbPrettyFunction == '\0') {
+    implFBLog(0,4,"MMOnFinishedPlayingTrack",0x438,&DAT_00161158);
+  }
+  else {
+    implFBLog(0,4,"void CSimAuxiliaryInput::MMOnFinishedPlayingTrack()",0x438,&DAT_00161158);
+  }
+  iVar2 = CPlaylist::size();
+  if (iVar2 == 0) {
+    (**(code **)(*gMediaPlayer + 0x24))(gMediaPlayer);
+    CStbAuxiliaryInput::CDeckStatusAuxIn::setDeckStatusAuxIn((CDeckStatusAuxIn *)(this + 0x604),1);
+    CStbAuxiliaryInput::CDeckStatusAuxIn::status((CDeckStatusAuxIn *)(this + 0x604),1,0xffff);
+    CStbAuxiliaryInput::CAuxIn_PlayerStatus::setAuxIn_PlayerStatus
+              ((CAuxIn_PlayerStatus *)(this + 0x12c0),1);
+    CStbAuxiliaryInput::CAuxIn_PlayerStatus::status((CAuxIn_PlayerStatus *)(this + 0x12c0),1,0xffff)
+    ;
+  }
+  else {
+    trySetAutomaticBookmark(this,true);
+    piVar3 = (int *)usbDevice();
+    iVar2 = (**(code **)(*piVar3 + 8))(piVar3);
+    if ((iVar2 == 2) && (iVar2 = CPlaylist::isLUMplaylist(), iVar2 != 0)) {
+      bVar1 = true;
+    }
+    else {
+      bVar1 = false;
+    }
+    if (bVar1) {
+      if (fbPrettyFunction == '\0') {
+        implFBLog(0,4,"MMOnFinishedPlayingTrack",0x44a,&DAT_00161158,"Is a Lum Playlist");
+      }
+      else {
+        implFBLog(0,4,"void CSimAuxiliaryInput::MMOnFinishedPlayingTrack()",0x44a,&DAT_00161158,
+                  "Is a Lum Playlist");
+      }
+      local_1c = nextValidTrack(this);
+    }
+    else {
+      local_1c = CPlaylist::getNextEntry
+                           (*(int *)(this + 0x1c30),SUB41(*(undefined4 *)(this + 0x1c34),0));
+    }
+    pCVar4 = (CTrackInfo *)CPlaylist::getEntry(*(int *)(this + 0x1c30));
+    iVar2 = *(int *)(this + 0x1c30);
+    CPlaylist::getPrevEntry(*(int *)(this + 0x1c30));
+    pCVar5 = (CTrackInfo *)CPlaylist::getEntry(iVar2);
+    iVar2 = *(int *)(this + 0x1c30);
+    CPlaylist::getNextEntry(*(int *)(this + 0x1c30),SUB41(local_1c,0));
+    pCVar6 = (CTrackInfo *)CPlaylist::getEntry(iVar2);
+    reportNewTrackInfo(this,pCVar4,pCVar5,pCVar6);
+    playTrack(this,local_1c,false);
+  }
+  return;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000bd7b4 ===== (GhidraScript)  
+
+/* CSimAuxiliaryInput::MMOnNewStatus(MMStatus) */
+
+void __thiscall CSimAuxiliaryInput::MMOnNewStatus(CSimAuxiliaryInput *this,int param_2)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  ulong uVar3;
+  int iVar4;
+  int iVar5;
+  uint uVar6;
+  int *piVar7;
+  uint uVar8;
+  int local_30;
+  int local_18;
+  undefined4 local_14;
+  
+  if (fbPrettyFunction == '\0') {
+    uVar2 = ::enumToString(param_2);
+    implFBLog(0,4,"MMOnNewStatus",0x370,&DAT_00161158,"status = %s",uVar2);
+  }
+  else {
+    uVar2 = ::enumToString(param_2);
+    implFBLog(0,4,"void CSimAuxiliaryInput::MMOnNewStatus(MMStatus)",0x370,&DAT_00161158,
+              "status = %s",uVar2);
+  }
+  uVar3 = CPlaylist::getEntry(*(int *)(this + 0x1c30));
+  iVar4 = CPlaylist::size();
+  if ((iVar4 == 0) || (uVar3 == 0)) {
+    bVar1 = true;
+  }
+  else {
+    bVar1 = false;
+  }
+  local_30 = param_2;
+  if (bVar1) {
+    local_30 = 2;
+  }
+  switch(local_30) {
+  case 2:
+    local_14 = 1;
+    local_18 = 1;
+    break;
+  case 3:
+    local_14 = 0;
+    local_18 = 0;
+    iVar4 = (**(code **)(*gMediaPlayer + 0x6c))(gMediaPlayer);
+    iVar5 = (**(code **)(*gMediaPlayer + 0x70))(gMediaPlayer);
+    onVideoParamsChanged(this,iVar4,iVar5);
+    CSvcFunctionStub::setModified((bool)((char)this + 'T'));
+    CStbAuxiliaryInput::CCurrentAudioStreamInfoForEQ::status
+              ((CCurrentAudioStreamInfoForEQ *)(this + 0xa54),1,0xffff);
+    CStbAuxiliaryInput::CMediaEventAuxIn::setMediaEventAuxIn((CMediaEventAuxIn *)(this + 0x66c),0);
+    CStbAuxiliaryInput::CMediaEventAuxIn::status((CMediaEventAuxIn *)(this + 0x66c),1,0xffff);
+    *(undefined4 *)(this + 0x1c3c) = 0;
+    break;
+  case 4:
+    local_14 = 7;
+    local_18 = 5;
+    break;
+  case 5:
+    local_14 = 8;
+    local_18 = 6;
+    this[0x1bb1] = (CSimAuxiliaryInput)0x0;
+    break;
+  case 6:
+    local_14 = 2;
+    local_18 = 2;
+    break;
+  case 7:
+    local_14 = 4;
+    local_18 = 1;
+    *(int *)(this + 0x1c3c) = *(int *)(this + 0x1c3c) + 1;
+    iVar4 = (**(code **)(*gMediaPlayer + 0xc))(gMediaPlayer);
+    if ((iVar4 == 3) && (iVar4 = (**(code **)(*gMediaPlayer + 0x10))(gMediaPlayer), iVar4 == 0)) {
+      bVar1 = true;
+    }
+    else {
+      bVar1 = false;
+    }
+    if (bVar1) {
+      if (fbPrettyFunction == '\0') {
+        implFBLog(0,2,"MMOnNewStatus",0x3a4,&DAT_00161158,"Could not decode media source");
+      }
+      else {
+        implFBLog(0,2,"void CSimAuxiliaryInput::MMOnNewStatus(MMStatus)",0x3a4,&DAT_00161158,
+                  "Could not decode media source");
+      }
+      CStbAuxiliaryInput::CMediaEventAuxIn::setMediaEventAuxIn((CMediaEventAuxIn *)(this + 0x66c),1)
+      ;
+      CStbAuxiliaryInput::CMediaEventAuxIn::status((CMediaEventAuxIn *)(this + 0x66c),1,0xffff);
+    }
+    else {
+      iVar4 = (**(code **)(*gMediaPlayer + 0xc))(gMediaPlayer);
+      if (iVar4 == 4) {
+        this[0x1c40] = (CSimAuxiliaryInput)0x1;
+        if (fbPrettyFunction == '\0') {
+          implFBLog(0,2,"MMOnNewStatus",0x3a9,&DAT_00161158,"Unrecoverable error occurred");
+        }
+        else {
+          implFBLog(0,2,"void CSimAuxiliaryInput::MMOnNewStatus(MMStatus)",0x3a9,&DAT_00161158,
+                    "Unrecoverable error occurred");
+        }
+        CStbAuxiliaryInput::CMediaEventAuxIn::setMediaEventAuxIn
+                  ((CMediaEventAuxIn *)(this + 0x66c),1);
+        CStbAuxiliaryInput::CMediaEventAuxIn::status((CMediaEventAuxIn *)(this + 0x66c),1,0xffff);
+      }
+      else {
+        CStbAuxiliaryInput::CMediaEventAuxIn::setMediaEventAuxIn
+                  ((CMediaEventAuxIn *)(this + 0x66c),10);
+        CStbAuxiliaryInput::CMediaEventAuxIn::status((CMediaEventAuxIn *)(this + 0x66c),1,0xffff);
+      }
+    }
+    break;
+  default:
+    local_14 = 4;
+    local_18 = 1;
+  }
+  CStbAuxiliaryInput::CDeckStatusAuxIn::setDeckStatusAuxIn
+            ((CDeckStatusAuxIn *)(this + 0x604),local_14);
+  CStbAuxiliaryInput::CDeckStatusAuxIn::status((CDeckStatusAuxIn *)(this + 0x604),1,0xffff);
+  CStbAuxiliaryInput::CAuxIn_PlayerStatus::setAuxIn_PlayerStatus
+            ((CAuxIn_PlayerStatus *)(this + 0x12c0),local_18);
+  if ((this[0x1bb1] != (CSimAuxiliaryInput)0x1) || (local_18 == 6)) {
+    CSvcFunctionStub::setModified((bool)((char)this + -0x40));
+    CStbAuxiliaryInput::CAuxIn_PlayerStatus::status((CAuxIn_PlayerStatus *)(this + 0x12c0),1,0xffff)
+    ;
+  }
+  if ((local_30 == 7) &&
+     (uVar8 = *(uint *)(this + 0x1c3c), uVar6 = CPlaylist::size(), uVar8 < uVar6)) {
+    bVar1 = true;
+  }
+  else {
+    bVar1 = false;
+  }
+  if (bVar1) {
+    saveLumPlaystate(this);
+    (**(code **)(*(int *)this + 0x78))(this,1);
+    return;
+  }
+  uVar6 = (**(code **)(*gMediaPlayer + 0x54))(gMediaPlayer);
+  uVar8 = (**(code **)(*gMediaPlayer + 0x58))(gMediaPlayer);
+  if (fbPrettyFunction == '\0') {
+    implFBLog(0,4,"MMOnNewStatus",0x3d3,&DAT_00161158,"set track time: %u/%u",uVar6,uVar8);
+  }
+  else {
+    implFBLog(0,4,"void CSimAuxiliaryInput::MMOnNewStatus(MMStatus)",0x3d3,&DAT_00161158,
+              "set track time: %u/%u",uVar6,uVar8);
+  }
+  CStbAuxiliaryInput::CAuxIn_TrackTime::setCurrentTrackTime
+            ((CAuxIn_TrackTime *)(this + 0x1288),uVar6);
+  CStbAuxiliaryInput::CAuxIn_TrackTime::setTotalTrackTime((CAuxIn_TrackTime *)(this + 0x1288),uVar8)
+  ;
+  if (this[0x1bb1] != (CSimAuxiliaryInput)0x1) {
+    CStbAuxiliaryInput::CAuxIn_TrackTime::statusPosX((CAuxIn_TrackTime *)(this + 0x1288),0,1,0xffff)
+    ;
+  }
+  if (local_30 == 3) {
+    piVar7 = (int *)usbDevice();
+    iVar4 = (**(code **)(*piVar7 + 8))(piVar7);
+    if (iVar4 != 1) {
+      bVar1 = true;
+      goto LAB_000bdfdc;
+    }
+  }
+  bVar1 = false;
+LAB_000bdfdc:
+  if (bVar1) {
+    if (uVar3 == 0) {
+      if (fbPrettyFunction == '\0') {
+        implFBLog(0,3,"MMOnNewStatus",1000,&DAT_00161158,"current track is NULL");
+      }
+      else {
+        implFBLog(0,3,"void CSimAuxiliaryInput::MMOnNewStatus(MMStatus)",1000,&DAT_00161158,
+                  "current track is NULL");
+      }
+    }
+    else {
+      (**(code **)(*gMediaPlayer + 0x58))(gMediaPlayer);
+      CTrackInfo::setPlayTime(uVar3);
+    }
+  }
+  return;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000bd6c0 ===== (GhidraScript)  
+
+/* CSimAuxiliaryInput::MMOnNewPlayState(AP::PlayState, AP::PlayState) */
+
+void __thiscall
+CSimAuxiliaryInput::MMOnNewPlayState(CSimAuxiliaryInput *this,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  if (fbPrettyFunction == '\0') {
+    uVar1 = AP::enumToString(param_2);
+    uVar2 = AP::enumToString(param_3);
+    implFBLog(0,4,"MMOnNewPlayState",0x368,&DAT_00161158,"oldState  = %s, newState = %s",uVar1,uVar2
+             );
+  }
+  else {
+    uVar1 = AP::enumToString(param_2);
+    uVar2 = AP::enumToString(param_3);
+    implFBLog(0,4,"void CSimAuxiliaryInput::MMOnNewPlayState(AP::PlayState, AP::PlayState)",0x368,
+              &DAT_00161158,"oldState  = %s, newState = %s",uVar1,uVar2);
+  }
+  MMOnNewStatus(this,param_3);
+  return;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000be0b4 ===== (GhidraScript)  
+
+/* CSimAuxiliaryInput::MMOnNewPosition(long) */
+
+void __thiscall CSimAuxiliaryInput::MMOnNewPosition(CSimAuxiliaryInput *this,long param_1)
+
+{
+  uint uVar1;
+  undefined4 local_18;
+  undefined4 local_14;
+  
+  if (DAT_00197970 != '\0') {
+    DAT_00197970 = '\0';
+    local_14 = dlt_uptime();
+    local_18 = 0;
+    computeCpuUsage(&local_18);
+    if (fbPrettyFunction == '\0') {
+      implFBLog(gKpiContext,4,"MMOnNewPosition",0x3f7,&DAT_00161158,
+                "%lu ICE1_START - USB LUM playback %lu used %d jiffies",local_14,local_14,local_18);
+    }
+    else {
+      implFBLog(gKpiContext,4,"void CSimAuxiliaryInput::MMOnNewPosition(long int)",0x3f7,
+                &DAT_00161158,"%lu ICE1_START - USB LUM playback %lu used %d jiffies",local_14,
+                local_14,local_18);
+    }
+    bootwart_step_reached(0xc);
+  }
+  if (fbPrettyFunction == '\0') {
+    implFBLog(0,6,"MMOnNewPosition",0x3fa,&DAT_00161158,"position  = %ld",param_1);
+  }
+  else {
+    implFBLog(0,6,"void CSimAuxiliaryInput::MMOnNewPosition(long int)",0x3fa,&DAT_00161158,
+              "position  = %ld",param_1);
+  }
+  uVar1 = castTo<unsigned_int,long>(param_1);
+  CStbAuxiliaryInput::CAuxIn_TrackTime::setCurrentTrackTime
+            ((CAuxIn_TrackTime *)(this + 0x1288),uVar1);
+  CStbAuxiliaryInput::CAuxIn_TrackTime::statusPosX((CAuxIn_TrackTime *)(this + 0x1288),0,1,0xffff);
+  return;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000beeb0 ===== (GhidraScript)  
+
+undefined4 FUN_000beeb0(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int unaff_r11;
+  
+  implFBLog(param_1,param_2,"void CSimAuxiliaryInput::MMOnTrackChanged(int)",0x487);
+  iVar1 = CPlaylist::size();
+  if (iVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    *(undefined4 *)(*(int *)(unaff_r11 + -8) + 0x1c34) = *(undefined4 *)(unaff_r11 + -0xc);
+    CSimAuxiliaryInput::onCurrentTrackChanged
+              (*(CSimAuxiliaryInput **)(unaff_r11 + -8),*(int *)(*(int *)(unaff_r11 + -8) + 0x1c34))
+    ;
+    iVar1 = CPlaylist::size();
+    uVar2 = CSimAuxiliaryInput::onTotalTracksChanged(*(CSimAuxiliaryInput **)(unaff_r11 + -8),iVar1)
+    ;
+  }
+  return uVar2;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000bd6c0 ===== (GhidraScript)  
+
+/* CSimAuxiliaryInput::MMOnNewPlayState(AP::PlayState, AP::PlayState) */
+
+void __thiscall
+CSimAuxiliaryInput::MMOnNewPlayState(CSimAuxiliaryInput *this,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  if (fbPrettyFunction == '\0') {
+    uVar1 = AP::enumToString(param_2);
+    uVar2 = AP::enumToString(param_3);
+    implFBLog(0,4,"MMOnNewPlayState",0x368,&DAT_00161158,"oldState  = %s, newState = %s",uVar1,uVar2
+             );
+  }
+  else {
+    uVar1 = AP::enumToString(param_2);
+    uVar2 = AP::enumToString(param_3);
+    implFBLog(0,4,"void CSimAuxiliaryInput::MMOnNewPlayState(AP::PlayState, AP::PlayState)",0x368,
+              &DAT_00161158,"oldState  = %s, newState = %s",uVar1,uVar2);
+  }
+  MMOnNewStatus(this,param_3);
+  return;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000bee74 ===== (GhidraScript)  
+
+/* CSimAuxiliaryInput::MMOnTrackChanged(int) */
+
+undefined4 __thiscall CSimAuxiliaryInput::MMOnTrackChanged(CSimAuxiliaryInput *this,int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if (fbPrettyFunction == '\0') {
+    implFBLog(0,4,"MMOnTrackChanged",0x487,&DAT_00161158);
+  }
+  else {
+    implFBLog(0,4,"void CSimAuxiliaryInput::MMOnTrackChanged(int)",0x487,&DAT_00161158);
+  }
+  iVar1 = CPlaylist::size();
+  if (iVar1 == 0) {
+    uVar2 = 0;
+  }
+  else {
+    *(int *)(this + 0x1c34) = param_1;
+    onCurrentTrackChanged(this,*(int *)(this + 0x1c34));
+    iVar1 = CPlaylist::size();
+    uVar2 = onTotalTracksChanged(this,iVar1);
+  }
+  return uVar2;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000bebfc ===== (GhidraScript)  
+
+/* CSimAuxiliaryInput::MMOnTrackRewinded() */
+
+void __thiscall CSimAuxiliaryInput::MMOnTrackRewinded(CSimAuxiliaryInput *this)
+
+{
+  bool bVar1;
+  int iVar2;
+  CTrackInfo *pCVar3;
+  CTrackInfo *pCVar4;
+  CTrackInfo *pCVar5;
+  int iVar6;
+  
+  if (fbPrettyFunction == '\0') {
+    implFBLog(0,4,"MMOnTrackRewinded",0x45e,&DAT_00161158);
+  }
+  else {
+    implFBLog(0,4,"void CSimAuxiliaryInput::MMOnTrackRewinded()",0x45e,&DAT_00161158);
+  }
+  trySetAutomaticBookmark(this,true);
+  iVar2 = CStbAuxiliaryInput::CAuxIn_PlayerStatus::getAuxIn_PlayerStatus
+                    ((CAuxIn_PlayerStatus *)(this + 0x12c0));
+  if ((iVar2 == 6) || (this[0x1bb1] == (CSimAuxiliaryInput)0x1)) {
+    bVar1 = false;
+  }
+  else {
+    bVar1 = true;
+  }
+  if (bVar1) {
+    if (fbPrettyFunction == '\0') {
+      implFBLog(0,4,"MMOnTrackRewinded",0x46e,&DAT_00161158,
+                "Search was cancelled meanwhile, playing the same track");
+    }
+    else {
+      implFBLog(0,4,"void CSimAuxiliaryInput::MMOnTrackRewinded()",0x46e,&DAT_00161158,
+                "Search was cancelled meanwhile, playing the same track");
+    }
+    playTrack(this,*(int *)(this + 0x1c34),false);
+  }
+  else {
+    iVar2 = CPlaylist::getPrevEntry(*(int *)(this + 0x1c30));
+    pCVar3 = (CTrackInfo *)CPlaylist::getEntry(*(int *)(this + 0x1c30));
+    iVar6 = *(int *)(this + 0x1c30);
+    CPlaylist::getPrevEntry(*(int *)(this + 0x1c30));
+    pCVar4 = (CTrackInfo *)CPlaylist::getEntry(iVar6);
+    iVar6 = *(int *)(this + 0x1c30);
+    CPlaylist::getNextEntry(*(int *)(this + 0x1c30),SUB41(iVar2,0));
+    pCVar5 = (CTrackInfo *)CPlaylist::getEntry(iVar6);
+    reportNewTrackInfo(this,pCVar3,pCVar4,pCVar5);
+    playTrack(this,iVar2,true);
+    (**(code **)(*(int *)this + 0x5c))(this,8);
+    this[0x1bb1] = (CSimAuxiliaryInput)0x1;
+  }
+  return;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000d0e40 ===== (GhidraScript)  
+
+undefined4 thunk_FUN_000d105c(void)
+
+{
+  undefined4 in_r3;
+  
+  return in_r3;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000d0f74 ===== (GhidraScript)  
+
+bool FUN_000d0f74(CSimAuxiliaryInput *param_1,int param_2,bool param_3)
+
+{
+  char cVar1;
+  CTrackInfo *pCVar2;
+  CTrackInfo *pCVar3;
+  CTrackInfo *pCVar4;
+  int iVar5;
+  int unaff_r11;
+  
+  cVar1 = CSimAuxiliaryInput::playTrack(param_1,param_2,param_3);
+  if (cVar1 == '\x01') {
+    pCVar2 = (CTrackInfo *)CPlaylist::getEntry(*(int *)(*(int *)(unaff_r11 + -0x20) + 0x1c30));
+    iVar5 = *(int *)(*(int *)(unaff_r11 + -0x20) + 0x1c30);
+    CPlaylist::getPrevEntry(*(int *)(*(int *)(unaff_r11 + -0x20) + 0x1c30));
+    pCVar3 = (CTrackInfo *)CPlaylist::getEntry(iVar5);
+    iVar5 = *(int *)(*(int *)(unaff_r11 + -0x20) + 0x1c30);
+    CPlaylist::getNextEntry
+              (*(int *)(*(int *)(unaff_r11 + -0x20) + 0x1c30),
+               SUB41(*(undefined4 *)(unaff_r11 + -0x18),0));
+    pCVar4 = (CTrackInfo *)CPlaylist::getEntry(iVar5);
+    CSimAuxiliaryInput::reportNewTrackInfo
+              (*(CSimAuxiliaryInput **)(unaff_r11 + -0x20),pCVar2,pCVar3,pCVar4);
+  }
+  else {
+    CSimAuxiliaryInput::reportError
+              (*(CSimAuxiliaryInput **)(unaff_r11 + -0x20),*(int *)(unaff_r11 + -0x20) + 0x6a0,0x20,
+               4);
+  }
+  return cVar1 == '\x01';
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 0014d0bc ===== (GhidraScript)  
+
+/* CAbstractDevice::onDeviceReady() */
+
+void __thiscall CAbstractDevice::onDeviceReady(CAbstractDevice *this)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  uint local_20;
+  TSvcBitfield<4> aTStack_1c [7];
+  undefined1 local_15;
+  uint local_14;
+  
+  iVar1 = std::vector<Partition,std::allocator<Partition>>::size
+                    ((vector<Partition,std::allocator<Partition>> *)(this + 0x14));
+  if (iVar1 == 0) {
+    if (fbPrettyFunction == '\0') {
+      implFBLog(0,2,"onDeviceReady",0x9f,&DAT_001776a0,"Assert failed: %s","m_partitions.size() > 0"
+               );
+    }
+    else {
+      implFBLog(0,2,"virtual void CAbstractDevice::onDeviceReady()",0x9f,&DAT_001776a0,
+                "Assert failed: %s","m_partitions.size() > 0");
+    }
+    fprintf(stderr,"Assert failed at %s, line %d: %s","CDeviceManager.cpp",0x9f,
+            "m_partitions.size() > 0");
+                    /* WARNING: Subroutine does not return */
+    abort();
+  }
+  iVar1 = std::string::empty();
+  if (iVar1 != 0) {
+    std::string::operator=((string *)(this + 0xc),(string *)(this + 4));
+  }
+  uVar2 = std::string::c_str();
+  iVar1 = g_utf8_validate(uVar2,0xffffffff,0);
+  if (iVar1 == 0) {
+    std::string::operator=((string *)(this + 0xc),"Generic device");
+  }
+  if (fbPrettyFunction == '\0') {
+    uVar3 = *(undefined4 *)(this + 0x10);
+    uVar2 = std::string::c_str();
+    implFBLog(0,4,"onDeviceReady",0xa8,&DAT_001776a0,"handle = %u, label = %s",uVar3,uVar2);
+  }
+  else {
+    uVar3 = *(undefined4 *)(this + 0x10);
+    uVar2 = std::string::c_str();
+    implFBLog(0,4,"virtual void CAbstractDevice::onDeviceReady()",0xa8,&DAT_001776a0,
+              "handle = %u, label = %s",uVar3,uVar2);
+  }
+  CSimAuxiliaryInput::onDeviceStateChanged(gFBlock,1);
+  CSimAuxiliaryInput::onCurrentPlaylistChanged(gFBlock);
+  iVar1 = (**(code **)(*(int *)this + 8))(this);
+  if (iVar1 != 1) {
+    TSvcBitfield<4>::TSvcBitfield(aTStack_1c);
+    local_20 = 0;
+    iVar1 = (**(code **)(*(int *)this + 8))(this);
+    if (iVar1 == 9) {
+      local_20 = 4;
+    }
+    else {
+      iVar1 = Info_GetCaps(*(uint *)(this + 0x10),&local_20);
+      if (iVar1 != 0) {
+        if (fbPrettyFunction == '\0') {
+          implFBLog(0,2,"onDeviceReady",0xb8,&DAT_001776a0,"Couldn\'t retrieve A4A caps");
+        }
+        else {
+          implFBLog(0,2,"virtual void CAbstractDevice::onDeviceReady()",0xb8,&DAT_001776a0,
+                    "Couldn\'t retrieve A4A caps");
+        }
+        local_20 = 0;
+      }
+    }
+    if (fbPrettyFunction == '\0') {
+      implFBLog(0,4,"onDeviceReady",0xbd,&DAT_001776a0,"____ sending caps: %d",local_20);
+    }
+    else {
+      implFBLog(0,4,"virtual void CAbstractDevice::onDeviceReady()",0xbd,&DAT_001776a0,
+                "____ sending caps: %d",local_20);
+    }
+    for (local_14 = 0; (int)local_14 < 0x20; local_14 = local_14 + 1) {
+      local_15 = (byte)(local_20 >> (local_14 & 0xff)) & 1;
+      TSvcBitfield<4>::setBit(aTStack_1c,local_14,(bool)local_15);
+    }
+    CStbAuxiliaryInput::CA4ACaps::setA4ACapsMask
+              ((CA4ACaps *)(gFBlock + 0xca8),(TSvcBitfield *)aTStack_1c);
+    CStbAuxiliaryInput::CA4ACaps::status((CA4ACaps *)(gFBlock + 0xca8),1,0xffff);
+  }
+  return;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000c34bc ===== (GhidraScript)  
+
+/* CSimAuxiliaryInput::saveLumPlaystate() */
+
+uint __thiscall CSimAuxiliaryInput::saveLumPlaystate(CSimAuxiliaryInput *this)
+
+{
+  uint uVar1;
+  int *piVar2;
+  int iVar3;
+  CAbstractDevice *pCVar4;
+  undefined4 uVar5;
+  CLastUserModeData *pCVar6;
+  string *psVar7;
+  string asStack_34 [4];
+  string asStack_30 [4];
+  int local_2c;
+  int local_28;
+  int local_24;
+  int local_20;
+  uint local_1c;
+  int local_18;
+  int local_14;
+  
+  uVar1 = CDeviceManager::hasDevice(gDeviceManager);
+  if (((uVar1 ^ 1) & 0xff) == 0) {
+    piVar2 = (int *)usbDevice();
+    iVar3 = (**(code **)(*piVar2 + 8))(piVar2);
+    if (iVar3 == 9) {
+      uVar1 = 9;
+    }
+    else {
+      if (fbPrettyFunction == '\0') {
+        pCVar4 = (CAbstractDevice *)usbDevice();
+        CAbstractDevice::id(pCVar4);
+        uVar5 = std::string::c_str();
+        implFBLog(0,4,"saveLumPlaystate",0x71a,&DAT_00161158,
+                  "saving LUM playstate for device %s in data set %d",uVar5,
+                  *(undefined4 *)(this + 0x1ba0));
+      }
+      else {
+        pCVar4 = (CAbstractDevice *)usbDevice();
+        CAbstractDevice::id(pCVar4);
+        uVar5 = std::string::c_str();
+        implFBLog(0,4,"void CSimAuxiliaryInput::saveLumPlaystate()",0x71a,&DAT_00161158,
+                  "saving LUM playstate for device %s in data set %d",uVar5,
+                  *(undefined4 *)(this + 0x1ba0));
+      }
+      piVar2 = (int *)usbDevice();
+      iVar3 = (**(code **)(*piVar2 + 8))(piVar2);
+      if (iVar3 == 1) {
+        uVar1 = 1;
+      }
+      else {
+        local_20 = CPlaylist::getEntry(*(int *)(this + 0x1c30));
+        if (local_20 == 0) {
+          uVar1 = 0;
+        }
+        else {
+          local_14 = (**(code **)(*gMediaPlayer + 0x54))(gMediaPlayer);
+          if (local_14 == -1) {
+            local_14 = 0;
+          }
+          iVar3 = (**(code **)(*gMediaPlayer + 0x58))(gMediaPlayer);
+          local_24 = iVar3;
+          if (((*(int *)(this + 0x1c3c) < 1) || (*(int *)(this + 0x1ba0) == -1)) || (local_14 != 0))
+          {
+            if (fbPrettyFunction == '\0') {
+              implFBLog(0,4,"saveLumPlaystate",0x735,&DAT_00161158,
+                        "current track saved time: %d / %d",local_14,iVar3);
+            }
+            else {
+              implFBLog(0,4,"void CSimAuxiliaryInput::saveLumPlaystate()",0x735,&DAT_00161158,
+                        "current track saved time: %d / %d",local_14,iVar3);
+            }
+            trySetAutomaticBookmark(this,false);
+            if (fbPrettyFunction == '\0') {
+              uVar5 = CTrackInfo::getBookmark();
+              implFBLog(0,4,"saveLumPlaystate",0x738,&DAT_00161158,"saved bookmark - %u ms",uVar5,
+                        iVar3);
+            }
+            else {
+              uVar5 = CTrackInfo::getBookmark();
+              implFBLog(0,4,"void CSimAuxiliaryInput::saveLumPlaystate()",0x738,&DAT_00161158,
+                        "saved bookmark - %u ms",uVar5,iVar3);
+            }
+            if (*(int *)(this + 0x1ba0) == -1) {
+              local_18 = -1;
+              for (local_1c = 0; (int)local_1c < 4; local_1c = local_1c + 1) {
+                pCVar6 = (CLastUserModeData *)
+                         std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::
+                         operator[]((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                                    (this + 0x1ba4),local_1c);
+                local_28 = CLastUserModeData::getTimeStamp(pCVar6);
+                if ((local_18 < 0) || (local_28 < local_18)) {
+                  *(uint *)(this + 0x1ba0) = local_1c;
+                  local_18 = local_28;
+                }
+              }
+            }
+            pCVar6 = (CLastUserModeData *)
+                     std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                               ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                                (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+            pCVar4 = (CAbstractDevice *)usbDevice();
+            psVar7 = (string *)CAbstractDevice::id(pCVar4);
+            std::string::string(asStack_34,psVar7);
+            CLastUserModeData::setDeviceID(pCVar6,asStack_34);
+            std::string::~string(asStack_34);
+            pCVar6 = (CLastUserModeData *)
+                     std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                               ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                                (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+            piVar2 = (int *)usbDevice();
+            iVar3 = (**(code **)(*piVar2 + 8))(piVar2);
+            CLastUserModeData::setDeviceType(pCVar6,iVar3);
+            local_2c = time((time_t *)0x0);
+            pCVar6 = (CLastUserModeData *)
+                     std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                               ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                                (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+            CLastUserModeData::setTimeStamp(pCVar6,local_2c);
+            pCVar6 = (CLastUserModeData *)
+                     std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                               ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                                (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+            psVar7 = (string *)CTrackInfo::getObjectID();
+            std::string::string(asStack_30,psVar7);
+            CLastUserModeData::setCurrentTrackID(pCVar6,asStack_30);
+            std::string::~string(asStack_30);
+            pCVar6 = (CLastUserModeData *)
+                     std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                               ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                                (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+            CLastUserModeData::setCurrentTrackTime(pCVar6,local_14);
+            pCVar6 = (CLastUserModeData *)
+                     std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                               ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                                (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+            uVar1 = CLastUserModeData::setCurrentTrackTotalTime(pCVar6,local_24);
+          }
+          else if (fbPrettyFunction == '\0') {
+            uVar1 = implFBLog(0,4,"saveLumPlaystate",0x731,&DAT_00161158,
+                              "quit saving LUM data. Keep the last stable state.");
+          }
+          else {
+            uVar1 = implFBLog(0,4,"void CSimAuxiliaryInput::saveLumPlaystate()",0x731,&DAT_00161158,
+                              "quit saving LUM data. Keep the last stable state.");
+          }
+        }
+      }
+    }
+  }
+  return uVar1;
+}
+
+ (GhidraScript)  
+===== FUNCTION @ 000c3bb4 ===== (GhidraScript)  
+
+/* CSimAuxiliaryInput::saveLumPlaylist() */
+
+uint __thiscall CSimAuxiliaryInput::saveLumPlaylist(CSimAuxiliaryInput *this)
+
+{
+  ushort uVar1;
+  uint uVar2;
+  int *piVar3;
+  int iVar4;
+  CAbstractDevice *pCVar5;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  CLastUserModeData *pCVar8;
+  string *psVar9;
+  uchar *puVar10;
+  code *pcVar11;
+  CBufferStream aCStack_94 [24];
+  CBufferStream aCStack_7c [24];
+  string asStack_64 [4];
+  CBufferStream aCStack_60 [24];
+  CBufferStream aCStack_48 [24];
+  int local_30;
+  int local_2c;
+  int local_28;
+  undefined4 local_24;
+  uint local_20;
+  int local_1c;
+  
+  uVar2 = CDeviceManager::hasDevice(gDeviceManager);
+  if (((uVar2 ^ 1) & 0xff) == 0) {
+    piVar3 = (int *)usbDevice();
+    iVar4 = (**(code **)(*piVar3 + 8))(piVar3);
+    if (iVar4 == 9) {
+      uVar2 = 9;
+    }
+    else {
+      if (fbPrettyFunction == '\0') {
+        pCVar5 = (CAbstractDevice *)usbDevice();
+        CAbstractDevice::id(pCVar5);
+        uVar6 = std::string::c_str();
+        implFBLog(0,4,"saveLumPlaylist",0x75f,&DAT_00161158,"saving LUM data for device : %s",uVar6)
+        ;
+      }
+      else {
+        pCVar5 = (CAbstractDevice *)usbDevice();
+        CAbstractDevice::id(pCVar5);
+        uVar6 = std::string::c_str();
+        implFBLog(0,4,"void CSimAuxiliaryInput::saveLumPlaylist()",0x75f,&DAT_00161158,
+                  "saving LUM data for device : %s",uVar6);
+      }
+      piVar3 = (int *)usbDevice();
+      iVar4 = (**(code **)(*piVar3 + 8))(piVar3);
+      if (iVar4 == 1) {
+        pCVar5 = (CAbstractDevice *)usbDevice();
+        local_24 = CAbstractDevice::handle(pCVar5);
+        iVar4 = CStbAuxiliaryInput::CAuxIn_CurrentAudioListFilter::getAuxIn_AudioListFilterType
+                          ((CAuxIn_CurrentAudioListFilter *)(this + 0x1844));
+        piVar3 = gApplePlugin;
+        if (iVar4 == 0) {
+          pcVar11 = *(code **)(*gApplePlugin + 0x10);
+          CStbAuxiliaryInput::CAuxIn_CurrentAudioListFilter::getAuxIn_AudioListFilter();
+          uVar6 = CBufferStream::getBuffer(aCStack_94);
+          CStbAuxiliaryInput::CAuxIn_CurrentAudioListFilter::getAuxIn_AudioListFilter();
+          uVar7 = CBufferStream::getLength(aCStack_7c);
+          (*pcVar11)(piVar3,local_24,uVar6,uVar7);
+          CSvcStream::~CSvcStream((CSvcStream *)aCStack_7c);
+          uVar2 = CSvcStream::~CSvcStream((CSvcStream *)aCStack_94);
+        }
+        else {
+          uVar2 = (**(code **)(*gApplePlugin + 0x10))(gApplePlugin,local_24,0,0);
+        }
+      }
+      else {
+        local_28 = CPlaylist::getEntry(*(int *)(this + 0x1c30));
+        if (local_28 == 0) {
+          uVar2 = 0;
+        }
+        else {
+          if (fbPrettyFunction == '\0') {
+            implFBLog(0,4,"saveLumPlaylist",0x776,&DAT_00161158,"dataSet : %d",
+                      *(undefined4 *)(this + 0x1ba0));
+          }
+          else {
+            implFBLog(0,4,"void CSimAuxiliaryInput::saveLumPlaylist()",0x776,&DAT_00161158,
+                      "dataSet : %d",*(undefined4 *)(this + 0x1ba0));
+          }
+          if (*(int *)(this + 0x1ba0) == -1) {
+            local_1c = -1;
+            for (local_20 = 0; (int)local_20 < 4; local_20 = local_20 + 1) {
+              pCVar8 = (CLastUserModeData *)
+                       std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                                 ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                                  (this + 0x1ba4),local_20);
+              local_2c = CLastUserModeData::getTimeStamp(pCVar8);
+              if ((local_1c < 0) || (local_2c < local_1c)) {
+                *(uint *)(this + 0x1ba0) = local_20;
+                local_1c = local_2c;
+              }
+            }
+          }
+          if (fbPrettyFunction == '\0') {
+            uVar6 = enumToString(*(undefined4 *)(this + 0x1c0c));
+            uVar7 = enumToString(*(undefined4 *)(this + 0x1c10));
+            implFBLog(0,4,"saveLumPlaylist",0x786,&DAT_00161158,
+                      "m_currentBrowsingCategory : %s, m_currentPlaylistCategory : %s",uVar6,uVar7);
+          }
+          else {
+            uVar6 = enumToString(*(undefined4 *)(this + 0x1c0c));
+            uVar7 = enumToString(*(undefined4 *)(this + 0x1c10));
+            implFBLog(0,4,"void CSimAuxiliaryInput::saveLumPlaylist()",0x786,&DAT_00161158,
+                      "m_currentBrowsingCategory : %s, m_currentPlaylistCategory : %s",uVar6,uVar7);
+          }
+          local_30 = time((time_t *)0x0);
+          pCVar8 = (CLastUserModeData *)
+                   std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                             ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                              (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+          CLastUserModeData::setTimeStamp(pCVar8,local_30);
+          pCVar8 = (CLastUserModeData *)
+                   std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                             ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                              (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+          pCVar5 = (CAbstractDevice *)usbDevice();
+          psVar9 = (string *)CAbstractDevice::id(pCVar5);
+          std::string::string(asStack_64,psVar9);
+          CLastUserModeData::setDeviceID(pCVar8,asStack_64);
+          std::string::~string(asStack_64);
+          pCVar8 = (CLastUserModeData *)
+                   std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                             ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                              (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+          piVar3 = (int *)usbDevice();
+          iVar4 = (**(code **)(*piVar3 + 8))(piVar3);
+          CLastUserModeData::setDeviceType(pCVar8,iVar4);
+          pCVar8 = (CLastUserModeData *)
+                   std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                             ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                              (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+          iVar4 = CStbAuxiliaryInput::CAuxIn_CurrentAudioListFilter::getAuxIn_AudioListFilterType
+                            ((CAuxIn_CurrentAudioListFilter *)(this + 0x1844));
+          CLastUserModeData::setAudioFilterType(pCVar8,iVar4);
+          pCVar8 = (CLastUserModeData *)
+                   std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                             ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                              (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+          CStbAuxiliaryInput::CAuxIn_CurrentAudioListFilter::getAuxIn_AudioListFilter();
+          puVar10 = (uchar *)CBufferStream::getBuffer(aCStack_60);
+          CStbAuxiliaryInput::CAuxIn_CurrentAudioListFilter::getAuxIn_AudioListFilter();
+          uVar1 = CBufferStream::getLength(aCStack_48);
+          CLastUserModeData::setAudioFilter(pCVar8,puVar10,uVar1);
+          CSvcStream::~CSvcStream((CSvcStream *)aCStack_48);
+          CSvcStream::~CSvcStream((CSvcStream *)aCStack_60);
+          pCVar8 = (CLastUserModeData *)
+                   std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                             ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                              (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+          iVar4 = CStbAuxiliaryInput::CRandomAuxIn::getRandomStateAuxIn
+                            ((CRandomAuxIn *)(this + 0x6d8));
+          CLastUserModeData::setRandomState(pCVar8,iVar4);
+          pCVar8 = (CLastUserModeData *)
+                   std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                             ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                              (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+          iVar4 = CStbAuxiliaryInput::CRepeatAuxIn::getRepeatStateAuxIn
+                            ((CRepeatAuxIn *)(this + 0x70c));
+          CLastUserModeData::setRepeatState(pCVar8,iVar4);
+          pCVar8 = (CLastUserModeData *)
+                   std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                             ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                              (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+          CLastUserModeData::setPlaylistCategory(pCVar8,*(int *)(this + 0x1c10));
+          pCVar8 = (CLastUserModeData *)
+                   std::vector<CLastUserModeData,std::allocator<CLastUserModeData>>::operator[]
+                             ((vector<CLastUserModeData,std::allocator<CLastUserModeData>> *)
+                              (this + 0x1ba4),*(uint *)(this + 0x1ba0));
+          CLastUserModeData::setPlaylist(pCVar8,*(CPlaylist **)(this + 0x1c30));
+          if (fbPrettyFunction == '\0') {
+            uVar6 = CPlaylist::size();
+            uVar2 = implFBLog(0,4,"saveLumPlaylist",0x799,&DAT_00161158,
+                              "saved LUM playlist with %zu tracks",uVar6);
+          }
+          else {
+            uVar6 = CPlaylist::size();
+            uVar2 = implFBLog(0,4,"void CSimAuxiliaryInput::saveLumPlaylist()",0x799,&DAT_00161158,
+                              "saved LUM playlist with %zu tracks",uVar6);
+          }
+        }
+      }
+    }
+  }
+  return uVar2;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /vmostAuxInUSB (HeadlessAnalyzer)  

@@ -1,0 +1,45 @@
+wrote /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/mock_flicx.mp4 (12503 bytes, boot=8192, root=12288, bootstrap=1834)
+tree: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/rootfs-a/media/ABCD-1234
+variant: a
+mount example: /media/ABCD-1234
+command URL: /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4
+x.sh: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/rootfs-a/media/ABCD-1234/flicx.sh
+manifest: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/layout-a.json
+variant A command: /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4
+variant A rc=0; stderr: /bin/sh: /media/ABCD-1234/flic: not found
+tree: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/rootfs-b/media/BEEF-0001
+variant: b
+mount example: /media/BEEF-0001
+command URL: /media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#/flicx.mp4
+x.sh: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/rootfs-b/media/BEEF-0001/flicx.sh
+manifest: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/layout-b.json
+variant B command: /media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#/flicx.mp4
+variant B stderr: /bin/sh: /media/BEEF-0001/flic: not found
+negative (unbraced IFS before flicx.sh): /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name$IFSflicx.sh);#/flicx.mp4
+shell tests PASSED
+target busybox sha256: 529ac1f32e992f5e701a0a01665410c4e0cd9c1fbe72736fcb56093759a7de79
+EVFS busybox sha256:   529ac1f32e992f5e701a0a01665410c4e0cd9c1fbe72736fcb56093759a7de79
+qemu: qemu-arm version 7.2.22 (Debian 1:7.2+dfsg-7+deb12u18+b3)
+=== variant A
+command: /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4
+sh: /media/ABCD-1234/flic: not found
+TARGET_FIND_CALLED args=[/media -name flicx.sh]
+TARGET_SH_CALLED args=[/media/ABCD-1234/flicx.sh] argc=1
+
+=== variant B
+command: /media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#/flicx.mp4
+sh: /media/BEEF-0001/flic: not found
+TARGET_FIND_CALLED args=[/workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26media -name flicx.sh]
+TARGET_SH_CALLED args=[/media/ABCD-1234/flicx.sh] argc=1
+
+=== negative unbraced IFS
+command: /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name$IFSflicx.sh);#/flicx.mp4
+sh: /media/ABCD-1234/flic: not found
+TARGET_FIND_CALLED args=[/media -name.sh]
+TARGET_SH_CALLED args=[/media/ABCD-1234/flicx.sh] argc=1
+
+target ash syntax check flicx.sh rc=0
+created /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/pathinject-fat32.img from /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/fat-tree
+WARNING: Number of clusters for 32 bit FAT is less then suggested minimum.
+FAT tests PASSED
+all path-injection tests PASSED

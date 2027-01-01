@@ -1,0 +1,20 @@
+The target architecture is set to "arm".
+warning: No executable has been specified and target does not support
+determining executable automatically.  Try using the "file" command.
+0x3ffd97d0 in ?? ()
+Hardware assisted breakpoint 1 at 0x3f818ea0
+[New Thread 1.261223]
+[Switching to Thread 1.261223]
+
+Thread 2 hit Breakpoint 1, 0x3f818ea0 in ?? ()
+WRITE1 pc=0x3f818ea0 r0=0x3ef03b10 r2=0x41 r3=0x3f823a68
+Hardware assisted breakpoint 2 at 0x3f818734
+
+Thread 2 hit Breakpoint 2, 0x3f818734 in ?? ()
+AFTER pc=0x3f818734 r0=0x3ef03b10
+
+Thread 2 received signal SIGSEGV, Segmentation fault.
+0x41414140 in ?? ()
+CRASH pc=0x41414140 r0=0x3ef00ca0 r3=0x3ef00ca0 lr=0x3f81a0d4
+   0x41414138:	ev/got1.gdb:14: Error in sourced command file:
+Cannot access memory at address 0x41414138

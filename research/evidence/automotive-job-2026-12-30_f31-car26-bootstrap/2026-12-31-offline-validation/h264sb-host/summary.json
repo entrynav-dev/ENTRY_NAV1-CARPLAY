@@ -1,0 +1,69 @@
+{
+  "helper": "/tmp/h264sb-protocol/bin/h264sb-host",
+  "helper_sha256": "443655f96d037782811a952b13d947a45aae4864895fc2885b7f9f48e03ee722",
+  "refdec_sha256": "2b555b2e4e611b01d9ad546dc1e88187177a57649180023525805b0dd0997bd1",
+  "fixtures": {
+    "key_sha256": "085d5cb03cacc5755fa3390608160afcd891fa78d5e79cf368a1c11122b7d500",
+    "p_sha256": "5575e92a3d83b02a8d76716d6b6ab3ae272e9d800eec9d08f0c392d79823280d",
+    "key_bytes": 6085,
+    "p_bytes": 4841,
+    "config_bytes": 32,
+    "bare_idr_bytes": 6053
+  },
+  "results": [
+    {
+      "test": "test1_basic_framing",
+      "status": "PASS",
+      "seconds": 0.05,
+      "detail": "9/9 frames, order (gen,seq)=[(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (0, 8), (0, 9)]; payload hashes and pts identical to parser-free single-thread FFmpeg reference (9 frames); config-only was held and not sent standalone"
+    },
+    {
+      "test": "test2_fragmentation",
+      "status": "PASS",
+      "seconds": 0.02,
+      "detail": "key split into 4 records (7/993/2000/3085 B) + P split into 2; frames (gen,seq)=[(0, 4), (0, 6), (0, 7), (0, 8)]; key sync flag ORed across fragments; payloads and pts match reference"
+    },
+    {
+      "test": "test3_flush_generation",
+      "status": "PASS",
+      "seconds": 6.22,
+      "detail": "single helper pid throughout; after gen0 block=6 frames, after FLUSH=6 (unchanged), after gen1 config-only=6, after gen1 key=7 (7th is late gen0 seq7, still tagged gen 0), after gen1 first P=8 (gen1 seq10), after gen1 block=13, after EOF=14; final order=[(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (1, 10), (1, 11), (1, 12), (1, 13), (1, 14), (1, 15), (1, 16)]; paced run: gen0 frames and gen1 IDR match reference; file-fed batch run of the same records: all 14 frames (pts+sha256) match the 2-thread reference (paced gen1 P-frame pixels are timing-sensitive in FFmpeg 7.1.1 because the repeated-P fixture is non-conforming)"
+    },
+    {
+      "test": "test4_error_recovery",
+      "status": "PASS",
+      "seconds": 0.06,
+      "detail": "4a(t=1): stopped on corrupt frame, dropped seq5+6, IDR gen1 seq7 accepted, frames=[(0, 1), (0, 2), (0, 3), (1, 7), (1, 8), (1, 9)], payloads match effective-feed reference; 4b(t=2): stopped on corrupt frame, IDR gen1 seq7 accepted, frames=[(0, 1), (0, 2), (0, 3), (0, 5), (1, 7), (1, 8), (1, 9)] (frame-thread delay surfaced the error during seq5 send; seq6 dropped; emitted frames match effective-feed reference)"
+    },
+    {
+      "test": "test5_threads_ab",
+      "status": "PASS",
+      "seconds": 6.74,
+      "detail": "threads=1: active_thread_type=0, after_key=1, after_P1=2, after_6P=7, after_EOF=7; key frame emitted immediately after the key AU (1 frame, no P needed) | threads=2: active_thread_type=1, after_key=0, after_P1=1, after_6P=6, after_EOF=7; no frame after key alone; key frame (seq1) emitted after first P; last P delayed until EOF"
+    },
+    {
+      "test": "test6_eof_drain",
+      "status": "PASS",
+      "seconds": 1.55,
+      "detail": "threads=2: before EOF 5 frames [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5)]; after stdin close/EOF drain 6 frames [(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6)], last delayed frame seq6 emitted with pts=0x6; trailing=0, rc=0"
+    },
+    {
+      "test": "test7_config_staging",
+      "status": "PASS",
+      "seconds": 0.05,
+      "detail": "config-only alone: 0 frames, exit 0; config(32 B)+bare IDR(6053 B, no SPS/PPS) + 2 P: 3 frames with payloads equal to decoding the full 6085 B key AU; held config was prepended; SPS-only(24 B)+PPS-only(8 B) config AUs combined into 32 B and decoded the bare IDR"
+    },
+    {
+      "test": "test8_flush_clears_staging",
+      "status": "PASS",
+      "seconds": 0.04,
+      "detail": "8a: FLUSH dropped staged 3000 B key fragment + 32 B held config; following key+P+P decoded 3 frames matching reference. 8b: after FLUSH discarded held SPS/PPS, the bare IDR failed with decode error and no frame; full key at seq2 recovered (IDR accepted), 2 frames matching reference"
+    },
+    {
+      "test": "test9_protocol_errors",
+      "status": "PASS",
+      "seconds": 0.04,
+      "detail": "empty_stdin: rc=0; bad_magic: rc=5; bad_type: rc=5; oversized_len: rc=5; truncated_header: rc=5; truncated_payload: rc=5; cli801 480 1: rc=2; cli800 481 1: rc=2; cliabc 480 1: rc=2; cli800: rc=2; cli800 480 x: rc=2; no-arg defaults 800x480 threads=2: rc=0; dead-shim write failure: rc=6, logged 'stdout write failed: Broken pipe'"
+    }
+  ]
+}

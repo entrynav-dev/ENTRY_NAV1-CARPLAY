@@ -1,0 +1,183 @@
+Skip to main content
+MastodonParty9065 (u/MastodonParty9065) - Reddit
+Search in ⁨u/MastodonParty9065⁩
+Create
+Create post
+Open inbox
+3
+MastodonParty9065
+u/MastodonParty9065
+Showing all content
+Create Post
+Feed
+r/hardwarehacking
+• 
+BMW EntryNav 1 CarPlay
+MastodonParty9065
+OP
+ replied to 
+OwnedDiesel
+2 hr. ago
+Can you dm me the files . I will open source everything when ready probably
+1
+Reply
+reply
+28 views
+See More Insights
+r/hardwarehacking
+• 
+BMW EntryNav 1 CarPlay
+MastodonParty9065
+OP
+ replied to 
+OwnedDiesel
+3 hr. ago
+So I know by know how to probably get root credentials . As far as I understand you need the pdsz data or what’s it’s called and you can gain access throuch them but I don’t know how exactly . I will get the examples today from someone who tested it
+1
+Reply
+reply
+33 views
+See More Insights
+r/hardwarehacking
+• 
+BMW EntryNav 1 CarPlay
+MastodonParty9065
+OP
+ replied to 
+OwnedDiesel
+9 hr. ago
+Well you can’t really tell but my guess is they only do entry nav 2 because this is a similar architecture to the nbt evo and also there are open source repos for getting ssh on them so I don’t think that helps but you could write and email and ask for entry nav 1. if they confirm it I think that would make sense
+1
+Reply
+reply
+87 views
+See More Insights
+r/hardwarehacking
+• 
+BMW EntryNav 1 CarPlay
+MastodonParty9065
+OP
+ replied to 
+NIDGE11
+2 days ago
+I didn’t use my car as for now. I got someone that says he has reverse engineered the system completely and is willing to give me the files. We’ll see what this brings but I apreciate the input
+1
+Reply
+reply
+232 views
+See More Insights
+r/hardwarehacking
+• 
+BMW EntryNav 1 CarPlay
+MastodonParty9065
+OP
+ replied to 
+Cosmic_Raymond
+2 days ago
+No it’s not and one of the big problems are related to that. Actually there is the apple mfi fitted to them but for example no WiFi antenna. The reason they were no available with CarPlay makes it way more difficult as you need to find every port , uart connection and so on on your own.
+1
+Reply
+reply
+224 views
+See More Insights
+BMW EntryNav 1 CarPlay
+r/
+CarHacking
+2d
+Hope Anyone know something how to get CarPlay going in entry nav 1 ? Look at the post.🙏thanks
+BMW EntryNav 1 CarPlay
+r/
+hardwarehacking
+2d
+BMW EntryNav 1 CarPlay
+I have a 2018 BMW 3 series with HU_ENTRYNAV (EntryNav 1, ROUTE maps) and want to get CarPlay running. Research is done (Tegra, Linux, ARMv7 hard-float, I2C Apple auth at 0x10, offline HAL mock), but I am stuck on access. 
+What I need:
+A working way to run code or get root/SSH. ENET only gives diagnostics, all TCP ports closed. Is the DUB-E100 / AX88772B USB-Ethernet lead real? What is BOLO?
+Plaintext for the DES hash [REDACTED-ROOT-HASH].
+SID/RID and SecurityAccess for the entrynav.prg Linux debug facility jobs.
+A full flash dump, partition layout or working recovery.
+Board photos or boot log: Apple auth chip, UART pads, Tegra RCM strap.
+Any thing is appreciated . Thanks a lot 🙏
+6
+ upvotes 
+14
+ comments
+5
+0
+Go to comments
+2K views
+See More Insights
+BMW EntryNav 1 CarPlay
+r/
+hardwarehacking
+2d
+BMW EntryNav 1 CarPlay
+I have a 2018 BMW 3 series with HU_ENTRYNAV (EntryNav 1, ROUTE maps) and want to get CarPlay running. Research is done (Tegra, Linux, ARMv7 hard-float, I2C Apple auth at 0x10, offline HAL mock), but I am stuck on access. 
+What I need:
+A working way to run code or get root/SSH. ENET only gives diagnostics, all TCP ports closed. Is the DUB-E100 / AX88772B USB-Ethernet lead real? What is BOLO?
+Plaintext for the DES hash [REDACTED-ROOT-HASH].
+SID/RID and SecurityAccess for the entrynav.prg Linux debug facility jobs.
+A full flash dump, partition layout or working recovery.
+Board photos or boot log: Apple auth chip, UART pads, Tegra RCM strap.
+Any thing is appreciated . Thanks a lot 🙏
+6
+14
+Go to comments
+3.7K views
+See More Insights
+r/CarHacking
+• 
+Hacking 2016 F56 MINI Head Unit
+MastodonParty9065
+ replied to 
+alfiestutoring
+2 days ago
+hey could you maybe be so kind and dm me . I want to get CarPlay coded on entry nav and similar to this so I would like to get some of your findings if possible. Also don\'t use Claude it always refuses .
+1
+Reply
+reply
+3 views
+See More Insights
+MastodonParty9065
+2 followers
+292
+Karma
+356
+Contributions
+5 y
+Reddit Age
+36
+Active in >
+0
+Gold earned
+ACHIEVEMENTS
+Picasso
+, 
+Elder
+, 
+Hometown Hero
+, 
++21 more
+24 unlocked
+SETTINGS
+Profile
+Customize your profile
+Update
+Curate your profile
+Manage what people see when they visit your profile
+Update
+Avatar
+Style your avatar
+Update
+Mod Tools
+Moderate your profile
+Update
+SOCIAL LINKS
+Add Social Link
+TROPHY CASE
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Impressum
+Reddit, Inc. © 2026. All rights reserved.

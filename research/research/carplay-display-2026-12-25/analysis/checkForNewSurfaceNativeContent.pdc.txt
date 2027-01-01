@@ -1,0 +1,147 @@
+// callconv: r0 arm32 (r0, r1, r2, r3, stack);
+void method.X11WindowSystem.checkForNewSurfaceNativeContent__ (int32_t arg1) {
+    push (r4, r5, r6, r7, r8, sl, lr) // X11WindowSystem::checkForNewSurfaceNativeContent()
+    r5 = r0       // arg1
+    r0 = [r0 + 8] // arg1
+    sp -= 0x14
+    sl = var_8h
+    r3 = [[r0] + 0x44]
+    0xffffffff (r0, r1, r2, -1)
+    r0 = [r5 + 8]
+    r3 = [[r0] + 0x4c]
+    0xffffffff (r0, r1, r2, -1)
+    [var_8h] = sl
+    r6 = r0
+    r4 = [r0]
+    [var_ch] = sl
+    v = r4 - r0
+    if (r4 != r0) {
+        do {
+            // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x153e8(x)
+            r0 = 0xc
+            sym.imp.operator_new_unsigned_int_ () // operator new(unsigned int)
+            v = r0 + 8
+            r1 = sl
+            ldrne r3, [r4, 8]
+            strne r3, [r0, 8]
+            std::_List_node_base::_M_hook (std::_List_node_base*)
+            r4 = [r4]
+            v = r6 - r4
+        } while (r6 - r4);
+    }
+    // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x153c0(x)
+    r8 = [var_8h]
+    r6 = sp
+    v = r8 - sl
+    if (r8 != sl) {
+        while (true) {
+            // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x154a0(x)
+            r7 = [r8 + 8]
+            [sp] = r6
+            [var_4h] = r6
+            r4 = [r7 + 0x6c]! // (pstr 0x00000101) "NU"
+            v = r4 - r7
+            if (r4 != r7) {
+                do {
+                    // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x15438(x)
+                    r0 = 0xc
+                    sym.imp.operator_new_unsigned_int_ () // operator new(unsigned int)
+                    v = r0 + 8
+                    r1 = sp
+                    ldrne r3, [r4, 8]
+                    strne r3, [r0, 8]
+                    std::_List_node_base::_M_hook (std::_List_node_base*)
+                    r4 = [r4]     // "NU"
+                    v = r7 - r4
+                } while (r7 - r4);
+                r4 = [sp]
+                goto loc_0x00015440;
+            } else {
+                // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x15410(x)
+                r4 = sp
+                loc_0x00015440:
+                // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x15500(x)
+                v = r4 - r6
+                if (r4 != r6) {
+                    while (true) {
+                        // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x15470(x)
+                        r1 = [r4 + 8]
+                        r3 = (byte) [r1 + 0x88]
+                        v = r3 - 0
+                        if (r3 != 0) {
+                            r3 = [r5]
+                            r0 = r5
+                            r3 = [r3 + 0x10]
+                            0xffffffff (r0, 0x177fd8, r2, -1)
+                            r4 = [r4]
+                            goto loc_0x0001546c;
+                        } else {
+                            // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x15454(x)
+                            r3 = [r5]
+                            r0 = r5
+                            r3 = [r3 + 0x24]
+                            0xffffffff (r0, 0x177fd8, r2, -1)
+                            r4 = [r4]
+                            loc_0x0001546c:
+                            // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x154f8(x)
+                            v = r4 - r6
+                            if (r4 - r6) {
+                                continue;
+                            }
+                            break;
+                        }
+                    }
+                }
+                // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x15444(x)
+                r0 = [sp]
+                v = r0 - r6
+                if (!(r0 - r6)) {
+                } else {
+                    while (true) {
+                        // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x1547c(x)
+                        r4 = [r0]
+                        sym.imp.operator_delete_void_ () // operator delete(void*)
+                        v = r4 - r6
+                        if (!(r4 - r6)) {
+                            break;
+                        }
+                        // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x15494(x)
+                        r0 = r4
+                    }
+                }
+                // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x15480(x)
+                r8 = [r8]
+                v = r8 - sl
+                if (r8 - sl) {
+                    continue;
+                }
+                break;
+            }
+        }
+    }
+    // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x153f8(x)
+    r0 = [r5 + 8]
+    r3 = [[r0] + 0x48]
+    0xffffffff (r0, r1, r2, -1)
+    r3 = [var_8h]
+    v = r3 - sl
+    movne r0, r3
+    if (!(r3 - sl)) {
+    } else {
+        while (true) {
+            // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x154c0(x)
+            r4 = [r0]
+            sym.imp.operator_delete_void_ () // operator delete(void*)
+            v = r4 - sl
+            if (!(r4 - sl)) {
+                break;
+            }
+            // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x154d8(x)
+            r0 = r4
+        }
+    }
+    // CODE XREF from method.X11WindowSystem.checkForNewSurfaceNativeContent__ @ 0x154c4(x)
+    sp += 0x14
+    pop (r4, r5, r6, r7, r8, sl, pc) // r13
+}
+

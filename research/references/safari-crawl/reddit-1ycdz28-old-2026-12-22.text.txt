@@ -1,0 +1,222 @@
+jump to content
+MY SUBREDDITS
+HOME
+-
+POPULAR
+-
+ALL
+-
+USERS
+ | 
+PIRACY
+-
+WALLSTREETBETS
+-
+BUILDAPC
+-
+PIRATEDGAMES
+-
+STEAMDECK
+-
+SELFHOSTED
+-
+FASHIONREPS
+-
+STOCKS
+-
+LOCALLLAMA
+-
+BAMBULAB
+-
+REPTIME
+-
+ANNOUNCEMENTS
+-
+QUALITYREPS
+-
+STREMIOADDONS
+-
+DESIGNERREPS
+-
+FRAGRANCECLONES
+-
+STREMIO
+-
+FPV
+-
+SIDELOADED
+-
+LEPIN
+-
+STEAMDECKPIRATES
+-
+CHINATIME
+-
+COUTUREREPS
+-
+MESHTASTIC
+-
+SEIKOMODS
+-
+AIRREPS
+-
+DECORREPS
+-
+CARHACKING
+-
+HARDWAREHACKING
+-
+RLREPS
+-
+U/ARCHAEDIN
+-
+DEEPSEEK
+-
+U/MRBLAHHH
+-
+KENNZEICHENSAMMLER
+-
+ARCHAEDINSWATCHBOX
+-
+U/JOOSTBOEM
+-
+DEEPSEEKHARNESS
+-
+U/ITS-TONYY
+-
+U/MOREPLY11
+EDIT »
+reddit.com
+hardwarehacking
+comments
+MastodonParty9065
+ (
+97
+)
+|
+messages
+210
+|
+notifications
+|
+chat messages
+|
+preferences
+|
+logout
+this post was submitted on 
+04 Dec 2026
+2
+points
+ (75% upvoted)
+shortlink: 
+Submit a new link
+Submit a new text post
+hardwarehacking
+leave
+Show my flair on this subreddit. It looks like:
+Show my flair on this subreddit. It looks like:
+MastodonParty9065
+(
+edit
+)
+A subreddit for technological disobedience. The intersection of DIY, electrical engineering, repurposing, and security. Posts or discussions about improving, repurposing, hacking, or creating new devices out of old things are all welcome.
+This is for the people that loves to take things apart or create something amazing for the fun of it. Feel free to talk and brag about your latest hardware projects.
+Related Subreddits
+/r/arduino
+/r/AskElectronics
+/r/DIY
+/r/ECE
+/r/electronics
+/r/maker
+/r/openhardware
+/r/repurpose
+TOS
+No tech support, unless it involves reverse engineering, unintended use or extensive modifications. General tech support is better suited at 
+/r/techsupport
+created by 
+naught101
+a community for 
+13 years
+MODERATORS
+MESSAGE THE MODS
+Gavekort
+Fuck_Birches
+about moderation team »
+account activity
+2
+BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware
+(
+)
+submitted 
+18 days ago
+ by 
+its-tonyy
+1 comment
+share
+save
+hide
+report
+crosspost
+BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware
+7 points
+•
+10 comments
+•
+submitted 
+18 days ago
+ by 
+its-tonyy
+ to
+r/CarHacking
+Hey everyone!
+I\'ve been working on a personal reverse engineering project involving the original EntryNav head unit in my 2016 BMW. My ultimate goal is to develop and run my own native applications on its Linux operating system.
+I\'ve spent quite a lot of time researching this unit, reverse engineering its firmware, and trying to understand its internal architecture.
+Unfortunately, I haven\'t been able to establish a working Linux connection to the physical head unit through ENET. I\'ve also tried Bavarian SSH Client without success.
+An engineer recently suggested disassembling the unit and investigating its hardware, particularly the UART interface and NAND/eMMC storage.
+Before going further, I\'d love to hear from anyone who has experience with this particular head unit, older NVIDIA Tegra embedded systems, or automotive embedded Linux in general.
+Has anyone worked with the first-generation Magneti Marelli EntryNav before? Is there any hardware documentation, board schematic, service documentation, or known development interface available for this platform?
+I\'d be happy to share my technical findings and discuss what I\'ve discovered so far. I\'m doing this primarily as a learning experience and because I genuinely enjoy understanding how these systems work.
+Any help, advice, or direction would be greatly appreciated.
+Thanks in advance!
+all 1 comments
+sorted by: 
+new
+formatting help
+content policy
+[–]
+MastodonParty9065
+1 point
+2 days ago
+hey I try to get CarPlay working and I need a way to get ssh path. if I get that I got everything I need
+permalink
+embed
+save
+edit
+disable inbox replies
+delete
+reply
+about
+blog
+about
+advertising
+careers
+help
+site rules
+Reddit help center
+reddiquette
+mod guidelines
+contact us
+apps & tools
+Reddit for iPhone
+Reddit for Android
+mobile website
+<3
+reddit premium
+Use of this site constitutes acceptance of our 
+User Agreement
+ and 
+Privacy Policy
+. © 2026 reddit inc. All rights reserved.
+REDDIT and the ALIEN Logo are registered trademarks of reddit inc.
+π

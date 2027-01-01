@@ -1,0 +1,228 @@
+Home
+Member List
+Calendar
+Help
+Rules
+Advanced Search
+Hello There, Guest! 
+Login
+ — 
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to 
+[email-redacted]
+Threaded Mode
+ | 
+Linear Mode
+FTP acces CIC e90
+18-05-2018, 11:38 AM,
+Post: 
+#1
+luce46M57
+Member
+Posts: 17
+Threads: 6
+Thanks Received: 
+1
+ in 1 posts
+Thanks Given: 28
+Joined: Jan 2016
+Reputation: 
+1
+FTP acces CIC e90
+Hello everyone,
+I am trying to communicate with my E90 cic by ftp.
+I already succeeded with that of a friend (he has no Ethernet jack Ethernet), but mine has this fakra ethernet, but impossible to connect ...
+I use Filezilla,
+the IP address; the one indicated with Tools32;
+  User: root;
+and password: [REDACTED-PASSWORD])
+Can you help me?
+18-05-2018, 16:42 PM,
+Post: 
+#2
+bmwcoder75
+Member
+Posts: 832
+Threads: 92
+Thanks Received: 
+566
+ in 207 posts
+Thanks Given: 126
+Joined: Oct 2017
+Reputation: 
+252
+RE: FTP acces CIC e90
+(18-05-2018, 11:38 AM)
+luce46M57 Wrote: 
+Hello everyone,
+I am trying to communicate with my E90 cic by ftp.
+I already succeeded with that of a friend (he has no Ethernet jack Ethernet), but mine has this fakra ethernet, but impossible to connect ...
+I use Filezilla,
+the IP address; the one indicated with Tools32;
+  User: root;
+and password: [REDACTED-PASSWORD])
+Can you help me?
+Can you ping on that IP address? If not then you have no media connected between CIC and PC.
+Wrong password? Then use the older password.
+18-05-2018, 20:49 PM, 
+(This post was last modified: 18-05-2018, 20:50 PM by 
+patrutalex
+.)
+Post: 
+#3
+patrutalex
+Member
+Posts: 80
+Threads: 1
+Thanks Received: 
+55
+ in 18 posts
+Thanks Given: 420
+Joined: Mar 2016
+Reputation: 
+18
+RE: FTP acces CIC e90
+Enet cable
+203.0.113.98, subnet: 255.255.255.0, Gateway: 203.0.113.99
+Root and password : [REDACTED-PASSWORD] or [REDACTED-PASSWORD]
+Or
+160.48.199.98
+198.51.100.128
+160.48.199.99 gateway
+ftp ip : 160.48.199.99
+18-05-2018, 21:58 PM,
+Post: 
+#4
+timelord
+Member
+Posts: 155
+Threads: 0
+Thanks Received: 
+34
+ in 27 posts
+Thanks Given: 46
+Joined: Mar 2016
+Reputation: 
+5
+RE: FTP acces CIC e90
+bad. APIPA mask is 255.255.0.0 and gateway is irrelevant
+« 
+Next Oldest
+ | 
+Next Newest
+ »
+Possibly Related Threads…
+Thread
+Author
+Replies
+Views
+Last Post
+Native Android Auto for BMW CIC HU
+iCstyle
+40
+7,021
+5 hours ago
+Last Post
+: 
+masa52
+BMW E70 E90 E84 E60 Mod_Programmer BIN & WinKFP OPA Pack
+flint77
+67
+9,732
+Yesterday
+, 11:55 AM
+Last Post
+: 
+APStuning
+bmw cic
+JaVlk
+4
+242
+Yesterday
+, 09:09 AM
+Last Post
+: 
+Snejk
+E90 cic to E60 front panel lighting not working
+Fx82
+4
+1,341
+06-12-2026, 17:09 PM
+Last Post
+: 
+DPE57
+Bmw E90/E91 LED Basis
+mini1.3
+8
+342
+05-11-2026, 16:33 PM
+Last Post
+: 
+claw
+FRM2 BMW E90 NEED fїж DUMP
+Dreykrus
+3
+201
+14-10-2026, 12:52 PM
+Last Post
+: 
+jaramillo
+x1 2012 cic 606
+redog4dy
+8
+375
+24-09-2026, 09:01 AM
+Last Post
+: 
+claw
+Delete f5с from CIC F-Models
+georgia55
+46
+22,048
+06-09-2026, 14:10 PM
+Last Post
+: 
+mateos
+Revive Bricked CIC
+malone0185
+7
+577
+13-08-2026, 14:58 PM
+Last Post
+: 
+malone0185
+E90 xenon retrofit angel eyes turn off after 10 seconds
+Ryn079
+3
+306
+29-07-2026, 18:07 PM
+Last Post
+: 
+cursor
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump:
+Users browsing this thread:
+1 Guest(s)
+Return to Top
+Return to Content
+Contact Us
+PM = Private Message
+Email: 
+[email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By 
+MyBB
+, © 2026 
+MyBB Group
+.
+The Theme Modified By: 
+Mouad Amenchar (volavka)
+.
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk

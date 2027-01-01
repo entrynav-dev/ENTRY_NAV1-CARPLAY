@@ -1,0 +1,197 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2979 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (6152 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts
+    /workspace/carplay-f31-entrynav/research/f028-crypto/scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /btld_va.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: Decomp.java '0xC1650'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /workspace/carplay-f31-entrynav/research/f028-crypto/scripts/Decomp.java (HeadlessAnalyzer)  
+INFO  Decomp.java> ===== FUNCTION @ 000c1650 ===== (GhidraScript)  
+INFO  Decomp.java> 
+undefined8
+FUN_000c1650(short *param_1,uint *param_2,undefined8 param_3,longlong param_4,char *param_5)
+
+{
+  sbyte sVar1;
+  uint uVar3;
+  uint uVar4;
+  undefined8 uVar2;
+  longlong lVar5;
+  uint uVar6;
+  uint *puVar7;
+  uint *puVar8;
+  int iVar9;
+  uint uVar10;
+  int iVar11;
+  short sVar12;
+  uint uVar13;
+  uint uVar14;
+  int iVar15;
+  undefined1 local_48 [4];
+  uint local_44;
+  
+  lVar5 = param_4;
+  uVar3 = FUN_000c1530(param_2);
+  uVar4 = FUN_000c1530(lVar5);
+  if (uVar3 != 0) {
+    if ((param_5 == (char *)0x0) || (*param_5 == '\0')) {
+      local_44 = (uVar3 - uVar4) + 1;
+    }
+    else {
+      FUN_000c2210(local_48,param_5,8);
+    }
+    if (uVar4 <= uVar3) {
+      do {
+        local_44 = local_44 - 1;
+        uVar4 = local_44 >> 5 & 0xffff;
+        puVar7 = (uint *)param_4;
+        uVar3 = *puVar7;
+        uVar13 = uVar3 + 1;
+        uVar10 = uVar13 + uVar4;
+        do {
+          sVar1 = (sbyte)(local_44 & 0x1f);
+          if (uVar3 < uVar13) {
+            uVar14 = 0;
+          }
+          else {
+            uVar14 = puVar7[uVar13] << sVar1;
+          }
+          if (((local_44 & 0x1f) != 0) && (1 < uVar13)) {
+            uVar14 = uVar14 | puVar7[uVar13 - 1] >> (0x20U - sVar1 & 0x1f);
+          }
+          if (*param_2 < uVar10) {
+            uVar6 = 0;
+          }
+          else {
+            uVar6 = param_2[uVar10];
+          }
+          if (uVar14 == uVar6) {
+            iVar15 = 0;
+          }
+          else if (uVar6 < uVar14) {
+            iVar15 = -1;
+          }
+          else {
+            iVar15 = 1;
+          }
+          uVar13 = uVar13 - 1;
+          uVar10 = uVar10 - 1;
+        } while ((iVar15 == 0) && (uVar13 != 0));
+        if (-1 < iVar15) {
+          uVar10 = 0;
+          iVar15 = 0;
+          iVar11 = uVar4 + 1;
+          uVar13 = 1;
+          if (uVar3 != 0) {
+            puVar8 = param_2 + uVar4;
+            lVar5 = param_4;
+            iVar9 = iVar15;
+            do {
+              iVar15 = 0;
+              lVar5 = lVar5 + 4;
+              uVar10 = uVar10 | *(uint *)lVar5 << (sbyte)(local_44 & 0x1f);
+              puVar8 = puVar8 + 1;
+              if ((*puVar8 <= uVar10) && ((*puVar8 < uVar10 || (iVar9 != 0)))) {
+                iVar15 = 1;
+              }
+              uVar3 = *puVar8;
+              *puVar8 = uVar3 - uVar10;
+              *puVar8 = (uVar3 - uVar10) - iVar9;
+              if ((local_44 & 0x1f) == 0) {
+                uVar10 = 0;
+              }
+              else {
+                uVar10 = *(uint *)lVar5 >> (0x20U - sVar1 & 0x1f);
+              }
+              iVar11 = iVar11 + 1;
+              uVar13 = uVar13 + 1;
+              iVar9 = iVar15;
+            } while (uVar13 <= *puVar7);
+          }
+          if (uVar10 != 0) {
+            puVar7 = param_2 + iVar11;
+            uVar3 = *puVar7;
+            if ((uVar10 < uVar3) || ((uVar10 <= uVar3 && (iVar15 == 0)))) {
+              iVar9 = 0;
+            }
+            else {
+              iVar9 = 1;
+            }
+            *puVar7 = uVar3 - uVar10;
+            *puVar7 = (uVar3 - uVar10) - iVar15;
+            iVar11 = iVar11 + 1;
+            iVar15 = iVar9;
+          }
+          puVar7 = param_2 + iVar11 + -1;
+          while (iVar15 != 0) {
+            puVar7 = puVar7 + 1;
+            if (*puVar7 != 0) {
+              iVar15 = 0;
+            }
+            *puVar7 = *puVar7 - 1;
+          }
+        }
+        if ((param_5 != (char *)0x0) && ((local_44 & 3) == 0)) {
+          if (*param_1 == 0) {
+            sVar12 = 0;
+          }
+          else {
+            sVar12 = *param_1 + -1;
+            *param_1 = sVar12;
+          }
+          if ((sVar12 == 0) && (local_44 != 0)) {
+            FUN_000c2210(param_5,local_48,8);
+            return 1;
+          }
+        }
+      } while (local_44 != 0);
+      if (param_5 != (char *)0x0) {
+        *param_5 = '\0';
+      }
+      FUN_000c14d0(param_2);
+    }
+  }
+  uVar2 = FUN_000c1510(param_2,param_3);
+  return uVar2;
+}
+
+ (GhidraScript)  

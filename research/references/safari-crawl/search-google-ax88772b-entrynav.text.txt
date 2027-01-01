@@ -1,0 +1,58 @@
+Zu den Hauptinhalten springen
+Hilfe zur Barrierefreiheit
+"AX88772B" "EntryNav"
+KI‑Modus
+Alle
+Bilder
+Videos
+Kurze Videos
+News
+Web
+Suchergebnisse
+Übersicht mit KI
+[Beginn der Markierung]
+Der 
+ASIX AX88772B ist ein USB-2.0-zu-Fast-Ethernet-Controller-Chip
+ (10/100 Mbit/s), der in Kombination mit einer 
+BMW EntryNav-Headunit
+ genutzt wird, um über den USB-Anschluss des Fahrzeugs eine kabelgebundene Netzwerkverbindung herzustellen
+[Ende der Markierung]
+.
+Verwendungszweck bei BMW EntryNav
+Direkter Netzwerkzugang.
+ Der Chipsatz wird in speziellen USB-auf-RJ45-Adaptern verbaut, da die Firmware bzw. das QNX/Linux-System der BMW-Headunits (wie EntryNav, EntryNav2 oder NBT) Treiber für genau diese ASIX-Controller integriert hat.
+Codierung & Debugging.
+ Über diesen Adapter lässt sich per Laptop eine direkte Ethernet-Verbindung zur Headunit aufbauen (z. B. für SSH-/Telnet-Zugriff, E-Sys, Tool32 oder zum Einspielen von FSC-Freischaltcodes), falls kein herkömmliches OBD-ENET-Kabel verwendet wird oder ein direkter Zugriff auf die Unit außerhalb des Fahrzeugs auf dem Schreibtisch (Bench-Setup) erfolgt.
+Hardware-Kompatibilität.
+ Andere USB-LAN-Chipsätze (wie Realtek oder Gigabit-Adapter) werden vom System der Headunit in der Regel nicht erkannt, weshalb explizit ein Adapter mit dem 
+AX88772 / AX88772B
+ erforderlich ist.
+Wichtige Hinweise zur Nutzung
+USB-Port.
+ Der Adapter muss am primären USB-Anschluss der Headunit (meist Mittelkonsole oder Handschuhfach, je nach Fahrzeugmodell) angeschlossen werden.
+Stromversorgung & Pinout.
+ Bei einem Aufbau außerhalb des Fahrzeugs (Bench) muss die EntryNav-Einheit korrekt mit 12 V sowie Wake-up-Signal (oder CAN-Bus-Emulator) versorgt werden, damit der USB-Host aktiv wird und den Netzwerkchip initialisiert.
+Worum geht es dir bei dieser Kombination genau? Nenne mir gerne:
+Dein 
+Vorhaben
+ (z. B. Bench-Setup, SSH-Zugriff, CarPlay/FSC-Freischaltung oder Treiberprobleme)
+Die genaue 
+Hardware-Version
+ (EntryNav 1 oder EntryNav2 / Evo)
+Dann kann ich dir gezielt mit Pinouts, IP-Adressen oder passenden Schritten weiterhelfen.
+KI-Antworten können Fehler enthalten. 
+Weitere Informationen
+ASIX Electronics Corporation
+ASIX Launches Low-Power USB to Ethernet Controller
+Features of the AX88772B include: * **USB interface** Communicates with a USB Host Controller * **Low-power features** Wake-on-LAN...
+Frage stellen
+Fußzeilenlinks
+Ergebnisse sind personalisiert
+-
+Ohne Personalisierung ausprobieren
+Deutschland
+ - 
+Hilfe
+Über Google
+Datenschutzerklärung
+Nutzungsbedingungen

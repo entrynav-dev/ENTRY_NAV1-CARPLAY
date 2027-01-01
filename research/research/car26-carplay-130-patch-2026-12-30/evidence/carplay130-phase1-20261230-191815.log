@@ -1,0 +1,121 @@
+===VORHER===
+HMI=active CECONN=active CARPLAY=unknown
+-n SURFACES=
+uint32 0 uint32 131072 uint32 196609 uint32 458752 uint32 589824 uint32 589825 
+UPTIME=178.49
+
+UPLOADED 14 files to /tmp/carplay130-test/bundle
+===PREFLIGHT===
+=== HU_ENTRYNAV CarPlay Preflight Check (root: /) ===
+[PASS] Kernel version               3.1.10-WR3.0.2ax_standard (expected EntryNav 3.1.10)
+[PASS] CPU FPU / SIMD               VFPv3-D16 present, no NEON (Tegra 2 match)
+[FAIL] /aufs/kisu mount             mounted read-only (ro,nosuid,nodev,relatime,user_xattr,barrier=1,data=ordered)
+[WARN] /var mount                   noexec (rw,nosuid,nodev,noexec,noatime,nodiratime,user_xattr,commit=21600,barrier=1,data=ordered) - expected; .so lives in /aufs/kisu
+[PASS] kmod cdc_ncm.ko              /opt/system/lib/modules/3.1.10-WR3.0.2ax_standard/kernel/drivers/net/usb/cdc_ncm.ko
+[PASS] kmod usbnet.ko               /opt/system/lib/modules/3.1.10-WR3.0.2ax_standard/kernel/drivers/net/usb/usbnet.ko
+[PASS] kmod tun.ko                  /opt/system/lib/modules/3.1.10-WR3.0.2ax_standard/kernel/drivers/net/tun.ko
+[PASS] ld-linux-armhf.so.3          /lib/ld-linux-armhf.so.3
+[PASS] lib libcrypto.so.1.0.0       /usr/lib/libcrypto.so.1.0.0
+[PASS] lib libssl.so.1.0.0          /usr/lib/libssl.so.1.0.0
+[PASS] lib libilmClient.so          /usr/lib/libilmClient.so
+[PASS] lib libnvomx.so              /usr/lib/libnvomx.so
+[PASS] lib libasound.so.2           /lib/libasound.so.2
+[PASS] lib libvmostclient.so.1      /usr/lib/libvmostclient.so.1
+[PASS] lib libEGL.so                /usr/lib/libEGL.so
+[PASS] lib libGLESv2.so             /usr/lib/libGLESv2.so
+[PASS] lib libX11.so.6              /usr/lib/libX11.so.6
+[PASS] lib libjack.so.0             /opt/system/lib/libjack.so.0
+[PASS] lib libspeexdsp.so.1         /opt/media/lib/libspeexdsp.so.1
+[PASS] ACP I2C /dev/i2c-0           present
+[PASS] ceconn custom.conf           /opt/ceconn/etc/custom.conf present
+[PASS] /coding/HMI FDL              byte[0x6B]=0x97 byte[0x6C]=0x51 (REMOTE_HMI/A4A/REMOTE_APPS active)
+=== Summary: PASS=20 WARN=1 FAIL=1 ===
+PREFLIGHT_RC=1
+
+===DRY-RUN===
+[install] FDL check PASS (REMOTE_HMI/A4A/A4A_REMOTE_APPS active)
+[install] Installing EntryNav CarPlay into root=/ (dry-run=1)
+[dry-run] mkdir -p /aufs/kisu/entrynav_carplay && chmod 0755 /aufs/kisu/entrynav_carplay
+[dry-run] mkdir -p /aufs/kisu/entrynav_carplay/state && chmod 0700 /aufs/kisu/entrynav_carplay/state
+[dry-run] mkdir -p /aufs/kisu/entrynav_carplay/etc && chmod 0755 /aufs/kisu/entrynav_carplay/etc
+[dry-run] install -m 0755 /tmp/carplay130-test/bundle/entrynav_carplayd_entrynav -> /aufs/kisu/entrynav_carplay/entrynav_carplayd_entrynav
+[dry-run] install -m 0755 /tmp/carplay130-test/bundle/cp_usb_switch_entrynav -> /aufs/kisu/entrynav_carplay/cp_usb_switch_entrynav
+[dry-run] install -m 0755 /tmp/carplay130-test/bundle/libEntryNavCarPlay.so -> /aufs/kisu/entrynav_carplay/libEntryNavCarPlay.so
+[dry-run] install -m 0755 /tmp/carplay130-test/bundle/carplay-start.sh -> /aufs/kisu/entrynav_carplay/carplay-start.sh
+[dry-run] install -m 0755 /tmp/carplay130-test/bundle/uninstall.sh -> /aufs/kisu/entrynav_carplay/uninstall.sh
+[dry-run] mkdir -p /var/opt/hmi/data/rw/Plugins/EntryNavCarPlay && chmod 0755 /var/opt/hmi/data/rw/Plugins/EntryNavCarPlay
+[dry-run] install -m 0644 /tmp/carplay130-test/bundle/EntryNavCarPlay.manifest -> /var/opt/hmi/data/rw/Plugins/EntryNavCarPlay/EntryNavCarPlay.manifest
+[dry-run] install -m 0644 /tmp/carplay130-test/bundle/CarPlay.xml -> /var/opt/hmi/data/rw/Plugins/EntryNavCarPlay/CarPlay.xml
+[dry-run] mkdir -p /lib/systemd/system && chmod 0755 /lib/systemd/system
+[dry-run] mkdir -p /lib/systemd/system/entertainment.target.wants && chmod 0755 /lib/systemd/system/entertainment.target.wants
+[dry-run] install -m 0644 /tmp/carplay130-test/bundle/entrynav-carplay.service -> /lib/systemd/system/entrynav-carplay.service
+[dry-run] ln -sf ../entrynav-carplay.service /lib/systemd/system/entertainment.target.wants/entrynav-carplay.service
+[dry-run] derive /aufs/kisu/entrynav_carplay/etc/custom.conf from /aufs/opt/ceconn/etc/custom.conf (mask KDZ_PORT_PATH, set APPLE=NO)
+[dry-run] mkdir -p /lib/systemd/system/start.target.wants && chmod 0755 /lib/systemd/system/start.target.wants
+[dry-run] install -m 0644 /tmp/carplay130-test/bundle/entrynav-ceconn-mask.service -> /lib/systemd/system/entrynav-ceconn-mask.service
+[dry-run] ln -sf ../entrynav-ceconn-mask.service /lib/systemd/system/start.target.wants/entrynav-ceconn-mask.service
+[dry-run] write /aufs/kisu/entrynav_carplay/.installed_manifest
+[install] Offline/dry-run mode: skipped systemctl daemon-reload/start
+[install] Done.
+DRYRUN_RC=0
+
+===VOR_MOCK===
+HMI=active CECONN=active CARPLAY=unknown
+-n SURFACES=
+uint32 0 uint32 131072 uint32 196609 uint32 458752 uint32 589824 uint32 589825 
+UPTIME=194.69
+
+===MOCK_TEGRA===
+===DAEMON_LOG===
+[entrynav_carplayd] mfi: mock oracle enabled
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[entrynav_carplayd] video: backend unavailable (rc=-4), continuing headless
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: generated persistent identity [UUID-REDACTED]
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:39308
+[entrynav_carplayd] rhmi: listening on /tmp/carplay130-test/rhmi.sock
+DbusIpcmodule: using system bus
+ENTRYNAV_CARPLAYD_READY port=39308
+[entrynav_carplayd] ready mode=tcp port=39308 fps=30 kombi_target=REAL_HW
+===DAEMON_FILES===
+ls: cannot access /tmp/carplay130-test/rhmi.sock: No such file or directory
+/tmp/carplay130-test/state:
+total 0
+drwx------ 2 root root 60 Dec 30 18:18 airplay
+
+===MOCK_SHM===
+===DAEMON_LOG===
+[entrynav_carplayd] mfi: mock oracle enabled
+[entrynav_carplayd] video: --video-shm required for shm backend
+===DAEMON_FILES===
+ls: cannot access /tmp/carplay130-test/rhmi.sock: No such file or directory
+/tmp/carplay130-test/state:
+total 0
+drwx------ 2 root root 60 Dec 30 18:18 airplay
+
+===NACHHER===
+HMI=active CECONN=active CARPLAY=unknown
+-n SURFACES=
+uint32 0 uint32 131072 uint32 196609 uint32 458752 uint32 589824 uint32 589825 
+UPTIME=212.45
+
+===REMOTE_LOG===
+total 4
+drwxr-xr-x 2 root root 320 Dec 30 18:18 bundle
+-rw-r--r-- 1 root root 109 Dec 30 18:18 daemon.log
+drwx------ 3 root root  60 Dec 30 18:18 state
+[entrynav_carplayd] mfi: mock oracle enabled
+[entrynav_carplayd] video: --video-shm required for shm backend
+
+===CLEANUP===
+CLEANED=0
+ls: cannot access /tmp/carplay130-test: No such file or directory
+
+===ENDSTATUS===
+HMI=active CECONN=active CARPLAY=unknown
+-n SURFACES=
+uint32 0 uint32 131072 uint32 196609 uint32 458752 uint32 589824 uint32 589825 
+UPTIME=214.06
+

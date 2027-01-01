@@ -1,0 +1,22 @@
+swomx: GetHandle -> 0x120e06290
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: SendCommand cmd=0 p1=2 state=1
+swomx: SendCommand cmd=0 p1=3 state=2
+swomx: helper started pid=89766 800x480 threads=2
+swomx: TRACE IN t=754595.369 hdr=0x120e05ca0 len=4096 flags=0x30
+swomx: TRACE WRITE t=754595.369 hdr=0x120e05ca0 gen=0 seq=1 len=4096 flags=0x30
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+swomx: TRACE IN t=754595.912 hdr=0x120e05d30 len=4096 flags=0x30
+swomx: TRACE CANCEL t=754598.403 gen=0 current=1 hdr=0x120e06570
+swomx: flush: kept helper, gen=1 marker_rc=0 returned in=0 out=2 kept_in=1 timed_out=0
+swomx: TRACE WRITE t=754598.404 hdr=0x120e05d30 gen=1 seq=2 len=4096 flags=0x30
+swomx: TRACE OUT t=754601.407 frame=1 gen=1 hdr=0x120e065e0
+flush-race: valid=1 zero=3 gens=1
+swomx: SendCommand cmd=0 p1=2 state=3
+swomx: worker stopped, frames=1
+swomx: SendCommand cmd=0 p1=1 state=2
+swomx: FreeHandle state=1
+SELFTEST flush-race PASS rc=0

@@ -1,0 +1,559 @@
+java version "25.0.2" 2026-01-20 LTS
+Java(TM) SE Runtime Environment (build 25.0.2+10-LTS-69)
+Java HotSpot(TM) 64-Bit Server VM (build 25.0.2+10-LTS-69, mixed mode)
+INFO  Using log config file: jar:file:$HOME/Documents/reverse%20engineering/ghidra_12.0.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/preferences (Preferences)  
+INFO  Loading previous preferences: $HOME/.ghidra/.ghidra_11.0.3_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (845 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1609 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (19 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:$HOME/Documents/reverse%20engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/Extensions/MachineLearning/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/Extensions/Lisa/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/Extensions/SleighDevTools/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/Extensions/GhidrAssist/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /tmp/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /tmp/ghidra_car26/car26 (HeadlessAnalyzer)  
+INFO  Opening project: /tmp/ghidra_car26/car26 (HeadlessProject)  
+INFO  REPORT: Processing project file: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: ExternalDebugInfo [filename=libauxin-player.so.0.0.1.debug, crc=7e81d210, hash=c9c884c27d2b251c7be438655cefdf5d73e1c802] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/$USER-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  Resolving External Symbols of [/libauxin-player.so.0.0.1] - 280 unresolved symbols, no external libraries configured - skipping (ExternalSymbolResolverAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer            2.681 secs
+    ARM Symbol                                 0.012 secs
+    ASCII Strings                              0.217 secs
+    Apply Data Archives                        0.283 secs
+    Call Convention ID                         0.437 secs
+    Call-Fixup Installer                       0.008 secs
+    Create Address Tables                      0.143 secs
+    Create Function                            0.000 secs
+    DWARF                                      0.006 secs
+    Data Reference                             0.227 secs
+    Decompiler Switch Analysis                 0.333 secs
+    Demangler GNU                              0.037 secs
+    Disassemble Entry Points                   0.113 secs
+    Embedded Media                             0.013 secs
+    External Entry References                  0.019 secs
+    External Symbol Resolver                   0.005 secs
+    Function ID                                0.018 secs
+    Function Start Pre Search                  0.010 secs
+    Function Start Search                      0.352 secs
+    Function Start Search After Code           0.150 secs
+    Function Start Search After Data           0.101 secs
+    Non-Returning Functions - Discovered       0.288 secs
+    Non-Returning Functions - Known            0.011 secs
+    Reference                                  0.284 secs
+    Shared Return Calls                        0.055 secs
+    Stack                                      0.268 secs
+    Subroutine References                      0.152 secs
+-----------------------------------------------------
+     Total Time   6 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileCar26.java '0x71618' '0x6fa54' '0x70ef4' '0x70f28' '0x6eb40' '0x700f4' '0x75950'  (HeadlessAnalyzer)  
+ListCar26Symbols.java:17: error: cannot find symbol
+            println("BLOCK " + b.getName() + " start=" + b.getStart() + " end=" + b.getEnd() + " file=" + b.isFileBytes());
+                                                                                                           ^
+  symbol:   method isFileBytes()
+  location: variable b of type ghidra.program.model.mem.MemoryBlock
+skipping /tmp/ghidra_scripts/ListCar26Symbols.java
+INFO  SCRIPT: /tmp/ghidra_scripts/DecompileCar26.java (HeadlessAnalyzer)  
+INFO  DecompileCar26.java> 
+===== 0x71618 ===== (GhidraScript)  
+INFO  DecompileCar26.java> FUNCTION CMassStorageBackend::onPadAdded @ 00071618 (GhidraScript)  
+INFO  DecompileCar26.java> 
+/* CMassStorageBackend::onPadAdded(_GstElement*, _GstPad*) */
+
+void __thiscall
+CMassStorageBackend::onPadAdded(CMassStorageBackend *this,_GstElement *param_1,_GstPad *param_2)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 uVar5;
+  uint uVar6;
+  char *pcVar7;
+  undefined4 uVar8;
+  int iVar9;
+  int iVar10;
+  int iVar11;
+  
+  iVar3 = DAT_00071aec;
+  iVar2 = DAT_00071ae4;
+  pcVar7 = *(char **)(DAT_00071ad0 + 0x71634 + DAT_00071ad4);
+  if (*pcVar7 == '\0') {
+    uVar8 = *(undefined4 *)(param_2 + 0x14);
+    uVar5 = *(undefined4 *)(param_1 + 0x14);
+    iVar11 = DAT_00071adc + 0x71674;
+    iVar10 = DAT_00071ae0 + 0x71678;
+    iVar4 = (int)&DAT_00071b18 + DAT_00071ad8;
+  }
+  else {
+    uVar8 = *(undefined4 *)(param_2 + 0x14);
+    uVar5 = *(undefined4 *)(param_1 + 0x14);
+    iVar11 = DAT_00071b48 + 0x71994;
+    iVar10 = DAT_00071b4c + 0x71998;
+    iVar4 = DAT_00071b44 + 0x71dfc;
+  }
+  iVar9 = DAT_00071ae8 + 0x716a0;
+  implFBLog(0,4,iVar4,0x50a,iVar11,iVar10,uVar8,uVar5);
+  iVar4 = gst_pad_get_caps(param_2);
+  for (uVar6 = 0; uVar1 = gst_caps_get_size(iVar4), uVar6 < uVar1; uVar6 = uVar6 + 1) {
+    if (*pcVar7 == '\0') {
+      gst_caps_get_structure(iVar4,uVar6);
+      uVar5 = gst_structure_get_name();
+      implFBLog(0,4,(int)&DAT_00071b44 + iVar2,0x511,iVar9,iVar3 + 0x716e8,uVar6,uVar5);
+    }
+    else {
+      gst_caps_get_structure(iVar4,uVar6);
+      uVar5 = gst_structure_get_name();
+      implFBLog(0,4,DAT_00071b38 + 0x71da4,0x511,DAT_00071b3c + 0x71938,DAT_00071b40 + 0x7193c,uVar6
+                ,uVar5);
+    }
+  }
+  gst_caps_get_structure(iVar4,0);
+  uVar5 = gst_structure_get_name();
+  iVar2 = g_str_has_prefix(uVar5,DAT_00071af0 + 0x7172c);
+  if (iVar2 == 0) {
+    iVar2 = g_str_has_prefix(uVar5,DAT_00071b04 + 0x717cc);
+    if (iVar2 == 0) {
+      if (*pcVar7 == '\0') {
+        implFBLog(0,4,DAT_00071b14 + 0x71cf8,0x549,DAT_00071b18 + 0x71850,DAT_00071b1c + 0x71854,
+                  uVar5);
+      }
+      else {
+        implFBLog(0,4,DAT_00071b68 + 0x71eb0,0x549,DAT_00071b6c + 0x71a44,DAT_00071b70 + 0x71a48,
+                  uVar5);
+      }
+    }
+    else if (*pcVar7 == '\0') {
+      implFBLog(0,4,DAT_00071b08 + 0x71cb0,0x52a,DAT_00071b0c + 0x71808,DAT_00071b10 + 0x7180c,uVar5
+               );
+    }
+    else {
+      implFBLog(0,4,DAT_00071b50 + 0x71e38,0x52a,DAT_00071b54 + 0x719cc,DAT_00071b58 + 0x719d0,uVar5
+               );
+    }
+  }
+  else {
+    iVar2 = gst_element_get_static_pad(*(undefined4 *)(this + 0xc4),DAT_00071af4 + 0x71744);
+    iVar3 = gst_pad_is_linked();
+    if (iVar3 == 0) {
+      iVar3 = gst_pad_link(param_2,iVar2);
+      if (iVar3 < 0) {
+        if (*pcVar7 == '\0') {
+          implFBLog(0,4,DAT_00071b2c + 0x71d98,0x520,DAT_00071b30 + 0x718ec,DAT_00071b34 + 0x718f0);
+        }
+        else {
+          implFBLog(0,4,DAT_00071b80 + 0x71f2c,0x520,DAT_00071b84 + 0x71abc,DAT_00071b88 + 0x71ac0);
+        }
+      }
+      else if (*pcVar7 == '\0') {
+        implFBLog(0,4,DAT_00071b20 + 0x71d54,0x522,DAT_00071b24 + 0x718a8,DAT_00071b28 + 0x718ac);
+      }
+      else {
+        implFBLog(0,4,(int)&DAT_00071ef0 + DAT_00071b74,0x522,DAT_00071b78 + 0x71a80,
+                  DAT_00071b7c + 0x71a84);
+      }
+    }
+    else if (*pcVar7 == '\0') {
+      implFBLog(0,4,DAT_00071af8 + 0x71c30,0x51a,DAT_00071afc + 0x71784,DAT_00071b00 + 0x71788);
+    }
+    else {
+      implFBLog(0,4,DAT_00071b5c + 0x71e78,0x51a,DAT_00071b60 + 0x71a08,DAT_00071b64 + 0x71a0c);
+    }
+    if (iVar2 != 0) {
+      gst_object_unref();
+    }
+  }
+  if (iVar4 != 0) {
+    gst_caps_unref();
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileCar26.java> 
+===== 0x6fa54 ===== (GhidraScript)  
+INFO  DecompileCar26.java> FUNCTION CMassStorageBackend::createPipeline @ 0006fa54 (GhidraScript)  
+INFO  DecompileCar26.java> 
+/* CMassStorageBackend::createPipeline(char const*, unsigned long, int, int, int, int) */
+
+void CMassStorageBackend::createPipeline
+               (char *param_1,ulong param_2,int param_3,int param_4,int param_5,int param_6)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  char *__s1;
+  int iVar4;
+  int iVar5;
+  char *pcVar6;
+  
+  iVar5 = DAT_00070000 + 0x6fa74;
+  pcVar6 = *(char **)(iVar5 + DAT_00070004);
+  if (*pcVar6 == '\0') {
+    implFBLog(0,4,DAT_00070008 + 0x6fc60,0x2de,DAT_0007000c + 0x6faa4,DAT_00070010 + 0x6faac,param_2
+             );
+  }
+  else {
+    implFBLog(0,4,DAT_00070080 + 0x6ff94,0x2de,DAT_00070084 + 0x6fe38,DAT_00070088 + 0x6fe40,param_2
+             );
+  }
+  uVar2 = gst_pipeline_new(DAT_00070014 + 0x6fac4);
+  *(undefined4 *)(param_1 + 0xac) = uVar2;
+  uVar3 = gst_pipeline_get_type();
+  g_type_check_instance_cast(uVar2,uVar3);
+  uVar2 = gst_pipeline_get_bus();
+  gst_bus_add_watch(uVar2,DAT_00070018 + 0x6faf4,param_1);
+  gst_bus_set_sync_handler(uVar2,DAT_0007001c + 0x6fb08,param_1);
+  gst_object_unref(uVar2);
+  uVar2 = (**(code **)(*(int *)param_1 + 0x98))(param_1);
+  iVar4 = DAT_00070020;
+  *(undefined4 *)(param_1 + 0xb0) = uVar2;
+  uVar2 = gst_element_factory_make(DAT_00070024 + 0x6fb38,iVar4 + 0x6fb34);
+  iVar4 = DAT_00070028;
+  *(undefined4 *)(param_1 + 0xbc) = uVar2;
+  uVar2 = gst_element_factory_make(DAT_0007002c + 0x6fb50,iVar4 + 0x6fb4c);
+  iVar1 = DAT_00070034;
+  iVar4 = DAT_00070030;
+  *(undefined4 *)(param_1 + 0xc0) = uVar2;
+  g_signal_connect_data(uVar2,iVar4 + 0x6fb68,iVar1 + 0x6fb70,param_1,0,0);
+  __s1 = (char *)gst_object_get_name(*(undefined4 *)(param_1 + 0xb0));
+  if (*pcVar6 == '\0') {
+    implFBLog(0,4,DAT_00070038 + 0x6fd6c,0x2f6,DAT_0007003c + 0x6fbb0,DAT_00070040 + 0x6fbb8,__s1);
+  }
+  else {
+    implFBLog(0,4,DAT_00070074 + 0x6ff58,0x2f6,DAT_00070078 + 0x6fdfc,DAT_0007007c + 0x6fe04,__s1);
+  }
+  iVar4 = strncmp(__s1,(char *)(DAT_00070044 + 0x6fbd4),7);
+  if (iVar4 == 0) {
+    if (*pcVar6 == '\0') {
+      implFBLog(0,4,DAT_00070048 + 0x6fdc8,0x2f9,DAT_0007004c + 0x6fc0c,DAT_00070050 + 0x6fc14,__s1)
+      ;
+    }
+    else {
+      implFBLog(0,4,(int)&DAT_000700c4 + DAT_000700c8,0x2f9,DAT_000700cc + 0x6ff68,
+                DAT_000700d0 + 0x6ff70,__s1);
+    }
+    uVar2 = (**(code **)(*(int *)param_1 + 0x9c))(param_1);
+    *(undefined4 *)(param_1 + 0xb4) = uVar2;
+    uVar2 = (**(code **)(*(int *)param_1 + 0xa0))(param_1);
+    uVar3 = *(undefined4 *)(param_1 + 0xac);
+    *(undefined4 *)(param_1 + 0xb8) = uVar2;
+    uVar2 = gst_bin_get_type();
+    uVar2 = g_type_check_instance_cast(uVar3,uVar2);
+    gst_bin_add_many(uVar2,*(undefined4 *)(param_1 + 0xb0),*(undefined4 *)(param_1 + 0xb8),
+                     *(undefined4 *)(param_1 + 0xb4),*(undefined4 *)(param_1 + 0xbc),
+                     *(undefined4 *)(param_1 + 0xc0),0);
+    gst_element_link_many
+              (*(undefined4 *)(param_1 + 0xb0),*(undefined4 *)(param_1 + 0xb8),
+               *(undefined4 *)(param_1 + 0xb4),*(undefined4 *)(param_1 + 0xbc),
+               *(undefined4 *)(param_1 + 0xc0),0);
+  }
+  else {
+    uVar3 = *(undefined4 *)(param_1 + 0xac);
+    uVar2 = gst_bin_get_type();
+    uVar2 = g_type_check_instance_cast(uVar3,uVar2);
+    gst_bin_add_many(uVar2,*(undefined4 *)(param_1 + 0xb0),*(undefined4 *)(param_1 + 0xbc),
+                     *(undefined4 *)(param_1 + 0xc0),0);
+    gst_element_link_many
+              (*(undefined4 *)(param_1 + 0xb0),*(undefined4 *)(param_1 + 0xbc),
+               *(undefined4 *)(param_1 + 0xc0),0);
+  }
+  g_free(__s1);
+  uVar2 = gst_element_factory_make(DAT_00070054 + 0x6fcb4,DAT_00070058 + 0x6fcb8);
+  iVar4 = DAT_0007005c;
+  *(undefined4 *)(param_1 + 0xc4) = uVar2;
+  uVar2 = gst_element_factory_make(DAT_00070060 + 0x6fcd0,iVar4 + 0x6fccc);
+  iVar4 = DAT_00070064;
+  *(undefined4 *)(param_1 + 200) = uVar2;
+  iVar4 = gst_element_factory_make(DAT_00070068 + 0x6fce8,iVar4 + 0x6fce4);
+  *(int *)(param_1 + 0xcc) = iVar4;
+  if (iVar4 != 0) {
+    uVar2 = g_type_check_instance_cast(iVar4,0x50);
+    g_object_set(uVar2,DAT_0007006c + 0x6fd14,0,0);
+    uVar3 = *(undefined4 *)(param_1 + 0xac);
+    uVar2 = gst_bin_get_type();
+    uVar2 = g_type_check_instance_cast(uVar3,uVar2);
+    gst_bin_add_many(uVar2,*(undefined4 *)(param_1 + 0xc4),*(undefined4 *)(param_1 + 200),
+                     *(undefined4 *)(param_1 + 0xcc),0);
+    gst_element_link_many
+              (*(undefined4 *)(param_1 + 0xc4),*(undefined4 *)(param_1 + 200),
+               *(undefined4 *)(param_1 + 0xcc),0);
+    uVar2 = g_type_check_instance_cast(*(undefined4 *)(param_1 + 0xcc),0x50);
+    g_object_set(uVar2,DAT_00070070 + 0x6fd6c,param_2,0);
+    if (*(int *)(param_1 + 0xd0) == 0) {
+      (**(code **)(*(int *)param_1 + 0xa8))(param_1);
+      return;
+    }
+    if (*pcVar6 == '\0') {
+      implFBLog(0,2,(int)&DAT_0007003c + DAT_0007008c,0x31c,DAT_00070090 + 0x6fe7c,
+                DAT_00070094 + 0x6fe84,DAT_00070098 + 0x6fe8c);
+    }
+    else {
+      implFBLog(0,2,DAT_000700d4 + 0x70104,0x31c,DAT_000700d8 + 0x6ffa4,DAT_000700dc + 0x6ffac,
+                DAT_000700e0 + 0x6ffb4);
+    }
+    fprintf((FILE *)**(undefined4 **)(iVar5 + DAT_0007009c),(char *)(DAT_000700a4 + 0x6feb8),
+            DAT_000700a8 + 0x6fec0,0x31c,DAT_000700a0 + 0x6feb4);
+                    /* WARNING: Subroutine does not return */
+    abort();
+  }
+  if (*pcVar6 == '\0') {
+    implFBLog(0,2,(int)&DAT_000700b8 + DAT_000700ac,0x309,DAT_000700b0 + 0x6fef8,
+              DAT_000700b4 + 0x6ff00,DAT_000700b8 + 0x6ff08);
+  }
+  else {
+    implFBLog(0,2,DAT_000700e4 + 0x70144,0x309,DAT_000700e8 + 0x6ffe4,DAT_000700ec + 0x6ffec,
+              DAT_000700f0 + 0x6fff4);
+  }
+  fprintf((FILE *)**(undefined4 **)(iVar5 + DAT_0007009c),(char *)(DAT_000700c0 + 0x6ff34),
+          DAT_000700c4 + 0x6ff3c,0x309,DAT_000700bc + 0x6ff30);
+                    /* WARNING: Subroutine does not return */
+  abort();
+}
+
+ (GhidraScript)  
+INFO  DecompileCar26.java> 
+===== 0x70ef4 ===== (GhidraScript)  
+INFO  DecompileCar26.java> FUNCTION CMassStorageBackend::isVideoSinkInPipeline @ 00070ef4 (GhidraScript)  
+INFO  DecompileCar26.java> 
+/* CMassStorageBackend::isVideoSinkInPipeline() */
+
+bool __thiscall CMassStorageBackend::isVideoSinkInPipeline(CMassStorageBackend *this)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  uVar3 = *(undefined4 *)(this + 0xac);
+  uVar1 = gst_bin_get_type();
+  uVar1 = g_type_check_instance_cast(uVar3,uVar1);
+  iVar2 = gst_bin_get_by_name(uVar1,DAT_00070f24 + 0x70f18);
+  return iVar2 != 0;
+}
+
+ (GhidraScript)  
+INFO  DecompileCar26.java> 
+===== 0x70f28 ===== (GhidraScript)  
+INFO  DecompileCar26.java> FUNCTION CMassStorageBackend::updateOverlay @ 00070f28 (GhidraScript)  
+INFO  DecompileCar26.java> 
+/* CMassStorageBackend::updateOverlay() */
+
+void __thiscall CMassStorageBackend::updateOverlay(CMassStorageBackend *this)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  undefined4 uVar6;
+  int iVar7;
+  
+  iVar1 = DAT_00071108 + 0x70f48;
+  if (*(int *)(this + 0xd0) != 0) {
+    if (*(int *)(this + 0x120) != 0) {
+      if (**(char **)(iVar1 + DAT_0007110c) == '\0') {
+        uVar4 = *(undefined4 *)(this + 0x124);
+        uVar3 = *(undefined4 *)(this + 0x128);
+        uVar5 = *(undefined4 *)(this + 300);
+        iVar2 = DAT_00071114 + 0x70f98;
+        uVar6 = *(undefined4 *)(this + 0x130);
+        iVar7 = DAT_00071118 + 0x70fa0;
+        iVar1 = DAT_00071110 + 0x71398;
+      }
+      else {
+        uVar4 = *(undefined4 *)(this + 0x124);
+        uVar3 = *(undefined4 *)(this + 0x128);
+        iVar2 = DAT_00071140 + 0x710b4;
+        uVar5 = *(undefined4 *)(this + 300);
+        iVar7 = DAT_00071144 + 0x710bc;
+        uVar6 = *(undefined4 *)(this + 0x130);
+        iVar1 = DAT_0007113c + 0x71490;
+      }
+      implFBLog(0,4,iVar1,0x436,iVar2,iVar7,*(int *)(this + 0x120),uVar4,uVar3,uVar5,uVar6);
+      uVar4 = *(undefined4 *)(this + 0xd0);
+      uVar3 = gst_x_overlay_get_type();
+      uVar3 = gst_implements_interface_cast(uVar4,uVar3);
+      gst_x_overlay_set_xwindow_id(uVar3,*(undefined4 *)(this + 0x120));
+      uVar4 = *(undefined4 *)(this + 0xd0);
+      uVar3 = gst_x_overlay_get_type();
+      uVar3 = gst_implements_interface_cast(uVar4,uVar3);
+      gst_x_overlay_set_render_rectangle
+                (uVar3,*(undefined4 *)(this + 0x124),*(undefined4 *)(this + 0x128),
+                 *(undefined4 *)(this + 300),*(undefined4 *)(this + 0x130));
+    }
+    return;
+  }
+  if (**(char **)(iVar1 + DAT_0007110c) == '\0') {
+    implFBLog(0,2,DAT_0007111c + 0x7144c,0x433,DAT_00071120 + 0x71040,DAT_00071124 + 0x71044,
+              DAT_00071128 + 0x7104c);
+  }
+  else {
+    implFBLog(0,2,DAT_00071148 + 0x714d0,0x433,DAT_0007114c + 0x710ec,DAT_00071150 + 0x710f4,
+              DAT_00071154 + 0x710fc);
+  }
+  fprintf((FILE *)**(undefined4 **)(iVar1 + DAT_0007112c),(char *)(DAT_00071134 + 0x71078),
+          DAT_00071138 + 0x71080,0x433,DAT_00071130 + 0x71074);
+                    /* WARNING: Subroutine does not return */
+  abort();
+}
+
+ (GhidraScript)  
+INFO  DecompileCar26.java> 
+===== 0x6eb40 ===== (GhidraScript)  
+INFO  DecompileCar26.java> FUNCTION CMassStorageBackend::hasVideo @ 0006eb40 (GhidraScript)  
+INFO  DecompileCar26.java> 
+/* CMassStorageBackend::hasVideo() */
+
+CMassStorageBackend __thiscall CMassStorageBackend::hasVideo(CMassStorageBackend *this)
+
+{
+  return this[0xe0];
+}
+
+ (GhidraScript)  
+INFO  DecompileCar26.java> 
+===== 0x700f4 ===== (GhidraScript)  
+INFO  DecompileCar26.java> FUNCTION CMassStorageBackend::allocateResources @ 000700f4 (GhidraScript)  
+INFO  DecompileCar26.java> 
+/* CMassStorageBackend::allocateResources(MMDeviceType, unsigned int, std::string const&, unsigned
+   int) */
+
+undefined4 __thiscall
+CMassStorageBackend::allocateResources
+          (CMassStorageBackend *this,uint param_2,undefined4 param_3,undefined4 param_4,int param_5)
+
+{
+  CScheduler *this_00;
+  int iVar1;
+  uint uVar2;
+  bool bVar3;
+  bool bVar4;
+  bool bVar5;
+  
+  uVar2 = param_2 - 2;
+  bVar5 = 0x67 < param_2;
+  bVar3 = param_2 == 0x68;
+  if (!bVar3) {
+    bVar5 = uVar2 != 0;
+  }
+  bVar4 = uVar2 != 1;
+  if (!bVar5 || (bVar3 || !bVar4)) {
+    uVar2 = 0;
+  }
+  if (bVar5 && (!bVar3 && bVar4)) {
+    uVar2 = 1;
+  }
+  iVar1 = DAT_000702dc + 0x70124;
+  if (!bVar5 || (bVar3 || !bVar4)) {
+    CAbstractBackend::allocateResources();
+    *(uint *)(this + 0x134) = uVar2;
+    std::string::_M_mutate((uint)(this + 0x138),uVar2,*(uint *)(*(int *)(this + 0x138) + -0xc));
+    if (param_5 == 0x14) {
+      uVar2 = DAT_000702ec + 0x70208;
+    }
+    else if (param_5 == 0x29) {
+      uVar2 = DAT_000702e8 + 0x701f8;
+    }
+    else if (param_5 == 6) {
+      uVar2 = DAT_000702e4 + 0x701e8;
+    }
+    else {
+      uVar2 = DAT_000702e0 + 0x70170;
+    }
+    std::string::assign((char *)(this + 0x114),uVar2);
+    createPipeline((char *)this,uVar2,*(int *)(this + 0x120),*(int *)(this + 0x124),
+                   *(int *)(this + 0x128),*(int *)(this + 300));
+    *(undefined4 *)(this + 0xd4) = 1;
+    this_00 = operator_new(0x14);
+    CScheduler::CScheduler(this_00);
+    *(CScheduler **)(this + 0xf4) = this_00;
+    *(undefined4 *)(this + 0x10c) = 500;
+    *(undefined4 *)(this + 0x108) = 0;
+    return 1;
+  }
+  if (**(char **)(iVar1 + DAT_000702f0) == '\0') {
+    implFBLog(0,2,DAT_000702f4 + 0x70484,0xcd,DAT_000702f8 + 0x70240,DAT_000702fc + 0x70248,
+              DAT_00070300 + 0x70250);
+  }
+  else {
+    implFBLog(0,2,DAT_00070314 + 0x70490,0xcd,DAT_00070318 + 0x702c0,DAT_0007031c + 0x702c8,
+              DAT_00070320 + 0x702d0);
+  }
+  fprintf((FILE *)**(undefined4 **)(iVar1 + DAT_00070304),(char *)(DAT_0007030c + 0x7027c),
+          DAT_00070310 + 0x70284,0xcd,DAT_00070308 + 0x70278);
+                    /* WARNING: Subroutine does not return */
+  abort();
+}
+
+ (GhidraScript)  
+INFO  DecompileCar26.java> 
+===== 0x75950 ===== (GhidraScript)  
+INFO  DecompileCar26.java> FUNCTION CMassStorageBackend::setCurrentTrack @ 00075950 (GhidraScript)  
+INFO  DecompileCar26.java> 
+/* CMassStorageBackend::setCurrentTrack(CTrackInfo&) */
+
+void CMassStorageBackend::setCurrentTrack(CTrackInfo *param_1)
+
+{
+  string *psVar1;
+  PC_SetCurrentTrack *this;
+  
+  psVar1 = (string *)CTrackInfo::getURL();
+  this = operator_new(0x40);
+  PC_SetCurrentTrack::PC_SetCurrentTrack(this,(CMassStorageBackend *)param_1,psVar1);
+  pushCommand((CMassStorageBackend *)param_1,(PlaybackCommand *)this,false);
+  *(undefined4 *)(param_1 + 0xec) = 0;
+  return;
+}
+
+ (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  REPORT: Save succeeded for processed file: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  

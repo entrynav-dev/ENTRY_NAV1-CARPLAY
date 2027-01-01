@@ -7,8 +7,9 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
 - Target / test vehicle: BMW F31 LCI 2018, EntryNav1 (`HU_ENTRYNAV`),
   SW `130.026.001`, 800x480 display, root SSH available.
 - Status date: 2026-12-31 (CET).
-- Repository state: source only. No firmware, stock or patched binaries,
-  MFi material, credentials, VINs or raw logs are published here.
+- Repository state: final source plus a curated, sanitized knowledge archive.
+  No firmware, stock or patched binaries, MFi material, credentials, VINs or
+  raw logs are published here.
 
 ## Known Issues / Problems
 
@@ -83,8 +84,9 @@ Current details are in [docs/TEST-STATUS.md](docs/TEST-STATUS.md) and
 | maxFPS parser, QEMU (ARM Linux) | 15/20/25/30/60 accepted (exit 0); 10/14/61 rejected with `invalid --max-fps (expected 15 to 60)` (exit 2) |
 | Audio bridge, host | **26/26 PASS** (exact Evo/dealloc bytes, F4 server model, reply parsing, CLI validation, legacy `audio` mode inert) |
 
-These are offline results, not a live car test. Logs and evidence remain
-private.
+These are offline results, not a live car test. Raw logs and binary captures
+remain private; curated, sanitized test summaries and selected logs are in
+[`research/evidence/`](research/evidence/automotive-job-2026-12-30_f31-car26-bootstrap/2026-12-31-offline-validation/README.md).
 
 Final offline-validated hashes:
 
@@ -107,6 +109,7 @@ Final offline-validated hashes:
 | [`installer/`](installer/) | EntryNav1 CarPlay installer 0.10.0 source (Python, web UI), launchers, service/cleanup/supervisor scripts and the Windows askpass helper source. |
 | [`carplay-en1/`](carplay-en1/) | EntryNav1 hardware layer (display, touch, iDrive knob) for the upstream `entry-carplay` core, with its Makefile and host test. Upstream core is not vendored. |
 | [`docs/`](docs/) | Architecture, reproduction guide, software-decoder notes, audio notes, installer notes and test status. |
+| [`research/`](research/README.md) | Curated knowledge archive from the working project: historical docs, reports, research sources, selected evidence and references, with manifest, sanitization notes and exclusions. |
 | [`NOTICE.md`](NOTICE.md) | Third-party provenance and what was deliberately excluded. |
 | [`SECURITY.md`](SECURITY.md) | What must never be published and how to report a leak. |
 
@@ -122,10 +125,55 @@ automates the route over root SSH; without it the daemon cannot start.
 Deliberately excluded: firmware images and extracted root filesystems, stock
 and patched BMW binaries/libraries, MFi libraries and certificates, pairing
 records, credentials and password hashes, VINs, phone identifiers, UDIDs,
-serial numbers, IP/MAC addresses from real sessions, raw logs/evidence, test
-build artifacts, the project knowledge base, third-party files with unclear
-licensing and the upstream HMI application (PolyForm Noncommercial). See
-[NOTICE.md](NOTICE.md) for the full list.
+serial numbers, IP/MAC addresses from real sessions, raw uncurated
+logs/evidence and binary captures, test build artifacts, third-party files
+with unclear licensing, external source trees and the upstream HMI application
+(PolyForm Noncommercial). Sanitized working knowledge, reports and selected
+evidence are included under [research/](research/README.md); see
+[NOTICE.md](NOTICE.md), [research/SANITIZATION.md](research/SANITIZATION.md)
+and [research/EXCLUSIONS.md](research/EXCLUSIONS.md) for the exact scope.
+
+## Knowledge base
+
+[`research/`](research/README.md) contains the curated knowledge archive from
+the active working repository (snapshot 2026-12-31; 1,066 imported files,
+12.83 MB, plus manifest and notes). It includes the findings database, the
+complete report corpus, historical docs, research sources, selected
+offline-validation evidence, reference notes and the import manifest. The
+source repository was read only; firmware, secrets, keys, device identifiers,
+binary captures and foreign source trees were excluded or redacted. See
+[`research/SANITIZATION.md`](research/SANITIZATION.md) and
+[`research/EXCLUSIONS.md`](research/EXCLUSIONS.md).
+
+Index:
+
+| Path | Contents |
+|---|---|
+| [`research/docs/`](research/docs/) | 120 historical working documents. |
+| [`research/knowledge/`](research/knowledge/) | Findings DB (MD/JSON), full knowledge snapshot, CAFD/HUTR trace, master prompt, sanitizer. |
+| [`research/reports/`](research/reports/) | All 61 reports, including the 2026-12-31 software-decoder work. |
+| [`research/research/`](research/research/) | Notes, decompilation output, helper sources, tests and patch scripts. |
+| [`research/scripts/`](research/scripts/), [`research/installer/`](research/installer/), [`research/exploit/`](research/exploit/), [`research/repro/`](research/repro/), [`research/tools/`](research/tools/) | Historical sources/notes; final current code is in the root directories. |
+| [`research/references/`](research/references/) | 395 reference texts; catalogue with upstream URLs in [`research/references/README.md`](research/references/README.md). |
+| [`research/evidence/`](research/evidence/automotive-job-2026-12-30_f31-car26-bootstrap/) | Selected evidence and reports from the 2026-12-30 bootstrap job, incl. offline validation, h264sb/shim tests, audio-bridge results and audio-quality report. |
+| [`research/README-SOURCE.md`](research/README-SOURCE.md), [`research/MANIFEST.tsv`](research/MANIFEST.tsv), [`research/EXCLUSIONS.md`](research/EXCLUSIONS.md) | Working README snapshot, per-file manifest, coverage/exclusions. |
+
+Key entry points:
+
+- Final decoder sources and build:
+  [`decoder/`](decoder/), [`decoder/README.md`](decoder/README.md),
+  [`docs/SOFTWARE-DECODER.md`](docs/SOFTWARE-DECODER.md),
+  [`docs/TEST-STATUS.md`](docs/TEST-STATUS.md).
+- Audio focus/volume status: [`docs/AUDIO.md`](docs/AUDIO.md). As of
+  2026-12-31 there is no offline-proven live focus trigger and no focus helper;
+  the AudioProcess DSI interface and candidate method IDs are documented, but
+  transport, service IDs, serialization and ConnectionIdTable remain open and
+  the volume solution is not finished.
+- Offline validation:
+  [`2026-12-31-offline-validation/README.md`](research/evidence/automotive-job-2026-12-30_f31-car26-bootstrap/2026-12-31-offline-validation/README.md),
+  [`audio-quality/REPORT.md`](research/evidence/automotive-job-2026-12-30_f31-car26-bootstrap/2026-12-31-offline-validation/audio-quality/REPORT.md).
+- Findings database:
+  [`FINDINGS-DB-2026-12-28.md`](research/knowledge/FINDINGS-DB-2026-12-28.md).
 
 ## How the chain fits together
 

@@ -1,0 +1,49 @@
+BEFORE_UPTIME=2232.31
+===DAEMON_LOG===
+[entrynav_carplayd] mfi: hardware ACP open on /dev/i2c-0 (proto=2.0)
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+[entrynav_carplayd] video: backend=1 ready (800x480)
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:7000
+[entrynav_carplayd] rhmi: listening on /tmp/carplay130-patched/rhmi-usb2.sock
+DbusIpcmodule: using system bus
+ENTRYNAV_CARPLAYD_READY port=7000
+[entrynav_carplayd] ready mode=usb port=7000 fps=30 kombi_target=REAL_HW
+[entrynav_carplayd] usb: NCM ready on usb0 (ifindex=6)
+[entrynav_carplayd] airplay: airplay: rebound to 2001:db8::1
+[entrynav_carplayd] mdns: mdns: started on ifindex 6 port 5353
+[entrynav_carplayd] usbmux: usb_mux: version 2
+[entrynav_carplayd] lockdown: carkit: service port 49194 (TLS)
+[entrynav_carplayd] lockdown: carkit: connected
+[entrynav_carplayd] iap2: iap2: starting wired link
+[entrynav_carplayd] iap2: iap2: link up
+[entrynav_carplayd] iap2: iap2: sent MFi certificate (908 bytes)
+[entrynav_carplayd] iap2: iap2: sent MFi signature (128 bytes, proto 2)
+[entrynav_carplayd] iap2: iap2: authentication succeeded
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #2 [2001:db8::c79b]:7000
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #3 [2001:db8::c79b]:7000
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #4 [2001:db8::c79b]:7000
+[entrynav_carplayd] usb: device session ended, retrying
+NvMMDecTVMRDestroyParser Begin 
+--------- Closing TVMR Frame Delivery Thread -------------
+------- NvAvpClose -------
+NvMMDecTVMRDestroyParser Done 
+NvMMLiteTVMRDecPrivateClose Done 
+===SNIFF_LOG===
+[sniff] listening on usb0 for 25 s
+[sniff] 2239.180 v6 fe80::c6b:e057:9015:a399:49196 -> 2001:db8::7000 flags=S... len=44
+[sniff] 2241.182 v6 fe80::c6b:e057:9015:a399:49196 -> 2001:db8::7000 flags=S... len=44
+[sniff] 2245.182 v6 fe80::c6b:e057:9015:a399:49196 -> 2001:db8::7000 flags=S... len=44
+[sniff] 2253.183 v6 fe80::c6b:e057:9015:a399:49196 -> 2001:db8::7000 flags=S... len=44
+AFTER_UPTIME=2270.37
+HMI=active
+CECONN=active
+===USB===
+/sys/bus/usb/devices/1-1 05ac:12a8 cfg=5

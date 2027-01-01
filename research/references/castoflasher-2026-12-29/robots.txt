@@ -1,0 +1,11 @@
+User-Agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /admin
+Disallow: /api
+Disallow: /reset-password
+Disallow: /de/reset-password
+Disallow: /verify-email
+Disallow: /de/verify-email
+
+Sitemap: https://castoflasher.com/sitemap.xml

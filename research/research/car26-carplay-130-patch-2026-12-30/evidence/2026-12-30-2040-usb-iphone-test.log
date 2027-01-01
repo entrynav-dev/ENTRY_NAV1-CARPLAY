@@ -1,0 +1,58 @@
+BEFORE_UPTIME=866.09
+HMI=active
+===MODULES_BEFORE===
+ls: cannot access /sys/module/cdc_ncm: No such file or directory
+/sys/module/usbnet
+===LOG===
+[entrynav_carplayd] mfi: hardware ACP open on /dev/i2c-0 (proto=2.0)
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+[entrynav_carplayd] video: backend=1 ready (800x480)
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: generated persistent identity [UUID-REDACTED]
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:7000
+[entrynav_carplayd] rhmi: listening on /tmp/carplay130-patched/rhmi-usb.sock
+DbusIpcmodule: using system bus
+ENTRYNAV_CARPLAYD_READY port=7000
+[entrynav_carplayd] ready mode=usb port=7000 fps=30 kombi_target=REAL_HW
+[entrynav_carplayd] usb: Apple 0x05ac:0x12a8 sending 0x52 switch
+[entrynav_carplayd] usb: NCM ready on usb0 (ifindex=5)
+[entrynav_carplayd] airplay: airplay: rebound to 2001:db8::1
+[entrynav_carplayd] mdns: mdns: started on ifindex 5 port 5353
+[entrynav_carplayd] usbmux: usb_mux: version 2
+[entrynav_carplayd] lockdown: pair: waiting for Trust confirmation on iPhone
+[entrynav_carplayd] lockdown: pair: iPhone is locked (waiting for unlock)
+[entrynav_carplayd] lockdown: pair: dialog pending on iPhone
+[entrynav_carplayd] usbmux: usb_mux tcp 62078: reset by peer
+[entrynav_carplayd] lockdown: pair: paired successfully (saved to hashed dir)
+[entrynav_carplayd] usbmux: usb_mux tcp 62078: reset by peer
+[entrynav_carplayd] lockdown: lockdown: iPhone forgot host, pairing again
+[entrynav_carplayd] usbmux: usb_mux tcp 62078: reset by peer
+AFTER_UPTIME=898.28
+HMI=active
+CECONN=active
+===USB===
+/sys/bus/usb/devices/1-1 05ac:12a8 cfg=5
+===NET===
+          inet addr:1.2.3.4  Bcast:1.255.255.255  Mask:255.0.0.0
+          inet addr:160.48.199.225  Bcast:160.48.255.255  Mask:255.255.0.0
+eth0      Link encap:Ethernet  HWaddr XX:XX:XX:XX:XX:XX  
+          inet addr:203.0.113.139  Bcast:203.0.113.1  Mask:255.255.0.0
+          inet addr:127.0.0.1  Mask:255.0.0.0
+usb0      Link encap:Ethernet  HWaddr XX:XX:XX:XX:XX:XX  
+===SURFACES===
+method return sender=:1.1 -> dest=:1.66 reply_serial=2
+   array [
+      uint32 0
+      uint32 131072
+      uint32 196609
+      uint32 458752
+      uint32 589824
+      uint32 589825
+      uint32 655360
+   ]

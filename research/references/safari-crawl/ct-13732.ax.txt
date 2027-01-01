@@ -1,0 +1,945 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "Problem e70 CIC d link e100 CIC" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=98798"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "Problem e70 CIC d link e100 CIC" url="https://cartechnology.co.uk/showthread.php?tid=13732"
+        - [3] AXGroup expanded=false
+          - [4] AXLink expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/index.php"
+            - [5] AXImage expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/logo.png"
+        - [6] AXGroup subrole=AXApplicationGroup expanded=false
+          - [7] AXGroup expanded=false
+            - [8] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=register"
+          - [9] AXGroup expanded=false
+            - [10] AXStaticText expanded=false = " "
+          - [11] AXGroup expanded=false
+            - [12] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=login"
+        - [13] AXGroup subrole=AXApplicationGroup expanded=false
+          - [14] AXGroup expanded=false
+            - [15] AXLink expanded=false "Home" url="https://cartechnology.co.uk/"
+              - [16] AXStaticText expanded=false = "Home"
+          - [17] AXGroup expanded=false
+            - [18] AXLink expanded=false "Member List" url="https://cartechnology.co.uk/memberlist.php"
+              - [19] AXStaticText expanded=false = "Member List"
+          - [20] AXGroup expanded=false
+            - [21] AXLink expanded=false "Calendar" url="https://cartechnology.co.uk/calendar.php"
+              - [22] AXStaticText expanded=false = "Calendar"
+          - [23] AXGroup expanded=false
+            - [24] AXLink expanded=false "Help" url="https://cartechnology.co.uk/misc.php?action=help"
+              - [25] AXStaticText expanded=false = "Help"
+          - [26] AXGroup expanded=false
+            - [27] AXLink expanded=false "Rules" url="https://cartechnology.co.uk/announcements.php?aid=3"
+              - [28] AXStaticText expanded=false = "Rules"
+        - [29] AXGroup subrole=AXLandmarkForm expanded=false
+          - [30] AXTextField subrole=AXSearchField expanded=false valueWritable=true selectionWritable=true "Enter your search keywords" value="" selection=[0,0]
+          - [31] AXButton subrole=AXSearchField expanded=false
+        - [32] AXGroup expanded=false
+          - [33] AXGroup expanded=false
+            - [34] AXLink expanded=false "Advanced Search" url="https://cartechnology.co.uk/search.php"
+              - [35] AXStaticText expanded=false = "Advanced Search"
+          - [36] AXStaticText expanded=false = "Hello There, Guest! "
+          - [37] AXLink expanded=false "Login" url="https://cartechnology.co.uk/member.php?action=login"
+            - [38] AXStaticText expanded=false = "Login"
+          - [39] AXStaticText expanded=false = " — "
+          - [40] AXLink expanded=false "Register" url="https://cartechnology.co.uk/member.php?action=register"
+            - [41] AXStaticText expanded=false = "Register"
+        - [42] AXGroup expanded=false
+          - [43] AXStaticText expanded=false = "Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to "
+          - [44] AXStaticText expanded=false = "[email-redacted]"
+        - [45] AXGroup expanded=false
+          - [46] AXLink expanded=false "Threaded Mode" url="https://cartechnology.co.uk/showthread.php?mode=threaded&tid=13732&pid=142878#pid142878"
+            - [47] AXStaticText expanded=false = "Threaded Mode"
+          - [48] AXStaticText expanded=false = " | "
+          - [49] AXLink expanded=false "Linear Mode" url="https://cartechnology.co.uk/showthread.php?mode=linear&tid=13732&pid=142878#pid142878"
+            - [50] AXStaticText expanded=false = "Linear Mode"
+        - [51] AXGroup expanded=false
+          - [52] AXStaticText expanded=false = "Problem e70 CIC d link e100 CIC"
+        - [53] AXTable expanded=false
+          - [54] AXRow expanded=false
+            - [55] AXCell expanded=false
+              - [56] AXGroup expanded=false
+                - [57] AXStaticText expanded=false = "02-03-2016, 18:01 PM,"
+              - [58] AXGroup expanded=false
+                - [59] AXStaticText expanded=false = "Post: "
+                - [60] AXLink expanded=false "#1" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=142878#pid142878"
+                  - [61] AXStaticText expanded=false = "#1"
+          - [62] AXRow expanded=false
+            - [63] AXCell expanded=false
+              - [64] AXGroup expanded=false
+                - [65] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=8032"
+              - [66] AXGroup expanded=false
+                - [67] AXLink expanded=false "Slim125" url="https://cartechnology.co.uk/member.php?action=profile&uid=8032"
+                  - [68] AXStaticText expanded=false = "Slim125"
+                - [69] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [70] AXStaticText expanded=false = "Member"
+                - [71] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [72] AXGroup expanded=false
+                - [73] AXStaticText expanded=false = "Posts: 47"
+                - [74] AXStaticText expanded=false = "Threads: 2"
+                - [75] AXStaticText expanded=false = "Thanks Received: "
+                - [76] AXStaticText expanded=false = "14"
+                - [77] AXStaticText expanded=false = " in 5 posts"
+                - [78] AXStaticText expanded=false = "Thanks Given: 39"
+                - [79] AXStaticText expanded=false = "Joined: Jan 2014"
+                - [80] AXStaticText expanded=false = "Reputation: "
+                - [81] AXLink expanded=false "3" url="https://cartechnology.co.uk/reputation.php?uid=8032"
+                  - [82] AXStaticText expanded=false = "3"
+          - [83] AXRow expanded=false
+            - [84] AXCell expanded=false
+              - [85] AXStaticText expanded=false = "Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [86] AXGroup expanded=false
+                - [87] AXStaticText expanded=false = "Good day"
+                - [88] AXStaticText expanded=false = "There are two adapter d-link e100 B1"
+                - [89] AXStaticText expanded=false = "manual"
+                - [90] AXStaticText expanded=false = "cic get the ip 198.51.100.2 set your computer up"
+                - [91] AXStaticText expanded=false = "to 198.51.100.3 with subnet 255.0.0.0"
+                - [92] AXStaticText expanded=false = "F10 GT 198.51.100.2 ping OK"
+                - [93] AXStaticText expanded=false = "E70 & E71 198.51.100.2 no ping"
+                - [94] AXStaticText expanded=false = "what could be the problem?"
+          - [95] AXRow expanded=false
+            - [96] AXCell expanded=false
+              - [97] AXGroup expanded=false
+                - [98] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=142878"
+                  - [99] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [100] AXRow expanded=false
+          - [101] AXColumn expanded=false
+          - [102] AXGroup subrole=AXEmptyGroup expanded=false
+        - [103] AXTable expanded=false
+          - [104] AXRow expanded=false
+            - [105] AXCell expanded=false
+              - [106] AXGroup expanded=false
+                - [107] AXStaticText expanded=false = "02-03-2016, 21:08 PM,"
+              - [108] AXGroup expanded=false
+                - [109] AXStaticText expanded=false = "Post: "
+                - [110] AXLink expanded=false "#2" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=142960#pid142960"
+                  - [111] AXStaticText expanded=false = "#2"
+          - [112] AXRow expanded=false
+            - [113] AXCell expanded=false
+              - [114] AXGroup expanded=false
+                - [115] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=9596"
+              - [116] AXGroup expanded=false
+                - [117] AXLink expanded=false "Sabreace" url="https://cartechnology.co.uk/member.php?action=profile&uid=9596"
+                  - [118] AXStaticText expanded=false = "Sabreace"
+                - [119] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [120] AXStaticText expanded=false = "Member"
+                - [121] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [122] AXGroup expanded=false
+                - [123] AXStaticText expanded=false = "Posts: 87"
+                - [124] AXStaticText expanded=false = "Threads: 3"
+                - [125] AXStaticText expanded=false = "Thanks Received: "
+                - [126] AXStaticText expanded=false = "21"
+                - [127] AXStaticText expanded=false = " in 21 posts"
+                - [128] AXStaticText expanded=false = "Thanks Given: 75"
+                - [129] AXStaticText expanded=false = "Joined: Jan 2014"
+                - [130] AXStaticText expanded=false = "Reputation: "
+                - [131] AXLink expanded=false "2" url="https://cartechnology.co.uk/reputation.php?uid=9596"
+                  - [132] AXStaticText expanded=false = "2"
+          - [133] AXRow expanded=false
+            - [134] AXCell expanded=false
+              - [135] AXStaticText expanded=false = "RE: Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [136] AXGroup expanded=false
+                - [137] AXStaticText expanded=false = "Maybe you try this"
+                - [138] AXStaticText expanded=false = "subnet 255.255.0.0 or 255.255.255.0"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [139] AXGroup expanded=false
+                - [140] AXStaticText expanded=false = "THX and REP"
+                - [141] AXStaticText expanded=false = "will be nice"
+                - [142] AXImage expanded=false "thumbsup" url="https://cartechnology.co.uk/images/smilies/thumbsup.gif"
+          - [143] AXRow expanded=false
+            - [144] AXCell expanded=false
+              - [145] AXGroup expanded=false
+                - [146] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=142960"
+                  - [147] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [148] AXRow expanded=false
+          - [149] AXColumn expanded=false
+          - [150] AXGroup subrole=AXEmptyGroup expanded=false
+        - [151] AXTable expanded=false
+          - [152] AXRow expanded=false
+            - [153] AXCell expanded=false
+              - [154] AXGroup expanded=false
+                - [155] AXStaticText expanded=false = "03-03-2016, 05:10 AM,"
+              - [156] AXGroup expanded=false
+                - [157] AXStaticText expanded=false = "Post: "
+                - [158] AXLink expanded=false "#3" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=143010#pid143010"
+                  - [159] AXStaticText expanded=false = "#3"
+          - [160] AXRow expanded=false
+            - [161] AXCell expanded=false
+              - [162] AXGroup expanded=false
+                - [163] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=8032"
+              - [164] AXGroup expanded=false
+                - [165] AXLink expanded=false "Slim125" url="https://cartechnology.co.uk/member.php?action=profile&uid=8032"
+                  - [166] AXStaticText expanded=false = "Slim125"
+                - [167] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [168] AXStaticText expanded=false = "Member"
+                - [169] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [170] AXGroup expanded=false
+                - [171] AXStaticText expanded=false = "Posts: 47"
+                - [172] AXStaticText expanded=false = "Threads: 2"
+                - [173] AXStaticText expanded=false = "Thanks Received: "
+                - [174] AXStaticText expanded=false = "14"
+                - [175] AXStaticText expanded=false = " in 5 posts"
+                - [176] AXStaticText expanded=false = "Thanks Given: 39"
+                - [177] AXStaticText expanded=false = "Joined: Jan 2014"
+                - [178] AXStaticText expanded=false = "Reputation: "
+                - [179] AXLink expanded=false "3" url="https://cartechnology.co.uk/reputation.php?uid=8032"
+                  - [180] AXStaticText expanded=false = "3"
+          - [181] AXRow expanded=false
+            - [182] AXCell expanded=false
+              - [183] AXStaticText expanded=false = "RE: Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [184] AXGroup expanded=false
+                - [185] AXStaticText expanded=false = "255.0.0.0"
+                - [186] AXStaticText expanded=false = "f10 & GT ping OK"
+          - [187] AXRow expanded=false
+            - [188] AXCell expanded=false
+              - [189] AXGroup expanded=false
+                - [190] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=143010"
+                  - [191] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [192] AXRow expanded=false
+          - [193] AXColumn expanded=false
+          - [194] AXGroup subrole=AXEmptyGroup expanded=false
+        - [195] AXTable expanded=false
+          - [196] AXRow expanded=false
+            - [197] AXCell expanded=false
+              - [198] AXGroup expanded=false
+                - [199] AXStaticText expanded=false = "05-03-2016, 11:49 AM,"
+              - [200] AXGroup expanded=false
+                - [201] AXStaticText expanded=false = "Post: "
+                - [202] AXLink expanded=false "#4" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=143563#pid143563"
+                  - [203] AXStaticText expanded=false = "#4"
+          - [204] AXRow expanded=false
+            - [205] AXCell expanded=false
+              - [206] AXGroup expanded=false
+                - [207] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=20077"
+              - [208] AXGroup expanded=false
+                - [209] AXLink expanded=false "gt678" url="https://cartechnology.co.uk/member.php?action=profile&uid=20077"
+                  - [210] AXStaticText expanded=false = "gt678"
+                - [211] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [212] AXStaticText expanded=false = "Member"
+                - [213] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [214] AXGroup expanded=false
+                - [215] AXStaticText expanded=false = "Posts: 197"
+                - [216] AXStaticText expanded=false = "Threads: 12"
+                - [217] AXStaticText expanded=false = "Thanks Received: "
+                - [218] AXStaticText expanded=false = "63"
+                - [219] AXStaticText expanded=false = " in 47 posts"
+                - [220] AXStaticText expanded=false = "Thanks Given: 20"
+                - [221] AXStaticText expanded=false = "Joined: Mar 2014"
+                - [222] AXStaticText expanded=false = "Reputation: "
+                - [223] AXLink expanded=false "11" url="https://cartechnology.co.uk/reputation.php?uid=20077"
+                  - [224] AXStaticText expanded=false = "11"
+          - [225] AXRow expanded=false
+            - [226] AXCell expanded=false
+              - [227] AXStaticText expanded=false = "RE: Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [228] AXGroup expanded=false
+                - [229] AXStaticText expanded=false = "There are two different hardware for CICs, one with only two plugs on the corner of its back (CID (purple) and USB (beige)) and one with three plugs (CID, USB and XXX (it is mostly orange))."
+                - [230] AXStaticText expanded=false = "These two types have different IPs."
+                - [231] AXStaticText expanded=false = "Unfortunately actually I don´t have the missing, second IP, but I hope that can help you anyhow."
+          - [232] AXRow expanded=false
+            - [233] AXCell expanded=false
+              - [234] AXGroup expanded=false
+                - [235] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=143563"
+                  - [236] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [237] AXRow expanded=false
+          - [238] AXColumn expanded=false
+          - [239] AXGroup subrole=AXEmptyGroup expanded=false
+        - [240] AXTable expanded=false
+          - [241] AXRow expanded=false
+            - [242] AXCell expanded=false
+              - [243] AXGroup expanded=false
+                - [244] AXStaticText expanded=false = "05-03-2016, 12:04 PM,"
+              - [245] AXGroup expanded=false
+                - [246] AXStaticText expanded=false = "Post: "
+                - [247] AXLink expanded=false "#5" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=143566#pid143566"
+                  - [248] AXStaticText expanded=false = "#5"
+          - [249] AXRow expanded=false
+            - [250] AXCell expanded=false
+              - [251] AXGroup expanded=false
+                - [252] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=44788"
+              - [253] AXGroup expanded=false
+                - [254] AXLink expanded=false "SweetBMW" url="https://cartechnology.co.uk/member.php?action=profile&uid=44788"
+                  - [255] AXStaticText expanded=false = "SweetBMW"
+                - [256] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [257] AXStaticText expanded=false = "Retrofitter"
+                - [258] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [259] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [260] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [261] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [262] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [263] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [264] AXImage expanded=false "Donators" url="https://cartechnology.co.uk/images/groupimages/english/donator.png"
+              - [265] AXGroup expanded=false
+                - [266] AXStaticText expanded=false = "Posts: 989"
+                - [267] AXStaticText expanded=false = "Threads: 26"
+                - [268] AXStaticText expanded=false = "Thanks Received: "
+                - [269] AXStaticText expanded=false = "409"
+                - [270] AXStaticText expanded=false = " in 282 posts"
+                - [271] AXStaticText expanded=false = "Thanks Given: 303"
+                - [272] AXStaticText expanded=false = "Joined: May 2015"
+                - [273] AXStaticText expanded=false = "Reputation: "
+                - [274] AXLink expanded=false "91" url="https://cartechnology.co.uk/reputation.php?uid=44788"
+                  - [275] AXStaticText expanded=false = "91"
+          - [276] AXRow expanded=false
+            - [277] AXCell expanded=false
+              - [278] AXStaticText expanded=false = "RE: Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [279] AXGroup expanded=false
+                - [280] AXStaticText expanded=false = "This explains a lot. I have the one with only two plugs. I can\'t connect to my CIC with USB adapter. :-s"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [281] AXGroup expanded=false
+                - [282] AXStaticText expanded=false = " | "
+                - [283] AXLink expanded=false "bїшшёяFiks AS" url="https://www.facebook.com/BimmerFiks/"
+                  - [284] AXStaticText expanded=false = "bїшшёяFiks AS"
+                - [285] AXStaticText expanded=false = " | "
+                - [286] AXLink expanded=false "Instagram" url="https://www.instagram.com/bimmerfiks/"
+                  - [287] AXStaticText expanded=false = "Instagram"
+                - [288] AXStaticText expanded=false = " |"
+                - [289] AXStaticText expanded=false = "G31 530D xDrive  - Imperial Blau "
+                - [290] AXStaticText expanded=false = "Retrofits"
+                - [291] AXStaticText expanded=false = ": 2TB - 710 - Alpina EGS Flash  - "
+                - [292] AXStaticText expanded=false = "Coming"
+                - [293] AXStaticText expanded=false = ": M-Sport - M Performance Exhaust "
+              - [294] AXStaticText expanded=false = "F20 114i  - Alpine Weiss "
+              - [295] AXStaticText expanded=false = "Retrofits"
+              - [296] AXStaticText expanded=false = ": 609 - 6NS - 6CP - 6WA - 6NW - 674 -  - "
+          - [297] AXRow expanded=false
+            - [298] AXCell expanded=false
+              - [299] AXGroup expanded=false
+                - [300] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=143566"
+                  - [301] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [302] AXRow expanded=false
+          - [303] AXColumn expanded=false
+          - [304] AXGroup subrole=AXEmptyGroup expanded=false
+        - [305] AXTable expanded=false
+          - [306] AXRow expanded=false
+            - [307] AXCell expanded=false
+              - [308] AXGroup expanded=false
+                - [309] AXStaticText expanded=false = "05-03-2016, 18:22 PM,"
+              - [310] AXGroup expanded=false
+                - [311] AXStaticText expanded=false = "Post: "
+                - [312] AXLink expanded=false "#6" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=143678#pid143678"
+                  - [313] AXStaticText expanded=false = "#6"
+          - [314] AXRow expanded=false
+            - [315] AXCell expanded=false
+              - [316] AXGroup expanded=false
+                - [317] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=8032"
+              - [318] AXGroup expanded=false
+                - [319] AXLink expanded=false "Slim125" url="https://cartechnology.co.uk/member.php?action=profile&uid=8032"
+                  - [320] AXStaticText expanded=false = "Slim125"
+                - [321] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [322] AXStaticText expanded=false = "Member"
+                - [323] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [324] AXGroup expanded=false
+                - [325] AXStaticText expanded=false = "Posts: 47"
+                - [326] AXStaticText expanded=false = "Threads: 2"
+                - [327] AXStaticText expanded=false = "Thanks Received: "
+                - [328] AXStaticText expanded=false = "14"
+                - [329] AXStaticText expanded=false = " in 5 posts"
+                - [330] AXStaticText expanded=false = "Thanks Given: 39"
+                - [331] AXStaticText expanded=false = "Joined: Jan 2014"
+                - [332] AXStaticText expanded=false = "Reputation: "
+                - [333] AXLink expanded=false "3" url="https://cartechnology.co.uk/reputation.php?uid=8032"
+                  - [334] AXStaticText expanded=false = "3"
+          - [335] AXRow expanded=false
+            - [336] AXCell expanded=false
+              - [337] AXStaticText expanded=false = "RE: Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [338] AXGroup expanded=false
+                - [339] AXStaticText expanded=false = "All connected"
+                - [340] AXStaticText expanded=false = "160.48.199.98, SM 198.51.100.128, DG 160.48.199.99"
+          - [341] AXRow expanded=false
+            - [342] AXCell expanded=false
+              - [343] AXGroup expanded=false
+                - [344] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=143678"
+                  - [345] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [346] AXRow expanded=false
+            - [347] AXCell expanded=false
+              - [348] AXGroup expanded=false
+                - [349] AXLink expanded=false "[+]" url="javascript:void(0)"
+                  - [350] AXImage expanded=false "[+]" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/collapse_collapsed.png"
+                - [351] AXStaticText expanded=false = "2 users say Thank You to "
+                - [352] AXLink expanded=false "Slim125" url="https://cartechnology.co.uk/member.php?action=profile&uid=8032"
+                  - [353] AXStaticText expanded=false = "Slim125"
+                - [354] AXStaticText expanded=false = " for this post"
+          - [355] AXColumn expanded=false
+          - [356] AXGroup subrole=AXEmptyGroup expanded=false
+        - [357] AXTable expanded=false
+          - [358] AXRow expanded=false
+            - [359] AXCell expanded=false
+              - [360] AXGroup expanded=false
+                - [361] AXStaticText expanded=false = "16-03-2016, 19:50 PM,"
+              - [362] AXGroup expanded=false
+                - [363] AXStaticText expanded=false = "Post: "
+                - [364] AXLink expanded=false "#7" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=146288#pid146288"
+                  - [365] AXStaticText expanded=false = "#7"
+          - [366] AXRow expanded=false
+            - [367] AXCell expanded=false
+              - [368] AXGroup expanded=false
+                - [369] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=40947"
+              - [370] AXGroup expanded=false
+                - [371] AXLink expanded=false "Patrick11021979" url="https://cartechnology.co.uk/member.php?action=profile&uid=40947"
+                  - [372] AXStaticText expanded=false = "Patrick11021979"
+                - [373] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [374] AXStaticText expanded=false = "Donator"
+                - [375] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [376] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [377] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [378] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [379] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [380] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [381] AXImage expanded=false "Donators" url="https://cartechnology.co.uk/images/groupimages/english/donator.png"
+              - [382] AXGroup expanded=false
+                - [383] AXStaticText expanded=false = "Posts: 318"
+                - [384] AXStaticText expanded=false = "Threads: 66"
+                - [385] AXStaticText expanded=false = "Thanks Received: "
+                - [386] AXStaticText expanded=false = "73"
+                - [387] AXStaticText expanded=false = " in 37 posts"
+                - [388] AXStaticText expanded=false = "Thanks Given: 79"
+                - [389] AXStaticText expanded=false = "Joined: Aug 2014"
+                - [390] AXStaticText expanded=false = "Reputation: "
+                - [391] AXLink expanded=false "13" url="https://cartechnology.co.uk/reputation.php?uid=40947"
+                  - [392] AXStaticText expanded=false = "13"
+          - [393] AXRow expanded=false
+            - [394] AXCell expanded=false
+              - [395] AXStaticText expanded=false = "RE: Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [396] AXGroup expanded=false
+                - [397] AXStaticText expanded=false = "What is the solution? I have the same problem..."
+                - [398] AXStaticText expanded=false = "Greets Patrick"
+          - [399] AXRow expanded=false
+            - [400] AXCell expanded=false
+              - [401] AXGroup expanded=false
+                - [402] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=146288"
+                  - [403] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [404] AXRow expanded=false
+          - [405] AXColumn expanded=false
+          - [406] AXGroup subrole=AXEmptyGroup expanded=false
+        - [407] AXTable expanded=false
+          - [408] AXRow expanded=false
+            - [409] AXCell expanded=false
+              - [410] AXGroup expanded=false
+                - [411] AXStaticText expanded=false = "16-03-2016, 20:09 PM,"
+              - [412] AXGroup expanded=false
+                - [413] AXStaticText expanded=false = "Post: "
+                - [414] AXLink expanded=false "#8" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=146294#pid146294"
+                  - [415] AXStaticText expanded=false = "#8"
+          - [416] AXRow expanded=false
+            - [417] AXCell expanded=false
+              - [418] AXGroup expanded=false
+                - [419] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=8032"
+              - [420] AXGroup expanded=false
+                - [421] AXLink expanded=false "Slim125" url="https://cartechnology.co.uk/member.php?action=profile&uid=8032"
+                  - [422] AXStaticText expanded=false = "Slim125"
+                - [423] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [424] AXStaticText expanded=false = "Member"
+                - [425] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [426] AXGroup expanded=false
+                - [427] AXStaticText expanded=false = "Posts: 47"
+                - [428] AXStaticText expanded=false = "Threads: 2"
+                - [429] AXStaticText expanded=false = "Thanks Received: "
+                - [430] AXStaticText expanded=false = "14"
+                - [431] AXStaticText expanded=false = " in 5 posts"
+                - [432] AXStaticText expanded=false = "Thanks Given: 39"
+                - [433] AXStaticText expanded=false = "Joined: Jan 2014"
+                - [434] AXStaticText expanded=false = "Reputation: "
+                - [435] AXLink expanded=false "3" url="https://cartechnology.co.uk/reputation.php?uid=8032"
+                  - [436] AXStaticText expanded=false = "3"
+          - [437] AXRow expanded=false
+            - [438] AXCell expanded=false
+              - [439] AXStaticText expanded=false = "RE: Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [440] AXGroup subrole=AXCiteStyleGroup expanded=false
+                - [441] AXStaticText expanded=false = "(16-03-2016, 19:50 PM)"
+                - [442] AXStaticText expanded=false = "Patrick11021979 Wrote: "
+                - [443] AXLink expanded=false " " url="https://cartechnology.co.uk/showthread.php?pid=146288#pid146288"
+                  - [444] AXStaticText expanded=false = " "
+              - [445] AXStaticText expanded=false = "What is the solution? I have the same problem..."
+              - [446] AXStaticText expanded=false = "Greets Patrick"
+              - [447] AXStaticText expanded=false = "Settings Network Card PC:"
+              - [448] AXStaticText expanded=false = "160.48.199.98"
+              - [449] AXStaticText expanded=false = "198.51.100.128"
+              - [450] AXStaticText expanded=false = "Cic Adress:"
+              - [451] AXStaticText expanded=false = "160.48.199.99"
+          - [452] AXRow expanded=false
+            - [453] AXCell expanded=false
+              - [454] AXGroup expanded=false
+                - [455] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=146294"
+                  - [456] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [457] AXRow expanded=false
+          - [458] AXColumn expanded=false
+          - [459] AXGroup subrole=AXEmptyGroup expanded=false
+        - [460] AXTable expanded=false
+          - [461] AXRow expanded=false
+            - [462] AXCell expanded=false
+              - [463] AXGroup expanded=false
+                - [464] AXStaticText expanded=false = "16-03-2016, 20:45 PM,"
+              - [465] AXGroup expanded=false
+                - [466] AXStaticText expanded=false = "Post: "
+                - [467] AXLink expanded=false "#9" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=146300#pid146300"
+                  - [468] AXStaticText expanded=false = "#9"
+          - [469] AXRow expanded=false
+            - [470] AXCell expanded=false
+              - [471] AXGroup expanded=false
+                - [472] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=40947"
+              - [473] AXGroup expanded=false
+                - [474] AXLink expanded=false "Patrick11021979" url="https://cartechnology.co.uk/member.php?action=profile&uid=40947"
+                  - [475] AXStaticText expanded=false = "Patrick11021979"
+                - [476] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [477] AXStaticText expanded=false = "Donator"
+                - [478] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [479] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [480] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [481] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [482] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [483] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [484] AXImage expanded=false "Donators" url="https://cartechnology.co.uk/images/groupimages/english/donator.png"
+              - [485] AXGroup expanded=false
+                - [486] AXStaticText expanded=false = "Posts: 318"
+                - [487] AXStaticText expanded=false = "Threads: 66"
+                - [488] AXStaticText expanded=false = "Thanks Received: "
+                - [489] AXStaticText expanded=false = "73"
+                - [490] AXStaticText expanded=false = " in 37 posts"
+                - [491] AXStaticText expanded=false = "Thanks Given: 79"
+                - [492] AXStaticText expanded=false = "Joined: Aug 2014"
+                - [493] AXStaticText expanded=false = "Reputation: "
+                - [494] AXLink expanded=false "13" url="https://cartechnology.co.uk/reputation.php?uid=40947"
+                  - [495] AXStaticText expanded=false = "13"
+          - [496] AXRow expanded=false
+            - [497] AXCell expanded=false
+              - [498] AXStaticText expanded=false = "Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [499] AXGroup expanded=false
+                - [500] AXStaticText expanded=false = "Not working for me..."
+          - [501] AXRow expanded=false
+            - [502] AXCell expanded=false
+              - [503] AXGroup expanded=false
+                - [504] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=146300"
+                  - [505] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [506] AXRow expanded=false
+          - [507] AXColumn expanded=false
+          - [508] AXGroup subrole=AXEmptyGroup expanded=false
+        - [509] AXTable expanded=false
+          - [510] AXRow expanded=false
+            - [511] AXCell expanded=false
+              - [512] AXGroup expanded=false
+                - [513] AXStaticText expanded=false = "16-03-2016, 20:51 PM,"
+              - [514] AXGroup expanded=false
+                - [515] AXStaticText expanded=false = "Post: "
+                - [516] AXLink expanded=false "#10" url="https://cartechnology.co.uk/showthread.php?tid=13732&pid=146302#pid146302"
+                  - [517] AXStaticText expanded=false = "#10"
+          - [518] AXRow expanded=false
+            - [519] AXCell expanded=false
+              - [520] AXGroup expanded=false
+                - [521] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=9596"
+              - [522] AXGroup expanded=false
+                - [523] AXLink expanded=false "Sabreace" url="https://cartechnology.co.uk/member.php?action=profile&uid=9596"
+                  - [524] AXStaticText expanded=false = "Sabreace"
+                - [525] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [526] AXStaticText expanded=false = "Member"
+                - [527] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [528] AXGroup expanded=false
+                - [529] AXStaticText expanded=false = "Posts: 87"
+                - [530] AXStaticText expanded=false = "Threads: 3"
+                - [531] AXStaticText expanded=false = "Thanks Received: "
+                - [532] AXStaticText expanded=false = "21"
+                - [533] AXStaticText expanded=false = " in 21 posts"
+                - [534] AXStaticText expanded=false = "Thanks Given: 75"
+                - [535] AXStaticText expanded=false = "Joined: Jan 2014"
+                - [536] AXStaticText expanded=false = "Reputation: "
+                - [537] AXLink expanded=false "2" url="https://cartechnology.co.uk/reputation.php?uid=9596"
+                  - [538] AXStaticText expanded=false = "2"
+          - [539] AXRow expanded=false
+            - [540] AXCell expanded=false
+              - [541] AXStaticText expanded=false = "RE: Problem e70 CIC d link e100 CIC"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [542] AXGroup subrole=AXCiteStyleGroup expanded=false
+                - [543] AXStaticText expanded=false = "Quote:"
+              - [544] AXStaticText expanded=false = "Not working for me..."
+              - [545] AXStaticText expanded=false = "Try this Setting:"
+              - [546] AXStaticText expanded=false = "Network Card: 198.51.100.1 / 255.255.255.0"
+              - [547] AXStaticText expanded=false = "CIC_IP: 198.51.100.2"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [548] AXGroup expanded=false
+                - [549] AXStaticText expanded=false = "THX and REP"
+                - [550] AXStaticText expanded=false = "will be nice"
+                - [551] AXImage expanded=false "thumbsup" url="https://cartechnology.co.uk/images/smilies/thumbsup.gif"
+          - [552] AXRow expanded=false
+            - [553] AXCell expanded=false
+              - [554] AXGroup expanded=false
+                - [555] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=13732&replyto=146302"
+                  - [556] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [557] AXRow expanded=false
+            - [558] AXCell expanded=false
+              - [559] AXGroup expanded=false
+                - [560] AXLink expanded=false "[+]" url="javascript:void(0)"
+                  - [561] AXImage expanded=false "[+]" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/collapse_collapsed.png"
+                - [562] AXStaticText expanded=false = "2 users say Thank You to "
+                - [563] AXLink expanded=false "Sabreace" url="https://cartechnology.co.uk/member.php?action=profile&uid=9596"
+                  - [564] AXStaticText expanded=false = "Sabreace"
+                - [565] AXStaticText expanded=false = " for this post"
+          - [566] AXColumn expanded=false
+          - [567] AXGroup subrole=AXEmptyGroup expanded=false
+        - [568] AXGroup expanded=false
+          - [569] AXStaticText expanded=false = "« "
+          - [570] AXLink expanded=false "Next Oldest" url="https://cartechnology.co.uk/showthread.php?tid=13732&action=nextoldest"
+            - [571] AXStaticText expanded=false = "Next Oldest"
+          - [572] AXStaticText expanded=false = " | "
+          - [573] AXLink expanded=false "Next Newest" url="https://cartechnology.co.uk/showthread.php?tid=13732&action=nextnewest"
+            - [574] AXStaticText expanded=false = "Next Newest"
+          - [575] AXStaticText expanded=false = " »"
+        - [576] AXGroup expanded=false
+          - [577] AXStaticText expanded=false = "Possibly Related Threads…"
+        - [578] AXGroup expanded=false
+          - [579] AXStaticText expanded=false = "Thread"
+        - [580] AXGroup expanded=false
+          - [581] AXStaticText expanded=false = "Author"
+        - [582] AXGroup expanded=false
+          - [583] AXStaticText expanded=false = "Replies"
+        - [584] AXGroup expanded=false
+          - [585] AXStaticText expanded=false = "Views"
+        - [586] AXGroup expanded=false
+          - [587] AXStaticText expanded=false = "Last Post"
+        - [588] AXGroup expanded=false
+          - [589] AXStaticText expanded=false = " "
+        - [590] AXGroup expanded=false
+          - [591] AXLink expanded=false "BMW MARS2 US to ECE coding problem" url="https://cartechnology.co.uk/showthread.php?tid=125832"
+            - [592] AXStaticText expanded=false = "BMW MARS2 US to ECE coding problem"
+        - [593] AXGroup expanded=false
+          - [594] AXLink expanded=false "mamut103" url="https://cartechnology.co.uk/member.php?action=profile&uid=177304"
+            - [595] AXStaticText expanded=false = "mamut103"
+        - [596] AXGroup expanded=false
+          - [597] AXLink expanded=false "8" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=125832"
+            - [598] AXStaticText expanded=false = "8"
+        - [599] AXGroup expanded=false
+          - [600] AXStaticText expanded=false = "445"
+        - [601] AXGroup expanded=false
+          - [602] AXStaticText expanded=false = "2 hours ago"
+          - [603] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=125832&action=lastpost"
+            - [604] AXStaticText expanded=false = "Last Post"
+          - [605] AXStaticText expanded=false = ": "
+          - [606] AXLink expanded=false "Xeid51" url="https://cartechnology.co.uk/member.php?action=profile&uid=173424"
+            - [607] AXStaticText expanded=false = "Xeid51"
+        - [608] AXGroup expanded=false
+          - [609] AXStaticText expanded=false = " "
+        - [610] AXGroup expanded=false
+          - [611] AXLink expanded=false "Native Android Auto for BMW CIC HU" url="https://cartechnology.co.uk/showthread.php?tid=124980"
+            - [612] AXStaticText expanded=false = "Native Android Auto for BMW CIC HU"
+        - [613] AXGroup expanded=false
+          - [614] AXLink expanded=false "iCstyle" url="https://cartechnology.co.uk/member.php?action=profile&uid=79495"
+            - [615] AXStaticText expanded=false = "iCstyle"
+        - [616] AXGroup expanded=false
+          - [617] AXLink expanded=false "40" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=124980"
+            - [618] AXStaticText expanded=false = "40"
+        - [619] AXGroup expanded=false
+          - [620] AXStaticText expanded=false = "7,021"
+        - [621] AXGroup expanded=false
+          - [622] AXStaticText expanded=false = "5 hours ago"
+          - [623] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=124980&action=lastpost"
+            - [624] AXStaticText expanded=false = "Last Post"
+          - [625] AXStaticText expanded=false = ": "
+          - [626] AXLink expanded=false "masa52" url="https://cartechnology.co.uk/member.php?action=profile&uid=44437"
+            - [627] AXStaticText expanded=false = "masa52"
+        - [628] AXGroup expanded=false
+          - [629] AXStaticText expanded=false = " "
+        - [630] AXGroup expanded=false
+          - [631] AXLink expanded=false "BMW E70 E90 E84 E60 Mod_Programmer BIN & WinKFP OPA Pack" url="https://cartechnology.co.uk/showthread.php?tid=124906"
+            - [632] AXStaticText expanded=false = "BMW E70 E90 E84 E60 Mod_Programmer BIN & WinKFP OPA Pack"
+        - [633] AXGroup expanded=false
+          - [634] AXLink expanded=false "flint77" url="https://cartechnology.co.uk/member.php?action=profile&uid=7944"
+            - [635] AXStaticText expanded=false = "flint77"
+        - [636] AXGroup expanded=false
+          - [637] AXLink expanded=false "67" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=124906"
+            - [638] AXStaticText expanded=false = "67"
+        - [639] AXGroup expanded=false
+          - [640] AXStaticText expanded=false = "9,732"
+        - [641] AXGroup expanded=false
+          - [642] AXStaticText expanded=false = "Yesterday"
+          - [643] AXStaticText expanded=false = ", 11:55 AM"
+          - [644] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=124906&action=lastpost"
+            - [645] AXStaticText expanded=false = "Last Post"
+          - [646] AXStaticText expanded=false = ": "
+          - [647] AXLink expanded=false "APStuning" url="https://cartechnology.co.uk/member.php?action=profile&uid=178231"
+            - [648] AXStaticText expanded=false = "APStuning"
+        - [649] AXGroup expanded=false
+          - [650] AXStaticText expanded=false = " "
+        - [651] AXGroup expanded=false
+          - [652] AXLink expanded=false "bmw cic" url="https://cartechnology.co.uk/showthread.php?tid=125850"
+            - [653] AXStaticText expanded=false = "bmw cic"
+        - [654] AXGroup expanded=false
+          - [655] AXLink expanded=false "JaVlk" url="https://cartechnology.co.uk/member.php?action=profile&uid=169717"
+            - [656] AXStaticText expanded=false = "JaVlk"
+        - [657] AXGroup expanded=false
+          - [658] AXLink expanded=false "4" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=125850"
+            - [659] AXStaticText expanded=false = "4"
+        - [660] AXGroup expanded=false
+          - [661] AXStaticText expanded=false = "242"
+        - [662] AXGroup expanded=false
+          - [663] AXStaticText expanded=false = "Yesterday"
+          - [664] AXStaticText expanded=false = ", 09:09 AM"
+          - [665] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=125850&action=lastpost"
+            - [666] AXStaticText expanded=false = "Last Post"
+          - [667] AXStaticText expanded=false = ": "
+          - [668] AXLink expanded=false "Snejk" url="https://cartechnology.co.uk/member.php?action=profile&uid=61043"
+            - [669] AXStaticText expanded=false = "Snejk"
+        - [670] AXGroup expanded=false
+          - [671] AXStaticText expanded=false = " "
+        - [672] AXGroup expanded=false
+          - [673] AXLink expanded=false "G30 Entrynav2 - rear camera retrofit problem" url="https://cartechnology.co.uk/showthread.php?tid=87938"
+            - [674] AXStaticText expanded=false = "G30 Entrynav2 - rear camera retrofit problem"
+        - [675] AXGroup expanded=false
+          - [676] AXLink expanded=false "Krysiaman" url="https://cartechnology.co.uk/member.php?action=profile&uid=105410"
+            - [677] AXStaticText expanded=false = "Krysiaman"
+        - [678] AXGroup expanded=false
+          - [679] AXLink expanded=false "23" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=87938"
+            - [680] AXStaticText expanded=false = "23"
+        - [681] AXGroup expanded=false
+          - [682] AXStaticText expanded=false = "6,587"
+        - [683] AXGroup expanded=false
+          - [684] AXStaticText expanded=false = "10-12-2026, 08:49 AM"
+          - [685] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=87938&action=lastpost"
+            - [686] AXStaticText expanded=false = "Last Post"
+          - [687] AXStaticText expanded=false = ": "
+          - [688] AXLink expanded=false "gt678" url="https://cartechnology.co.uk/member.php?action=profile&uid=20077"
+            - [689] AXStaticText expanded=false = "gt678"
+        - [690] AXGroup expanded=false
+          - [691] AXStaticText expanded=false = " "
+        - [692] AXGroup expanded=false
+          - [693] AXLink expanded=false "E90 cic to E60 front panel lighting not working" url="https://cartechnology.co.uk/showthread.php?tid=43036"
+            - [694] AXStaticText expanded=false = "E90 cic to E60 front panel lighting not working"
+        - [695] AXGroup expanded=false
+          - [696] AXLink expanded=false "Fx82" url="https://cartechnology.co.uk/member.php?action=profile&uid=28126"
+            - [697] AXStaticText expanded=false = "Fx82"
+        - [698] AXGroup expanded=false
+          - [699] AXLink expanded=false "4" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=43036"
+            - [700] AXStaticText expanded=false = "4"
+        - [701] AXGroup expanded=false
+          - [702] AXStaticText expanded=false = "1,341"
+        - [703] AXGroup expanded=false
+          - [704] AXStaticText expanded=false = "06-12-2026, 17:09 PM"
+          - [705] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=43036&action=lastpost"
+            - [706] AXStaticText expanded=false = "Last Post"
+          - [707] AXStaticText expanded=false = ": "
+          - [708] AXLink expanded=false "DPE57" url="https://cartechnology.co.uk/member.php?action=profile&uid=177164"
+            - [709] AXStaticText expanded=false = "DPE57"
+        - [710] AXGroup expanded=false
+          - [711] AXStaticText expanded=false = " "
+        - [712] AXGroup expanded=false
+          - [713] AXLink expanded=false "Request: ssd file E70" url="https://cartechnology.co.uk/showthread.php?tid=125432"
+            - [714] AXStaticText expanded=false = "Request: ssd file E70"
+        - [715] AXGroup expanded=false
+          - [716] AXLink expanded=false "_ViN__" url="https://cartechnology.co.uk/member.php?action=profile&uid=175963"
+            - [717] AXStaticText expanded=false = "_ViN__"
+        - [718] AXGroup expanded=false
+          - [719] AXLink expanded=false "1" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=125432"
+            - [720] AXStaticText expanded=false = "1"
+        - [721] AXGroup expanded=false
+          - [722] AXStaticText expanded=false = "101"
+        - [723] AXGroup expanded=false
+          - [724] AXStaticText expanded=false = "05-12-2026, 07:20 AM"
+          - [725] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=125432&action=lastpost"
+            - [726] AXStaticText expanded=false = "Last Post"
+          - [727] AXStaticText expanded=false = ": "
+          - [728] AXLink expanded=false "Transauto" url="https://cartechnology.co.uk/member.php?action=profile&uid=67801"
+            - [729] AXStaticText expanded=false = "Transauto"
+        - [730] AXGroup expanded=false
+          - [731] AXStaticText expanded=false = " "
+        - [732] AXGroup expanded=false
+          - [733] AXLink expanded=false "e70 reset ISN EGS 8HP (GSB233 E series) looking for WinKFP files" url="https://cartechnology.co.uk/showthread.php?tid=123170"
+            - [734] AXStaticText expanded=false = "e70 reset ISN EGS 8HP (GSB233 E series) looking for WinKFP files"
+        - [735] AXGroup expanded=false
+          - [736] AXLink expanded=false "NickMayer" url="https://cartechnology.co.uk/member.php?action=profile&uid=171710"
+            - [737] AXStaticText expanded=false = "NickMayer"
+        - [738] AXGroup expanded=false
+          - [739] AXLink expanded=false "2" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=123170"
+            - [740] AXStaticText expanded=false = "2"
+        - [741] AXGroup expanded=false
+          - [742] AXStaticText expanded=false = "451"
+        - [743] AXGroup expanded=false
+          - [744] AXStaticText expanded=false = "05-12-2026, 02:35 AM"
+          - [745] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=123170&action=lastpost"
+            - [746] AXStaticText expanded=false = "Last Post"
+          - [747] AXStaticText expanded=false = ": "
+          - [748] AXLink expanded=false "bruce68" url="https://cartechnology.co.uk/member.php?action=profile&uid=27100"
+            - [749] AXStaticText expanded=false = "bruce68"
+        - [750] AXGroup expanded=false
+          - [751] AXStaticText expanded=false = " "
+        - [752] AXGroup expanded=false
+          - [753] AXLink expanded=false "Request: ssd file E70" url="https://cartechnology.co.uk/showthread.php?tid=124599"
+            - [754] AXStaticText expanded=false = "Request: ssd file E70"
+        - [755] AXGroup expanded=false
+          - [756] AXLink expanded=false "_ViN__" url="https://cartechnology.co.uk/member.php?action=profile&uid=175963"
+            - [757] AXStaticText expanded=false = "_ViN__"
+        - [758] AXGroup expanded=false
+          - [759] AXLink expanded=false "1" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=124599"
+            - [760] AXStaticText expanded=false = "1"
+        - [761] AXGroup expanded=false
+          - [762] AXStaticText expanded=false = "123"
+        - [763] AXGroup expanded=false
+          - [764] AXStaticText expanded=false = "08-11-2026, 13:52 PM"
+          - [765] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=124599&action=lastpost"
+            - [766] AXStaticText expanded=false = "Last Post"
+          - [767] AXStaticText expanded=false = ": "
+          - [768] AXLink expanded=false "jaramillo" url="https://cartechnology.co.uk/member.php?action=profile&uid=52244"
+            - [769] AXStaticText expanded=false = "jaramillo"
+        - [770] AXGroup expanded=false
+          - [771] AXImage expanded=false "0Engine" url="https://cartechnology.co.uk/images/icons/Engine.png"
+        - [772] AXGroup expanded=false
+          - [773] AXLink expanded=false "BMW X5 E70 4.4 MSD85.1 – Turbo Coolant Pump DTC Disable / DTC Off Solution Needed" url="https://cartechnology.co.uk/showthread.php?tid=124376"
+            - [774] AXStaticText expanded=false = "BMW X5 E70 4.4 MSD85.1 – Turbo Coolant Pump DTC Disable / DTC Off Solution Needed"
+        - [775] AXGroup expanded=false
+          - [776] AXLink expanded=false "dmxpowa" url="https://cartechnology.co.uk/member.php?action=profile&uid=91533"
+            - [777] AXStaticText expanded=false = "dmxpowa"
+        - [778] AXGroup expanded=false
+          - [779] AXLink expanded=false "2" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=124376"
+            - [780] AXStaticText expanded=false = "2"
+        - [781] AXGroup expanded=false
+          - [782] AXStaticText expanded=false = "184"
+        - [783] AXGroup expanded=false
+          - [784] AXStaticText expanded=false = "01-11-2026, 15:38 PM"
+          - [785] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=124376&action=lastpost"
+            - [786] AXStaticText expanded=false = "Last Post"
+          - [787] AXStaticText expanded=false = ": "
+          - [788] AXLink expanded=false "dmxpowa" url="https://cartechnology.co.uk/member.php?action=profile&uid=91533"
+            - [789] AXStaticText expanded=false = "dmxpowa"
+        - [790] AXGroup subrole=AXApplicationGroup expanded=false
+          - [791] AXGroup expanded=false
+            - [792] AXLink expanded=false "View a Printable Version" url="https://cartechnology.co.uk/printthread.php?tid=13732"
+              - [793] AXStaticText expanded=false = "View a Printable Version"
+          - [794] AXGroup expanded=false
+            - [795] AXLink expanded=false "Send this Thread to a Friend" url="https://cartechnology.co.uk/sendthread.php?tid=13732"
+              - [796] AXStaticText expanded=false = "Send this Thread to a Friend"
+          - [797] AXGroup expanded=false
+            - [798] AXLink expanded=false "Subscribe to this thread" url="https://cartechnology.co.uk/usercp2.php?action=addsubscription&tid=13732&my_post_key=00388243e1159d159d36d221373d9817"
+              - [799] AXStaticText expanded=false = "Subscribe to this thread"
+        - [800] AXGroup subrole=AXLandmarkForm expanded=false
+          - [801] AXStaticText expanded=false = "Forum Jump:"
+          - [802] AXPopUpButton expanded=false = "---- BMW - Mini - Rolls Royce"
+          - [803] AXButton expanded=false "Go"
+        - [804] AXGroup expanded=false
+          - [805] AXStaticText expanded=false = "Users browsing this thread:"
+          - [806] AXStaticText expanded=false = "2 Guest(s)"
+        - [807] AXLink expanded=false "Return to Top" url="https://cartechnology.co.uk/showthread.php?tid=13732#top"
+          - [808] AXStaticText expanded=false = "Return to Top"
+        - [809] AXLink expanded=false "Return to Content" url="https://cartechnology.co.uk/showthread.php?tid=13732#content"
+          - [810] AXStaticText expanded=false = "Return to Content"
+        - [811] AXHeading expanded=false "Contact Us" = "2"
+          - [812] AXStaticText expanded=false = "Contact Us"
+        - [813] AXGroup subrole=AXApplicationGroup expanded=false
+          - [814] AXGroup expanded=false
+            - [815] AXLink expanded=false "PM = Private Message" url="https://cartechnology.co.uk/private.php?action=send&uid=7"
+              - [816] AXStaticText expanded=false = "PM = Private Message"
+          - [817] AXGroup expanded=false
+            - [818] AXLink expanded=false "Email: [email-redacted]" url="mailto:[email-redacted]"
+              - [819] AXStaticText expanded=false = "Email: "
+              - [820] AXStaticText expanded=false = "[email-redacted]"
+          - [821] AXGroup expanded=false
+            - [822] AXLink expanded=false "Skype ID:" url="https://cartechnology.co.uk/showthread.php?tid=13732"
+              - [823] AXStaticText expanded=false = "Skype ID:"
+          - [824] AXGroup expanded=false
+            - [825] AXLink expanded=false "Facebook Fan Page" url="https://www.facebook.com/VolavkaOfficialPage"
+              - [826] AXStaticText expanded=false = "Facebook Fan Page"
+          - [827] AXGroup expanded=false
+            - [828] AXLink expanded=false "subscribe me on youtube" url="https://www.youtube.com/channel/UC6zbZHt0UUKOPJm1hKzdEwQ"
+              - [829] AXStaticText expanded=false = "subscribe me on youtube"
+          - [830] AXGroup expanded=false
+            - [831] AXLink expanded=false "Follow Us on Twitter" url="https://twitter.com/cartechnology1"
+              - [832] AXStaticText expanded=false = "Follow Us on Twitter"
+        - [833] AXGroup expanded=false
+          - [834] AXStaticText expanded=false = "All content © Copyright CarTechnoloGY 2013 - 2022"
+        - [835] AXStaticText expanded=false = "Powered By "
+        - [836] AXLink expanded=false "MyBB" url="https://mybb.com/"
+          - [837] AXStaticText expanded=false = "MyBB"
+        - [838] AXStaticText expanded=false = ", © 2026 "
+        - [839] AXLink expanded=false "MyBB Group" url="https://mybb.com/"
+          - [840] AXStaticText expanded=false = "MyBB Group"
+        - [841] AXStaticText expanded=false = "."
+        - [842] AXStaticText expanded=false = "The Theme Modified By: "
+        - [843] AXLink expanded=false "Mouad Amenchar (volavka)" help="Mouad Amenchar" url="https://cartechnology.co.uk/member.php?action=profile&uid=7"
+          - [844] AXStaticText expanded=false = "Mouad Amenchar (volavka)"
+        - [845] AXStaticText expanded=false = "."
+        - [846] AXStaticText expanded=false = "CarTechnoloGY does not condone any illegal operations."
+        - [847] AXStaticText expanded=false = "CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk"
+        - [848] AXGroup expanded=false
+          - [849] AXLink expanded=false "Back to Top" url="https://cartechnology.co.uk/showthread.php?tid=13732#top"
+            - [850] AXImage expanded=false url="https://cartechnology.co.uk/images/CarTechnologyTheCure/top.png"
+      - [851] AXScrollBar expanded=false = "0"
+  - [852] AXToolbar
+    - [853] AXButton "Seitenleiste einblenden"
+    - [854] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [855] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [856] AXButton "AdGuard for Safari"
+    - [857] AXButton "Seitenmenü"
+    - [858] AXButton "Seite zur Leseliste hinzufügen"
+    - [859] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://cartechnology.co.uk/showthread.php?tid=13732" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [860] AXButton "Übersetzung verfügbar"
+    - [861] AXButton "Diese Seite neu laden"
+    - [862] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [863] AXButton "hinzufügen" help="Neuer Tab"
+    - [864] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [865] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [866] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [867] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [868] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [869] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [870] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [871] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [872] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [873] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [874] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [875] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [876] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [877] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [878] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [879] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [880] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [881] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [882] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [883] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [884] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [885] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [886] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [887] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [888] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [889] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [890] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [891] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [892] AXRadioButton subrole=AXTabButton valueWritable=false "Problem e70 CIC d link e100 CIC" = "1" actions=["Tab schließen"]
+      - [893] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [894] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [895] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [896] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [897] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [898] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [899] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [900] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [901] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [902] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [903] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [904] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

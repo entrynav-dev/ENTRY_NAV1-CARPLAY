@@ -1,0 +1,48 @@
+[flush-test] OMX_Init -> 0x0
+swomx: GetHandle -> 0x443c0
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: SendCommand cmd=0 p1=2 state=1
+swomx: SendCommand cmd=0 p1=3 state=2
+swomx: helper started pid=26326 800x480
+[flush-test] blocked stage: long bytes=3130700 submitted=6 returned=0 outstanding=6 frames=0
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+swomx: helper stdin write failed: Resource temporarily unavailable
+swomx: helper started pid=26331 800x480
+swomx: flush: fresh helper, returned in=5 out=0
+[flush-test] A(blocked-input) flush done in 11 ms
+[flush-test] after A: returned=6/6 zero_fills=0
+[flush-test] after B: frames=20 first_hash=8875899893746414969
+swomx: SendCommand cmd=1 p1=4294967295 state=3
+swomx: swomx: helper stdout read failed/EOF: Success
+helper stdin write failed: Resource temporarily unavailable
+swomx: helper started pid=26336 800x480
+swomx: flush: fresh helper, returned in=0 out=10
+[flush-test] B(live-outputs) flush done in 11 ms
+[flush-test] after B flush: zero_fills=0 -> 10, inputs=7/7, frames=20
+[flush-test] after C: frames=35 (was 20) first_hash=8875899893746414969
+swomx: SendCommand cmd=0 p1=2 state=3
+swomx: helper stdin write failed: Resource temporarily unavailable
+swomx: helper stdout read failed/EOF: Success
+swomx: worker stopped, frames=35
+swomx: SendCommand cmd=0 p1=1 state=2
+swomx: FreeHandle state=1
+[flush-test] RESULT PASS (frames=35 zero_fills=10 bad_lens=0)

@@ -1,0 +1,166 @@
+Skip to main content
+BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware : r/hardwarehacking
+Search in ⁨r/hardwarehacking⁩
+Advertise on Reddit
+Create
+Create post
+Open inbox
+6
+Skip to Navigation
+Skip to Right Sidebar
+Go to hardwarehacking
+r/hardwarehacking
+16d ago
+u/its-tonyy
+BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware
+r/CarHacking
+•
+16 days ago
+BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware
+Hey everyone!
+I\'ve been working on a personal reverse engineering project involving the original EntryNav head unit in my 2016 BMW. My ultimate goal is to develop and run my own native applications on its Linux operating system.
+I\'ve spent quite a lot of time researching this unit, reverse engineering its firmware, and trying to understand its internal architecture.
+Unfortunately, I haven\'t been able to establish a working Linux connection to the physical head unit through ENET. I\'ve also tried Bavarian SSH Client without success.
+An engineer recently suggested disassembling the unit and investigating its hardware, particularly the UART interface and NAND/eMMC storage.
+Before going further, I\'d love to hear from anyone who has experience with this particular head unit, older NVIDIA Tegra embedded systems, or automotive embedded Linux in general.
+Has anyone worked with the first-generation Magneti Marelli EntryNav before? Is there any hardware documentation, board schematic, service documentation, or known development interface available for this platform?
+I\'d be happy to share my technical findings and discuss what I\'ve discovered so far. I\'m doing this primarily as a learning experience and because I genuinely enjoy understanding how these systems work.
+Any help, advice, or direction would be greatly appreciated.
+Thanks in advance!
+6
+ upvotes 
+9
+ comments
+2
+Join the conversation
+Comments Section
+MastodonParty9065
+42m ago
+hey I try to get CarPlay working and I need a way to get ssh path. if I get that I got everything I need
+Community Info Section
+r/hardwarehacking
+Hardware Hacking
+The intersection of DIY, electrical engineering, repurposing, and security. Posts or discussions about improving, repurposing, hacking, or creating new devices out of old things are all welcome.
+Created Sep 18, 2013
+Public
+30K
+Weekly visitors
+354
+Weekly contributions
+COMMUNITY BOOKMARKS
+Wiki
+R/HARDWAREHACKING RULES
+1
+Minimize tech support
+2
+Only post in English
+3
+Irrelevant content
+4
+No unethical behavior
+5
+No phishing
+RELATED SUBREDDITS
+r/arduino
+795,569 members
+r/AskElectronics
+962,264 members
+r/DIY
+27,544,500 members
+r/ECE
+252,848 members
+r/electronics
+1,436,099 members
+r/maker
+81,923 members
+r/openhardware
+1,991 members
+r/repurpose
+40,245 members
+r/ReverseEngineering
+188,925 members
+r/netsec
+581,563 members
+MODERATORS
+Message Mods
+u/Gavekort
+u/Fuck_Birches
+View all moderators
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Impressum
+Reddit, Inc. © 2026. All rights reserved.
+Home
+Popular
+News
+Explore
+GAMES ON REDDIT
+Hexa Stack
+Winter Magic Event
+137K
+ monthly players
+Auto Forge
+Death by AI
+Romantish
+Discover More
+CUSTOM FEEDS
+RECENT
+r/F30
+r/opencode
+r/ClaudeWorkflows
+r/selfhosted
+r/Piracy
+COMMUNITIES
+Manage Communities
+r/AirReps
+r/announcements
+r/ArchaedinsWatchBox
+r/BambuLab
+r/buildapc
+r/CarHacking
+r/ChinaTime
+r/CoutureReps
+r/DecorReps
+r/DeepSeek
+r/DeepSeekHarness
+r/DesignerReps
+r/FashionReps
+r/fpv
+r/fragranceclones
+r/Kennzeichensammler
+r/lepin
+r/LocalLLaMA
+r/meshtastic
+r/Piracy
+r/PiratedGames
+r/QualityReps
+r/RepTime
+r/RLREPS
+r/SeikoMods
+r/selfhosted
+r/sideloaded
+r/SteamDeck
+r/SteamDeckPirates
+r/stocks
+r/Stremio
+r/StremioAddons
+r/wallstreetbets
+RESOURCES
+About Reddit
+Advertise
+Developer Platform
+Reddit Pro
+BETA
+Help
+Blog
+Careers
+Press
+Best of Reddit
+Impressum
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Reddit, Inc. © 2026. All rights reserved.

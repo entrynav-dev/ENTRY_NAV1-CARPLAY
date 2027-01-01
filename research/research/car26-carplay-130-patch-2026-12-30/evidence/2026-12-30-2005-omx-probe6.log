@@ -1,0 +1,31 @@
+BEFORE_UPTIME=283.78
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[p6] Init -> 0x0
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[p6] GetHandle -> 0x0 h=0x31158
+[p6] GetState(after get) -> 0x0 state=0x1
+[p6] GetParameter(portdef,size=96,ver=0x00000101,port=0) -> 0x0 min=10 actual=0 bufsize=10 en=0 dir=0
+[p6]   words: 00000060 00000101 00000000 00000000 0000000a 0000000a 0017e800 00000001
+[p6] GetParameter(portdef,size=96,ver=0x00000101,port=1) -> 0x0 min=4 actual=1 bufsize=4 en=128 dir=0
+[p6]   words: 00000060 00000101 00000001 00000001 00000004 00000004 00009480 00000001
+[p6] GetParameter(portdef,size=176,ver=0x00020101,port=0) -> 0x80001005 min=0 actual=0 bufsize=0 en=0 dir=0
+[p6] GetParameter(portdef,size=96,ver=0x00020101,port=0) -> 0x0 min=10 actual=0 bufsize=10 en=0 dir=0
+[p6]   words: 00000060 00000101 00000000 00000000 0000000a 0000000a 0017e800 00000001
+[p6] GetParameter(portdef,size=176,ver=0x00000101,port=0) -> 0x80001005 min=0 actual=0 bufsize=0 en=0 dir=0
+[p6] SetParameter(portdef,size=96,ver=0x00000101,port=0) -> 0x80001019
+[p6] SetParameter(portdef,size=96,ver=0x00000101,port=1) -> 0x80001019
+[p6] SetCallbacks -> 0x0
+[p6] SendCommand(StateSet=0,Idle=2) -> 0x0
+[p6] GetState(after idle) -> 0x0 state=0x1
+[p6] GetParameter(portdef,size=96,ver=0x00000101,port=0) -> 0x0 min=10 actual=0 bufsize=10 en=0 dir=0
+[p6]   words: 00000060 00000101 00000000 00000000 0000000a 0000000a 0017e800 00000001
+[p6] SendCommand(StateSet=0,Executing=3) -> 0x0
+[p6] GetState(after executing) -> 0x0 state=0x1
+[p6] SendCommand(StateSet=0,Loaded=1) -> 0x0
+[p6] FreeHandle -> 0x0
+[p6] Deinit -> 0x0
+RC=0
+AFTER_UPTIME=284.24
+HMI=active
+CECONN=active

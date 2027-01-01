@@ -1,0 +1,16 @@
+[entrynav_carplayd] mfi: hardware ACP open on /dev/i2c-0 (proto=2.0)
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[entrynav_carplayd] video: backend unavailable (rc=-4), continuing headless
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: generated persistent identity [UUID-REDACTED]
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:7000
+[entrynav_carplayd] rhmi: listening on /tmp/native-cp/rhmi.sock
+DbusIpcmodule: using system bus
+ilm_init() was called, but ilmClientLib is already initialized. returning success, but initialization was skipped this time.
+ENTRYNAV_CARPLAYD_READY port=7000
+[entrynav_carplayd] ready mode=usb port=7000 fps=30 kombi_target=REAL_HW
+[entrynav_carplayd] usb: Apple 0x05ac:0x12a8 sending 0x52 switch
+[entrynav_carplayd] usb: cdc_ncm netdev timed out (cfg=5)
+[entrynav_carplayd] usb: cdc_ncm netdev timed out (cfg=5)

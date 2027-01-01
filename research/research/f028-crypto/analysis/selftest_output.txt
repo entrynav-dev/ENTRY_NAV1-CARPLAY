@@ -1,0 +1,6 @@
+real key[2]: flash 0xe4a18, bits 1024, e=3
+toy digest=308fa13db86f2a7b82563f8e023ed941 expected=0x023ed94182563f8eb86f2a7b308fa13d
+toy signature payload bytes=132 result_count=4
+toy verify with word-ordered digest: PASS
+toy verify with standard BE MD5: rejected (expected)
+toy tampered signature: REJECTED (expected)

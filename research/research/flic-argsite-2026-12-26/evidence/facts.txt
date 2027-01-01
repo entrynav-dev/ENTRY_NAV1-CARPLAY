@@ -1,0 +1,65 @@
+== hashes
+98a9136fcab605cd4003358a9b48f691139a9a0c7458492c6887aac61311eb88  /workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/bin/vmostAuxInUSB
+
+== ELF header / dynamic
+  Type:                              EXEC (Executable file)
+  Machine:                           ARM
+  Entry point address:               0xb4d08
+ 0x00000005 (STRTAB)                     0x2bc1c
+ 0x00000006 (SYMTAB)                     0x126ec
+ 0x00000003 (PLTGOT)                     0x19720c
+ 0x00000002 (PLTRELSZ)                   3720 (bytes)
+ 0x00000017 (JMPREL)                     0xb2894
+ 0x6ffffff0 (VERSYM)                     0xaf416
+
+== LOAD segments
+  LOAD           0x000000 0x00008000 0x00008000 0x186de0 0x186de0 R E 0x8000
+  LOAD           0x187000 0x00197000 0x00197000 0x00a68 0x0192c RW  0x8000
+
+== candidate GOT/PLT relocations
+00197238  00006a16 R_ARM_JUMP_SLOT        000b379c   g_file_test
+00197334  0003f216 R_ARM_JUMP_SLOT        000b3a90   g_free
+001973ac  0005cc16 R_ARM_JUMP_SLOT        000b3bf8   g_uri_unescape_string
+001976d0  00100516 R_ARM_JUMP_SLOT        000b4564   g_str_has_prefix
+0019774c  00121a16 R_ARM_JUMP_SLOT        000b46d8   guess_and_convert_string_by_prio
+0019792c  0018e416 R_ARM_JUMP_SLOT        000b4c78   g_utf8_validate
+
+== GOT index n (DT_PLTGOT=0x19720c)
+g_file_test                            got=0x197238 plt=0x0b379c n=8
+g_free                                 got=0x197334 plt=0x0b3a90 n=71
+g_uri_unescape_string                  got=0x1973ac plt=0x0b3bf8 n=101
+g_str_has_prefix                       got=0x1976d0 plt=0x0b4564 n=302
+guess_and_convert_string_by_prio       got=0x19774c plt=0x0b46d8 n=333
+g_utf8_validate                        got=0x19792c plt=0x0b4c78 n=453
+
+== r2 xrefs (from evidence/r2_xrefs.log)
+method.CSimAuxiliaryInput.restoreLumPlaylist_bool_ 0xc7744 [CALL:--x] bl sym.imp.g_file_test
+method.CSimAuxiliaryInput.restoreLumPlaylist_bool_ 0xc7778 [CALL:--x] bl sym.imp.g_file_test
+method.CSimAuxiliaryInput.restoreLumPlaylist_bool_ 0xc71ac [CALL:--x] bl sym.imp.g_uri_unescape_string
+method.CSimAuxiliaryInput.buildCurrentPlayingDirectoryPath_CTrackInfo_ 0xca1bc [CALL:--x] bl sym.imp.g_uri_unescape_string
+method.CSimAuxiliaryInput.reportNewTrackInfo_CTrackInfo__CTrackInfo__CTrackInfo_ 0xcb46c [CALL:--x] bl sym.imp.g_utf8_validate
+method.CSimAuxiliaryInput.reportNewTrackInfo_CTrackInfo__CTrackInfo__CTrackInfo_ 0xcb628 [CALL:--x] bl sym.imp.g_utf8_validate
+method.CSimAuxiliaryInput.writeCurrentPlayingDirectoryPath_int__std::string__std::string_ 0xcb864 [CALL:--x] bl sym.imp.g_utf8_validate
+method.CAbstractDevice.onDeviceReady__ 0x14d218 [CALL:--x] bl sym.imp.g_utf8_validate
+method.CDeviceManager.decodeLabel_std::string_ 0x151744 [CALL:--x] bl sym.imp.g_utf8_validate
+method.CAppleDevice.onDeviceNotSupported__ 0x15482c [CALL:--x] bl sym.imp.g_utf8_validate
+method.CSimAuxiliaryInput.loadLumDataFromPersistentStorage__ 0xc2ff0 [CALL:--x] bl sym.imp.g_free
+method.destructor.RaiiHandle_char__void__g_free_._RaiiHandle__ 0xeafe4 [CALL:--x] bl sym.imp.g_free
+method.CSimAuxiliaryInput.onA4AWrite_startResultAck_unsigned_short__unsigned_short__unsigned_int__CSvcStream_ 0x109458 [CALL:--x] bl sym.imp.g_free
+method.CSimAuxiliaryInput.A4A_Read_cb_std::_Rb_tree_iterator_std::pair_unsigned_int_const__CSimAuxiliaryInput::A4A_Transaction_____int__CSvcStream__t_status_ 0x10dba4 [CALL:--x] bl sym.imp.g_free
+method.CDeviceManager.decodeLabel_std::string_ 0x151700 [CALL:--x] bl sym.imp.g_free
+method.CMsdDevice.onNewPartition_std::string_const__Partition_ 0x152a4c [CALL:--x] bl sym.imp.g_free
+
+== resolver payload build checks (current flic_stock.py)
+wrote /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/evidence/recheck_g_uri_unescape_string.flx (6966 bytes) mode=resolver width=0x100
+wrote /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/evidence/recheck_g_file_test.flx (6966 bytes) mode=resolver width=0x100
+wrote /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/evidence/recheck_g_utf8_validate.flx (6966 bytes) mode=resolver width=0x100
+
+== fill-relocs failures (expected with current scratch layout)
+error: scratch 0x198940..0x1997ea exceeds RW page end 0x199000; chain max index 0, relocs 465
+error: scratch 0x198940..0x1997ea exceeds RW page end 0x199000; chain max index 0, relocs 465
+error: scratch 0x198940..0x1997ea exceeds RW page end 0x199000; chain max index 0, relocs 465
+
+== embedded shell command syntax checks (dash -n)
+SYNTAX_OK: /media/usb0/a;sh${IFS}/media/usb0/x.sh;#/p/p.mp4
+SYNTAX_OK: /media/usb0/a;for d in $(ls${IFS}/media);do sh${IFS}/media/$d/x.sh;done;#/p/p.mp4

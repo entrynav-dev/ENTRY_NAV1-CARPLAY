@@ -1,0 +1,81 @@
+Comment 23 kisurecovery claim - static verification on 130.026.001 assets
+Generated: 2026-12-28T22:02:04Z UTC
+Comment: issue #1 comment 23, XanderSDK33, 2026-12-28T21:57:13Z
+
+=== 1. Binary ===
+-rw-r--r--@ 1 $USER  staff   115K Dec 28 16:18 extract/evfs_root/1608752697/ev_fs/sbin/kisurecovery
+extract/evfs_root/1608752697/ev_fs/sbin/kisurecovery: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux.so.3, for GNU/Linux 3.1.10, BuildID[sha1]=7cd8e4d8ac707dd2a260eb6536543138b6f092a3, stripped
+
+=== 2. Imports: system/popen ===
+00000000      DF *UND*	00000000 (GLIBC_2.4)  system
+00000000      DF *UND*	00000000 (GLIBC_2.4)  popen
+
+=== 3. Command and install-area strings ===
+19d5c /usr/bin/timeout -t 120 /bin/sh 
+19db4 ExecuteScript: Script Execution Failed
+19ddc ExecuteScript: Script Execution Completed
+19e58 ENTER ScanDirectory
+19e6c EXIT ScanDirectory
+19ef0 /aufs/kisu/install_area
+19f08 /aufs/kisu/active_area
+19f24 cp -prfl 
+
+=== 4. Root systemd triggers ===
+--- kisu-isteprestore.service
+[Unit]
+Description=KISU I-step Restore
+Requires=aufs-kisu.mount
+After=aufs-kisu.mount
+#Conflicts=kisu-sessrollback.service
+ConditionPathExists=/aufs/kisu/data/log/istep_update_requested.log
+
+[Service]
+LimitCORE=infinity
+Type=oneshot
+RemainAfterExit=false
+ExecStart=/sbin/kisurecovery 2
+User=root
+CapabilityBoundingSet=CAP_DAC_OVERRIDE CAP_CHOWN  CAP_FOWNER
+--- kisu-sessrollback.service
+[Unit]
+Description=KISU Session Rollback
+Requires=aufs-kisu.mount
+After=aufs-kisu.mount
+#Conflicts=kisu-isteprestore.service
+# Execute session recovery if session log is found
+ConditionPathExists=/aufs/kisu/data/log/kisu_session.log
+
+[Service]
+LimitCORE=infinity
+Type=oneshot
+RemainAfterExit=false
+ExecStart=/sbin/kisurecovery 1
+User=root
+CapabilityBoundingSet=CAP_DAC_OVERRIDE CAP_CHOWN  CAP_FOWNER
+
+=== 5. /aufs/kisu mount and overlay hints ===
+start mount /aufs/kisu 
+/aufs/kisu
+ext4
+mount /aufs/kisu OK
+mount /aufs/kisu KO
+/aufs/kisu/data/do_mount_overlay
+17-   </mount>
+18-   <mount name="kisu">
+19:      <path>/aufs/kisu</path>
+20-      <readonly>false</readonly>
+21-      <source>/dev/mmcblk0p5</source>
+22-      <type>ext4</type>
+
+=== 6. KISU signature configuration ===
+23:#SIGNVERIFYOPTION 1=>SHA256 support 2=>SHA1 support
+24:#Note in SHA1 support, SWUP Signature verification is bypassed
+25:[SIGNVERIFYOPTION]:1
+
+=== 7. Assessment ===
+- Static header: /sbin/kisurecovery is a root-run executable (called by kisu-isteprestore.service with 2 and kisu-sessrollback.service with 1).
+- It imports system() and popen() and contains the literal command prefix '/usr/bin/timeout -t 120 /bin/sh '.
+- It scans /aufs/kisu/install_area and /aufs/kisu/active_area and logs 'ExecuteScript: Script Execution Completed/Failed'.
+- Trigger condition files: /aufs/kisu/data/log/istep_update_requested.log and /aufs/kisu/data/log/kisu_session.log.
+- Not yet proven: how a USB stick can populate install_area or create a condition file without passing SWUP/KISU signature verification (SIGNVERIFYOPTION=1), and whether the script name is attacker-controlled.
+- Xander's comment is therefore a concrete static lead, not a confirmed USB exploit; cemck's reply/artifacts are pending.

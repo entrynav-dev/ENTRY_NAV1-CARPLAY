@@ -1,0 +1,12 @@
+BEFORE_UPTIME=557.63
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[p4] Init -> 0x0
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[p4] GetHandle -> 0x0 h=0x31158
+[p4] priv=0x367d8 priv[0xdc]=0x00000001 priv[0x204]=0x2acad00c priv[0x208]=0x2acaccbc priv[0x20c]=0x2acaca14
+[p4] GetComponentName -> 0x8000101b name=''
+Segmentation fault (core dumped)
+RC=139
+AFTER_UPTIME=558.13
+HMI=active

@@ -1,0 +1,61 @@
+wrote /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/mock_flicx.mp4 (12503 bytes, boot=8192, root=12288, bootstrap=1834)
+tree: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/rootfs-a/media/ABCD-1234
+variant: a
+mount example: /media/ABCD-1234
+command URL: /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4
+x.sh: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/rootfs-a/media/ABCD-1234/flicx.sh
+manifest: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/layout-a.json
+variant A command: /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4
+variant A rc=0; stderr: /bin/sh: /media/ABCD-1234/flic: not found
+### variant A tree
+media
+media/ABCD-1234
+media/ABCD-1234/flic;sh$IFS$(find$IFS
+media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#
+media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4
+media/ABCD-1234/flicx.sh
+### variant A command
+/media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4
+### stderr
+/bin/sh: /media/ABCD-1234/flic: not found
+### launcher log
+extracting bootstrap from /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4 at offset 8192
+bootstrap rc=0
+### bootstrap log
+FLIC_STOCK_BOOTSTRAP uid=0 file=/media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4 root_bytes=215
+FLIC_STOCK_BOOTSTRAP direct_root
+### root log
+FLIC_MOCK_ROOT_STAGE uid=0
+argv=
+### root marker
+-rw-r--r-- 1 root root 0 Dec 26 16:06 /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/rootfs-a/tmp/flic_stock_root_done
+tree: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/rootfs-b/media/BEEF-0001
+variant: b
+mount example: /media/BEEF-0001
+command URL: /media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#/flicx.mp4
+x.sh: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/rootfs-b/media/BEEF-0001/flicx.sh
+manifest: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/work/layout-b.json
+variant B command: /media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#/flicx.mp4
+variant B stderr: /bin/sh: /media/BEEF-0001/flic: not found
+### variant B tree
+media
+media/BEEF-0001
+media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#
+media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#/flicx.mp4
+media/BEEF-0001/flicx.sh
+### variant B command
+/media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#/flicx.mp4
+### stderr
+/bin/sh: /media/BEEF-0001/flic: not found
+### launcher log
+extracting bootstrap from /media/BEEF-0001/flic;sh${IFS}$(find${IFS}${PWD}media${IFS}-name${IFS}flicx.sh);#/flicx.mp4 at offset 8192
+bootstrap rc=0
+### root log
+FLIC_MOCK_ROOT_STAGE uid=0
+argv=
+negative (unbraced IFS before flicx.sh): /media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name$IFSflicx.sh);#/flicx.mp4
+/bin/sh: /media/ABCD-1234/flic: not found
+find: unrecognized: -name.sh
+BusyBox v1.35.0 (Debian 1:1.35.0-4+deb12u1+b1) multi-call binary.
+
+shell tests PASSED

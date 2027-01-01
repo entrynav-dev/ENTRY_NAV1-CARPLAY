@@ -1,0 +1,18 @@
+BTLD 00001ABA 130_026_001  SHA-256 06b89541818f26f8cc3cfcd4ef96c7e35f7788e6d1a85b924d911c15988ca896
+trial division up to 2000000, Fermat 50000 iterations, Pollard p-1 B1=200000, ROCA primorial<=167
+sieve primes=148933 (0.09s)
+key[0] bits=1024 odd=True probable_prime=False small_factor<=2000000:None perfect_power=None fermat=None p-1=None roca_dlog=False (2.03s)
+key[1] bits=1024 odd=True probable_prime=False small_factor<=2000000:None perfect_power=None fermat=None p-1=None roca_dlog=False (2.99s)
+key[2] bits=1024 odd=True probable_prime=False small_factor<=2000000:None perfect_power=None fermat=None p-1=None roca_dlog=False (1.64s)
+key[3] bits=1024 odd=True probable_prime=False small_factor<=2000000:None perfect_power=None fermat=None p-1=None roca_dlog=False (2.22s)
+key[4] bits=1024 odd=True probable_prime=False small_factor<=2000000:None perfect_power=None fermat=None p-1=None roca_dlog=False (2.33s)
+gcd(key[0],key[1])=1
+gcd(key[0],key[2])=1
+gcd(key[0],key[3])=1
+gcd(key[0],key[4])=1
+gcd(key[1],key[2])=1
+gcd(key[1],key[3])=1
+gcd(key[1],key[4])=1
+gcd(key[2],key[3])=1
+gcd(key[2],key[4])=1
+gcd(key[3],key[4])=1

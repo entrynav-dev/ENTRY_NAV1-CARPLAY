@@ -1,0 +1,285 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "\"DUB-E100\" \"EntryNav\" - Google Suche" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99662"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "\"DUB-E100\" \"EntryNav\" - Google Suche" url="https://www.google.com/search?client=safari&rls=en&q=%22DUB-E100%22+%22EntryNav%22&ie=UTF-8&oe=UTF-8"
+        - [3] AXLink expanded=false "Zu den Hauptinhalten springen"
+          - [4] AXStaticText expanded=false = "Zu den Hauptinhalten springen"
+        - [5] AXLink expanded=false "Hilfe zur Barrierefreiheit" url="https://support.google.com/websearch/answer/181196?hl=de"
+          - [6] AXStaticText expanded=false = "Hilfe zur Barrierefreiheit"
+        - [7] AXButton expanded=false "Seitenleiste öffnen"
+        - [8] AXButton expanded=false "Neuer Thread"
+        - [9] AXButton expanded=false "Einstellungen"
+        - [10] AXGroup expanded=false
+          - [11] AXLink expanded=false "Weiter zur Google‑Startseite" url="https://www.google.com/webhp?hl=de&ictx=0&sa=X&ved=2ahUKEwjkpYmkjOKYAxXkR_EDHZzdC4MQPHoECAcQBA"
+        - [12] AXGroup subrole=AXLandmarkSearch expanded=false
+          - [13] AXGroup expanded=false
+            - [14] AXGroup expanded=false
+              - [15] AXGroup subrole=AXEmptyGroup expanded=false
+              - [16] AXGroup subrole=AXEmptyGroup expanded=false
+          - [17] AXGroup subrole=AXEmptyGroup expanded=false
+          - [18] AXComboBox expanded=false valueWritable=true selectionWritable=true "Suche" = "\"DUB-E100\" \"EntryNav\"" selection=[0,0]
+            - [19] AXGroup expanded=false
+              - [20] AXStaticText expanded=false = "\"DUB-E100\" \"EntryNav\""
+            - [21] AXUnknown expanded=false
+              - [22] AXGroup subrole=AXEmptyGroup expanded=false
+              - [23] AXUnknown expanded=false
+          - [24] AXButton expanded=false "Löschen"
+          - [25] AXButton expanded=false "Sprachsuche"
+          - [26] AXButton expanded=false "Suche anhand von Bildern"
+          - [27] AXGroup subrole=AXEmptyGroup expanded=false
+          - [28] AXGroup subrole=AXEmptyGroup expanded=false
+          - [29] AXGroup subrole=AXEmptyGroup expanded=false
+        - [30] AXButton expanded=false "Teilen"
+        - [31] AXGroup expanded=false
+          - [32] AXGroup expanded=false
+            - [33] AXButton expanded=false "Google-Apps"
+        - [34] AXPopUpButton expanded=false "Google-Konto: Operator FPV ([email-redacted])"
+        - [35] AXGroup subrole=AXLandmarkNavigation expanded=false
+          - [36] AXGroup expanded=false
+            - [37] AXList subrole=AXContentList expanded=false
+              - [38] AXGroup expanded=false
+                - [39] AXLink expanded=false "KI‑Modus" url="https://www.google.com/search?q=%22DUB-E100%22+%22EntryNav%22&client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDi93VneKZzVSurc0qFJLY-5auSKHQ%3A1797773527774&udm=50&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwjkpYmkjOKYAxXkR_EDHZzdC4MQ2J8OegQIFBAD&atvm=2"
+                  - [40] AXStaticText expanded=false = "KI‑Modus"
+              - [41] AXGroup expanded=false
+                - AXLink disabled expanded=false "Alle"
+                  - AXGroup disabled expanded=false
+                    - AXStaticText disabled expanded=false = "Alle"
+              - [42] AXGroup expanded=false
+                - [43] AXLink expanded=false "Bilder" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDi93VneKZzVSurc0qFJLY-5auSKHQ:1797773527774&udm=2&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22DUB-E100%22+%22EntryNav%22&sa=X&ved=2ahUKEwjkpYmkjOKYAxXkR_EDHZzdC4MQtKgLegQIGRAB"
+                  - [44] AXStaticText expanded=false = "Bilder"
+              - [45] AXGroup expanded=false
+                - [46] AXLink expanded=false "Videos" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDi93VneKZzVSurc0qFJLY-5auSKHQ:1797773527774&udm=vids&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22DUB-E100%22+%22EntryNav%22&sa=X&ved=2ahUKEwjkpYmkjOKYAxXkR_EDHZzdC4MQtKgLegQIFhAB"
+                  - [47] AXStaticText expanded=false = "Videos"
+              - [48] AXGroup expanded=false
+                - [49] AXLink expanded=false "Kurze Videos" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDi93VneKZzVSurc0qFJLY-5auSKHQ:1797773527774&udm=short_vids&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22DUB-E100%22+%22EntryNav%22&sa=X&ved=2ahUKEwjkpYmkjOKYAxXkR_EDHZzdC4MQs6gLegQIGhAB"
+                  - [50] AXStaticText expanded=false = "Kurze Videos"
+              - [51] AXGroup expanded=false
+                - [52] AXLink expanded=false "News" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDi93VneKZzVSurc0qFJLY-5auSKHQ:1797773527774&q=%22DUB-E100%22+%22EntryNav%22&tbm=nws&source=lnms&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&sa=X&ved=2ahUKEwjkpYmkjOKYAxXkR_EDHZzdC4MQ0pQJegQIFxAB"
+                  - [53] AXStaticText expanded=false = "News"
+              - [54] AXGroup expanded=false
+                - [55] AXLink expanded=false "Web" url="https://www.google.com/search?client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDi93VneKZzVSurc0qFJLY-5auSKHQ:1797773527774&udm=web&fbs=ACAhTvx0CAPB6TRWsNnItqaR7Zg8lBSAN6uWGqSsyW6Z7Mi3haWFssTayLcmUchxGwH9tfFZWFPoKKSSQVeDpmscqHKOlZtJzAKEMuE6WCzJzSNKvFYtLxkm12wpEmotf3iSZzDNB5_WELh6Ma5jVcdcLz099WLbJ8odTwvUB9olL5NdR3XZ4okZyYYl1in6dVoEL96w0OE1&q=%22DUB-E100%22+%22EntryNav%22&sa=X&ved=2ahUKEwjkpYmkjOKYAxXkR_EDHZzdC4MQs6gLegQIGBAB"
+                  - [56] AXStaticText expanded=false = "Web"
+              - [57] AXGroup expanded=false
+                - [58] AXButton expanded=false "Weitere Filter"
+            - [59] AXButton expanded=false "Suchfilter"
+            - [60] AXGroup subrole=AXEmptyGroup expanded=false
+          - [61] AXGroup subrole=AXEmptyGroup expanded=false
+          - [62] AXGroup subrole=AXEmptyGroup expanded=false
+        - [63] AXGroup subrole=AXEmptyGroup expanded=false
+        - [64] AXHeading expanded=false "Suchergebnisse" = "1"
+          - [65] AXStaticText expanded=false = "Suchergebnisse"
+        - [66] AXGroup subrole=AXEmptyGroup expanded=false
+        - [67] AXGroup subrole=AXLandmarkMain expanded=false
+          - [68] AXHeading expanded=false "Web results" = "2"
+            - [69] AXStaticText expanded=false = "Web results"
+          - [70] AXLink expanded=false "OrangeTool for BMW HU - Printable Version\n\nCarTechnoloGY https://cartechnology.co.uk › prin..." url="https://cartechnology.co.uk/printthread.php?tid=111203&page=2"
+            - [71] AXHeading expanded=false "OrangeTool for BMW HU - Printable Version" = "3"
+              - [72] AXStaticText expanded=false = "OrangeTool for BMW HU - Printable Version"
+            - [73] AXStaticText expanded=false = "CarTechnoloGY"
+            - [74] AXStaticText subrole=AXCiteStyleGroup expanded=false = "https://cartechnology.co.uk › prin..."
+          - [75] AXStaticText expanded=false = "·"
+          - [76] AXLink expanded=false "Diese Seite übersetzen" url="https://translate.google.com/translate?u=https://cartechnology.co.uk/printthread.php?tid%3D111203%26page%3D2&hl=de&sl=en&tl=de&client=search"
+            - [77] AXStaticText expanded=false = "Diese Seite übersetzen"
+          - [78] AXGroup expanded=false
+            - [79] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [80] AXStaticText expanded=false = "16.10.2025"
+          - [81] AXStaticText expanded=false = " — "
+          - [82] AXStaticText expanded=false = "EntryNav"
+          - [83] AXStaticText expanded=false = " doesn\'t work over Enet cable, it wants USB<->Ethernet ("
+          - [84] AXStaticText expanded=false = "DUB-E100"
+          - [85] AXStaticText expanded=false = ", for example) for SSH. RE: OrangeTool for BMW HU - pRoxxxDD - 21-10 ..."
+          - [86] AXGroup subrole=AXEmptyGroup expanded=false
+          - [87] AXGroup subrole=AXEmptyGroup expanded=false
+          - [88] AXGroup subrole=AXEmptyGroup expanded=false
+          - [89] AXGroup expanded=false
+            - [90] AXGroup subrole=AXEmptyGroup expanded=false
+          - [91] AXGroup subrole=AXEmptyGroup expanded=false
+          - [92] AXGroup subrole=AXEmptyGroup expanded=false
+          - [93] AXGroup subrole=AXEmptyGroup expanded=false
+          - [94] AXGroup expanded=false
+            - [95] AXGroup expanded=false
+              - [96] AXHeading expanded=false "Übersicht mit KI" = "2"
+                - [97] AXStaticText expanded=false = "Übersicht mit KI"
+              - [98] AXGroup subrole=AXEmptyGroup expanded=false
+              - [99] AXButton expanded=false "Weitere Optionen"
+            - [100] AXGroup expanded=false
+              - [101] AXGroup subrole=AXEmptyGroup expanded=false
+            - [102] AXGroup expanded=false
+              - [103] AXGroup expanded=false
+                - [104] AXStaticText expanded=false = "Der "
+                - [105] AXStaticText expanded=false = "D-Link DUB-E100"
+                - [106] AXStaticText expanded=false = " ("
+                - [107] AXGroup expanded=false
+                  - [108] AXStaticText expanded=false = "[Beginn der Markierung]"
+                  - [109] AXStaticText expanded=false = "USB-zu-Ethernet-Adapter"
+                  - [110] AXStaticText expanded=false = "[Ende der Markierung]"
+                - [111] AXStaticText expanded=false = ") wird bei BMW "
+                - [112] AXStaticText expanded=false = "EntryNav-Headunits"
+                - [113] AXStaticText expanded=false = " (HU_ENTRYNAV) verwendet, um eine "
+                - [114] AXStaticText expanded=false = "direkte SSH- oder Telnet-Netzwerkverbindung"
+                - [115] AXStaticText expanded=false = " über den USB-Anschluss des Fahrzeugs aufzubauen."
+                - [116] AXLink expanded=false "D-Link" url="https://www.dlink.com/de/de/products/dub-e100-high-speed-usb-2-fast-ethernet-adapter"
+                - [117] AXButton expanded=false "D-Link (+1) – ähnliche Ergebnisse"
+              - [118] AXHeading expanded=false "Warum dieser Adapter benötigt wird" = "3"
+                - [119] AXStaticText expanded=false = "Warum dieser Adapter benötigt wird"
+              - [120] AXList subrole=AXContentList expanded=false
+                - [121] AXGroup expanded=false
+                  - [122] AXGroup subrole=AXEmptyGroup expanded=false
+                - [123] AXGroup expanded=false = "Kein Ethernet über OBD/ENET. Im Gegensatz zu größeren Headunits (wie NBT oder NBT Evo) unterstützt das EntryNav-System keinen direkten SSH-Zugriff über ein normales ENET-Kabel an der OBD-Buchse."
+                  - [124] AXListMarker expanded=false = "•"
+                  - [125] AXStaticText expanded=false = "Kein Ethernet über OBD/ENET."
+                  - [126] AXStaticText expanded=false = " Im Gegensatz zu größeren Headunits (wie NBT oder NBT Evo) unterstützt das EntryNav-System keinen direkten SSH-Zugriff über ein normales ENET-Kabel an der OBD-Buchse."
+                  - [127] AXGroup subrole=AXEmptyGroup expanded=false
+                - [128] AXGroup expanded=false = "Treiber-Kompatibilität. Das Betriebssystem der BMW Headunit (QNX) verfügt ab Werk über integrierte Treiber für den spezifischen Chipsatz (ASIX AX88772) des D-Link DUB-E100."
+                  - [129] AXListMarker expanded=false = "•"
+                  - [130] AXStaticText expanded=false = "Treiber-Kompatibilität."
+                  - [131] AXStaticText expanded=false = " Das Betriebssystem der BMW Headunit (QNX) verfügt ab Werk über integrierte Treiber für den spezifischen Chipsatz (ASIX AX88772) des D-Link DUB-E100."
+                  - [132] AXGroup subrole=AXEmptyGroup expanded=false
+          - [133] AXGroup subrole=AXEmptyGroup expanded=false
+          - [134] AXGroup subrole=AXEmptyGroup expanded=false
+          - [135] AXGroup subrole=AXEmptyGroup expanded=false
+          - [136] AXGroup subrole=AXEmptyGroup expanded=false
+          - [137] AXButton expanded=false "Button „Mehr anzeigen“ der Übersicht mit KI"
+          - [138] AXGroup subrole=AXEmptyGroup expanded=false
+          - [139] AXGroup subrole=AXEmptyGroup expanded=false
+          - [140] AXGroup subrole=AXEmptyGroup expanded=false
+          - [141] AXGroup subrole=AXEmptyGroup expanded=false
+          - [142] AXHeading expanded=false "Web results" = "2"
+            - [143] AXStaticText expanded=false = "Web results"
+          - [144] AXLink expanded=false "Mib1, mib2 audi, Skoda, vw and Porsche firmwares | ADS Forum\n\nautomotivediagsolutions.com https://www.automotivediagsolutions.com › ..." url="https://www.automotivediagsolutions.com/thread-7038-newpost.html"
+            - [145] AXHeading expanded=false "Mib1, mib2 audi, Skoda, vw and Porsche firmwares | ADS Forum" = "3"
+              - [146] AXStaticText expanded=false = "Mib1, mib2 audi, Skoda, vw and Porsche firmwares | ADS Forum"
+            - [147] AXStaticText expanded=false = "automotivediagsolutions.com"
+            - [148] AXStaticText subrole=AXCiteStyleGroup expanded=false = "https://www.automotivediagsolutions.com › ..."
+          - [149] AXStaticText expanded=false = "·"
+          - [150] AXLink expanded=false "Diese Seite übersetzen" url="https://translate.google.com/translate?u=https://www.automotivediagsolutions.com/thread-7038-newpost.html&hl=de&sl=en&tl=de&client=search"
+            - [151] AXStaticText expanded=false = "Diese Seite übersetzen"
+          - [152] AXGroup expanded=false
+            - [153] AXButton expanded=false "Informationen zu diesem Ergebnis"
+          - [154] AXStaticText expanded=false = "... "
+          - [155] AXStaticText expanded=false = "EntryNav"
+          - [156] AXStaticText expanded=false = " Navigation Map Update --- S&amp;V Edit 1.1.38 ... I can help to make single unit via TeamViewer you need only d-link "
+          - [157] AXStaticText expanded=false = "dub-e100"
+          - [158] AXStaticText expanded=false = " or rs232 adapter."
+          - [159] AXGroup subrole=AXEmptyGroup expanded=false
+          - [160] AXGroup subrole=AXEmptyGroup expanded=false
+          - [161] AXGroup subrole=AXEmptyGroup expanded=false
+          - [162] AXHeading expanded=false "Hinweise zu gefilterten Ergebnissen" = "2"
+            - [163] AXStaticText expanded=false = "Hinweise zu gefilterten Ergebnissen"
+          - [164] AXGroup expanded=false
+            - [165] AXStaticText expanded=false = "Damit du nur die relevantesten Ergebnisse erhältst, wurden einige Einträge ausgelassen, die den 2 angezeigten Treffern sehr ähnlich sind."
+            - [166] AXStaticText expanded=false = "Du kannst bei Bedarf die "
+            - [167] AXLink expanded=false "Suche unter Einbeziehung der übersprungenen Ergebnisse wiederholen" url="https://www.google.com/search?q=%22DUB-E100%22+%22EntryNav%22&client=safari&hs=rssB&sca_esv=b0adf87d7a3a6f22&rls=en&sxsrf=AKL5yDi93VneKZzVSurc0qFJLY-5auSKHQ:1797773527774&filter=0&sa=X&ved=2ahUKEwjkpYmkjOKYAxXkR_EDHZzdC4MQ880BegQIIRAC"
+              - [168] AXStaticText expanded=false = "Suche unter Einbeziehung der übersprungenen Ergebnisse wiederholen"
+            - [169] AXStaticText expanded=false = "."
+          - [170] AXGroup subrole=AXEmptyGroup expanded=false
+          - [171] AXGroup subrole=AXEmptyGroup expanded=false
+          - [172] AXGroup subrole=AXEmptyGroup expanded=false
+          - [173] AXGroup subrole=AXEmptyGroup expanded=false
+        - [174] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [175] AXHeading expanded=false "Fußzeilenlinks" = "1"
+            - [176] AXStaticText expanded=false = "Fußzeilenlinks"
+          - [177] AXStaticText expanded=false = "Ergebnisse sind personalisiert"
+          - [178] AXStaticText expanded=false = "-"
+          - [179] AXLink expanded=false "Ohne Personalisierung ausprobieren" url="https://www.google.com/search?client=safari&rls=en&q=%22DUB-E100%22+%22EntryNav%22&ie=UTF-8&oe=UTF-8&peek_pws=0&sxsrf=AKL5yDi93VneKZzVSurc0qFJLY-5auSKHQ:1797773527774"
+            - [180] AXStaticText expanded=false = "Ohne Personalisierung ausprobieren"
+          - [181] AXGroup expanded=false
+            - [182] AXStaticText expanded=false = "Deutschland"
+            - [183] AXGroup expanded=false
+              - [184] AXButton expanded=false "Bräuningshof, Langensendelbach  - Basierend auf deinen Orten (Zuhause)"
+              - [185] AXGroup subrole=AXEmptyGroup expanded=false
+              - [186] AXStaticText expanded=false = " - "
+              - [187] AXButton expanded=false "Standort aktualisieren"
+          - [188] AXGroup expanded=false
+            - [189] AXLink expanded=false "Hilfe" url="https://support.google.com/websearch/?p=ws_results_help&hl=de&fg=1"
+              - [190] AXStaticText expanded=false = "Hilfe"
+            - [191] AXButton expanded=false "Feedback geben"
+            - [192] AXGroup subrole=AXEmptyGroup expanded=false
+            - [193] AXLink expanded=false "Über Google" url="https://about.google/?utm_source=google-DE&utm_medium=referral&utm_campaign=hp-footer&fg=1"
+              - [194] AXStaticText expanded=false = "Über Google"
+            - [195] AXLink expanded=false "Datenschutzerklärung" url="https://policies.google.com/privacy?hl=de&fg=1"
+              - [196] AXStaticText expanded=false = "Datenschutzerklärung"
+            - [197] AXLink expanded=false "Nutzungsbedingungen" url="https://policies.google.com/terms?hl=de&fg=1"
+              - [198] AXStaticText expanded=false = "Nutzungsbedingungen"
+        - [199] AXGroup subrole=AXEmptyGroup expanded=false
+        - [200] AXGroup subrole=AXEmptyGroup expanded=false
+      - [201] AXScrollBar expanded=false = "0"
+  - [202] AXToolbar
+    - [203] AXButton "Seitenleiste einblenden"
+    - [204] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [205] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [206] AXButton "AdGuard for Safari"
+    - [207] AXButton "Seitenmenü"
+    - [208] AXButton "Seite zur Leseliste hinzufügen"
+    - [209] AXButton "Suchmenü einblenden"
+    - [210] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "\"DUB-E100\" \"EntryNav\"" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [211] AXButton "Diese Seite neu laden"
+    - [212] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [213] AXButton "hinzufügen" help="Neuer Tab"
+    - [214] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [215] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [216] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [217] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [218] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [219] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [220] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [221] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [222] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [223] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [224] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [225] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [226] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [227] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [228] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [229] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [230] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [231] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [232] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [233] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [234] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [235] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [236] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [237] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [238] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [239] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [240] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [241] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [242] AXRadioButton subrole=AXTabButton valueWritable=false "\"DUB-E100\" \"EntryNav\" - Google Suche" = "1" actions=["Tab schließen"]
+      - [243] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [244] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [245] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [246] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [247] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [248] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [249] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [250] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [251] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [252] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [253] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [254] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

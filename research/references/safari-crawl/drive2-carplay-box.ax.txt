@@ -1,0 +1,389 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "CarPlay и AndroidAuto на Entrynav — BMW 3 series (F30) бензин, 2 л, 2013 года | Мультимедиа | DRIVE2" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99560"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "CarPlay и AndroidAuto на Entrynav — BMW 3 series (F30) бензин, 2 л, 2013 года | Мультимедиа | DRIVE2" url="https://www.drive2.ru/l/614693796331918466/"
+        - [3] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [4] AXLink expanded=false url="https://www.drive2.ru/"
+          - [5] AXGroup expanded=false
+            - [6] AXStaticText expanded=false = "Автомобильная социальная сеть"
+          - [7] AXLink expanded=false "Войти" url="https://www.drive2.ru/reception/?.AMRU=https%3A%2F%2Fwww.drive2.ru%2Fl%2F614693796331918466%2F"
+            - [8] AXStaticText expanded=false = "Войти"
+          - [9] AXLink expanded=false "Зарегистрироваться" url="https://www.drive2.ru/signup/"
+            - [10] AXStaticText expanded=false = "Зарегистрироваться"
+        - [11] AXGroup subrole=AXLandmarkMain expanded=false
+          - [12] AXGroup subrole=AXLandmarkNavigation expanded=false
+            - [13] AXLink expanded=false "Поиск" url="https://www.drive2.ru/search/"
+              - [14] AXStaticText expanded=false = "Поиск"
+            - [15] AXLink expanded=false "Купить машину на Дроме" url="https://www.drive2.ru/_api/drom/navigate"
+              - [16] AXStaticText expanded=false = "Купить машину"
+              - [17] AXStaticText expanded=false = " на Дроме"
+            - [18] AXLink expanded=false "Каталог машин" url="https://www.drive2.ru/cars/"
+              - [19] AXStaticText expanded=false = "Каталог машин"
+            - [20] AXLink expanded=false "Бортжурналы" url="https://www.drive2.ru/experience/"
+              - [21] AXStaticText expanded=false = "Бортжурналы"
+            - [22] AXLink expanded=false "Журнал" url="https://www.drive2.ru/journal/"
+              - [23] AXStaticText expanded=false = "Журнал"
+            - [24] AXLink expanded=false "Гид покупателя" url="https://www.drive2.ru/guide"
+              - [25] AXStaticText expanded=false = "Гид покупателя"
+            - [26] AXLink expanded=false "Сообщества" url="https://www.drive2.ru/communities/"
+              - [27] AXStaticText expanded=false = "Сообщества"
+          - [28] AXGroup subrole=AXLandmarkNavigation expanded=false
+            - [29] AXHeading expanded=false "BMW 3 SERIES (F30)" = "3"
+              - [30] AXStaticText expanded=false = "BMW 3 SERIES (F30)"
+              - [31] AXGroup subrole=AXEmptyGroup expanded=false
+            - [32] AXLink expanded=false "Все 3 series (F30) на DRIVE2" url="https://www.drive2.ru/cars/bmw/3_series/g3779/"
+              - [33] AXStaticText expanded=false = "Все 3 series (F30) на DRIVE2"
+            - [34] AXLink expanded=false "Бортжурналы владельцев" url="https://www.drive2.ru/experience/bmw/g3779/"
+              - [35] AXStaticText expanded=false = "Бортжурналы владельцев"
+            - [36] AXLink expanded=false "Запчасти в Барахолке 99+" url="https://www.drive2.ru/market/?generation=3779"
+              - [37] AXStaticText expanded=false = "Запчасти в Барахолке "
+              - [38] AXStaticText expanded=false = "99+"
+          - [39] AXGroup expanded=false
+            - [40] AXGroup subrole=AXSectionHeader expanded=false
+              - [41] AXGroup subrole=AXApplicationGroup expanded=false
+                - [42] AXGroup expanded=false
+                  - [43] AXLink expanded=false "Машины" url="https://www.drive2.ru/cars/"
+                    - [44] AXStaticText expanded=false = "Машины"
+                  - [45] AXStaticText expanded=false = "    "
+                - [46] AXGroup expanded=false
+                  - [47] AXLink expanded=false "BMW" url="https://www.drive2.ru/cars/bmw/"
+                    - [48] AXStaticText expanded=false = "BMW"
+                  - [49] AXStaticText expanded=false = "    "
+                - [50] AXGroup expanded=false
+                  - [51] AXLink expanded=false "3 series" url="https://www.drive2.ru/cars/bmw/3_series/m44/"
+                    - [52] AXStaticText expanded=false = "3 series"
+                  - [53] AXStaticText expanded=false = "    "
+                - [54] AXGroup expanded=false
+                  - [55] AXLink expanded=false "F30" url="https://www.drive2.ru/cars/bmw/3_series/g3779/"
+                    - [56] AXStaticText expanded=false = "F30"
+                  - [57] AXStaticText expanded=false = "    "
+                - [58] AXGroup expanded=false
+                  - [59] AXLink expanded=false "BMW 3 series 320i ///М Line RWD" url="https://www.drive2.ru/r/bmw/3_series/458652480507530436/"
+                    - [60] AXStaticText expanded=false = "BMW 3 series 320i ///М Line RWD"
+            - [61] AXLink expanded=false url="https://www.drive2.ru/r/bmw/3_series/458652480507530436/"
+              - [62] AXImage expanded=false url="https://a1.drive-data.ru/njFq4OCQfHbkR8DrTS8PYBSntuw-480.jpg"
+            - [63] AXGroup expanded=false
+              - [64] AXLink expanded=false "Бензин 2.0 л (184 л. с.), автомат, задний, 2013" url="https://www.drive2.ru/r/bmw/3_series/458652480507530436/"
+                - [65] AXStaticText expanded=false = "Бензин 2.0 л (184 л. с.), автомат, задний, 2013"
+            - [66] AXGroup expanded=false
+              - [67] AXStaticText expanded=false = "Санкт-Петербург, Россия"
+            - [68] AXHeading expanded=false "CarPlay и AndroidAuto на Entrynav" = "1"
+              - [69] AXStaticText expanded=false = "CarPlay и AndroidAuto на Entrynav"
+            - [70] AXLink expanded=false url="https://www.drive2.ru/users/petru44o80/"
+              - [71] AXImage expanded=false url="https://a1.drive-data.ru/MRQMbwTjgiQmM2u8zs99331EBVc-60.jpg"
+            - [72] AXLink expanded=false "Petru44o80" url="https://www.drive2.ru/users/petru44o80/"
+              - [73] AXStaticText expanded=false = "Petru44o80"
+            - [74] AXGroup expanded=false
+              - [75] AXStaticText expanded=false = "5 апреля 2022"
+            - [76] AXGroup expanded=false
+              - [77] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/F6tK_gchLmz96BpqOSpYF8BNMUE-1920.jpg"
+                - [78] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/F6tK_gchLmz96BpqOSpYF8BNMUE-960.jpg"
+            - [79] AXGroup expanded=false
+              - [80] AXStaticText expanded=false = "Установил китайскую коробочку, эти боксы бывают разные, моя поддерживает не только беспроводной carplay, но и androidauto тоже беспроводным путем, сам бокс ставиться довольно просто. Есть возможность подключить заднюю и переднюю камеру, usb, hdmi. Карплей с айфон работает хорошо, андройдавто с самсунг тоже. Тормозов не замечено, если у вас подписка яндекс плюс, то яндекс навигация и яндекс музыка тоже отлично работают как с айфон так и с андройд устройствами, про стандартные гугл карты и т.д я даже говорить не буду, там все сразу работает без всяких подписок."
+            - [81] AXGroup expanded=false
+              - [82] AXStaticText expanded=false = "Родную голову снимать не надо, все подключается через нее, удержанием кнопки меню происходит переключение на стандартную голову либо на этот бокс."
+              - [83] AXStaticText expanded=false = "Музыка стала играть мощнее и лучше, встроенный усил явно круче чем в стандартной entrynav, так же есть эквалайзер с настройками. Ну и всякие другие прикалюхи в виде вацап, ютюб и т.д, и много разных других настроек. Работает голосовой поиск, громкая связь и т.д. За помощь и поддержку спасибо "
+              - [84] AXLink expanded=false "Serkhio75" url="https://www.drive2.ru/users/serkhio75/"
+                - [85] AXStaticText expanded=false = "Serkhio75"
+            - [86] AXGroup expanded=false
+              - [87] AXStaticText expanded=false = "Откатал с боксом уже 2 месяца, полет нормальный."
+            - [88] AXGroup expanded=false
+              - [89] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/cXmHDGy0OY0mBSgQNDbewt5kSUM-1920.jpg"
+                - [90] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/cXmHDGy0OY0mBSgQNDbewt5kSUM-960.jpg"
+            - [91] AXGroup expanded=false
+              - [92] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/rF6Q_ctz5n7NgkxInwD5z-xLHVg-1920.jpg"
+                - [93] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/rF6Q_ctz5n7NgkxInwD5z-xLHVg-960.jpg"
+            - [94] AXGroup expanded=false
+              - [95] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/mSELYm3x8PLcCI0fr-zXHoYuuBc-1920.jpg"
+                - [96] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/mSELYm3x8PLcCI0fr-zXHoYuuBc-960.jpg"
+            - [97] AXGroup expanded=false
+              - [98] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/Wfuw2DlIQj4c77ps4z66vO-kAHQ-1920.jpg"
+                - [99] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/Wfuw2DlIQj4c77ps4z66vO-kAHQ-960.jpg"
+            - [100] AXGroup expanded=false
+              - [101] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/kbp6QqPtwHupnc6C3IFWe-eCsgY-1920.jpg"
+                - [102] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/kbp6QqPtwHupnc6C3IFWe-eCsgY-960.jpg"
+            - [103] AXGroup expanded=false
+              - [104] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/2_0f95rDUbznWEpbGWQUUytKHWo-1920.jpg"
+                - [105] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/2_0f95rDUbznWEpbGWQUUytKHWo-960.jpg"
+            - [106] AXGroup expanded=false
+              - [107] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/MEhDUujhAQjPPql0AphLmRsUFAY-1920.jpg"
+                - [108] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/MEhDUujhAQjPPql0AphLmRsUFAY-960.jpg"
+            - [109] AXGroup expanded=false
+              - [110] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/OOqwpF0aSUjfy6jdJ4miV5DxvzU-1920.jpg"
+                - [111] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/OOqwpF0aSUjfy6jdJ4miV5DxvzU-960.jpg"
+            - [112] AXGroup expanded=false
+              - [113] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/Tv141TcWz1l7LgwsqBHqM8bvCjQ-1920.jpg"
+                - [114] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/Tv141TcWz1l7LgwsqBHqM8bvCjQ-960.jpg"
+            - [115] AXGroup expanded=false
+              - [116] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/sZqNpz_lTSldeBDi_L5Osch-bLk-1920.jpg"
+                - [117] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/sZqNpz_lTSldeBDi_L5Osch-bLk-960.jpg"
+            - [118] AXGroup expanded=false
+              - [119] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/At7tsuV84OFtHwX5zU5HvTSLzu4-1920.jpg"
+                - [120] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/At7tsuV84OFtHwX5zU5HvTSLzu4-960.jpg"
+            - [121] AXGroup expanded=false
+              - [122] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/WnzTgYs3pIAQxEKK2MTT5BMkl1A-1920.jpg"
+                - [123] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/WnzTgYs3pIAQxEKK2MTT5BMkl1A-960.jpg"
+            - [124] AXGroup expanded=false
+              - [125] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/u7MivedYfqH_1U_uYS0Mnv7pri0-1920.jpg"
+                - [126] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/u7MivedYfqH_1U_uYS0Mnv7pri0-960.jpg"
+            - [127] AXGroup expanded=false
+              - [128] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/s0tauaJ0judXYeYq39io649D3wE-1920.jpg"
+                - [129] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/s0tauaJ0judXYeYq39io649D3wE-960.jpg"
+            - [130] AXGroup expanded=false
+              - [131] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/JxCIYCZ4FuHU3Y_KoVqfawsmft4-1920.jpg"
+                - [132] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/JxCIYCZ4FuHU3Y_KoVqfawsmft4-960.jpg"
+            - [133] AXGroup expanded=false
+              - [134] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/BSH3-In3e_BfHzgE_jOiI2P_4uA-1920.jpg"
+                - [135] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/BSH3-In3e_BfHzgE_jOiI2P_4uA-960.jpg"
+            - [136] AXGroup expanded=false
+              - [137] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/5U3vu4RUM_xLQk10NNEkjYSYpa0-1920.jpg"
+                - [138] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/5U3vu4RUM_xLQk10NNEkjYSYpa0-960.jpg"
+            - [139] AXGroup expanded=false
+              - [140] AXLink expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/d2ROCqoxJSx_ng0I3vz6-gvqcVA-1920.jpg"
+                - [141] AXImage expanded=false "Фото в бортжурнале BMW 3 series (F30)" url="https://a1.drive-data.ru/d2ROCqoxJSx_ng0I3vz6-gvqcVA-960.jpg"
+            - [142] AXGroup expanded=false
+              - [143] AXStaticText expanded=false = "Цена вопроса: 18 000 ₽"
+            - [144] AXGroup expanded=false
+              - [145] AXStaticText expanded=false = "5 апреля 2022"
+            - [146] AXGroup expanded=false
+              - [147] AXButton expanded=false "173"
+              - [148] AXStaticText expanded=false = "173"
+            - [149] AXLink expanded=false "21" url="https://www.drive2.ru/l/614693796331918466/#comments"
+              - [150] AXStaticText expanded=false = "21"
+            - [151] AXGroup expanded=false
+              - [152] AXButton expanded=false
+            - [153] AXGroup expanded=false
+              - [154] AXLink expanded=false "Разместить рекламу" url="https://www.drive2.ru/promo"
+                - [155] AXStaticText expanded=false = "Разместить рекламу"
+            - [156] AXGroup expanded=false
+              - [157] AXStaticText expanded=false = "Реклама"
+            - [158] AXHeading expanded=false "Смотрите также" = "3"
+              - [159] AXStaticText expanded=false = "Смотрите также"
+            - [160] AXLink expanded=false "Установка NBT EVO BMW f 30 + Carplay + Рамка климата с подсветкой LCI BMW 3 series (F30)\n\n8\n\n21 11 октября 2021" url="https://www.drive2.ru/l/600830878851027687/"
+              - [161] AXHeading expanded=false "Установка NBT EVO BMW f 30 + Carplay + Рамка климата с подсветкой LCI" = "4"
+                - [162] AXStaticText expanded=false = "Установка NBT EVO BMW f 30 + Carplay + Рамка климата с подсветкой LCI"
+              - [163] AXGroup expanded=false
+                - [164] AXStaticText expanded=false = "BMW 3 series (F30)"
+              - [165] AXStaticText expanded=false = "8"
+              - [166] AXStaticText expanded=false = "21"
+              - [167] AXGroup expanded=false
+                - [168] AXStaticText expanded=false = "11 октября 2021"
+            - [169] AXLink expanded=false "Обновление карт навигации до 2016-1 BMW 3 series (F30)\n\n1\n\n5 13 ноября 2015" url="https://www.drive2.ru/l/8186461/"
+              - [170] AXHeading expanded=false "Обновление карт навигации до 2016-1" = "4"
+                - [171] AXStaticText expanded=false = "Обновление карт навигации до 2016-1"
+              - [172] AXGroup expanded=false
+                - [173] AXStaticText expanded=false = "BMW 3 series (F30)"
+              - [174] AXStaticText expanded=false = "1"
+              - [175] AXStaticText expanded=false = "5"
+              - [176] AXGroup expanded=false
+                - [177] AXStaticText expanded=false = "13 ноября 2015"
+            - [178] AXLink expanded=false "Самостоятельная установка НБТ(NBT) BMW F30. БЮДЖЕТНО. От А до Я. ЧАСТЬ 1. BMW 3 series (F30)\n\n35\n\n13 28 ноября 2026" url="https://www.drive2.ru/l/749096173565915328/"
+              - [179] AXHeading expanded=false "Самостоятельная установка НБТ(NBT) BMW F30. БЮДЖЕТНО. От А до Я. ЧАСТЬ 1." = "4"
+                - [180] AXStaticText expanded=false = "Самостоятельная установка НБТ(NBT) BMW F30. БЮДЖЕТНО. От А до Я. ЧАСТЬ 1."
+              - [181] AXGroup expanded=false
+                - [182] AXStaticText expanded=false = "BMW 3 series (F30)"
+              - [183] AXStaticText expanded=false = "35"
+              - [184] AXStaticText expanded=false = "13"
+              - [185] AXGroup expanded=false
+                - [186] AXStaticText expanded=false = "28 ноября 2026"
+            - [187] AXHeading expanded=false "Машины в продаже" = "3"
+              - [188] AXStaticText expanded=false = "Машины в продаже"
+            - [189] AXLink expanded=false "Дром" url="https://auto.drom.ru/?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [190] AXStaticText expanded=false = "Дром"
+            - [191] AXButton expanded=false
+            - [192] AXLink expanded=false "Тула BMW 3-Series, 2017 1 650 000 ₽" url="https://auto.drom.ru/tula/bmw/3-series/903315027.html?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [193] AXGroup expanded=false
+                - [194] AXStaticText expanded=false = "Тула"
+              - [195] AXHeading expanded=false "BMW 3-Series, 2017" = "4"
+                - [196] AXStaticText expanded=false = "BMW 3-Series, 2017"
+              - [197] AXStaticText expanded=false = "1 650 000 ₽"
+            - [198] AXLink expanded=false "Москва BMW 3-Series, 2017 1 749 000 ₽" url="https://auto.drom.ru/moscow/bmw/3-series/108951146.html?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [199] AXGroup expanded=false
+                - [200] AXStaticText expanded=false = "Москва"
+              - [201] AXHeading expanded=false "BMW 3-Series, 2017" = "4"
+                - [202] AXStaticText expanded=false = "BMW 3-Series, 2017"
+              - [203] AXStaticText expanded=false = "1 749 000 ₽"
+            - [204] AXLink expanded=false "Красноярск BMW 3-Series, 2016 1 600 000 ₽" url="https://auto.drom.ru/krasnoyarsk/bmw/3-series/238336865.html?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [205] AXGroup expanded=false
+                - [206] AXStaticText expanded=false = "Красноярск"
+              - [207] AXHeading expanded=false "BMW 3-Series, 2016" = "4"
+                - [208] AXStaticText expanded=false = "BMW 3-Series, 2016"
+              - [209] AXStaticText expanded=false = "1 600 000 ₽"
+            - [210] AXLink expanded=false "Владивосток BMW 3-Series, 2015 2 540 000 ₽" url="https://auto.drom.ru/vladivostok/bmw/3-series/608295000.html?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [211] AXGroup expanded=false
+                - [212] AXStaticText expanded=false = "Владивосток"
+              - [213] AXHeading expanded=false "BMW 3-Series, 2015" = "4"
+                - [214] AXStaticText expanded=false = "BMW 3-Series, 2015"
+              - [215] AXStaticText expanded=false = "2 540 000 ₽"
+            - [216] AXLink expanded=false "Посмотреть ещё" url="https://auto.drom.ru/bmw/3-series/generation6/?ph=1&unsold=1&utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [217] AXStaticText expanded=false = "Посмотреть ещё"
+            - [218] AXStaticText expanded=false = "Реклама"
+            - [219] AXHeading expanded=false "Комменты 21" = "3"
+              - [220] AXStaticText expanded=false = "Комменты "
+              - [221] AXStaticText expanded=false = "21"
+            - [222] AXStaticText expanded=false = "Войдите или зарегистрируйтесь, чтобы писать комментарии, задавать вопросы и участвовать в обсуждении."
+            - [223] AXLink expanded=false "Войти" url="https://www.drive2.ru/reception/?.AMRU=https%3A%2F%2Fwww.drive2.ru%2Fl%2F614693796331918466%2F"
+              - [224] AXStaticText expanded=false = "Войти"
+            - [225] AXLink expanded=false "Зарегистрироваться" url="https://www.drive2.ru/signup/"
+              - [226] AXStaticText expanded=false = "Зарегистрироваться"
+            - [227] AXLink expanded=false url="https://www.drive2.ru/users/wroommm/"
+            - [228] AXLink expanded=false "Wroommm" url="https://www.drive2.ru/users/wroommm/"
+              - [229] AXStaticText expanded=false = "Wroommm"
+            - [230] AXGroup expanded=false
+              - [231] AXStaticText expanded=false = "Я езжу на BMW 3 series (F30)"
+            - [232] AXGroup expanded=false
+              - [233] AXStaticText expanded=false = "Добрый день, подскажите пожалуйста у меня тоже система entrynav, хочу купить себе такой же блок и подключить к нему камеру заднего вида, но блок REM у меня не поддерживает парктроники и камеру, вопрос такой проводка с камеры заднего вида напрямую подключается к этому блоку, или же через блок REM?"
+            - [234] AXButton expanded=false "Ответить"
+            - [235] AXGroup expanded=false
+              - [236] AXButton expanded=false
+            - [237] AXLink expanded=false "3 года" url="https://www.drive2.ru/l/614693796331918466/#a653160210629667997"
+              - [238] AXStaticText expanded=false = "3 года"
+            - [239] AXLink expanded=false url="https://www.drive2.ru/users/petru44o80/"
+            - [240] AXLink expanded=false "Petru44o80" url="https://www.drive2.ru/users/petru44o80/"
+              - [241] AXStaticText expanded=false = "Petru44o80"
+            - [242] AXStaticText expanded=false = "Автор"
+            - [243] AXGroup expanded=false
+              - [244] AXStaticText expanded=false = "Я езжу на "
+              - [245] AXLink expanded=false "BMW 3 series Touring (G21)" url="https://www.drive2.ru/r/bmw/3_series_touring/670341454203213423/"
+                - [246] AXStaticText expanded=false = "BMW 3 series Touring (G21)"
+              - [247] AXStaticText expanded=false = " и "
+              - [248] AXLink expanded=false "BMW 3 series (F30)" url="https://www.drive2.ru/r/bmw/3_series/458652480507530436/"
+                - [249] AXStaticText expanded=false = "BMW 3 series (F30)"
+            - [250] AXGroup expanded=false
+              - [251] AXStaticText expanded=false = "На прямую"
+            - [252] AXButton expanded=false "Ответить"
+            - [253] AXGroup expanded=false
+              - [254] AXButton expanded=false "1"
+              - [255] AXStaticText expanded=false = "1"
+            - [256] AXLink expanded=false "3 года" url="https://www.drive2.ru/l/614693796331918466/#a653162959408733750"
+              - [257] AXStaticText expanded=false = "3 года"
+            - [258] AXLink expanded=false url="https://www.drive2.ru/users/wroommm/"
+            - [259] AXLink expanded=false "Wroommm" url="https://www.drive2.ru/users/wroommm/"
+              - [260] AXStaticText expanded=false = "Wroommm"
+            - [261] AXGroup expanded=false
+              - [262] AXStaticText expanded=false = "Я езжу на BMW 3 series (F30)"
+            - [263] AXGroup expanded=false
+              - [264] AXStaticText expanded=false = "Спасибо 👍🏻"
+            - [265] AXButton expanded=false "Ответить"
+            - [266] AXGroup expanded=false
+              - [267] AXButton expanded=false
+            - [268] AXLink expanded=false "3 года" url="https://www.drive2.ru/l/614693796331918466/#a653163234286635044"
+              - [269] AXStaticText expanded=false = "3 года"
+            - [270] AXGroup expanded=false
+              - [271] AXStaticText expanded=false = "Пожалуйста, войдите, чтобы пользоваться всеми функциями Drive2"
+            - [272] AXLink expanded=false "Войти" url="https://www.drive2.ru/reception/?.AMRU=https%3A%2F%2Fwww.drive2.ru%2Fl%2F614693796331918466%2F"
+              - [273] AXStaticText expanded=false = "Войти"
+        - [274] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [275] AXGroup expanded=false
+            - [276] AXLink expanded=false "Помощь" url="https://www.drive2.ru/help/"
+              - [277] AXStaticText expanded=false = "Помощь"
+            - [278] AXLink expanded=false "Написать в поддержку" url="https://www.drive2.ru/help/support"
+              - [279] AXStaticText expanded=false = "Написать в поддержку"
+            - [280] AXLink expanded=false "Символика" url="https://www.drive2.ru/o/BrandSupport"
+              - [281] AXStaticText expanded=false = "Символика"
+            - [282] AXLink expanded=false "VK" url="https://vk.ru/drive2"
+              - [283] AXStaticText expanded=false = "VK"
+            - [284] AXLink expanded=false "Телеграм" url="https://telegram.me/drive2russia"
+              - [285] AXStaticText expanded=false = "Телеграм"
+            - [286] AXLink expanded=false "Макс" url="https://max.ru/drive2russia"
+              - [287] AXStaticText expanded=false = "Макс"
+            - [288] AXLink expanded=false "Мобильный DRIVE2" url="https://www.drive2.ru/mobile/"
+              - [289] AXStaticText expanded=false = "Мобильный DRIVE2"
+          - [290] AXGroup expanded=false
+            - [291] AXLink expanded=false "О проекте" url="https://www.drive2.ru/about/"
+              - [292] AXStaticText expanded=false = "О проекте"
+            - [293] AXLink expanded=false "Бизнес-аккаунт" url="https://www.drive2.ru/business/"
+              - [294] AXStaticText expanded=false = "Бизнес-аккаунт"
+            - [295] AXLink expanded=false "Реклама и сотрудничество" url="https://www.drive2.ru/promo/"
+              - [296] AXStaticText expanded=false = "Реклама и сотрудничество"
+          - [297] AXGroup expanded=false
+            - [298] AXLink expanded=false "Правила сайта" url="https://www.drive2.ru/rules/"
+              - [299] AXStaticText expanded=false = "Правила сайта"
+            - [300] AXLink expanded=false "Пользовательское соглашение" url="https://www.drive2.ru/agreement/"
+              - [301] AXStaticText expanded=false = "Пользовательское соглашение"
+            - [302] AXLink expanded=false "Политика конфиденциальности" url="https://www.drive2.ru/data-use/"
+              - [303] AXStaticText expanded=false = "Политика конфиденциальности"
+            - [304] AXLink expanded=false "Применяются рекомендательные технологии" url="https://www.drive2.ru/agreement/recommendations/"
+              - [305] AXStaticText expanded=false = "Применяются рекомендательные технологии"
+          - [306] AXGroup expanded=false
+            - [307] AXStaticText expanded=false = "© ООО «Драйв», 2008–2026"
+      - [308] AXScrollBar expanded=false = "0"
+  - [309] AXToolbar
+    - [310] AXButton "Seitenleiste einblenden"
+    - [311] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [312] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [313] AXButton "AdGuard for Safari"
+    - [314] AXButton "Seitenmenü"
+    - [315] AXButton "Seite zur Leseliste hinzufügen"
+    - [316] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://www.drive2.ru/l/614693796331918466/" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [317] AXButton "Übersetzung verfügbar"
+    - [318] AXButton "Diese Seite neu laden"
+    - [319] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [320] AXButton "hinzufügen" help="Neuer Tab"
+    - [321] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [322] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [323] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [324] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [325] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [326] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [327] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [328] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [329] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [330] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [331] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [332] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [333] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [334] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [335] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [336] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [337] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [338] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [339] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [340] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [341] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [342] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [343] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [344] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [345] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [346] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [347] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [348] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [349] AXRadioButton subrole=AXTabButton valueWritable=false "CarPlay и AndroidAuto на Entrynav — BMW 3 series (F30) бензин, 2 л, 2013 года | Мультимедиа | DRIVE2" = "1" actions=["Tab schließen"]
+      - [350] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [351] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [352] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [353] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [354] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [355] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [356] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [357] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [358] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [359] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [360] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [361] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

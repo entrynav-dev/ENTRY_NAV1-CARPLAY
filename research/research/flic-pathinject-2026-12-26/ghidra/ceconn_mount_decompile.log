@@ -1,0 +1,900 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2821 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (5487 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/re-scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/ghidra/ceconn/ceconn (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/flic-pathinject-2026-12-26/ghidra/ceconn/ceconn (HeadlessProject)  
+INFO  REPORT: Processing project file: /ceconn (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: /ceconn (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: [BuildIdDebugInfo [buildId=[-55, -80, 70, 58, 1, -28, 124, 14, 121, -98, 108, -74, -47, -7, 103, 36, -92, 49, 65, -120], objectType=DEBUGINFO, ]] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  Resolving External Symbols of [/ceconn] - 254 unresolved symbols, no external libraries configured - skipping (ExternalSymbolResolverAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer            9.912 secs
+    ARM Symbol                                 0.071 secs
+    ASCII Strings                              1.725 secs
+    Apply Data Archives                        0.923 secs
+    Call Convention ID                         0.557 secs
+    Call-Fixup Installer                       0.056 secs
+    Create Address Tables                      0.624 secs
+    Create Function                            0.000 secs
+    DWARF                                      0.013 secs
+    Data Reference                             2.087 secs
+    Decompiler Switch Analysis                 0.813 secs
+    Demangler GNU                              4.666 secs
+    Disassemble Entry Points                   1.178 secs
+    Embedded Media                             0.074 secs
+    External Entry References                  0.054 secs
+    External Symbol Resolver                   0.077 secs
+    Function ID                                0.043 secs
+    Function Start Pre Search                  0.071 secs
+    Function Start Search                      2.530 secs
+    Function Start Search After Code           1.441 secs
+    Function Start Search After Data           1.291 secs
+    Non-Returning Functions - Discovered       1.693 secs
+    Non-Returning Functions - Known            0.059 secs
+    Reference                                  2.306 secs
+    Shared Return Calls                        0.324 secs
+    Source Language Support                    0.033 secs
+    Stack                                      2.170 secs
+    Subroutine References                      1.409 secs
+    Variadic Function Signature Override       4.020 secs
+-----------------------------------------------------
+     Total Time   40 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: /ceconn (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileAt.java '0x0009ffe4' '0x000a3210' '0x000a3f28' '0x000a141c'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /opt/re-scripts/DecompileAt.java (HeadlessAnalyzer)  
+INFO  DecompileAt.java> ===== FUNCTION @ 0009ffe4 ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* WARNING: Removing unreachable block (ram,0x000a0358) */
+/* WARNING: Removing unreachable block (ram,0x000a0348) */
+/* WARNING: Removing unreachable block (ram,0x000a02d4) */
+/* CEConnDaemon::C_MassStorageDeviceWorker::C_MassStorageDeviceWorker(t_device_info,
+   CEConnPlugins::t_raw_device_info, usb_device*, std::string, void (*)(t_device_type const&,
+   t_device_info const&, CEConnPlugins::t_raw_device_info const&, CEConnDaemon::C_DeviceWorker*,
+   void*)) */
+
+C_MassStorageDeviceWorker * __thiscall
+CEConnDaemon::C_MassStorageDeviceWorker::C_MassStorageDeviceWorker
+          (C_MassStorageDeviceWorker *this,t_device_info *param_2,undefined4 *param_3,
+          undefined4 param_4,undefined4 param_5,undefined4 param_6)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  C_MassStorageDeviceWorker CVar3;
+  C_Configuration *this_00;
+  undefined4 uVar4;
+  undefined4 *puVar5;
+  int iVar6;
+  int *piVar7;
+  t_device_info atStack_7c [52];
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  int local_38;
+  int local_34;
+  int local_30 [4];
+  
+  t_device_info::t_device_info(atStack_7c,param_2);
+  local_48 = *param_3;
+  local_44 = param_3[1];
+  local_40 = param_3[2];
+  local_3c = param_3[3];
+  std::string::string((string *)&local_38,(string *)(param_3 + 4));
+  C_DeviceWorker::C_DeviceWorker
+            ((C_DeviceWorker *)this,3,atStack_7c,&local_48,param_4,param_5,param_6);
+  if ((allocator *)(local_38 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar7 = (int *)(local_38 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar6 = *piVar7;
+      bVar1 = (bool)hasExclusiveAccess(piVar7);
+    } while (!bVar1);
+    *piVar7 = iVar6 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar6 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_38 + -0xc));
+    }
+  }
+  t_device_info::~t_device_info(atStack_7c);
+  uVar2 = DAT_000a036c;
+  uVar4 = DAT_000a0368;
+  *(undefined4 *)(this + 0x94) = 0;
+  *(undefined4 *)(this + 0x80) = uVar4;
+  *(undefined4 *)this = uVar2;
+  *(undefined4 *)(this + 0x84) = uVar4;
+  *(undefined4 *)(this + 0x88) = uVar4;
+  *(undefined4 *)(this + 0x8c) = uVar4;
+  *(undefined4 *)(this + 0xa8) = uVar4;
+  *(undefined4 *)(this + 0x98) = 0;
+  *(undefined4 *)(this + 0x9c) = 0;
+  *(undefined4 *)(this + 0xac) = 0;
+  *(undefined4 *)(this + 0xb0) = 0;
+  this_00 = (C_Configuration *)C_Configuration::GetInstance();
+  if (this_00 == (C_Configuration *)0x0) {
+    CEConnUtils::C_Logger::logErrorMessageWithColors
+              (g_logger,0x1091d0,(char *)0x3f,
+               "[MassStorageDeviceWorker] Configuration instance is NULL");
+  }
+  else {
+    C_Configuration::GetMediaUID((C_Configuration *)local_30);
+    std::string::assign((string *)(this + 0x80));
+    if ((allocator *)(local_30[0] + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+      piVar7 = (int *)(local_30[0] + -4);
+      DataMemoryBarrier(0xf);
+      do {
+        iVar6 = *piVar7;
+        bVar1 = (bool)hasExclusiveAccess(piVar7);
+      } while (!bVar1);
+      *piVar7 = iVar6 + -1;
+      DataMemoryBarrier(0xf);
+      if (iVar6 < 1) {
+        std::string::_Rep::_M_destroy((allocator *)(local_30[0] + -0xc));
+      }
+    }
+    C_Configuration::GetMediaGID((C_Configuration *)&local_34);
+    std::string::assign((string *)(this + 0x84));
+    if ((allocator *)(local_34 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+      piVar7 = (int *)(local_34 + -4);
+      DataMemoryBarrier(0xf);
+      do {
+        iVar6 = *piVar7;
+        bVar1 = (bool)hasExclusiveAccess(piVar7);
+      } while (!bVar1);
+      *piVar7 = iVar6 + -1;
+      DataMemoryBarrier(0xf);
+      if (iVar6 < 1) {
+        std::string::_Rep::_M_destroy((allocator *)(local_34 + -0xc));
+      }
+    }
+    CVar3 = (C_MassStorageDeviceWorker)C_Configuration::IsForcingMountEnabled(this_00);
+    this[0xa4] = CVar3;
+    C_Configuration::GetMountpointRootDir(this_00,(string *)(this + 0x88));
+    uVar4 = C_Configuration::GetMaxNumPassiveDevices(this_00);
+    *(undefined4 *)(this + 0x90) = uVar4;
+    C_Configuration::GetMassStorageDirPrefix(this_00,(string *)(this + 0x8c));
+    CVar3 = (C_MassStorageDeviceWorker)C_Configuration::IsMountReadonly(this_00);
+    this[0xa5] = CVar3;
+  }
+  puVar5 = operator_new(0xc);
+  *puVar5 = 0;
+  puVar5[1] = 0;
+  puVar5[2] = 0;
+  *(undefined4 **)(this + 0xa0) = puVar5;
+  return this;
+}
+
+ (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000a3210 ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* WARNING: Removing unreachable block (ram,0x000a3eac) */
+/* WARNING: Removing unreachable block (ram,0x000a3e8c) */
+/* WARNING: Removing unreachable block (ram,0x000a3e9c) */
+/* WARNING: Removing unreachable block (ram,0x000a3ce8) */
+/* WARNING: Removing unreachable block (ram,0x000a3d18) */
+/* WARNING: Removing unreachable block (ram,0x000a3f14) */
+/* WARNING: Removing unreachable block (ram,0x000a3f04) */
+/* WARNING: Removing unreachable block (ram,0x000a3d08) */
+/* WARNING: Removing unreachable block (ram,0x000a3ebc) */
+/* WARNING: Removing unreachable block (ram,0x000a3edc) */
+/* WARNING: Removing unreachable block (ram,0x000a3cf8) */
+/* CEConnDaemon::C_MassStorageDeviceWorker::MountPartition(udev_device*, int const&, char const*,
+   char const*) */
+
+int __thiscall
+CEConnDaemon::C_MassStorageDeviceWorker::MountPartition
+          (C_MassStorageDeviceWorker *this,udev_device *param_1,int *param_2,char *param_3,
+          char *param_4)
+
+{
+  bool bVar1;
+  char *pcVar2;
+  int iVar3;
+  int *piVar4;
+  char *pcVar5;
+  char *pcVar6;
+  C_Logger *pCVar7;
+  undefined4 *puVar8;
+  vector<char*,std::allocator<char*>> *pvVar9;
+  int iVar10;
+  allocator *paVar11;
+  C_Logger *pCVar12;
+  char *pcVar13;
+  char *local_f0;
+  stat sStack_e8;
+  char *local_8c;
+  int local_88;
+  int local_84;
+  int local_80;
+  int local_7c;
+  int local_78;
+  int local_74;
+  char *local_70;
+  int local_6c;
+  char *local_68;
+  char *local_64;
+  char *local_60 [12];
+  allocator aaStack_30 [4];
+  allocator aaStack_2c [8];
+  
+  pCVar7 = g_logger;
+  pcVar13 = param_3;
+  if (param_3 == (char *)0x0) {
+    pcVar13 = "";
+  }
+  pcVar5 = "";
+  if (param_4 != (char *)0x0) {
+    pcVar5 = param_4;
+  }
+  CEConnUtils::C_Logger::logDebugMessage
+            ((char *)g_logger,0x1091d0,(char *)0x24f,
+             "C_MassStorageDeviceWorker::MountPartition IN: position \'%d\', fs type \'%s\', uuid \'%s\'"
+             ,*param_2,pcVar13,pcVar5);
+  pcVar2 = (char *)udev_device_get_devnode(param_1);
+  ComposeNewMountPoint((char *)local_60);
+  if (g_logger == (C_Logger *)0x0) {
+    pCVar7 = operator_new(0x2c);
+    CEConnUtils::C_Logger::C_Logger(pCVar7);
+    g_logger = pCVar7;
+  }
+  CEConnUtils::C_Logger::logInfoMessageWithColors
+            ((char *)g_logger,0x1091d0,(char *)0x255,
+             "[MB_START] Received valid UDEV message. Creating the mount-point under \'/media/\'");
+  if (param_4 == (char *)0x0) {
+    pCVar12 = *(C_Logger **)(this + 0x90);
+  }
+  else {
+    pCVar12 = (C_Logger *)0x1;
+  }
+  std::string::string((string *)&local_64,"",aaStack_2c);
+  if (pCVar12 == (C_Logger *)0x0) {
+    pCVar7 = (C_Logger *)0x0;
+  }
+  local_68 = DAT_000a3f24;
+  local_f0 = param_3;
+  if (pCVar12 != (C_Logger *)0x0) {
+    iVar10 = 0;
+    paVar11 = (allocator *)(DAT_000a3f24 + -0xc);
+LAB_000a330c:
+    CEConnUtils::C_Logger::logDebugMessage
+              ((char *)g_logger,0x1091d0,(char *)0x265,
+               "Verifying whether the directory \'%s\' is valid as mount point for the device...",
+               local_60[0]);
+    iVar3 = __xstat(3,local_60[0],&sStack_e8);
+    pcVar6 = local_60[0];
+    if (iVar3 == 0) {
+      iVar3 = getDeviceNode(local_60[0],(string *)&local_68);
+      if (iVar3 == 0) {
+        CEConnUtils::C_Logger::logDebugMessage
+                  ((char *)g_logger,0x1091d0,(char *)0x27c,
+                   "Mount-point \'%s\' exists already, but no devices were mounted on it",
+                   local_60[0]);
+        piVar4 = __errno_location();
+        *piVar4 = 0;
+        iVar3 = rmdir(local_60[0]);
+        pcVar6 = local_60[0];
+        pCVar7 = g_logger;
+        if (iVar3 == 0) {
+          CEConnUtils::C_Logger::logDebugMessage
+                    ((char *)g_logger,0x1091d0,(char *)0x284,
+                     "Successfully removed mount-point \'%s\', recreating it...",local_60[0]);
+          if (*(int *)(local_60[0] + -0xc) != 0) {
+            *piVar4 = 0;
+            iVar3 = mkdir(local_60[0],0x1b6);
+            if (iVar3 != 0) {
+              pcVar13 = (char *)*piVar4;
+              goto LAB_000a3388;
+            }
+            CEConnUtils::C_Logger::logDebugMessage
+                      ((char *)g_logger,0x1091d0,(char *)0x562,
+                       "Mount-point \'%s\' created successfully",local_60[0]);
+            goto LAB_000a3840;
+          }
+          CEConnUtils::C_Logger::logErrorMessageWithColors
+                    ((char *)g_logger,0x1091d0,(char *)0x555,"Directory\'s name is empty!");
+        }
+        else {
+          pcVar13 = strerror(*piVar4);
+          CEConnUtils::C_Logger::logErrorMessageWithColors
+                    ((char *)pCVar7,0x1091d0,(char *)0x28b,
+                     "Errors encountered when deleting mount-point \'%s\': \'%s\' before recreating it.."
+                     ,pcVar6,pcVar13);
+        }
+      }
+      else {
+        std::string::string((string *)&local_6c,pcVar2,aaStack_30);
+        iVar3 = std::string::find((char *)&local_6c,(uint)local_68,0);
+        if (iVar3 != -1) {
+          local_70 = DAT_000a3f24;
+          std::string::reserve((uint)&local_70);
+          std::string::append((char *)&local_70,0x1013f4);
+          std::string::append((string *)&local_70);
+          std::string::string((string *)&local_74,(string *)&local_70);
+          std::string::append((char *)&local_74,0x109e74);
+          std::string::string((string *)&local_78,(string *)&local_74);
+          std::string::append((string *)&local_78);
+          std::string::string((string *)&local_7c,(string *)&local_78);
+          std::string::append((char *)&local_7c,0x109e94);
+          std::string::string((string *)&local_80,(string *)&local_7c);
+          std::string::append((string *)&local_80);
+          std::string::string((string *)&local_84,(string *)&local_80);
+          std::string::append((char *)&local_84,0x1013f4);
+          std::string::assign((string *)&local_64);
+          if ((allocator *)(local_84 + -0xc) != paVar11) {
+            piVar4 = (int *)(local_84 + -4);
+            DataMemoryBarrier(0xf);
+            do {
+              iVar3 = *piVar4;
+              bVar1 = (bool)hasExclusiveAccess(piVar4);
+            } while (!bVar1);
+            *piVar4 = iVar3 + -1;
+            DataMemoryBarrier(0xf);
+            if (iVar3 < 1) {
+              std::string::_Rep::_M_destroy((allocator *)(local_84 + -0xc));
+            }
+          }
+          if (paVar11 != (allocator *)(local_80 + -0xc)) {
+            piVar4 = (int *)(local_80 + -4);
+            DataMemoryBarrier(0xf);
+            do {
+              iVar3 = *piVar4;
+              bVar1 = (bool)hasExclusiveAccess(piVar4);
+            } while (!bVar1);
+            *piVar4 = iVar3 + -1;
+            DataMemoryBarrier(0xf);
+            if (iVar3 < 1) {
+              std::string::_Rep::_M_destroy((allocator *)(local_80 + -0xc));
+            }
+          }
+          if (paVar11 != (allocator *)(local_7c + -0xc)) {
+            piVar4 = (int *)(local_7c + -4);
+            DataMemoryBarrier(0xf);
+            do {
+              iVar3 = *piVar4;
+              bVar1 = (bool)hasExclusiveAccess(piVar4);
+            } while (!bVar1);
+            *piVar4 = iVar3 + -1;
+            DataMemoryBarrier(0xf);
+            if (iVar3 < 1) {
+              std::string::_Rep::_M_destroy((allocator *)(local_7c + -0xc));
+            }
+          }
+          if (paVar11 != (allocator *)(local_78 + -0xc)) {
+            piVar4 = (int *)(local_78 + -4);
+            DataMemoryBarrier(0xf);
+            do {
+              iVar3 = *piVar4;
+              bVar1 = (bool)hasExclusiveAccess(piVar4);
+            } while (!bVar1);
+            *piVar4 = iVar3 + -1;
+            DataMemoryBarrier(0xf);
+            if (iVar3 < 1) {
+              std::string::_Rep::_M_destroy((allocator *)(local_78 + -0xc));
+            }
+          }
+          if (paVar11 != (allocator *)(local_74 + -0xc)) {
+            piVar4 = (int *)(local_74 + -4);
+            DataMemoryBarrier(0xf);
+            do {
+              iVar3 = *piVar4;
+              bVar1 = (bool)hasExclusiveAccess(piVar4);
+            } while (!bVar1);
+            *piVar4 = iVar3 + -1;
+            DataMemoryBarrier(0xf);
+            if (iVar3 < 1) {
+              std::string::_Rep::_M_destroy((allocator *)(local_74 + -0xc));
+            }
+          }
+          if (paVar11 != (allocator *)(local_70 + -0xc)) {
+            piVar4 = (int *)(local_70 + -4);
+            DataMemoryBarrier(0xf);
+            do {
+              iVar3 = *piVar4;
+              bVar1 = (bool)hasExclusiveAccess(piVar4);
+            } while (!bVar1);
+            *piVar4 = iVar3 + -1;
+            DataMemoryBarrier(0xf);
+            if (iVar3 < 1) {
+              std::string::_Rep::_M_destroy((allocator *)(local_70 + -0xc));
+            }
+          }
+        }
+        pcVar13 = local_68;
+        CEConnUtils::C_Logger::logInfoMessageWithColors
+                  ((char *)g_logger,0x1091d0,(char *)0x278,
+                   "Mount-point \'%s\' exists already and has the device \'%s\' mounted on it",
+                   local_60[0],local_68);
+        if ((allocator *)(local_6c + -0xc) != paVar11) {
+          piVar4 = (int *)(local_6c + -4);
+          DataMemoryBarrier(0xf);
+          do {
+            iVar3 = *piVar4;
+            bVar1 = (bool)hasExclusiveAccess(piVar4);
+          } while (!bVar1);
+          *piVar4 = iVar3 + -1;
+          DataMemoryBarrier(0xf);
+          if (iVar3 < 1) {
+            std::string::_Rep::_M_destroy((allocator *)(local_6c + -0xc));
+          }
+        }
+      }
+    }
+    else if (*(int *)(local_60[0] + -0xc) == 0) {
+      CEConnUtils::C_Logger::logErrorMessageWithColors
+                ((char *)g_logger,0x1091d0,(char *)0x555,"Directory\'s name is empty!");
+    }
+    else {
+      piVar4 = __errno_location();
+      *piVar4 = 0;
+      iVar3 = mkdir(pcVar6,0x1b6);
+      if (iVar3 == 0) {
+        CEConnUtils::C_Logger::logDebugMessage
+                  ((char *)g_logger,0x1091d0,(char *)0x562,"Mount-point \'%s\' created successfully"
+                   ,local_60[0]);
+LAB_000a3840:
+        *(undefined4 *)(this + 0x10) = 3;
+        if (*(void **)(this + 0x18) != (void *)0x0) {
+          free(*(void **)(this + 0x18));
+          *(undefined4 *)(this + 0x18) = 0;
+        }
+        pcVar6 = strdup(local_60[0]);
+        pvVar9 = *(vector<char*,std::allocator<char*>> **)(this + 0xa0);
+        *(char **)(this + 0x18) = pcVar6;
+        local_8c = strdup(local_60[0]);
+        puVar8 = *(undefined4 **)(pvVar9 + 4);
+        if (puVar8 == *(undefined4 **)(pvVar9 + 8)) {
+          std::vector<char*,std::allocator<char*>>::_M_insert_aux(pvVar9,puVar8,&local_8c);
+        }
+        else {
+          if (puVar8 != (undefined4 *)0x0) {
+            *puVar8 = local_8c;
+          }
+          *(undefined4 **)(pvVar9 + 4) = puVar8 + 1;
+        }
+        if (param_3 == (char *)0x0) {
+          local_f0 = strdup("");
+        }
+        pcVar6 = strstr(local_f0,"ext");
+        if (pcVar6 == (char *)0x0) {
+          iVar10 = SysMountPartition(this,pcVar2,local_f0);
+          if (iVar10 == -1) goto LAB_000a38e4;
+LAB_000a3900:
+          pcVar13 = *(char **)(this + 0x2c);
+          pcVar5 = *(char **)(this + 0x28);
+          pcVar6 = "NULL";
+          if (local_f0 != (char *)0x0) {
+            pcVar6 = local_f0;
+          }
+          CEConnUtils::C_Logger::logInfoMessageWithColors
+                    ((char *)g_logger,0x1091d0,(char *)0x2d6,
+                     "Mounted: FsType[%s],P_Id[0x%04x],V_Id[0x%04x],SN[%s], Partitions Nr[%d] idx[%d], DNode[%s], MP[%s]"
+                     ,pcVar6,pcVar13,pcVar5,*(undefined4 *)(this + 0x3c),
+                     *(undefined4 *)(this + 0x94),*param_2,pcVar2,*(undefined4 *)(this + 0x18));
+        }
+        else {
+          CEConnUtils::C_Logger::logInfoMessageWithColors
+                    ((char *)g_logger,0x1091d0,(char *)0x2b2,
+                     "Can\'t mount.. FS-type is \'%s\', it is not-supported. Firing error...",
+                     local_f0);
+LAB_000a38e4:
+          iVar10 = __xstat(3,local_60[0],&sStack_e8);
+          if ((iVar10 != 0) || (iVar10 = IsMassStorageMounted(local_60[0]), iVar10 != 0)) {
+            iVar10 = -1;
+            goto LAB_000a3900;
+          }
+          piVar4 = __errno_location();
+          *piVar4 = 0;
+          iVar10 = rmdir(local_60[0]);
+          pcVar2 = local_60[0];
+          pCVar7 = g_logger;
+          if (iVar10 == 0) {
+            CEConnUtils::C_Logger::logDebugMessage
+                      ((char *)g_logger,0x1091d0,(char *)0x2c2,"Removed mount-point \'%s\'",
+                       local_60[0]);
+            iVar10 = -1;
+          }
+          else {
+            pcVar13 = (char *)*piVar4;
+            pcVar5 = strerror((int)pcVar13);
+            CEConnUtils::C_Logger::logDebugMessage
+                      ((char *)pCVar7,0x1091d0,(char *)0x2c9,
+                       "Could not remove mount-point \'%s\' (errno \'%d\': %s)",pcVar2,pcVar13,
+                       pcVar5);
+            iVar10 = -1;
+          }
+        }
+        CEConnUtils::C_Logger::logDebugMessage
+                  ((char *)g_logger,0x1091d0,(char *)0x2e5,
+                   "C_MassStorageDeviceWorker::MountPartition OUT: mount_result \'%d\'",iVar10,
+                   pcVar13,pcVar5);
+        pcVar5 = strstr(local_f0,"ext");
+        goto joined_r0x000a39ac;
+      }
+      pcVar13 = (char *)*piVar4;
+LAB_000a3388:
+      pcVar6 = local_60[0];
+      pCVar7 = g_logger;
+      pcVar5 = strerror((int)pcVar13);
+      CEConnUtils::C_Logger::logErrorMessageWithColors
+                ((char *)pCVar7,0x1091d0,(char *)0x569,
+                 "An error occurred when creating the mount point \'%s\' (errno \'%d\': %s)",pcVar6)
+      ;
+    }
+    pCVar7 = (C_Logger *)(iVar10 + 1);
+    if (pCVar7 < pCVar12) {
+      iVar10 = iVar10 + 1;
+      ComposeNewMountPoint((char *)&local_88);
+      std::string::assign((string *)local_60);
+      if ((allocator *)(local_88 + -0xc) != paVar11) {
+        piVar4 = (int *)(local_88 + -4);
+        DataMemoryBarrier(0xf);
+        do {
+          iVar3 = *piVar4;
+          bVar1 = (bool)hasExclusiveAccess(piVar4);
+        } while (!bVar1);
+        *piVar4 = iVar3 + -1;
+        DataMemoryBarrier(0xf);
+        if (iVar3 < 1) {
+          std::string::_Rep::_M_destroy((allocator *)(local_88 + -0xc));
+        }
+      }
+      goto LAB_000a330c;
+    }
+  }
+  if (*(int *)(local_64 + -0xc) == 0) {
+    pcVar13 = "Uknown error";
+    if (pCVar12 <= pCVar7) {
+      pcVar13 = "MAX_MOUNTPOINTS_ATTEMPS reached";
+    }
+    std::string::assign((char *)&local_64,(uint)pcVar13);
+  }
+  pcVar13 = local_64;
+  CEConnUtils::C_Logger::logErrorMessageWithColors
+            ((char *)g_logger,0x1091d0,(char *)0x2f4,
+             "Mount-point was not ready after \'%d\' attemps (%s).",pCVar7,local_64);
+  iVar10 = -1;
+  pcVar5 = strstr(param_3,"ext");
+joined_r0x000a39ac:
+  if (pcVar5 != (char *)0x0) {
+    CEConnUtils::C_Logger::logErrorMessageWithColors
+              ((char *)g_logger,0x1091d0,(char *)0x2fe,
+               "Can\'t mount, FS-type is \'%s\' and is a not-supported file system.",local_f0,
+               pcVar13);
+    iVar10 = -1;
+  }
+  if ((allocator *)(local_68 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar4 = (int *)(local_68 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar3 = *piVar4;
+      bVar1 = (bool)hasExclusiveAccess(piVar4);
+    } while (!bVar1);
+    *piVar4 = iVar3 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar3 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_68 + -0xc));
+    }
+  }
+  if ((allocator *)(local_64 + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar4 = (int *)(local_64 + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar3 = *piVar4;
+      bVar1 = (bool)hasExclusiveAccess(piVar4);
+    } while (!bVar1);
+    *piVar4 = iVar3 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar3 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_64 + -0xc));
+    }
+  }
+  if ((allocator *)(local_60[0] + -0xc) != (allocator *)std::string::_Rep::_S_empty_rep_storage) {
+    piVar4 = (int *)(local_60[0] + -4);
+    DataMemoryBarrier(0xf);
+    do {
+      iVar3 = *piVar4;
+      bVar1 = (bool)hasExclusiveAccess(piVar4);
+    } while (!bVar1);
+    *piVar4 = iVar3 + -1;
+    DataMemoryBarrier(0xf);
+    if (iVar3 < 1) {
+      std::string::_Rep::_M_destroy((allocator *)(local_60[0] + -0xc));
+    }
+  }
+  return iVar10;
+}
+
+ (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000a3f28 ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* CEConnDaemon::C_MassStorageDeviceWorker::sysMount(char const*, std::string const&, char const*,
+   unsigned long const&, std::string const&) */
+
+undefined4 __thiscall
+CEConnDaemon::C_MassStorageDeviceWorker::sysMount
+          (C_MassStorageDeviceWorker *this,char *param_1,string *param_2,char *param_3,
+          ulong *param_4,string *param_5)
+
+{
+  char *pcVar1;
+  int *piVar2;
+  int iVar3;
+  char *pcVar4;
+  undefined4 uVar5;
+  undefined4 *puVar6;
+  ulong uVar7;
+  vector<char*,std::allocator<char*>> *pvVar8;
+  uint uVar9;
+  void *pvVar10;
+  int __errnum;
+  undefined4 uVar11;
+  timeval local_54;
+  undefined4 local_4c;
+  uint local_48;
+  undefined4 local_44;
+  uint local_40;
+  undefined4 local_3c;
+  uint local_38;
+  undefined4 local_34;
+  uint local_30;
+  char *local_2c [2];
+  
+  if (param_1 == (char *)0x0) {
+    CEConnUtils::C_Logger::logErrorMessageWithColors
+              (g_logger,0x1091d0,(char *)0x197,"Device node is NULL");
+    uVar5 = 0;
+  }
+  else if (param_3 == (char *)0x0) {
+    CEConnUtils::C_Logger::logErrorMessageWithColors
+              (g_logger,0x1091d0,(char *)0x19b,"Device Filesystem type is NULL");
+    uVar5 = 0;
+  }
+  else {
+    CEConnUtils::C_Logger::logInfoMessageWithColors
+              (g_logger,0x1091d0,(char *)0x1a4,
+               "Mounting {\'device_node\':\'%s\', \'hwString\':\'%s\', \'fsType\':\'%s\', \'flag\':\'%d\', \'options\':\'%s\'}"
+               ,param_1,*(undefined4 *)param_2,param_3,*param_4,*(undefined4 *)param_5);
+    *(undefined4 *)(this + 0x10) = 3;
+    if (*(void **)(this + 0x18) != (void *)0x0) {
+      free(*(void **)(this + 0x18));
+      *(undefined4 *)(this + 0x18) = 0;
+    }
+    pcVar1 = strdup(*(char **)param_2);
+    pvVar8 = *(vector<char*,std::allocator<char*>> **)(this + 0xa0);
+    *(char **)(this + 0x18) = pcVar1;
+    local_2c[0] = strdup(*(char **)param_2);
+    puVar6 = *(undefined4 **)(pvVar8 + 4);
+    if (puVar6 == *(undefined4 **)(pvVar8 + 8)) {
+      std::vector<char*,std::allocator<char*>>::_M_insert_aux(pvVar8,puVar6,local_2c);
+    }
+    else {
+      if (puVar6 != (undefined4 *)0x0) {
+        *puVar6 = local_2c[0];
+      }
+      *(undefined4 **)(pvVar8 + 4) = puVar6 + 1;
+    }
+    local_54.tv_sec = 0;
+    local_54.tv_usec = 0;
+    C_SystemdInterface::getInstance();
+    local_34 = 2;
+    local_30 = 0;
+    C_SystemdInterface::setThreadStatus(&local_30,(thMonitoringStatus_t *)&local_34,&local_54);
+    piVar2 = __errno_location();
+    pvVar10 = *(void **)param_5;
+    pcVar1 = *(char **)(this + 0x18);
+    uVar7 = *param_4;
+    *piVar2 = 0;
+    iVar3 = mount(param_1,pcVar1,param_3,uVar7,pvVar10);
+    C_SystemdInterface::getInstance();
+    local_38 = 0;
+    local_3c = 0;
+    C_SystemdInterface::setThreadStatus(&local_38,(thMonitoringStatus_t *)&local_3c,&local_54);
+    pcVar1 = g_logger;
+    __errnum = *piVar2;
+    if (__errnum == 0x1e) {
+      uVar7 = *param_4;
+      uVar11 = *(undefined4 *)(this + 0x18);
+      uVar5 = *(undefined4 *)param_5;
+      pcVar4 = strerror(0x1e);
+      CEConnUtils::C_Logger::logErrorMessageWithColors
+                (pcVar1,0x1091d0,(char *)0x1c9,
+                 "Could not mount {\'device_node\':\'%s\', \'hwString\':\'%s\', \'fsType\':\'%s\', \'flag\':\'%d\', \'options\':\'%s\'} error: \'%s\'"
+                 ,param_1,uVar11,param_3,uVar7,uVar5,pcVar4);
+      uVar9 = *param_4;
+      C_SystemdInterface::getInstance();
+      local_44 = 2;
+      local_40 = 0;
+      C_SystemdInterface::setThreadStatus(&local_40,(thMonitoringStatus_t *)&local_44,&local_54);
+      pvVar10 = *(void **)param_5;
+      pcVar1 = *(char **)(this + 0x18);
+      *piVar2 = 0;
+      mount(param_1,pcVar1,param_3,uVar9 | 1,pvVar10);
+      C_SystemdInterface::getInstance();
+      local_48 = 0;
+      local_4c = 0;
+      C_SystemdInterface::setThreadStatus(&local_48,(thMonitoringStatus_t *)&local_4c,&local_54);
+      CEConnUtils::C_Logger::logInfoMessageWithColors
+                (g_logger,0x1091d0,(char *)0x1dc,
+                 "Successfully mounted RO mode {\'device_node\':\'%s\', \'hwString\':\'%s\', \'fsType\':\'%s\', \'flag\':\'%d\', \'options\':\'%s\'}"
+                 ,param_1,*(undefined4 *)param_2,param_3,uVar9 | 1,*(undefined4 *)param_5);
+      uVar5 = 1;
+    }
+    else if (iVar3 == 0) {
+      CEConnUtils::C_Logger::logInfoMessageWithColors
+                (g_logger,0x1091d0,(char *)0x1e6,
+                 "Successfully mounted {\'device_node\':\'%s\', \'hwString\':\'%s\', \'fsType\':\'%s\', \'flag\':\'%d\', \'options\':\'%s\'}"
+                 ,param_1,*(undefined4 *)param_2,param_3,*param_4,*(undefined4 *)param_5);
+      uVar5 = 1;
+    }
+    else {
+      pcVar4 = strerror(__errnum);
+      CEConnUtils::C_Logger::logErrorMessageWithColors
+                (pcVar1,0x1091d0,(char *)0x1f3,
+                 "Mount error \'%d\' %s\' {\'device_node\':\'%s\', \'hwString\':\'%s\', \'fsType\':\'%s\', \'flag\':\'%d\', \'options\':\'%s\'}"
+                 ,__errnum,pcVar4,param_1,*(undefined4 *)param_2,param_3,*param_4,
+                 *(undefined4 *)param_5);
+      uVar5 = 0;
+    }
+  }
+  return uVar5;
+}
+
+ (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000a141c ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* CEConnDaemon::C_MassStorageDeviceWorker::forceMount(char const*, std::string const&) */
+
+void __thiscall
+CEConnDaemon::C_MassStorageDeviceWorker::forceMount
+          (C_MassStorageDeviceWorker *this,char *param_1,string *param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  char *pcVar3;
+  char *pcVar4;
+  undefined4 uVar5;
+  timeval local_44;
+  int local_3c;
+  undefined4 local_38;
+  uint local_34;
+  undefined4 local_30;
+  uint local_2c [2];
+  
+  this[0x65] = (C_MassStorageDeviceWorker)0x1;
+  local_44.tv_sec = 0;
+  local_44.tv_usec = 0;
+  piVar1 = __errno_location();
+  C_SystemdInterface::getInstance();
+  local_30 = 2;
+  local_2c[0] = 0;
+  C_SystemdInterface::setThreadStatus(local_2c,(thMonitoringStatus_t *)&local_30,&local_44);
+  pcVar4 = *(char **)param_2;
+  *piVar1 = 0;
+  mount(param_1,pcVar4,"fuseblk",0xc0ed0006,"allow_other,blksize=4096");
+  pcVar4 = g_logger;
+  if (*piVar1 == 0x7b) {
+    pcVar3 = strerror(0x7b);
+    CEConnUtils::C_Logger::logInfoMessageWithColors
+              (pcVar4,0x1091d0,(char *)0x21e,
+               "Force mount returned \'%s\'. %d tries left {\'device_node\':\'%s\', \'hwString\':\'%s\', \'fsType\':\'MS_MGC_VAL|MS_NOSUID|MS_NODEV\', \'flag\':\'%d\', \'options\':\'%s\'}"
+               ,pcVar3,3,param_1,*(undefined4 *)param_2,"fuseblk","allow_other,blksize=4096");
+    usleep(1000000);
+  }
+  C_SystemdInterface::getInstance();
+  local_34 = 0;
+  local_38 = 0;
+  C_SystemdInterface::setThreadStatus(&local_34,(thMonitoringStatus_t *)&local_38,&local_44);
+  if (*piVar1 == 0x7b) {
+    C_SystemdInterface::getInstance();
+    local_2c[0] = 0;
+    local_30 = 2;
+    C_SystemdInterface::setThreadStatus(local_2c,(thMonitoringStatus_t *)&local_30,&local_44);
+    pcVar4 = *(char **)param_2;
+    *piVar1 = 0;
+    mount(param_1,pcVar4,"fuseblk",0xc0ed0006,"allow_other,blksize=4096");
+    pcVar4 = g_logger;
+    if (*piVar1 == 0x7b) {
+      pcVar3 = strerror(0x7b);
+      CEConnUtils::C_Logger::logInfoMessageWithColors
+                (pcVar4,0x1091d0,(char *)0x21e,
+                 "Force mount returned \'%s\'. %d tries left {\'device_node\':\'%s\', \'hwString\':\'%s\', \'fsType\':\'MS_MGC_VAL|MS_NOSUID|MS_NODEV\', \'flag\':\'%d\', \'options\':\'%s\'}"
+                 ,pcVar3,2,param_1,*(undefined4 *)param_2,"fuseblk","allow_other,blksize=4096");
+      usleep(1000000);
+    }
+    C_SystemdInterface::getInstance();
+    local_34 = 0;
+    local_38 = 0;
+    C_SystemdInterface::setThreadStatus(&local_34,(thMonitoringStatus_t *)&local_38,&local_44);
+    if (*piVar1 == 0x7b) {
+      C_SystemdInterface::getInstance();
+      local_2c[0] = 0;
+      local_30 = 2;
+      C_SystemdInterface::setThreadStatus(local_2c,(thMonitoringStatus_t *)&local_30,&local_44);
+      pcVar4 = *(char **)param_2;
+      *piVar1 = 0;
+      mount(param_1,pcVar4,"fuseblk",0xc0ed0006,"allow_other,blksize=4096");
+      pcVar4 = g_logger;
+      if (*piVar1 == 0x7b) {
+        pcVar3 = strerror(0x7b);
+        CEConnUtils::C_Logger::logInfoMessageWithColors
+                  (pcVar4,0x1091d0,(char *)0x21e,
+                   "Force mount returned \'%s\'. %d tries left {\'device_node\':\'%s\', \'hwString\':\'%s\', \'fsType\':\'MS_MGC_VAL|MS_NOSUID|MS_NODEV\', \'flag\':\'%d\', \'options\':\'%s\'}"
+                   ,pcVar3,1,param_1,*(undefined4 *)param_2,"fuseblk","allow_other,blksize=4096");
+        usleep(1000000);
+      }
+      C_SystemdInterface::getInstance();
+      local_34 = 0;
+      local_38 = 0;
+      C_SystemdInterface::setThreadStatus(&local_34,(thMonitoringStatus_t *)&local_38,&local_44);
+      CEConnUtils::C_Logger::logInfoMessageWithColors
+                (g_logger,0x1091d0,(char *)0x22a,
+                 "No more try left: reset worker timeout to fire a Not-Supported Device.");
+      local_3c = 10;
+      this[0x65] = (C_MassStorageDeviceWorker)0x0;
+      C_DeviceWorker::SetTimeOut((C_DeviceWorker *)this,&local_3c);
+    }
+  }
+  pcVar4 = *(char **)param_2;
+  *piVar1 = 0;
+  iVar2 = rmdir(pcVar4);
+  pcVar4 = g_logger;
+  if (iVar2 != 0) {
+    iVar2 = *piVar1;
+    uVar5 = *(undefined4 *)param_2;
+    pcVar3 = strerror(iVar2);
+    CEConnUtils::C_Logger::logErrorMessageWithColors
+              (pcVar4,0x1091d0,(char *)0x23a,"Can not remove %s: %d %s",uVar5,iVar2,pcVar3);
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: /ceconn (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: /ceconn (HeadlessAnalyzer)  
+INFO  REPORT: Save succeeded for processed file: /ceconn (HeadlessAnalyzer)  
+EXIT=0

@@ -1,0 +1,148 @@
+Skip to main content
+Wired carplay for BMW Entryna2 / EntryEvo with no wifi port : r/CarHacking
+Search in ⁨r/CarHacking⁩
+Advertise on Reddit
+Create
+Create post
+Open inbox
+6
+Skip to Navigation
+Skip to Right Sidebar
+Go to CarHacking
+r/CarHacking
+8d ago
+u/Kindly_Tooth6678
+Wired carplay for BMW Entryna2 / EntryEvo with no wifi port
+Original Project
+My EntryNav2 has no Wi-Fi module, so factory CarPlay never starts, even with the FSC coded. The stock CarPlay software only does wireless.
+After weeks of dead ends, deathwalker80 released 
+entry-carplay
+, a wired CarPlay host for this exact unit. It had only been tested on a bench, so I ran it in my car and fixed what was missing:
+sound through the car\'s speakers
+steering wheel arrows skip tracks
+the picture fits the 1280x480 screen properly
+the reverse camera takes over in R, and CarPlay comes back above 12 km/h
+Google Maps turn arrows on the factory HUD (using Stratosphere08\'s HUD project)
+The fixes went back to entry-carplay as pull requests. Full write-up, patches and credits:
+https://github.com/zukica/Entrynav2-wired-carplay-no-wifi-port
+Caveats: it\'s tested on one car (2020 software, iPhone 13), and you need root SSH on the head unit. Siri\'s voice doesn\'t work yet, and the unit restarted twice during testing for reasons I never found. I did most of the work with Claude Code. The real credit goes to deathwalker80.
+Questions welcome. If you try it on another car, let me know how it goes.
+If it saved you some time or money and you feel like it, you can buy me a coffee: 
+https://ko-fi.com/zukica
+. No pressure at all.
+3
+Join the conversation
+Comments Section
+its-tonyy
+7d ago
+hello bro im trying to do this in entrynav1 but im stuck on how I can activate root SSH? it looks that for entrynav 1 is very diferent
+Kindly_Tooth6678
+OP
+7d ago
+Yeah it is different process, i did not see anyone do it yet on entrynav 1
+Community Info Section
+r/CarHacking
+Car Hacking: Hacks on CAN, OBD2, UDS, J1939, ECU, TCU,...
+Car Hacking - The ECU and protocols like CANbus have become the heart and brain of most modern cars, but it has also become a locked down black box. This is a place for people interested in taking back control of the car they bought. New age hot rodders, ECOmodders, Security researchers, the curious, the paranoid, and the tinkerers are all welcome. We encourage the use of open source solutions and tools like arduino and rasberry pi.
+Created Feb 25, 2015
+Public
+25K
+Weekly visitors
+402
+Weekly contributions
+USER FLAIR
+R/CARHACKING RULES
+1
+Allowed posts
+2
+Reposting limitations
+3
+No fear mongering
+4
+Be civil
+5
+Be Smart
+MODERATORS
+Message Mods
+u/ScuderiaMacchina
+u/CANBUSHOBO
+Security Researcher
+View all moderators
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Impressum
+Reddit, Inc. © 2026. All rights reserved.
+Home
+Popular
+News
+Explore
+GAMES ON REDDIT
+Hexa Stack
+Winter Magic Event
+137K
+ monthly players
+Auto Forge
+Death by AI
+Romantish
+Discover More
+CUSTOM FEEDS
+RECENT
+r/F30
+r/opencode
+r/ClaudeWorkflows
+r/selfhosted
+r/Piracy
+COMMUNITIES
+Manage Communities
+r/AirReps
+r/announcements
+r/ArchaedinsWatchBox
+r/BambuLab
+r/buildapc
+r/CarHacking
+r/ChinaTime
+r/CoutureReps
+r/DecorReps
+r/DeepSeek
+r/DeepSeekHarness
+r/DesignerReps
+r/FashionReps
+r/fpv
+r/fragranceclones
+r/Kennzeichensammler
+r/lepin
+r/LocalLLaMA
+r/meshtastic
+r/Piracy
+r/PiratedGames
+r/QualityReps
+r/RepTime
+r/RLREPS
+r/SeikoMods
+r/selfhosted
+r/sideloaded
+r/SteamDeck
+r/SteamDeckPirates
+r/stocks
+r/Stremio
+r/StremioAddons
+r/wallstreetbets
+RESOURCES
+About Reddit
+Advertise
+Developer Platform
+Reddit Pro
+BETA
+Help
+Blog
+Careers
+Press
+Best of Reddit
+Impressum
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Reddit, Inc. © 2026. All rights reserved.

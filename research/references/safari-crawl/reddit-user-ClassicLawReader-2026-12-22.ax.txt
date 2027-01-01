@@ -1,0 +1,430 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "overview for ClassicLawReader" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=54127"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "overview for ClassicLawReader" url="https://old.reddit.com/user/ClassicLawReader/"
+        - [3] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [4] AXLink expanded=false "jump to content" url="https://old.reddit.com/user/ClassicLawReader/#content"
+            - [5] AXStaticText expanded=false = "jump to content"
+          - [6] AXButton expanded=false "GET NEW REDDIT"
+          - [7] AXGroup expanded=false
+            - [8] AXStaticText expanded=false = "MY SUBREDDITS"
+          - [9] AXGroup expanded=false
+            - [10] AXGroup subrole=AXApplicationGroup expanded=false
+              - [11] AXGroup expanded=false
+                - [12] AXLink expanded=false "HOME" url="https://old.reddit.com/"
+                  - [13] AXStaticText expanded=false = "HOME"
+              - [14] AXGroup expanded=false
+                - [15] AXStaticText expanded=false = "-"
+                - [16] AXLink expanded=false "POPULAR" url="https://old.reddit.com/r/popular/"
+                  - [17] AXStaticText expanded=false = "POPULAR"
+              - [18] AXGroup expanded=false
+                - [19] AXStaticText expanded=false = "-"
+                - [20] AXLink expanded=false "ALL" url="https://old.reddit.com/r/all/"
+                  - [21] AXStaticText expanded=false = "ALL"
+              - [22] AXGroup expanded=false
+                - [23] AXStaticText expanded=false = "-"
+                - [24] AXLink expanded=false "USERS" url="https://old.reddit.com/users/"
+                  - [25] AXStaticText expanded=false = "USERS"
+            - [26] AXStaticText expanded=false = " | "
+            - [27] AXGroup subrole=AXApplicationGroup expanded=false
+              - [28] AXGroup expanded=false
+                - [29] AXLink expanded=false "PIRACY" url="https://old.reddit.com/r/Piracy/"
+                  - [30] AXStaticText expanded=false = "PIRACY"
+              - [31] AXGroup expanded=false
+                - [32] AXStaticText expanded=false = "-"
+                - [33] AXLink expanded=false "WALLSTREETBETS" url="https://old.reddit.com/r/wallstreetbets/"
+                  - [34] AXStaticText expanded=false = "WALLSTREETBETS"
+              - [35] AXGroup expanded=false
+                - [36] AXStaticText expanded=false = "-"
+                - [37] AXLink expanded=false "BUILDAPC" url="https://old.reddit.com/r/buildapc/"
+                  - [38] AXStaticText expanded=false = "BUILDAPC"
+              - [39] AXGroup expanded=false
+                - [40] AXStaticText expanded=false = "-"
+                - [41] AXLink expanded=false "PIRATEDGAMES" url="https://old.reddit.com/r/PiratedGames/"
+                  - [42] AXStaticText expanded=false = "PIRATEDGAMES"
+              - [43] AXGroup expanded=false
+                - [44] AXStaticText expanded=false = "-"
+                - [45] AXLink expanded=false "STEAMDECK" url="https://old.reddit.com/r/SteamDeck/"
+                  - [46] AXStaticText expanded=false = "STEAMDECK"
+              - [47] AXGroup expanded=false
+                - [48] AXStaticText expanded=false = "-"
+                - [49] AXLink expanded=false "SELFHOSTED" url="https://old.reddit.com/r/selfhosted/"
+                  - [50] AXStaticText expanded=false = "SELFHOSTED"
+              - [51] AXGroup expanded=false
+                - [52] AXStaticText expanded=false = "-"
+                - [53] AXLink expanded=false "FASHIONREPS" url="https://old.reddit.com/r/FashionReps/"
+                  - [54] AXStaticText expanded=false = "FASHIONREPS"
+              - [55] AXGroup expanded=false
+                - [56] AXStaticText expanded=false = "-"
+                - [57] AXLink expanded=false "STOCKS" url="https://old.reddit.com/r/stocks/"
+                  - [58] AXStaticText expanded=false = "STOCKS"
+              - [59] AXGroup expanded=false
+                - [60] AXStaticText expanded=false = "-"
+                - [61] AXLink expanded=false "LOCALLLAMA" url="https://old.reddit.com/r/LocalLLaMA/"
+                  - [62] AXStaticText expanded=false = "LOCALLLAMA"
+              - [63] AXGroup expanded=false
+                - [64] AXStaticText expanded=false = "-"
+                - [65] AXLink expanded=false "BAMBULAB" url="https://old.reddit.com/r/BambuLab/"
+                  - [66] AXStaticText expanded=false = "BAMBULAB"
+              - [67] AXGroup expanded=false
+                - [68] AXStaticText expanded=false = "-"
+                - [69] AXLink expanded=false "REPTIME" url="https://old.reddit.com/r/RepTime/"
+                  - [70] AXStaticText expanded=false = "REPTIME"
+              - [71] AXGroup expanded=false
+                - [72] AXStaticText expanded=false = "-"
+                - [73] AXLink expanded=false "ANNOUNCEMENTS" url="https://old.reddit.com/r/announcements/"
+                  - [74] AXStaticText expanded=false = "ANNOUNCEMENTS"
+              - [75] AXGroup expanded=false
+                - [76] AXStaticText expanded=false = "-"
+                - [77] AXLink expanded=false "QUALITYREPS" url="https://old.reddit.com/r/QualityReps/"
+                  - [78] AXStaticText expanded=false = "QUALITYREPS"
+              - [79] AXGroup expanded=false
+                - [80] AXStaticText expanded=false = "-"
+                - [81] AXLink expanded=false "STREMIOADDONS" url="https://old.reddit.com/r/StremioAddons/"
+                  - [82] AXStaticText expanded=false = "STREMIOADDONS"
+              - [83] AXGroup expanded=false
+                - [84] AXStaticText expanded=false = "-"
+                - [85] AXLink expanded=false "DESIGNERREPS" url="https://old.reddit.com/r/DesignerReps/"
+                  - [86] AXStaticText expanded=false = "DESIGNERREPS"
+              - [87] AXGroup expanded=false
+                - [88] AXStaticText expanded=false = "-"
+                - [89] AXLink expanded=false "FRAGRANCECLONES" url="https://old.reddit.com/r/fragranceclones/"
+                  - [90] AXStaticText expanded=false = "FRAGRANCECLONES"
+              - [91] AXGroup expanded=false
+                - [92] AXStaticText expanded=false = "-"
+                - [93] AXLink expanded=false "STREMIO" url="https://old.reddit.com/r/Stremio/"
+                  - [94] AXStaticText expanded=false = "STREMIO"
+              - [95] AXGroup expanded=false
+                - [96] AXStaticText expanded=false = "-"
+                - [97] AXLink expanded=false "FPV" url="https://old.reddit.com/r/fpv/"
+                  - [98] AXStaticText expanded=false = "FPV"
+              - [99] AXGroup expanded=false
+                - [100] AXStaticText expanded=false = "-"
+                - [101] AXLink expanded=false "SIDELOADED" url="https://old.reddit.com/r/sideloaded/"
+                  - [102] AXStaticText expanded=false = "SIDELOADED"
+              - [103] AXGroup expanded=false
+                - [104] AXStaticText expanded=false = "-"
+                - [105] AXLink expanded=false "LEPIN" url="https://old.reddit.com/r/lepin/"
+                  - [106] AXStaticText expanded=false = "LEPIN"
+              - [107] AXGroup expanded=false
+                - [108] AXStaticText expanded=false = "-"
+                - [109] AXLink expanded=false "STEAMDECKPIRATES" url="https://old.reddit.com/r/SteamDeckPirates/"
+                  - [110] AXStaticText expanded=false = "STEAMDECKPIRATES"
+              - [111] AXGroup expanded=false
+                - [112] AXStaticText expanded=false = "-"
+                - [113] AXLink expanded=false "CHINATIME" url="https://old.reddit.com/r/ChinaTime/"
+                  - [114] AXStaticText expanded=false = "CHINATIME"
+              - [115] AXGroup expanded=false
+                - [116] AXStaticText expanded=false = "-"
+                - [117] AXLink expanded=false "COUTUREREPS" url="https://old.reddit.com/r/CoutureReps/"
+                  - [118] AXStaticText expanded=false = "COUTUREREPS"
+              - [119] AXGroup expanded=false
+                - [120] AXStaticText expanded=false = "-"
+                - [121] AXLink expanded=false "MESHTASTIC" url="https://old.reddit.com/r/meshtastic/"
+                  - [122] AXStaticText expanded=false = "MESHTASTIC"
+              - [123] AXGroup expanded=false
+                - [124] AXStaticText expanded=false = "-"
+                - [125] AXLink expanded=false "SEIKOMODS" url="https://old.reddit.com/r/SeikoMods/"
+                  - [126] AXStaticText expanded=false = "SEIKOMODS"
+              - [127] AXGroup expanded=false
+                - [128] AXStaticText expanded=false = "-"
+                - [129] AXLink expanded=false "AIRREPS" url="https://old.reddit.com/r/AirReps/"
+                  - [130] AXStaticText expanded=false = "AIRREPS"
+              - [131] AXGroup expanded=false
+                - [132] AXStaticText expanded=false = "-"
+                - [133] AXLink expanded=false "DECORREPS" url="https://old.reddit.com/r/DecorReps/"
+                  - [134] AXStaticText expanded=false = "DECORREPS"
+              - [135] AXGroup expanded=false
+                - [136] AXStaticText expanded=false = "-"
+                - [137] AXLink expanded=false "CARHACKING" url="https://old.reddit.com/r/CarHacking/"
+                  - [138] AXStaticText expanded=false = "CARHACKING"
+              - [139] AXGroup expanded=false
+                - [140] AXStaticText expanded=false = "-"
+                - [141] AXLink expanded=false "HARDWAREHACKING" url="https://old.reddit.com/r/hardwarehacking/"
+                  - [142] AXStaticText expanded=false = "HARDWAREHACKING"
+              - [143] AXGroup expanded=false
+                - [144] AXStaticText expanded=false = "-"
+                - [145] AXLink expanded=false "RLREPS" url="https://old.reddit.com/r/RLREPS/"
+                  - [146] AXStaticText expanded=false = "RLREPS"
+              - [147] AXGroup expanded=false
+                - [148] AXStaticText expanded=false = "-"
+                - [149] AXLink expanded=false "U/ARCHAEDIN" url="https://old.reddit.com/user/Archaedin/"
+                  - [150] AXStaticText expanded=false = "U/ARCHAEDIN"
+              - [151] AXGroup expanded=false
+                - [152] AXStaticText expanded=false = "-"
+                - [153] AXLink expanded=false "DEEPSEEK" url="https://old.reddit.com/r/DeepSeek/"
+                  - [154] AXStaticText expanded=false = "DEEPSEEK"
+              - [155] AXGroup expanded=false
+                - [156] AXStaticText expanded=false = "-"
+                - [157] AXLink expanded=false "U/MRBLAHHH" url="https://old.reddit.com/user/mrblahhh/"
+                  - [158] AXStaticText expanded=false = "U/MRBLAHHH"
+              - [159] AXGroup expanded=false
+                - [160] AXStaticText expanded=false = "-"
+                - [161] AXLink expanded=false "KENNZEICHENSAMMLER" url="https://old.reddit.com/r/Kennzeichensammler/"
+                  - [162] AXStaticText expanded=false = "KENNZEICHENSAMMLER"
+              - [163] AXGroup expanded=false
+                - [164] AXStaticText expanded=false = "-"
+                - [165] AXLink expanded=false "ARCHAEDINSWATCHBOX" url="https://old.reddit.com/r/ArchaedinsWatchBox/"
+                  - [166] AXStaticText expanded=false = "ARCHAEDINSWATCHBOX"
+              - [167] AXGroup expanded=false
+                - [168] AXStaticText expanded=false = "-"
+                - [169] AXLink expanded=false "U/JOOSTBOEM" url="https://old.reddit.com/user/joostboem/"
+                  - [170] AXStaticText expanded=false = "U/JOOSTBOEM"
+              - [171] AXGroup expanded=false
+                - [172] AXStaticText expanded=false = "-"
+                - [173] AXLink expanded=false "DEEPSEEKHARNESS" url="https://old.reddit.com/r/DeepSeekHarness/"
+                  - [174] AXStaticText expanded=false = "DEEPSEEKHARNESS"
+              - [175] AXGroup expanded=false
+                - [176] AXStaticText expanded=false = "-"
+                - [177] AXLink expanded=false "U/ITS-TONYY" url="https://old.reddit.com/user/its-tonyy/"
+                  - [178] AXStaticText expanded=false = "U/ITS-TONYY"
+              - [179] AXGroup expanded=false
+                - [180] AXStaticText expanded=false = "-"
+                - [181] AXLink expanded=false "U/MOREPLY11" url="https://old.reddit.com/user/moreply11/"
+                  - [182] AXStaticText expanded=false = "U/MOREPLY11"
+          - [183] AXLink expanded=false "EDIT »" url="https://old.reddit.com/subreddits/"
+            - [184] AXStaticText expanded=false = "EDIT »"
+          - [185] AXGroup expanded=false
+            - [186] AXLink expanded=false "reddit.com" url="https://old.reddit.com/"
+              - [187] AXStaticText expanded=false = "reddit.com"
+            - [188] AXStaticText expanded=false = " "
+            - [189] AXStaticText expanded=false = "ClassicLawReader"
+            - [190] AXGroup subrole=AXApplicationGroup expanded=false
+              - [191] AXGroup expanded=false
+                - [192] AXLink expanded=false "overview" url="https://old.reddit.com/user/ClassicLawReader/"
+                  - [193] AXStaticText expanded=false = "overview"
+              - [194] AXGroup expanded=false
+                - [195] AXLink expanded=false "comments" url="https://old.reddit.com/user/ClassicLawReader/comments/"
+                  - [196] AXStaticText expanded=false = "comments"
+              - [197] AXGroup expanded=false
+                - [198] AXLink expanded=false "submitted" url="https://old.reddit.com/user/ClassicLawReader/submitted/"
+                  - [199] AXStaticText expanded=false = "submitted"
+          - [200] AXGroup expanded=false
+            - [201] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065/"
+              - [202] AXStaticText expanded=false = "MastodonParty9065"
+            - [203] AXStaticText expanded=false = " ("
+            - [204] AXStaticText expanded=false = "97"
+            - [205] AXStaticText expanded=false = ")"
+            - [206] AXStaticText expanded=false = "|"
+            - [207] AXLink expanded=false "messages" help="new mail!" url="https://old.reddit.com/message/unread/"
+              - [208] AXStaticText expanded=false = "messages"
+            - [209] AXLink expanded=false "210" url="https://old.reddit.com/message/unread/"
+              - [210] AXStaticText expanded=false = "210"
+            - [211] AXStaticText expanded=false = "|"
+            - [212] AXLink expanded=false "notifications" url="https://reddit.com/notifications"
+              - [213] AXStaticText expanded=false = "notifications"
+            - [214] AXStaticText expanded=false = "|"
+            - [215] AXLink expanded=false "chat messages" url="https://chat.reddit.com/"
+              - [216] AXStaticText expanded=false = "chat messages"
+            - [217] AXStaticText expanded=false = "|"
+            - [218] AXGroup subrole=AXApplicationGroup expanded=false
+              - [219] AXGroup expanded=false
+                - [220] AXLink expanded=false "preferences" url="https://old.reddit.com/prefs/"
+                  - [221] AXStaticText expanded=false = "preferences"
+            - [222] AXStaticText expanded=false = "|"
+            - [223] AXGroup subrole=AXLandmarkForm expanded=false
+              - [224] AXLink expanded=false "logout" url="javascript:void(0)"
+                - [225] AXStaticText expanded=false = "logout"
+        - [226] AXHeading expanded=false "ClassicLawReader" = "1"
+          - [227] AXStaticText expanded=false = "ClassicLawReader"
+        - [228] AXGroup expanded=false
+          - [229] AXLink expanded=false "+ friends" url="https://old.reddit.com/user/ClassicLawReader/#"
+            - [230] AXStaticText expanded=false = "+ friends"
+        - [231] AXStaticText expanded=false = "1"
+        - [232] AXStaticText expanded=false = " post karma"
+        - [233] AXStaticText expanded=false = "0"
+        - [234] AXStaticText expanded=false = " comment karma"
+        - [235] AXGroup expanded=false
+          - [236] AXLink expanded=false "get extra features and help support reddit with a reddit premium subscription" url="https://old.reddit.com/premium"
+            - [237] AXStaticText expanded=false = "get extra features and help support reddit with a reddit premium subscription"
+        - [238] AXGroup subrole=AXLandmarkForm expanded=false
+          - [239] AXLink expanded=false "Block user" url="https://old.reddit.com/user/ClassicLawReader/#"
+            - [240] AXStaticText expanded=false = "Block user"
+        - [241] AXGroup expanded=false
+          - [242] AXLink expanded=false "get them help and support" url="https://old.reddit.com/user/ClassicLawReader/#"
+            - [243] AXStaticText expanded=false = "get them help and support"
+        - [244] AXStaticText expanded=false = "redditor for "
+        - [245] AXGroup subrole=AXTimeGroup expanded=false "Fri Jan 29 17:31:57 2021 UTC"
+          - [246] AXStaticText expanded=false = "5 years"
+        - [247] AXGroup expanded=false
+          - [248] AXHeading expanded=false "TROPHY CASE" = "1"
+            - [249] AXStaticText expanded=false = "TROPHY CASE"
+        - [250] AXGroup subrole=AXApplicationGroup expanded=false
+          - [251] AXGroup expanded=false = "Five-Year Club"
+            - [252] AXGroup expanded=false
+              - [253] AXImage expanded=false url="https://www.redditstatic.com/awards2/5_year_club-40.png"
+              - [254] AXStaticText expanded=false = "Five-Year Club"
+        - [255] AXGroup expanded=false
+          - [256] AXLink expanded=false "account activity" url="https://old.reddit.com/account-activity"
+            - [257] AXStaticText expanded=false = "account activity"
+        - [258] AXGroup subrole=AXLandmarkMain expanded=false
+          - [259] AXGroup expanded=false
+            - [260] AXStaticText expanded=false = "sorted by: "
+            - [261] AXStaticText expanded=false = "new"
+          - [262] AXGroup expanded=false
+            - [263] AXLink expanded=false "BMW EntryNav 1 CarPlay" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+              - [264] AXStaticText expanded=false = "BMW EntryNav 1 CarPlay"
+            - [265] AXStaticText expanded=false = " by "
+            - [266] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065"
+              - [267] AXStaticText expanded=false = "MastodonParty9065"
+            - [268] AXStaticText expanded=false = " in "
+            - [269] AXLink expanded=false "hardwarehacking" url="https://old.reddit.com/r/hardwarehacking/"
+              - [270] AXStaticText expanded=false = "hardwarehacking"
+          - [271] AXButton expanded=false "upvote"
+          - [272] AXButton expanded=false "downvote"
+          - [273] AXGroup expanded=false
+            - [274] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [275] AXStaticText expanded=false = "[–]"
+            - [276] AXLink expanded=false "ClassicLawReader" url="https://old.reddit.com/user/ClassicLawReader"
+              - [277] AXStaticText expanded=false = "ClassicLawReader"
+            - [278] AXStaticText expanded=false = "1 point"
+            - [279] AXGroup subrole=AXTimeGroup expanded=false "Tue Dec 22 14:21:15 2026 UTC"
+              - [280] AXStaticText expanded=false = "an hour ago"
+            - [281] AXGroup subrole=AXTimeGroup expanded=false "last edited 1 hour ago"
+              - [282] AXStaticText expanded=false = "*"
+            - [283] AXStaticText expanded=false = " "
+          - [284] AXGroup subrole=AXLandmarkForm expanded=false
+            - [285] AXGroup expanded=false
+              - [286] AXStaticText expanded=false = "DES crypt hash of the password is"
+            - [287] AXGroup expanded=false
+              - [288] AXStaticText expanded=false = "[REDACTED-ROOT-HASH]"
+            - [289] AXGroup expanded=false
+              - [290] AXStaticText expanded=false = "This is needs to be decrypted with hashcat (depending on the GPU used, it can take 50days + or renting a GPU server 2-4 hours and $400) and you get the password for login. Username is root. I got this from psdzdata for entrynav1."
+            - [291] AXGroup expanded=false
+              - [292] AXStaticText expanded=false = "SSH is already open on Entrynav1, but you can only access it thru the HU USB port with one of only these two USB-Ethernet adapters: D-Link DUB-E100 or ASIX AX88772B"
+          - [293] AXGroup subrole=AXApplicationGroup expanded=false
+            - [294] AXGroup expanded=false
+              - [295] AXLink expanded=false "permalink" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19uie1wkfxkyq/"
+                - [296] AXStaticText expanded=false = "permalink"
+            - [297] AXGroup expanded=false
+              - [298] AXLink expanded=false "save" url="javascript:void(0)"
+                - [299] AXStaticText expanded=false = "save"
+            - [300] AXGroup expanded=false
+              - [301] AXLink expanded=false "context" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/19uie1wkfxkyq/?context=3"
+                - [302] AXStaticText expanded=false = "context"
+            - [303] AXGroup expanded=false
+              - [304] AXLink expanded=false "full comments (14)" url="https://old.reddit.com/r/hardwarehacking/comments/1ypowoe/bmw_entrynav_1_carplay/"
+                - [305] AXStaticText expanded=false = "full comments (14)"
+            - [306] AXGroup expanded=false
+              - [307] AXLink expanded=false "report" url="javascript:void(0)"
+                - [308] AXStaticText expanded=false = "report"
+          - [309] AXGroup subrole=AXEmptyGroup expanded=false
+          - [310] AXGroup subrole=AXEmptyGroup expanded=false
+          - [311] AXGroup subrole=AXEmptyGroup expanded=false
+        - [312] AXGroup subrole=AXApplicationGroup expanded=false
+          - [313] AXGroup expanded=false = "about"
+            - [314] AXStaticText expanded=false = "about"
+          - [315] AXGroup expanded=false
+            - [316] AXLink expanded=false "blog" url="https://redditblog.com/"
+              - [317] AXStaticText expanded=false = "blog"
+          - [318] AXGroup expanded=false
+            - [319] AXLink expanded=false "about" url="https://www.redditinc.com/"
+              - [320] AXStaticText expanded=false = "about"
+          - [321] AXGroup expanded=false
+            - [322] AXLink expanded=false "advertising" url="https://www.redditinc.com/advertising"
+              - [323] AXStaticText expanded=false = "advertising"
+          - [324] AXGroup expanded=false
+            - [325] AXLink expanded=false "careers" url="https://www.redditinc.com/careers"
+              - [326] AXStaticText expanded=false = "careers"
+        - [327] AXGroup subrole=AXApplicationGroup expanded=false
+          - [328] AXGroup expanded=false = "help"
+            - [329] AXStaticText expanded=false = "help"
+          - [330] AXGroup expanded=false
+            - [331] AXLink expanded=false "site rules" url="https://old.reddit.com/rules/"
+              - [332] AXStaticText expanded=false = "site rules"
+          - [333] AXGroup expanded=false
+            - [334] AXLink expanded=false "Reddit help center" url="https://www.reddithelp.com/"
+              - [335] AXStaticText expanded=false = "Reddit help center"
+          - [336] AXGroup expanded=false
+            - [337] AXLink expanded=false "reddiquette" url="https://old.reddit.com/wiki/reddiquette/"
+              - [338] AXStaticText expanded=false = "reddiquette"
+          - [339] AXGroup expanded=false
+            - [340] AXLink expanded=false "mod guidelines" url="https://old.reddit.com/help/healthycommunities/"
+              - [341] AXStaticText expanded=false = "mod guidelines"
+          - [342] AXGroup expanded=false
+            - [343] AXLink expanded=false "contact us" url="https://old.reddit.com/contact/"
+              - [344] AXStaticText expanded=false = "contact us"
+        - [345] AXGroup subrole=AXApplicationGroup expanded=false
+          - [346] AXGroup expanded=false = "apps & tools"
+            - [347] AXStaticText expanded=false = "apps & tools"
+          - [348] AXGroup expanded=false
+            - [349] AXLink expanded=false "Reddit for iPhone" url="https://itunes.apple.com/us/app/reddit-the-official-app/id1064216828?mt=8"
+              - [350] AXStaticText expanded=false = "Reddit for iPhone"
+          - [351] AXGroup expanded=false
+            - [352] AXLink expanded=false "Reddit for Android" url="https://play.google.com/store/apps/details?id=com.reddit.frontpage"
+              - [353] AXStaticText expanded=false = "Reddit for Android"
+          - [354] AXGroup expanded=false
+            - [355] AXLink expanded=false "mobile website" url="https://old.reddit.com/user/ClassicLawReader/#"
+              - [356] AXStaticText expanded=false = "mobile website"
+        - [357] AXGroup subrole=AXApplicationGroup expanded=false
+          - [358] AXGroup expanded=false = "<3"
+            - [359] AXStaticText expanded=false = "<3"
+          - [360] AXGroup expanded=false
+            - [361] AXLink expanded=false "reddit premium" url="https://old.reddit.com/premium/"
+              - [362] AXStaticText expanded=false = "reddit premium"
+        - [363] AXGroup expanded=false
+          - [364] AXStaticText expanded=false = "Use of this site constitutes acceptance of our "
+          - [365] AXLink expanded=false "User Agreement" url="https://old.reddit.com/help/useragreement"
+            - [366] AXStaticText expanded=false = "User Agreement"
+          - [367] AXStaticText expanded=false = " and "
+          - [368] AXLink expanded=false "Privacy Policy" url="https://old.reddit.com/help/privacypolicy"
+            - [369] AXStaticText expanded=false = "Privacy Policy"
+          - [370] AXStaticText expanded=false = ". © 2026 reddit inc. All rights reserved."
+        - [371] AXGroup expanded=false
+          - [372] AXStaticText expanded=false = "REDDIT and the ALIEN Logo are registered trademarks of reddit inc."
+        - [373] AXGroup expanded=false
+          - [374] AXStaticText expanded=false = "π"
+          - [375] AXStaticText expanded=false = " "
+      - [376] AXScrollBar expanded=false = "0"
+  - [377] AXToolbar
+    - [378] AXButton "Seitenleiste einblenden"
+    - [379] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [380] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [381] AXButton "AdGuard for Safari"
+    - [382] AXButton "Seitenmenü"
+    - [383] AXButton "Seite zur Leseliste hinzufügen"
+    - [384] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://old.reddit.com/user/ClassicLawReader/" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [385] AXButton "Übersetzung verfügbar"
+    - [386] AXButton "Diese Seite neu laden"
+    - [387] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [388] AXButton "hinzufügen" help="Neuer Tab"
+    - [389] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 6 Tabs, 3 fixierte Tabs"
+    - [390] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [391] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [392] AXRadioButton subrole=AXTabButton valueWritable=false "Startseite" = "0" actions=["Tab schließen"]
+      - [393] AXButton "Tab schließen" description="Schließen"
+      - AXImage "Favorit"
+    - [394] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [395] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [396] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [397] AXRadioButton subrole=AXTabButton valueWritable=false "overview for ClassicLawReader" = "1" actions=["Tab schließen"]
+      - [398] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+  - [399] AXButton subrole=AXCloseButton
+  - [400] AXButton subrole=AXFullScreenButton help="mit dieser Taste wird auch das Fenster vergrößert" actions=["ZoomWindow"]
+  - [401] AXButton subrole=AXMinimizeButton
+- [402] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [403] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [404] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [405] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [406] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [407] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [408] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [409] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [410] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [411] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [412] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

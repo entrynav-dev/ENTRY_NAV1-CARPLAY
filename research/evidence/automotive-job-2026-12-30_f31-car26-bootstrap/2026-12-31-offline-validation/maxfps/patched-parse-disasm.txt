@@ -1,0 +1,10 @@
+|       ,=< 0x000142a8      2100001a       bne 0x14334
+|       |   0x000142ac      be30dde1       ldrh r3, [var_eh]
+|       |   0x000142b0      0f2043e2       sub r2, r3, 0xf
+|       |   0x000142b4      2d0052e3       cmp r2, 0x2d                ; '-'
+|      ,==< 0x000142b8      1d00008a       bhi 0x14334
+|      ||   0x000142bc      00109de5       ldr r1, [sp]
+|      ||   0x000142c0      5f2f81e2       add r2, r1, 0x17c
+|      ||   0x000142c4      b030c2e1       strh r3, [r2]
+|      ||   0x000142c8      0130a0e3       mov r3, 1
+|      ||   0x000142cc      843181e5       str r3, [r1, 0x184]

@@ -1,0 +1,162 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1105 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2954 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/re-scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/carplay-display-2026-12-25/analysis/ghidra-proj/lm (HeadlessAnalyzer)  
+INFO  Creating project: /workspace/carplay-f31-entrynav/research/carplay-display-2026-12-25/analysis/ghidra-proj/lm (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /workspace/carplay-f31-entrynav/research/carplay-display-2026-12-25/analysis/ghidra-proj/lm (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///workspace/carplay-f31-entrynav/extract/evfs_root/1608752697/ev_fs/usr/lib/libLayerManagerGraphicGLESv2.so (HeadlessAnalyzer)  
+INFO  Using Loader: Executable and Linking Format (ELF) (ProgramLoader)  
+INFO  Using Language/Compiler: ARM:LE:32:v8:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 00039030 (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 000390ec (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 000391c8 (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 00039254 (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 000392a0 (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 000392ec (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 0003931c (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 00039338 (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 0003936c (External Location = _ZTVN10__cxxabiv120__si_class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 000390f8 (External Location = _ZTVN10__cxxabiv117__class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 00039204 (External Location = _ZTVN10__cxxabiv117__class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 00039260 (External Location = _ZTVN10__cxxabiv117__class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 000392ac (External Location = _ZTVN10__cxxabiv117__class_type_infoE+0x8) (ElfRelocationHandler)  
+WARN  EXTERNAL Data ELF Relocation with offset: at 00039388 (External Location = _ZTVN10__cxxabiv117__class_type_infoE+0x8) (ElfRelocationHandler)  
+INFO  Additional info:
+Loading file:///workspace/carplay-f31-entrynav/extract/evfs_root/1608752697/ev_fs/usr/lib/libLayerManagerGraphicGLESv2.so?MD5=fdcfcd97a4d0f0ecfac00c6326e9dec4...
+------------------------------------------------
+
+Linking the External Programs of 'libLayerManagerGraphicGLESv2.so' to imported libraries...
+  [libpthread.so.0] -> not found in project
+  [libX11.so.6] -> not found in project
+  [libXcomposite.so.1] -> not found in project
+  [libXdamage.so.1] -> not found in project
+  [libXfixes.so.3] -> not found in project
+  [libEGL.so] -> not found in project
+  [libGLESv2.so] -> not found in project
+  [libdlt.so.2] -> not found in project
+  [libstdc++.so.6] -> not found in project
+  [libm.so.6] -> not found in project
+  [libgcc_s.so.1] -> not found in project
+  [libc.so.6] -> not found in project
+------------------------------------------------
+
+Resolving External Symbols of [/libLayerManagerGraphicGLESv2.so] - 183 unresolved symbols, no external libraries configured - skipping
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///workspace/carplay-f31-entrynav/extract/evfs_root/1608752697/ev_fs/usr/lib/libLayerManagerGraphicGLESv2.so (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: [BuildIdDebugInfo [buildId=[-125, 59, 6, 80, -95, 98, 16, 47, 88, -118, 111, 113, 64, -77, 25, 87, 59, 81, 116, -63], objectType=DEBUGINFO, ], DebugLinkDebugInfo [filename=libLayerManagerGraphicGLESv2.so.debug, crc=-804232695]] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+WARN  Decompiling 0002a800, pcode error at 0002aad8: Failed to resolve varnode <Rd2>, index=15 (DecompileCallback)  
+WARN  Decompiling 0002a96c, pcode error at 0002aad8: Failed to resolve varnode <Rd2>, index=15 (DecompileCallback)  
+INFO  Packed database cache: /var/tmp/root-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+WARN  Unable to fully apply external demangled Address Table at 0003a018: std::stringstream::vtable (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a038: std::stringbuf::vtable (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a040: std::ios::vtable (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a048: std::ostringstream::vtable (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a06c: std::stringstream::VTT (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a0cc: std::ostringstream::VTT (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a110: std::ofstream::VTT (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a114: PluginBase::typeinfo (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a144: __cxxabiv1::__class_type_info::vtable (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a200: __cxxabiv1::__si_class_type_info::vtable (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a264: std::streambuf::vtable (DemangledAddressTable)  
+WARN  Unable to fully apply external demangled Address Table at 0003a294: std::ofstream::vtable (DemangledAddressTable)  
+WARN  Decompiling 0002431c, pcode error at 00024fb0: Unable to resolve constructor at 00024fb0 (DecompileCallback)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer            4.117 secs
+    ARM Symbol                                 0.003 secs
+    ASCII Strings                              1.235 secs
+    Apply Data Archives                        1.235 secs
+    Call Convention ID                         6.314 secs
+    Call-Fixup Installer                       0.032 secs
+    Create Address Tables                      0.155 secs
+    Create Address Tables - One Time           0.086 secs
+    Create Function                            1.113 secs
+    DWARF                                      0.032 secs
+    Data Reference                             0.621 secs
+    Decompiler Switch Analysis                 4.371 secs
+    Demangler GNU                              1.581 secs
+    Disassemble                                0.002 secs
+    Disassemble Entry Points                   3.094 secs
+    Disassemble Entry Points - One Time        0.008 secs
+    Embedded Media                             0.014 secs
+    External Entry References                  0.017 secs
+    Function ID                                0.071 secs
+    Function Start Pre Search                  0.031 secs
+    Function Start Search                      0.312 secs
+    Function Start Search After Code           0.245 secs
+    Function Start Search After Data           0.280 secs
+    Non-Returning Functions - Discovered       0.458 secs
+    Non-Returning Functions - Known            0.007 secs
+    Reference                                  0.648 secs
+    Shared Return Calls                        0.191 secs
+    Source Language Support                    0.006 secs
+    Stack                                      2.878 secs
+    Subroutine References                      0.176 secs
+    Variadic Function Signature Override       1.725 secs
+-----------------------------------------------------
+     Total Time   31 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///workspace/carplay-f31-entrynav/extract/evfs_root/1608752697/ev_fs/usr/lib/libLayerManagerGraphicGLESv2.so (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileAt.java '0x132cc' '0xe4b4' '0x1537c' '0xf284' '0x11c34' '0x13638'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /opt/re-scripts/DecompileAt.java (HeadlessAnalyzer)  
+INFO  DecompileAt.java> ===== FUNCTION @ 000132cc ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 0000e4b4 ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 0001537c ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 0000f284 ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 00011c34 ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 00013638 ===== (GhidraScript)  
+INFO  DecompileAt.java> // could not create function (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///workspace/carplay-f31-entrynav/extract/evfs_root/1608752697/ev_fs/usr/lib/libLayerManagerGraphicGLESv2.so (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///workspace/carplay-f31-entrynav/extract/evfs_root/1608752697/ev_fs/usr/lib/libLayerManagerGraphicGLESv2.so (HeadlessAnalyzer)  
+INFO  /libLayerManagerGraphicGLESv2.so: file created (root) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /libLayerManagerGraphicGLESv2.so (lm:/libLayerManagerGraphicGLESv2.so) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

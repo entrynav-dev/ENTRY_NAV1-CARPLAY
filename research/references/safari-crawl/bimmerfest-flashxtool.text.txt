@@ -1,0 +1,504 @@
+HPL
+
+Create thread
+New
+Garage
+Forums
+Login / Join
+Home
+
+Forums
+
+The Best of Bimmerfest!
+
+BMW Coding and Programming.
+
+If you buy from our links, we may earn a commission. 
+Learn more
+.
+NBT, NBTevo, EntryNav1,EntryNav2 FlashXTool Reader v8
+All BMWs
+Tags
+#entrynav2
+#nbtevo
+bmw
+carplay
+id4
+Jump to Latest
+9.5K views
+7 replies
+4 participants
+last post by 
+FiniCode
+Jan 15, 2026
+dragosv6
+OP
+70 posts 
+·
+Joined 2020
+#1 
+·
+Jun 17, 2021
+ (Edited)
+Hi
+I\'ve created a tool that reads your car\'s unit and tells you important information about it like:
+Update 10.01.2022
+Tool Updated to version 2.2
+-Read Faults button added
+-Clear Faults button added
+-Bug fixes
+RAM Memory (2GB RAM for id4 and 4GB RAM for id6).
+FSC Status.
+Unit Version - current i-level and version.
+Unit current files.
+Unit HWEL.
+Car IP, VIN, Port and MAC Address.
+Windows 8 and 10 supported.
+Disable antivirus. Don\'t worry the program doesn\'t have any viruses.
+Just connect your windows laptop to the car and press connect.
+After that click Read button and wait for 10-15 seconds.
+File folder on MEGA
+mega.nz
+Enjoy!!
+If you have any questions please post here.
+Update 02.11.2023
+Tool Updated to version 8.4
+Coding Means Responsibility!!! by Dragos
+WhatsApp +40741888845
+Reactions:
+tyrystor
+, 
+.892077
+ and 
+KGB_SSSR
+Save
+Reply
+Like
+Sort by
+Sort by
+J
+jackylooo
+441 posts 
+·
+Joined 2014
+#2 
+·
+Jun 23, 2021
+It would be great if this tool can have backup 
+FSC
+ feature instead of just read them.
+Reactions:
+Schwarz31
+Save
+Reply
+Like
+dragosv6
+OP
+70 posts 
+·
+Joined 2020
+#3 
+·
+Jun 23, 2021
+Thanks for the idea.
+I’ll think about it!
+Coding Means Responsibility!!! by Dragos
+WhatsApp +40741888845
+Save
+Reply
+Like
+dragosv6
+OP
+70 posts 
+·
+Joined 2020
+#4 
+·
+Sep 11, 2021
+Tool Updated to version 1.4.
+Added Disable 
+Windows
+ Firewall and Set Sleep 
+Windows
+ to NEVER Scripts
+Also you can find the changelog 
+here
+.
+Coding Means Responsibility!!! by Dragos
+WhatsApp +40741888845
+Reactions:
+Minimoz
+ and 
+jjan
+Save
+Reply
+Like
+dragosv6
+OP
+70 posts 
+·
+Joined 2020
+#5 
+·
+Nov 18, 2021
+NBT
+, 
+NBTevo
+, EntryNav1,
+EntryNav2
+ ToolKit Reader v2.0
+Update 18.11.2021
+Tool Updated to version 2.0
+Coding Means Responsibility!!! by Dragos
+WhatsApp +40741888845
+Reactions:
+jjan
+Save
+Reply
+Like
+dragosv6
+OP
+70 posts 
+·
+Joined 2020
+#6 
+·
+Jan 13, 2022
+Update 12.01.2022
+Tool updated to version 2.2
+Coding Means Responsibility!!! by Dragos
+WhatsApp +40741888845
+Save
+Reply
+Like
+B
+BabyFox
+22 posts 
+·
+Joined 2022
+#7 
+·
+Feb 5, 2022
+Thanks for the toolkit, quite handy
+Save
+Reply
+Like
+F
+FiniCode
+4 posts 
+·
+Joined 2026
+#8 
+·
+Jan 15, 2026
+Hi, do you still update this app regularly or there is completley new app?
+I will download it later and check it out since i think its dope for basic stuff.
+Owns
+2013 BMW F31 Modern
+Save
+Reply
+Like
+Write your reply...
+Post Reply
+Related Threads
+O
+F30 / F31 / F32 / F33 / F34 / F36 (2013 - 2020)
+omaryanoo
+·
+May 27, 2016
+NBT Retrofit for F30 (The complete Video Guide)
+This is my first post thread here. I benefited a lot from this forum and other similar forums and thought I should give something back so I recorded the NBT retrofit I did this week and uploaded it to YouTube for others who are considering this retrofit to watch. I have to admit that I was...
+184
+129K
+shawnsheridan
+ replied 
+May 4, 2026
+M
+BMW Coding and Programming.
+Maskart
+·
+Jul 30, 2017
+F020 (F02x, F03x, F08x)
+NBT-EVO id5 without CAFD file
+Hi! I\'m trying to replace my NBT EVO id4 by one used id5. I have just the headunit and I\'ll use my id4 (probably Apix1) display. I\'ve installed navi activator to prevent locking the headunit and I already installed FSC\'s for my vin with USB drive. My only problem is that I don\'t have any signal...
+9
+5.9K
+killiand
+ replied 
+Mar 4, 2025
+M
+BMW Coding and Programming.
+matteis
+·
+Dec 3, 2017
+F020 (F02x, F03x, F08x)
+NBT unit replaced - NAV not working
+Hi, my friend had his car\'s NBT unit replaced on a 328i F30 2013 for a used one. The original NBT Unit has broken. He said everything is working fine except for NAV and Original Backup Camera. I\'m helping him. So I took a look at his BMW\'s VIN and it has 609 and 3AG on it. My question is: how...
+4
+1.4K
+Nikelis12
+ replied 
+Jul 24, 2024
+S
+BMW Coding and Programming.
+sunnydude959
+·
+Feb 7, 2019
+NBT-EVO ID6 - CarPlay Full Screen?
+Hello everyone. How do I get my CarPlay to go full screen via eSys or Bimmercode? What values do I change in which modules? I have a 2018 F30 with factory fitted professional navigation "NBT-EVO" (ID6) and CarPlay was officially purchased from the connecteddrive store. Thanks!
+171
+77K
+shawnsheridan
+ replied 
+Sep 21, 2023
+E
+BMW Coding and Programming.
+enzo80
+·
+Nov 23, 2019
+Fxx-/Ixx-/Gxx-series
+NBT HU Bootloader Repair possible ?
+Hello, have here an nbt with corrupted bootoader, cannot ping it over ethernet and it dioes not respond, only reboots itself. Is there a possibilty to flash bootloader over jtag or serial port ?? Have anybody some experience with that and can give some hints ? Thank you.
+8
+4.9K
+andikarre
+ replied 
+Mar 17, 2023
+W
+BMW Coding and Programming.
+wuwentao
+·
+Dec 29, 2019
+Fxx-/Ixx-/Gxx-series
+NBT EVO hw4.1 always rebooting
+Hi I bought an NBT EVO hw 4.1 ECE version, I can power on it on bench and connect it with esys to read out FSC status and VIN number, but the connection always disconnect, seems the evo always rebooting ? after sometime, it can access and read data again, it\'s a HW error or SW error ? seems I...
+18
+9.3K
+priitv8
+ replied 
+Sep 23, 2023
+M
+BMW Coding and Programming.
+maciek.mr
+·
+Aug 23, 2020
+NBT and HU Tool
+Hi, I have NBT retrofitted into E70. Initially FDL coded, but now I wish to enable some additional functions, like bmw apps. I have generated certificates by hu_tool (2.6 pre) and a bin file for USB. Knowing the process to load certificates via e-sys, I would like to know if the generated...
+13
+21K
+rivercrane
+ replied 
+Jan 26, 2023
+T
+BMW Coding and Programming.
+Tuerkay
+·
+Sep 30, 2020
+NBT Evo ssh login for ATM experiments
+hi everybody, i have retrofitted NBT Evo and ATM into my F20. Right now, HU is flashed with my Car VIN and ATM with Donor VIN. Most of the CD services work (RTTI, Online, Remote Services) but some others don´t (Online Entertainment, send destination to car etc.). Like most of us would expect...
+10
+11K
+veresbmw
+ replied 
+Apr 14, 2022
+B
+BMW Coding and Programming.
+babyk
+·
+Mar 7, 2021
+NBT EVO EEPROM Repair
+Anyone interested in NBT EVO EEPROM repair/board repacement? I can do EEPROM readout and write new EEPROM and also board replacement
+9
+4.5K
+Scorpione13
+ replied 
+Sep 11, 2021
+F10 / F11 (2011 - 2016)
+umachnacki
+·
+Mar 21, 2021
+NBT MUSIC FROM YOUR PHONE VIA BLUETOOTH
+BMW F10 530D NBT After recoding nbt, the ability to listen to music from the phone via bluetooth disappeared. Can someone suggest what should be changed to make this option available again? If I change the option from 6nf to 6ns, the phone option disappears in external devices. If it adds...
+1
+894
+umachnacki
+ replied 
+Mar 22, 2021
+T
+BMW Coding and Programming.
+Tuerkay
+·
+Mar 30, 2021
+NBT (non Evo) CD provisioning after deactivated 3G Network.
+Hello all, i´m in some kind of tricky situation right now. First a bit of backstory. I retrofitted an Evo + ATM into my F20, added the donor ATM to my CD account and now have working Services like RTTI etc. About a year ago my girlfriend bought an X3 F25 with only Radio prof. which had and TCB...
+5
+1.6K
+Tuerkay
+ replied 
+Apr 1, 2021
+F30 / F31 / F32 / F33 / F34 / F36 (2013 - 2020)
+Bmwf31drw
+·
+May 11, 2021
+Nbt evo vin change
+Hi guys, I\'m new here so i dont know much about coding BMW etc.. Just came from other car. I have BMW f31 09/2016 got my nbt evo Stolen so i bought an unit from eBay. I plugged in but doesnt turn on the screen says no signal.. so i\'ve tried to go Expert mode- fsc extended 0x63 and hu_nbt2 thats...
+1
+2.2K
+John MS
+ replied 
+May 11, 2021
+F30 / F31 / F32 / F33 / F34 / F36 (2013 - 2020)
+AliBimmer2000
+·
+May 19, 2021
+Nbt Retrofit no sound
+My car vin: Wba3a56020np03534 I recently bought an nbt unit and screen that came of a donors car vin WBA00000000000000. I bought a activation emulator harness and installed the headunit and screen as soon as I finished installing it I tested the headunit and there was no sound and other issues...
+0
+792
+AliBimmer2000
+ replied 
+May 19, 2021
+General BMW Questions.
+Bmwf31drw
+·
+May 20, 2021
+Nbt evo vin
+Hi guys, i have an nbt evo bought from eBay..i tried to try It in my car but i\'ve got no signal allert..so i tried to open esys, read fa>actvate fa> read ECU and It doesn\'t show me the nbt folder then i tried to read (VCM) and It shows me the hu_nbt2 folder so i tried read coding data and behind...
+0
+1.4K
+Bmwf31drw
+ replied 
+May 20, 2021
+S
+Car Navigation, Audio & Electronics
+stealth7
+·
+Jun 18, 2021
+NBT EVO Install in 2017 X1
+Two questions: 1) I have an NBT EVO that I need prepped for installation into my 2017 X1 that came with EntryNav. Where, or who can reassign the VIN at a reasonable cost? Also would like fullscreen carplay activated. What\'s the cost? 2) My car has a 6.5" screen. If I were to replace it...
+0
+628
+stealth7
+ replied 
+Jun 18, 2021
+F10 / F11 (2011 - 2016)
+Raymond Lemmens
+·
+Jul 7, 2021
+NBT/ IDRIVE start niet op!!!
+Hallo, Mijn 530d F11 uit 2013 heeft een zg. NBT (breedbeeldscherm) Idrive systeem. Nu gebeurt het de laatste tijd dat er bij het starten van de auto het scherm oranje wordt en dan uitgaat. Er werkt dan ook niets meer (geen radio, cd, dvd, navigatie, boordcomputer ect.) In het dashboard hoort je...
+2
+3.2K
+Trian
+ replied 
+Jul 7, 2021
+A
+Car Navigation, Audio & Electronics
+Annolago
+·
+Aug 24, 2021
+NBT retrofit in E60
+Hi Have a quick question to "all" of you that have done a retrofit from a CCC based system to a NBT based system. What I would like to know is what happens if you install all the parts - but not the emulator box/unit? My current setup with my CCC TOP HiFi is not playing anything from the...
+1
+2.1K
+Annolago
+ replied 
+Aug 27, 2021
+BMW Coding and Programming.
+niksss0707
+·
+Sep 7, 2021
+NBT Evo Downgrade / Problem with screen
+Hello guys ! I have a NBT Evo retrofitted in my 2016 BMW F10 (previously with NBT). I use my old NBT screen with a voltage converter (set to 8.7V currently) and I have one problem. When I start the car sometimes the screen just doesn\'t power on and stays black. When I restart the unit (by...
+13
+9.1K
+gylopl
+ replied 
+Jan 16, 2022
+A
+E60 / E61 (2004 - 2010)
+Annolago
+·
+Sep 11, 2021
+NBT retrofit related question - Anyone ever tried mounting an F10 touch monitor in the E60?
+Hi I am starting the NBT retrofit shortly. Have all the parts, but I have realised that going with a new display behind the plastic cover in the E60 mount is a dumb idea. So first I got an extra CCC display and wanted to cut it, but the end result would still be a display too far away for easy...
+3
+2.3K
+Annolago
+ replied 
+Sep 12, 2021
+A
+Car Navigation, Audio & Electronics
+Annolago
+·
+Sep 22, 2021
+NBT display cable
+So, about to finally install my NBT retrofit and realize my display cable is to short. So I start looking for a new cable but realize the P/N I am looking for is not very available on eBay - so cost is pretty high. However the NBT EVO display cables are there many of and the price is low. So I...
+0
+516
+Annolago
+ replied 
+Sep 22, 2021
+BMW Forum - BimmerFest BMW Forums
+posts
+•
+12M
+members
+•
+818K
+Since
+2001
+A forum community dedicated to BMW owners and enthusiasts. Come join the discussion about Bimmerfest events, BMW production numbers, programming, performance, modifications, classifieds, troubleshooting, maintenance, and more! Bringing the BMW community together.
+Full Forum Listing
+Add to Preferred Sources
+Explore Our Forums
+E90/E91/E92/E93 (2006 - 2012)
+E39 (1997 - 2003)
+E46 (1999 - 2006)
+E36 (1991 - 1999)
+E60 / E61 (2004 - 2010)
+Brands in our community
+View All
+B
+BMW of Gwinnett Place
+Premium vendor
+Add your business
+Top Contributors this Month
+View All
+shawnsheridan
+1K Replies
+R
+redram
+506 Replies
+H
+HerbP
+51 Replies
+Recommended Communities
+Jeep Enthusiast Forums
+757K members
+Jaguar Forum
+68K members
+BMW M5 Forum and M6 Forums
+82K members
+Home
+
+Forums
+
+The Best of Bimmerfest!
+
+BMW Coding and Programming.
+
+Home
+About Us
+Terms of Use
+Privacy Policy
+Help
+Business Directory
+Contact Us
+|
+Grow Your Business
+|
+Get the Fora App
+The Fora platform includes forum software by XenForo.
+bimmerfest.com is an independent BMW enthusiast website owned and operated by VerticalScope Inc. Content on bimmerfest.com is generated by its users. bimmerfest.com is not in any way affiliated with Bayerische Motoren Werke AG.
+VerticalScope Inc., 111 Peter Street, Suite 600, Toronto, Ontario, M5V 2H1, Canada

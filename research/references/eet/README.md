@@ -1,0 +1,7 @@
+# Chinesische Teardown-Artikel (Textauszüge via r.jina.ai)
+
+- **EET China**, „BMW 的Head Unit主机“, 2020-06-14, https://www.eet-china.com/mp/a19216.html (Text: `eet-china-entrynav-2020-06-14-jina.txt`, 40.077 Bytes; Abruf 2026-12-20 über r.jina.ai).
+- **Eefocus/与非网**, Spiegel, https://www.eefocus.com/article/467746.html (Text: `eefocus-entrynav-mirror-jina.txt`, 64.795 Bytes, inkl. Website-Rahmen; Abruf 2026-12-20).
+- Inhalt: Generationenübersicht ID4/ID5 Entry Nav/ID6 Entry Nav EVO/MGU; für ID5 Entry Nav (~2015): **nVIDIA ESOC3, 1 GB DDRII SDRAM, 512 MB SLC NAND Flash**; ab Entry Nav EVO andere Plattform (Xilinx FPGA, Intel Atom, NVIDIA GPU). Behauptung, nicht unabhängig bestätigt; die spätere FCC-Spec nennt zusätzlich 16 GB Managed NAND (NAV).
+- Bild-URLs des Artikels (Host aus dieser Umgebung nicht erreichbar): `BrEjAb.png` (Systemblöcke), `EBVzmq.png` (Struktur), `jMZJbm.png` (Mainboard vorn/hinten), `EBfUva.png`, `MBNj6j.jpeg`, `aYvye2.png`, `Z32eYf.png` unter `https://static.mianbaoban-assets.eet-china.com/2020/6/`.
+- **Bilder weiterhin nicht gesichert.** Versuche 20.12.2026: direkter Abruf (IPv6/HTTP2-Reset, IPv4-Timeout, HTTP1.1-Timeout, http statt https), Wayback (`web/2023id_` 404), wsrv.nl/images.weserv.nl Timeout, `r.jina.ai` auf Bild-URLs liefert nur auto-generierte Alt-Beschreibungen (kein Binärbild), z. B. für `jMZJbm.png`: „Two separate pictures of both aspects of led motherboard“ (automatisch, unzuverlässig). Keine Bilddatei erfunden oder Platzhalter als Foto ausgegeben.

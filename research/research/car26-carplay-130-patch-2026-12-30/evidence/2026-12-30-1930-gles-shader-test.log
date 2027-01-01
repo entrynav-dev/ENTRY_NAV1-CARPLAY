@@ -1,0 +1,26 @@
+BEFORE_UPTIME=188.83
+HMI=active
+[shader] GL_VERSION=OpenGL ES 2.0 NVIDIA 15.13.04-3527320
+[shader] GL_SHADING_LANGUAGE_VERSION=OpenGL ES GLSL 1.00
+[shader] vert compile ok=1 loglen=19
+[shader] vert log: 7 lines, 0 errors.
+
+[shader] frag_yuv compile ok=1 loglen=20
+[shader] frag_yuv log: 14 lines, 0 errors.
+
+[shader] program frag_yuv link ok=1 loglen=0
+[shader] aPos=0 aUV=1 uY=2 uU=0 uV=1 uUV=-1 err=0x0
+[shader] vert compile ok=1 loglen=19
+[shader] vert log: 7 lines, 0 errors.
+
+[shader] frag_yuv_uv compile ok=1 loglen=20
+[shader] frag_yuv_uv log: 12 lines, 0 errors.
+
+[shader] program frag_yuv_uv link ok=1 loglen=0
+[shader] aPos=0 aUV=1 uY=1 uU=-1 uV=-1 uUV=0 err=0x0
+done
+SHADER_RC=0
+AFTER_UPTIME=189.08
+HMI=active
+CECONN=active
+CLEANED

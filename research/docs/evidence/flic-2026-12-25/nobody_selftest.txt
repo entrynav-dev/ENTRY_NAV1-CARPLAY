@@ -1,0 +1,9 @@
+patched /tmp/flx-nobody-ev/work/gst-launch-hf (e_flags 0x05000002 -> 0x05000400)
+warmed plugin registry /tmp/flx-nobody-ev/work/registry.bin
+== crash (expect SIGSEGV at 0x7eeffb10)
+PASS crash
+== got (expect SIGSEGV at 0x41414140)
+PASS got
+== rce (expect marker output; uid depends on the bench user)
+PASS rce: uid=65534(nobody) gid=65534(nogroup) groups=65534(nogroup) FLIC_RCE_OK 
+== summary: 3 passed, 0 failed

@@ -1,0 +1,177 @@
+java version "25.0.2" 2026-01-20 LTS
+Java(TM) SE Runtime Environment (build 25.0.2+10-LTS-69)
+Java HotSpot(TM) 64-Bit Server VM (build 25.0.2+10-LTS-69, mixed mode)
+INFO  Using log config file: jar:file:$HOME/Documents/reverse%20engineering/ghidra_12.0.3_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/preferences (Preferences)  
+INFO  Loading previous preferences: $HOME/.ghidra/.ghidra_11.0.3_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (840 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1606 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 58 extension points (19 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:$HOME/Documents/reverse%20engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/Extensions/MachineLearning/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/Jython/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/Extensions/Lisa/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/Extensions/SleighDevTools/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    $HOME/Library/ghidra/ghidra_12.0.3_PUBLIC/Extensions/GhidrAssist/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /tmp/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    $HOME/Documents/reverse engineering/ghidra_12.0.3_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /tmp/ghidra_car26/car26 (HeadlessAnalyzer)  
+INFO  Opening project: /tmp/ghidra_car26/car26 (HeadlessProject)  
+INFO  REPORT: Processing project file: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  DWARF external debug information found: ExternalDebugInfo [filename=libauxin-player.so.0.0.1.debug, crc=7e81d210, hash=c9c884c27d2b251c7be438655cefdf5d73e1c802] (ExternalDebugFileSectionProvider)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/$USER-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  Resolving External Symbols of [/libauxin-player.so.0.0.1] - 280 unresolved symbols, no external libraries configured - skipping (ExternalSymbolResolverAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer            2.530 secs
+    ARM Symbol                                 0.013 secs
+    ASCII Strings                              0.226 secs
+    Apply Data Archives                        0.275 secs
+    Call Convention ID                         0.439 secs
+    Call-Fixup Installer                       0.009 secs
+    Create Address Tables                      0.093 secs
+    Create Function                            0.000 secs
+    DWARF                                      0.005 secs
+    Data Reference                             0.224 secs
+    Decompiler Switch Analysis                 0.340 secs
+    Demangler GNU                              0.036 secs
+    Disassemble Entry Points                   0.107 secs
+    Embedded Media                             0.012 secs
+    External Entry References                  0.006 secs
+    External Symbol Resolver                   0.004 secs
+    Function ID                                0.019 secs
+    Function Start Pre Search                  0.010 secs
+    Function Start Search                      0.356 secs
+    Function Start Search After Code           0.151 secs
+    Function Start Search After Data           0.119 secs
+    Non-Returning Functions - Discovered       0.305 secs
+    Non-Returning Functions - Known            0.013 secs
+    Reference                                  0.269 secs
+    Shared Return Calls                        0.053 secs
+    Stack                                      0.354 secs
+    Subroutine References                      0.177 secs
+-----------------------------------------------------
+     Total Time   6 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: Car26Refs.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /tmp/ghidra_scripts/Car26Refs.java (HeadlessAnalyzer)  
+INFO  Car26Refs.java> IMAGEBASE 00010000 (GhidraScript)  
+INFO  Car26Refs.java> LANGUAGE ARM:LE:32:v8 (GhidraScript)  
+INFO  Car26Refs.java> BLOCK segment_1.1 start=00010000 end=000100f3 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .note.gnu.build-id start=000100f4 end=00010117 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .hash start=00010118 end=00012a17 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .dynsym start=00012a18 end=00018d87 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .dynstr start=00018d88 end=0002c80b init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .gnu.version start=0002c80c end=0002d479 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .gnu.version_r start=0002d47c end=0002d53b init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .rel.dyn start=0002d53c end=0002fc5b init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .rel.plt start=0002fc5c end=00031013 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .init start=00031014 end=0003101f init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .plt start=00031020 end=00032dc7 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .text start=00032dc8 end=000911e3 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .fini start=000911e4 end=000911eb init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .rodata start=000911ec end=0009c593 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .ARM.extab start=0009c594 end=000a07a3 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .ARM.exidx start=000a07a4 end=000a1b1b init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .init_array start=000a9b1c end=000a9b3f init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .fini_array start=000a9b40 end=000a9b43 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .jcr start=000a9b44 end=000a9b47 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .data.rel.ro start=000a9b48 end=000aac7f init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .dynamic start=000aac80 end=000aadf7 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .got start=000aadf8 end=000abae3 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .data start=000abae4 end=000abbcb init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .bss start=000abbcc end=000abdcf init=false (GhidraScript)  
+INFO  Car26Refs.java> BLOCK EXTERNAL start=000ac000 end=000ac5a7 init=false (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .ARM.attributes start=.ARM.attributes::00000000 end=.ARM.attributes::0000003e init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .comment start=.comment::00000000 end=.comment::00000067 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .gnu_debuglink start=.gnu_debuglink::00000000 end=.gnu_debuglink::00000023 init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK .shstrtab start=.shstrtab::00000000 end=.shstrtab::000000fc init=true (GhidraScript)  
+INFO  Car26Refs.java> BLOCK _elfSectionHeaders start=_elfSectionHeaders::00000000 end=_elfSectionHeaders::0000045f init=true (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00031ef8 CMassStorageBackend::onPadAdded (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00031f28 RaiiHandle<_GstPad,void,&gst_object_unref>::~RaiiHandle (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00032cc0 CDataCDBackend::onNewPad (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00032d74 CMassStorageBackend::isVideoSinkInPipeline (GhidraScript)  
+INFO  Car26Refs.java> FUNC 000333a8 CMultimediaPlayer::hasVideo (GhidraScript)  
+INFO  Car26Refs.java> FUNC 000334f8 CMultimediaPlayer::getVideoHeight (GhidraScript)  
+INFO  Car26Refs.java> FUNC 0003369c CMultimediaPlayer::getVideoWidth (GhidraScript)  
+INFO  Car26Refs.java> FUNC 000364b8 disableVideoCodecs (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00040d14 CAbstractBackend::videoWidth (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00040d1c CAbstractBackend::videoHeight (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00040d24 CAbstractBackend::hasVideo (GhidraScript)  
+INFO  Car26Refs.java> FUNC 0006eb30 CMassStorageBackend::videoWidth (GhidraScript)  
+INFO  Car26Refs.java> FUNC 0006eb38 CMassStorageBackend::videoHeight (GhidraScript)  
+INFO  Car26Refs.java> FUNC 0006eb40 CMassStorageBackend::hasVideo (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00070ef4 CMassStorageBackend::isVideoSinkInPipeline (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00070f28 CMassStorageBackend::updateOverlay (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00071618 CMassStorageBackend::onPadAdded (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00076378 RaiiHandle<_GstPad,void,&gst_object_unref>::~RaiiHandle (GhidraScript)  
+INFO  Car26Refs.java> FUNC 00077d20 gstGetVideoSize (GhidraScript)  
+INFO  Car26Refs.java> FUNC 0008713c CDataCDBackend::onNewPad (GhidraScript)  
+INFO  Car26Refs.java> FUNC 0008c340 CDataCDBackend::cb_onNewPad (GhidraScript)  
+INFO  Car26Refs.java> FUNC 0008f50c CDataCDBackend::cb_onRejectVideo (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=88cf4 addr=00098cf4 count=1 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 00070f10 type=PARAM func=CMassStorageBackend::isVideoSinkInPipeline@00070ef4 (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=88ae0 addr=00098ae0 count=3 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 0006fe8c type=DATA func=CMassStorageBackend::createPipeline@0006fa54 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 0006febc type=DATA func=CMassStorageBackend::createPipeline@0006fa54 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 0006ffb4 type=DATA func=CMassStorageBackend::createPipeline@0006fa54 (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=88d00 addr=00098d00 count=3 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 0007104c type=DATA func=CMassStorageBackend::updateOverlay@00070f28 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 0007107c type=DATA func=CMassStorageBackend::updateOverlay@00070f28 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 000710fc type=DATA func=CMassStorageBackend::updateOverlay@00070f28 (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=88aa4 addr=00098aa4 count=1 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 0006fcdc type=PARAM func=CMassStorageBackend::createPipeline@0006fa54 (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=88ab0 addr=00098ab0 count=3 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 0006ff08 type=DATA func=CMassStorageBackend::createPipeline@0006fa54 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 0006ff38 type=DATA func=CMassStorageBackend::createPipeline@0006fa54 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 0006fff4 type=DATA func=CMassStorageBackend::createPipeline@0006fa54 (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=88d14 addr=00098d14 count=1 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 00070fa0 type=DATA func=CMassStorageBackend::updateOverlay@00070f28 (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=88ec4 addr=00098ec4 count=1 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 000717c4 type=PARAM func=CMassStorageBackend::onPadAdded@00071618 (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=88e60 addr=00098e60 count=1 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 00071724 type=PARAM func=CMassStorageBackend::onPadAdded@00071618 (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=88ed0 addr=00098ed0 count=2 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 00071810 type=DATA func=CMassStorageBackend::onPadAdded@00071618 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 000719d4 type=DATA func=CMassStorageBackend::onPadAdded@00071618 (GhidraScript)  
+INFO  Car26Refs.java> REFS to raw=882f4 addr=000982f4 count=1 (GhidraScript)  
+INFO  Car26Refs.java>   FROM 00071bf0 type=PARAM func=FUN_00071b8c@00071b8c (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  
+INFO  REPORT: Save succeeded for processed file: /libauxin-player.so.0.0.1 (HeadlessAnalyzer)  

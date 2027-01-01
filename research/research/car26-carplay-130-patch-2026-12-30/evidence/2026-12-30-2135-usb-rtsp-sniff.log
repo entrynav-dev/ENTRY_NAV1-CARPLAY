@@ -1,0 +1,114 @@
+BEFORE_UPTIME=2596.70
+HMI=active
+===DAEMON_LOG===
+[entrynav_carplayd] mfi: hardware ACP open on /dev/i2c-0 (proto=2.0)
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvMMLiteOpen : Block : BlockType = 261 
+++++++ NvAvpOpen +++++++
+++++++++++++ TVMRFrameDelivery +++++++++++++++
+NvMMLiteBlockCreate : Block : BlockType = 261 
+[entrynav_carplayd] video: backend=1 ready (800x480)
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:7000
+[entrynav_carplayd] rhmi: listening on /tmp/carplay130-patched/rhmi-usb2.sock
+DbusIpcmodule: using system bus
+ENTRYNAV_CARPLAYD_READY port=7000
+[entrynav_carplayd] ready mode=usb port=7000 fps=30 kombi_target=REAL_HW
+[entrynav_carplayd] usb: NCM ready on usb0 (ifindex=6)
+[entrynav_carplayd] airplay: airplay: rebound to 2001:db8::1
+[entrynav_carplayd] mdns: mdns: started on ifindex 6 port 5353
+[entrynav_carplayd] usbmux: usb_mux: version 2
+[entrynav_carplayd] lockdown: carkit: service port 49213 (TLS)
+[entrynav_carplayd] lockdown: carkit: connected
+[entrynav_carplayd] iap2: iap2: starting wired link
+[entrynav_carplayd] iap2: iap2: link up
+[entrynav_carplayd] iap2: iap2: sent MFi certificate (908 bytes)
+[entrynav_carplayd] iap2: iap2: sent MFi signature (128 bytes, proto 2)
+[entrynav_carplayd] iap2: iap2: authentication succeeded
+[entrynav_carplayd] iap2: iap2: CarPlayStartSession #1 [2001:db8::c79b]:7000
+[entrynav_carplayd] usb: device session ended, retrying
+NvMMDecTVMRDestroyParser Begin 
+--------- Closing TVMR Frame Delivery Thread -------------
+------- NvAvpClose -------
+NvMMDecTVMRDestroyParser Done 
+NvMMLiteTVMRDecPrivateClose Done 
+===SNIFF_LOG===
+[sniff] listening on usb0 for 22 s
+[sniff] 2602.851 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D..=.w......R..C.{Jz.A..s#..A>..F..d.`(.J#l!..|..<53.A.N.f1..F.M.%{......$..S.5D.;..E.
+[sniff] 2602.854 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2602.854 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ..d.Z.j..w.......$.hj.j......o.u..7lOC}.m$..Z.....j.Z.=..Q.?2.l.}...`.....t-W..B...k(.._.Y..@..(u.....@j.b....%.....~...mGv.uLd..b.D........YS...M'.}<r..........;..7..s..
+[sniff] 2602.891 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2604.895 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D.h...s..1..s..f-...]...}.....FJ..}G5wJ...._...t....d%....j...;.Q{G......4.........f..
+[sniff] 2604.901 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2604.901 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ..,......Rg.......V...ns...N........]...l..4..}.}.xM....-.et...T.wIi'Zf......c..v4.uQ..A.5.Y..j.v..."J..O...+o.xy..p......uu..I....5(.EWe.uz$.....P...e.`.t."n....$._..{BL
+[sniff] 2604.921 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2606.891 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D.&.}...jY.k.alkp...?..9...~L.q...j...;..........TJ.h.KdPT <.........Es.HU.....\.$=.).
+[sniff] 2606.892 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2606.892 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ..=.a...H_.&.H..g..Q..:.9...74..U.....m....9.o....N......y.P.oBk..Rx.,......I5C.....".!Mw+1..\Gbs...2.M...s..F.1;..'..........9D..C......|h/-...h.....%.;DV..!.=J....b....
+[sniff] 2606.911 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2608.892 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D._.b5....U.y......z.....E.*.j5.aJ[...!....l.k..'.\.u..5_?I....L....V.i.8.R.\......u`.
+[sniff] 2608.894 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2608.895 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ......x....Me...oF....a......`.<.5...F.`>.u4...P.........'a.|)....... ............./.......N.........TG.....Et+..K..Z..E.sl..&..............5....w<....X.XA%&.3.aT..I ..n|
+[sniff] 2608.920 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2610.920 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D.......QLi1..e..........2..@F..?k.#.w_...[.C....o4{..aW..J...m..]W..p.0...;.y.x<h....
+[sniff] 2610.923 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2610.923 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: .....n.Ux"....9.....?C...xE....wB....r.,Z.p....<..Y'.1..s5....g[.'..cY...........LWN.|......'.....K...DkC...Xbg....v...N.Y..k...Dt...[3.Tl...B......6Y3V.m.]...u...*p=...P
+[sniff] 2610.951 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2612.992 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D.B...^YYX.1. p>...U/....pj.+......)D../~w...!...y..P........g...cK.....i..I..u..^}...
+[sniff] 2612.993 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2612.994 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ..TR.f..$D?|......4.$.f..SY....}Z...A...M.b2a..5.mJH......=".J..(..o...v..5E...?DOg...S....v#..........Ru.............w.#:.o.$.}m.g..F.3y .zu.T9}.. {..V2....L..('(..v\.Z.
+[sniff] 2613.020 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2614.988 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D.`.U.........;...QnN..=..^....I.@$._]9 ..d,.Z...`...:N..'......m............Z...*5]..
+[sniff] 2614.990 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2614.990 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ....r_g4...=...x.T{..."\..$.......S.....G;H...V..h*..#i..DJ.f.qc....E.+.4.........j..ww...I.....k...*.r.|.o:I.h..AK.We...~.ZXJ..l.1W..QL......F5..hH...s..w.|u.8.U...H|.c.
+[sniff] 2615.020 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2616.982 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D.....6.._7..H......I^H.....5.].K,.P.&.P=..f...x......3....V-...J>..5!y..c.<.._c...\.Z
+[sniff] 2616.984 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2616.984 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ...L..............`bHG..6J..EF.-/~.A..2...!*.m.....kc....5.f.,....>.w%yW..B....k.4.!B-..*....,b+..5..._.z............F......Kv........+...9..ca%.ZYV....(a.k......./.t1eU.
+[sniff] 2617.010 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2618.985 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D.mRk.D..{........?..'s.e=.l%9,.P......`NJ.>g,C..x.i.i.J..nD..zhE.G.tY.O....Q.H.}.....
+[sniff] 2618.987 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2618.987 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ....,.m..G...sa....H}. {......;/.0.I..d...LYrK9._..q..6:..../......{.$Y(c.......b....k.....B.....M...S|.....3.......H.....1.VR....$...)...@b..J....N.e...M..)...8...C^...c
+[sniff] 2618.991 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2621.085 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D....t.....c..x.:v#/...bp.$5.y.pM[)..T&..^...}nmn.:...~.I....M.Z..4..y.......g......m.
+[sniff] 2621.087 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2621.087 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ...Tg.J.......l....".e.....u_...L.M.3B4.[N....?.A...N....p.``...&../....'....q.wx..[.('..P...._$....vc...X...K..M.)..Ix^B.....}M....p!....w\..Q..4..o6.C.$........T'....o.
+[sniff] 2621.110 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+[sniff] 2623.085 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=118 plen=86
+[sniff]   payload: D.X.^-n.3..8...C......km.>.}.$$....T.......<b@3...;.tfw..x...z..d..#V..v....!....J.;Z.
+[sniff] 2623.087 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=32 plen=0
+[sniff] 2623.087 v6 2001:db8::7000 -> fe80::c6b:e057:9015:a399:49215 flags=.A.. len=202 plen=170
+[sniff]   payload: ..}b9.....@.um...F".!<.....P.....>......R..{f.9.k.lC&...1......<......R%..~...51..).9..r.(.N\.Y!o...".v..8.+S.T...4....1}...NK..j..t!..m.q....c.[....k..8:n...;D.....a...v
+[sniff] 2623.110 v6 fe80::c6b:e057:9015:a399:49215 -> 2001:db8::7000 flags=.A.. len=32 plen=0
+===FIREWALL_AFTER===
+Chain INPUT (policy DROP 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 synflood-hsfz  tcp      eth0   *       ::/0                 ::/0                tcp flags:0x17/0x02 
+Chain OUTPUT (policy DROP 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    0     0 ACCEPT     all      *      *       ::/0                 ::/0                state RELATED,ESTABLISHED 
+AFTER_UPTIME=2632.85
+HMI=active
+CECONN=active

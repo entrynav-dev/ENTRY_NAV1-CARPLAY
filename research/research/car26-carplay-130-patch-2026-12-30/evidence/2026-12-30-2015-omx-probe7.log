@@ -1,0 +1,27 @@
+BEFORE_UPTIME=542.91
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[p7] Init -> 0x0
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[p7] GetHandle -> 0x0 h=0x31158
+[p7] GetState(after get) -> 0x0 state=0x1
+[p7] GetParameter(port=0) -> 0x0 dir=0 actual=10 min=10 size=1566720 enabled=1 populated=0 domain=0
+[p7] GetParameter(port=1) -> 0x0 dir=1 actual=4 min=4 size=38016 enabled=1 populated=0 domain=0
+[p7] SetCallbacks -> 0x0
+[p7] SendCommand(StateSet=0,Idle=2) -> 0x0
+[p7] GetState(after idle cmd before alloc) -> 0x0 state=0x1
+[p7] AllocateBuffer(port0,size=1566720) -> 0x0 hdr=0x33d58
+[p7] AllocateBuffer(port1,size=38016) -> 0x0 hdr=0x36bd0
+[p7] GetState(after alloc) -> 0x0 state=0x1
+[p7] SendCommand(StateSet=0,Executing=3) -> 0x0
+[p7] GetState(after executing) -> 0x0 state=0x1
+[p7] FreeBuffer(port0) -> 0x80001005
+[p7] FreeBuffer(port1) -> 0x80001005
+[p7] SendCommand(StateSet=0,Loaded=1) -> 0x0
+[p7] GetState(after loaded cmd) -> 0x0 state=0x1
+[p7] FreeHandle -> 0x80001010
+[p7] Deinit -> 0x80001005
+RC=0
+AFTER_UPTIME=543.88
+HMI=active
+CECONN=active

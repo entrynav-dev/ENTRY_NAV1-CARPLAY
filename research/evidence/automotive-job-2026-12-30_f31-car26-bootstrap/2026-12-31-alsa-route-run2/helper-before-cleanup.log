@@ -1,0 +1,6 @@
+h264sb: 800x480 threads=2 active_thread_type=1
+h264sb: 800x480 threads=2 active_thread_type=1
+[h264 @ 0x2aab0810] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one
+h264sb: 800x480 threads=2 active_thread_type=1
+h264sb: 800x480 threads=2 active_thread_type=1
+[h264 @ 0x2aad0810] number of reference frames (2+3) exceeds max (4; probably corrupt input), discarding one

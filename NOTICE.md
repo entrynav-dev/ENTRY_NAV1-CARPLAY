@@ -128,6 +128,19 @@ are published under GPL-3.0-only. The script contains no bundle binaries and
 does not redistribute the third-party native CarPlay bundle; it expects the
 operator to supply it.
 
+## Curated knowledge archive (research/)
+
+`research/` contains a curated, sanitized snapshot of the project's working
+knowledge repository (state 2026-12-31, imported 2027-01-01). It includes
+historical docs, reports, research sources, selected offline evidence and
+third-party notes or quotations. It is not part of the build. The archive
+contains no firmware, binaries, private keys, credentials or real-session
+identifiers; the replacement rules and scan results are in
+`research/SANITIZATION.md`, and the coverage table is in
+`research/EXCLUSIONS.md`. Third-party source trees are not vendored under
+`research/references/`; only notes, README-derived text and text captures are
+kept, with upstream URLs and commit notes in `research/references/README.md`.
+
 ## Not included (explicitly)
 
 - Firmware images, extracted root filesystems, stock or patched BMW
@@ -136,8 +149,11 @@ operator to supply it.
   MFi libraries or certificates.
 - MFi certificates/private keys, pairing records, tokens, API keys,
   passwords, password hashes, root credentials, VINs, phone identifiers,
-  UDIDs, serial numbers, personal names/emails and raw session logs.
-- Third-party material with unclear or noncommercial licensing.
+  UDIDs, serial numbers, private personal contact details, home directory
+  paths, raw session logs and binary captures.
+- Third-party source code with unclear or noncommercial licensing; attribution
+  notes and public reference texts under `research/references/` are kept as
+  text only.
 
 ## Trademarks
 

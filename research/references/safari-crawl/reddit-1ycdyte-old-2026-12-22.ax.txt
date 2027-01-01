@@ -1,0 +1,918 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware : CarHacking" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=53243"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware : CarHacking" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new"
+        - [3] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [4] AXLink expanded=false "jump to content" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#content"
+            - [5] AXStaticText expanded=false = "jump to content"
+          - [6] AXButton expanded=false "GET NEW REDDIT"
+          - [7] AXGroup expanded=false
+            - [8] AXStaticText expanded=false = "MY SUBREDDITS"
+            - [9] AXStaticText expanded=false = "▼"
+          - [10] AXGroup expanded=false
+            - [11] AXGroup subrole=AXApplicationGroup expanded=false
+              - [12] AXGroup expanded=false
+                - [13] AXLink expanded=false "HOME" url="https://old.reddit.com/"
+                  - [14] AXStaticText expanded=false = "HOME"
+              - [15] AXGroup expanded=false
+                - [16] AXStaticText expanded=false = "-"
+                - [17] AXLink expanded=false "POPULAR" url="https://old.reddit.com/r/popular/"
+                  - [18] AXStaticText expanded=false = "POPULAR"
+              - [19] AXGroup expanded=false
+                - [20] AXStaticText expanded=false = "-"
+                - [21] AXLink expanded=false "ALL" url="https://old.reddit.com/r/all/"
+                  - [22] AXStaticText expanded=false = "ALL"
+              - [23] AXGroup expanded=false
+                - [24] AXStaticText expanded=false = "-"
+                - [25] AXLink expanded=false "USERS" url="https://old.reddit.com/users/"
+                  - [26] AXStaticText expanded=false = "USERS"
+            - [27] AXStaticText expanded=false = " | "
+            - [28] AXGroup subrole=AXApplicationGroup expanded=false
+              - [29] AXGroup expanded=false
+                - [30] AXLink expanded=false "PIRACY" url="https://old.reddit.com/r/Piracy/"
+                  - [31] AXStaticText expanded=false = "PIRACY"
+              - [32] AXGroup expanded=false
+                - [33] AXStaticText expanded=false = "-"
+                - [34] AXLink expanded=false "WALLSTREETBETS" url="https://old.reddit.com/r/wallstreetbets/"
+                  - [35] AXStaticText expanded=false = "WALLSTREETBETS"
+              - [36] AXGroup expanded=false
+                - [37] AXStaticText expanded=false = "-"
+                - [38] AXLink expanded=false "BUILDAPC" url="https://old.reddit.com/r/buildapc/"
+                  - [39] AXStaticText expanded=false = "BUILDAPC"
+              - [40] AXGroup expanded=false
+                - [41] AXStaticText expanded=false = "-"
+                - [42] AXLink expanded=false "PIRATEDGAMES" url="https://old.reddit.com/r/PiratedGames/"
+                  - [43] AXStaticText expanded=false = "PIRATEDGAMES"
+              - [44] AXGroup expanded=false
+                - [45] AXStaticText expanded=false = "-"
+                - [46] AXLink expanded=false "STEAMDECK" url="https://old.reddit.com/r/SteamDeck/"
+                  - [47] AXStaticText expanded=false = "STEAMDECK"
+              - [48] AXGroup expanded=false
+                - [49] AXStaticText expanded=false = "-"
+                - [50] AXLink expanded=false "SELFHOSTED" url="https://old.reddit.com/r/selfhosted/"
+                  - [51] AXStaticText expanded=false = "SELFHOSTED"
+              - [52] AXGroup expanded=false
+                - [53] AXStaticText expanded=false = "-"
+                - [54] AXLink expanded=false "FASHIONREPS" url="https://old.reddit.com/r/FashionReps/"
+                  - [55] AXStaticText expanded=false = "FASHIONREPS"
+              - [56] AXGroup expanded=false
+                - [57] AXStaticText expanded=false = "-"
+                - [58] AXLink expanded=false "STOCKS" url="https://old.reddit.com/r/stocks/"
+                  - [59] AXStaticText expanded=false = "STOCKS"
+              - [60] AXGroup expanded=false
+                - [61] AXStaticText expanded=false = "-"
+                - [62] AXLink expanded=false "LOCALLLAMA" url="https://old.reddit.com/r/LocalLLaMA/"
+                  - [63] AXStaticText expanded=false = "LOCALLLAMA"
+              - [64] AXGroup expanded=false
+                - [65] AXStaticText expanded=false = "-"
+                - [66] AXLink expanded=false "BAMBULAB" url="https://old.reddit.com/r/BambuLab/"
+                  - [67] AXStaticText expanded=false = "BAMBULAB"
+              - [68] AXGroup expanded=false
+                - [69] AXStaticText expanded=false = "-"
+                - [70] AXLink expanded=false "REPTIME" url="https://old.reddit.com/r/RepTime/"
+                  - [71] AXStaticText expanded=false = "REPTIME"
+              - [72] AXGroup expanded=false
+                - [73] AXStaticText expanded=false = "-"
+                - [74] AXLink expanded=false "ANNOUNCEMENTS" url="https://old.reddit.com/r/announcements/"
+                  - [75] AXStaticText expanded=false = "ANNOUNCEMENTS"
+              - [76] AXGroup expanded=false
+                - [77] AXStaticText expanded=false = "-"
+                - [78] AXLink expanded=false "QUALITYREPS" url="https://old.reddit.com/r/QualityReps/"
+                  - [79] AXStaticText expanded=false = "QUALITYREPS"
+              - [80] AXGroup expanded=false
+                - [81] AXStaticText expanded=false = "-"
+                - [82] AXLink expanded=false "STREMIOADDONS" url="https://old.reddit.com/r/StremioAddons/"
+                  - [83] AXStaticText expanded=false = "STREMIOADDONS"
+              - [84] AXGroup expanded=false
+                - [85] AXStaticText expanded=false = "-"
+                - [86] AXLink expanded=false "DESIGNERREPS" url="https://old.reddit.com/r/DesignerReps/"
+                  - [87] AXStaticText expanded=false = "DESIGNERREPS"
+              - [88] AXGroup expanded=false
+                - [89] AXStaticText expanded=false = "-"
+                - [90] AXLink expanded=false "FRAGRANCECLONES" url="https://old.reddit.com/r/fragranceclones/"
+                  - [91] AXStaticText expanded=false = "FRAGRANCECLONES"
+              - [92] AXGroup expanded=false
+                - [93] AXStaticText expanded=false = "-"
+                - [94] AXLink expanded=false "STREMIO" url="https://old.reddit.com/r/Stremio/"
+                  - [95] AXStaticText expanded=false = "STREMIO"
+              - [96] AXGroup expanded=false
+                - [97] AXStaticText expanded=false = "-"
+                - [98] AXLink expanded=false "FPV" url="https://old.reddit.com/r/fpv/"
+                  - [99] AXStaticText expanded=false = "FPV"
+              - [100] AXGroup expanded=false
+                - [101] AXStaticText expanded=false = "-"
+                - [102] AXLink expanded=false "SIDELOADED" url="https://old.reddit.com/r/sideloaded/"
+                  - [103] AXStaticText expanded=false = "SIDELOADED"
+              - [104] AXGroup expanded=false
+                - [105] AXStaticText expanded=false = "-"
+                - [106] AXLink expanded=false "LEPIN" url="https://old.reddit.com/r/lepin/"
+                  - [107] AXStaticText expanded=false = "LEPIN"
+              - [108] AXGroup expanded=false
+                - [109] AXStaticText expanded=false = "-"
+                - [110] AXLink expanded=false "STEAMDECKPIRATES" url="https://old.reddit.com/r/SteamDeckPirates/"
+                  - [111] AXStaticText expanded=false = "STEAMDECKPIRATES"
+              - [112] AXGroup expanded=false
+                - [113] AXStaticText expanded=false = "-"
+                - [114] AXLink expanded=false "CHINATIME" url="https://old.reddit.com/r/ChinaTime/"
+                  - [115] AXStaticText expanded=false = "CHINATIME"
+              - [116] AXGroup expanded=false
+                - [117] AXStaticText expanded=false = "-"
+                - [118] AXLink expanded=false "COUTUREREPS" url="https://old.reddit.com/r/CoutureReps/"
+                  - [119] AXStaticText expanded=false = "COUTUREREPS"
+              - [120] AXGroup expanded=false
+                - [121] AXStaticText expanded=false = "-"
+                - [122] AXLink expanded=false "MESHTASTIC" url="https://old.reddit.com/r/meshtastic/"
+                  - [123] AXStaticText expanded=false = "MESHTASTIC"
+              - [124] AXGroup expanded=false
+                - [125] AXStaticText expanded=false = "-"
+                - [126] AXLink expanded=false "SEIKOMODS" url="https://old.reddit.com/r/SeikoMods/"
+                  - [127] AXStaticText expanded=false = "SEIKOMODS"
+              - [128] AXGroup expanded=false
+                - [129] AXStaticText expanded=false = "-"
+                - [130] AXLink expanded=false "AIRREPS" url="https://old.reddit.com/r/AirReps/"
+                  - [131] AXStaticText expanded=false = "AIRREPS"
+              - [132] AXGroup expanded=false
+                - [133] AXStaticText expanded=false = "-"
+                - [134] AXLink expanded=false "DECORREPS" url="https://old.reddit.com/r/DecorReps/"
+                  - [135] AXStaticText expanded=false = "DECORREPS"
+              - [136] AXGroup expanded=false
+                - [137] AXStaticText expanded=false = "-"
+                - [138] AXLink expanded=false "CARHACKING" url="https://old.reddit.com/r/CarHacking/"
+                  - [139] AXStaticText expanded=false = "CARHACKING"
+              - [140] AXGroup expanded=false
+                - [141] AXStaticText expanded=false = "-"
+                - [142] AXLink expanded=false "HARDWAREHACKING" url="https://old.reddit.com/r/hardwarehacking/"
+                  - [143] AXStaticText expanded=false = "HARDWAREHACKING"
+              - [144] AXGroup expanded=false
+                - [145] AXStaticText expanded=false = "-"
+                - [146] AXLink expanded=false "RLREPS" url="https://old.reddit.com/r/RLREPS/"
+                  - [147] AXStaticText expanded=false = "RLREPS"
+              - [148] AXGroup expanded=false
+                - [149] AXStaticText expanded=false = "-"
+                - [150] AXLink expanded=false "U/ARCHAEDIN" url="https://old.reddit.com/user/Archaedin/"
+                  - [151] AXStaticText expanded=false = "U/ARCHAEDIN"
+              - [152] AXGroup expanded=false
+                - [153] AXStaticText expanded=false = "-"
+                - [154] AXLink expanded=false "DEEPSEEK" url="https://old.reddit.com/r/DeepSeek/"
+                  - [155] AXStaticText expanded=false = "DEEPSEEK"
+              - [156] AXGroup expanded=false
+                - [157] AXStaticText expanded=false = "-"
+                - [158] AXLink expanded=false "U/MRBLAHHH" url="https://old.reddit.com/user/mrblahhh/"
+                  - [159] AXStaticText expanded=false = "U/MRBLAHHH"
+              - [160] AXGroup expanded=false
+                - [161] AXStaticText expanded=false = "-"
+                - [162] AXLink expanded=false "KENNZEICHENSAMMLER" url="https://old.reddit.com/r/Kennzeichensammler/"
+                  - [163] AXStaticText expanded=false = "KENNZEICHENSAMMLER"
+              - [164] AXGroup expanded=false
+                - [165] AXStaticText expanded=false = "-"
+                - [166] AXLink expanded=false "ARCHAEDINSWATCHBOX" url="https://old.reddit.com/r/ArchaedinsWatchBox/"
+                  - [167] AXStaticText expanded=false = "ARCHAEDINSWATCHBOX"
+              - [168] AXGroup expanded=false
+                - [169] AXStaticText expanded=false = "-"
+                - [170] AXLink expanded=false "U/JOOSTBOEM" url="https://old.reddit.com/user/joostboem/"
+                  - [171] AXStaticText expanded=false = "U/JOOSTBOEM"
+              - [172] AXGroup expanded=false
+                - [173] AXStaticText expanded=false = "-"
+                - [174] AXLink expanded=false "DEEPSEEKHARNESS" url="https://old.reddit.com/r/DeepSeekHarness/"
+                  - [175] AXStaticText expanded=false = "DEEPSEEKHARNESS"
+              - [176] AXGroup expanded=false
+                - [177] AXStaticText expanded=false = "-"
+                - [178] AXLink expanded=false "U/ITS-TONYY" url="https://old.reddit.com/user/its-tonyy/"
+                  - [179] AXStaticText expanded=false = "U/ITS-TONYY"
+              - [180] AXGroup expanded=false
+                - [181] AXStaticText expanded=false = "-"
+                - [182] AXLink expanded=false "U/MOREPLY11" url="https://old.reddit.com/user/moreply11/"
+                  - [183] AXStaticText expanded=false = "U/MOREPLY11"
+          - [184] AXLink expanded=false "EDIT »" url="https://old.reddit.com/subreddits/"
+            - [185] AXStaticText expanded=false = "EDIT »"
+          - [186] AXLink expanded=false "reddit.com" url="https://old.reddit.com/"
+            - [187] AXStaticText expanded=false = "reddit.com"
+          - [188] AXStaticText expanded=false = " "
+          - [189] AXLink expanded=false "CarHacking" url="https://old.reddit.com/r/CarHacking/"
+            - [190] AXStaticText expanded=false = "CarHacking"
+          - [191] AXGroup subrole=AXApplicationGroup expanded=false
+            - [192] AXGroup expanded=false
+              - [193] AXLink expanded=false "COMMENTS" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/"
+                - [194] AXStaticText expanded=false = "COMMENTS"
+            - [195] AXGroup expanded=false
+              - [196] AXLink expanded=false "OTHER DISCUSSIONS (1)" url="https://old.reddit.com/r/CarHacking/duplicates/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/"
+                - [197] AXStaticText expanded=false = "OTHER DISCUSSIONS (1)"
+          - [198] AXGroup expanded=false
+            - [199] AXLink expanded=false "MastodonParty9065" url="https://old.reddit.com/user/MastodonParty9065/"
+              - [200] AXStaticText expanded=false = "MastodonParty9065"
+            - [201] AXStaticText expanded=false = " ("
+            - [202] AXStaticText expanded=false = "97"
+            - [203] AXStaticText expanded=false = ")"
+            - [204] AXStaticText expanded=false = "|"
+            - [205] AXLink expanded=false "You have new messages! messages" help="new mail!" url="https://old.reddit.com/message/unread/"
+              - [206] AXStaticText expanded=false = "You have new messages!"
+              - [207] AXStaticText expanded=false = "messages"
+            - [208] AXLink expanded=false "210" url="https://old.reddit.com/message/unread/"
+              - [209] AXStaticText expanded=false = "210"
+            - [210] AXStaticText expanded=false = "|"
+            - [211] AXLink expanded=false "notifications" url="https://reddit.com/notifications"
+              - [212] AXStaticText expanded=false = "notifications"
+            - [213] AXStaticText expanded=false = "|"
+            - [214] AXLink expanded=false "chat messages" url="https://chat.reddit.com/"
+              - [215] AXStaticText expanded=false = "chat messages"
+            - [216] AXStaticText expanded=false = "|"
+            - [217] AXGroup subrole=AXApplicationGroup expanded=false
+              - [218] AXGroup expanded=false
+                - [219] AXLink expanded=false "preferences" url="https://old.reddit.com/prefs/"
+                  - [220] AXStaticText expanded=false = "preferences"
+            - [221] AXStaticText expanded=false = "|"
+            - [222] AXGroup subrole=AXLandmarkForm expanded=false
+              - [223] AXLink expanded=false "logout" url="javascript:void(0)"
+                - [224] AXStaticText expanded=false = "logout"
+        - [225] AXGroup subrole=AXLandmarkSearch expanded=false
+          - [226] AXTextField subrole=AXSearchField expanded=false valueWritable=true selectionWritable=true value="" placeholder="search" selection=[0,0]
+            - [227] AXGroup subrole=AXEmptyGroup expanded=false
+          - [228] AXButton subrole=AXSearchField expanded=false
+        - [229] AXGroup expanded=false
+          - [230] AXStaticText expanded=false = "This post was submitted on "
+          - [231] AXGroup subrole=AXTimeGroup expanded=false
+            - [232] AXStaticText expanded=false = "04 Dec 2026"
+        - [233] AXGroup expanded=false
+          - [234] AXStaticText expanded=false = "6"
+          - [235] AXStaticText expanded=false = "points"
+          - [236] AXStaticText expanded=false = " (88% upvoted)"
+        - [237] AXTextField expanded=false valueWritable=false selectionWritable=true = "https://redd.it/1ycdyte" selection=[0,0]
+          - [238] AXGroup subrole=AXEmptyGroup expanded=false
+        - [239] AXLink expanded=false "Submit LinkSubmit a new link" url="https://old.reddit.com/r/CarHacking/submit"
+          - [240] AXStaticText expanded=false = "Submit Link"
+          - [241] AXStaticText expanded=false = "Submit a new link"
+        - [242] AXStaticText expanded=false = "N/A"
+        - [243] AXStaticText expanded=false = "N/A"
+        - [244] AXLink expanded=false "Submit TextSubmit a new text post" url="https://old.reddit.com/r/CarHacking/submit?selftext=true"
+          - [245] AXStaticText expanded=false = "Submit Text"
+          - [246] AXStaticText expanded=false = "Submit a new text post"
+        - [247] AXStaticText expanded=false = "Subreddit Info"
+        - [248] AXHeading expanded=false "CarHacking" = "1"
+          - [249] AXLink expanded=false "CarHacking" url="https://old.reddit.com/r/CarHacking/"
+            - [250] AXStaticText expanded=false = "CarHacking"
+        - [251] AXLink expanded=false "Leave" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#"
+          - [252] AXStaticText expanded=false = "Leave"
+        - [253] AXGroup subrole=AXLandmarkForm expanded=false
+          - [254] AXCheckBox expanded=false valueWritable=false "Show my flair on this subreddit. It looks like:" = "1"
+          - [255] AXStaticText expanded=false = "Show my flair on this subreddit. It looks like:"
+            - [256] AXStaticText expanded=false = "Show my flair on this subreddit. It looks like:"
+        - [257] AXStaticText expanded=false = "("
+        - [258] AXLink expanded=false "edit" url="javascript://void(0)"
+          - [259] AXStaticText expanded=false = "edit"
+        - [260] AXStaticText expanded=false = ")"
+        - [261] AXGroup subrole=AXLandmarkForm expanded=false
+          - [262] AXGroup expanded=false
+            - [263] AXStaticText expanded=false = "Purpose:"
+            - [264] AXStaticText expanded=false = "   While the engine is the heart of the car, the ECU has become the ever-evolving, all-knowing brain. However, this brain is a closed, locked-down black box. This is a place for people interested in taking back control of the car they own or keeping others out. New age hot rodders, ECO modders, security researchers, the curious, the paranoid, and the tinkerer are all welcome. Discussion is not limited to the ECU, post any hacked DIY Aero, powertrain, suspension, or other car topics the community might like.  "
+          - [265] AXGroup expanded=false
+            - [266] AXStaticText expanded=false = "Goals:"
+            - [267] AXStaticText expanded=false = " The car hacking community is alive but fractured and decentralized, let\'s start by aggregating all of the many projects, and hackers. We would also like to encourage the use of Open source hardware and software. Our long term goal is to become the most technical car subreddit.  "
+          - [268] AXGroup expanded=false
+            - [269] AXStaticText expanded=false = "Mod note: Most of my time is taken up building hardware, if a better person for the community comes along I would be willing to hand over the sub. We could also use help with our documentation/Wiki.  "
+          - AXSplitter subrole=AXContentSeparator disabled expanded=false
+          - [270] AXGroup expanded=false
+            - [271] AXLink expanded=false "Getting started" url="http://www.reddit.com/r/CarHacking/wiki/gettingstarted"
+              - [272] AXStaticText expanded=false = "Getting started"
+          - [273] AXGroup expanded=false
+            - [274] AXLink expanded=false "Resources" url="http://www.reddit.com/r/CarHacking/wiki/resources"
+              - [275] AXStaticText expanded=false = "Resources"
+          - [276] AXGroup expanded=false
+            - [277] AXLink expanded=false "Related Sub Reddits" url="http://www.reddit.com/r/CarHacking/wiki/subreddits"
+              - [278] AXStaticText expanded=false = "Related Sub Reddits"
+          - [279] AXGroup expanded=false
+            - [280] AXLink expanded=false "Tools" url="http://www.reddit.com/r/CarHacking/wiki/tools"
+              - [281] AXStaticText expanded=false = "Tools"
+          - [282] AXGroup expanded=false
+            - [283] AXLink expanded=false "Technical Forums" url="http://www.reddit.com/r/CarHacking/wiki/technical"
+              - [284] AXStaticText expanded=false = "Technical Forums"
+          - [285] AXGroup expanded=false
+            - [286] AXLink expanded=false "Advocates" url="http://www.reddit.com/r/CarHacking/wiki/advocates"
+              - [287] AXStaticText expanded=false = "Advocates"
+          - [288] AXGroup expanded=false
+            - [289] AXLink expanded=false "Other social media" url="http://www.reddit.com/r/CarHacking/wiki/social"
+              - [290] AXStaticText expanded=false = "Other social media"
+          - AXSplitter subrole=AXContentSeparator disabled expanded=false
+          - [291] AXGroup expanded=false
+            - [292] AXStaticText expanded=false = "Flair Filters"
+          - [293] AXGroup expanded=false
+            - [294] AXLink expanded=false "CAN" url="https://www.reddit.com/r/CarHacking/search?q=flair%3A%27CAN%27&restrict_sr=on&sort=relevance&t=all&feature=legacy_search"
+              - [295] AXStaticText expanded=false = "CAN"
+            - [296] AXLink expanded=false "LIN" url="https://www.reddit.com/r/CarHacking/search?q=flair%3A%27LIN%27&restrict_sr=on&sort=relevance&t=all&feature=legacy_search"
+              - [297] AXStaticText expanded=false = "LIN"
+            - [298] AXLink expanded=false "SWCAN" url="https://www.reddit.com/r/CarHacking/search?q=flair%3A%27SWCAN%27&restrict_sr=on&sort=relevance&t=all&feature=legacy_search"
+              - [299] AXStaticText expanded=false = "SWCAN"
+            - [300] AXLink expanded=false "J1850 PWM" url="https://www.reddit.com/r/CarHacking/search?q=flair%3A%27J1850+PWM%27&restrict_sr=on&sort=relevance&t=all&feature=legacy_search"
+              - [301] AXStaticText expanded=false = "J1850 PWM"
+            - [302] AXLink expanded=false "J1850 VPW" url="https://www.reddit.com/r/CarHacking/search?q=flair%3A%27J1850+VPW%27&restrict_sr=on&sort=relevance&t=all&feature=legacy_search"
+              - [303] AXStaticText expanded=false = "J1850 VPW"
+            - [304] AXLink expanded=false "ISO 9141" url="https://www.reddit.com/r/CarHacking/search?q=flair%3A%27ISO+9141%27&restrict_sr=on&sort=relevance&t=all&feature=legacy_search"
+              - [305] AXStaticText expanded=false = "ISO 9141"
+            - [306] AXLink expanded=false "KWP 2000" url="https://www.reddit.com/r/CarHacking/search?q=flair%3A%27KWP+2000%27&restrict_sr=on&sort=relevance&t=all&feature=legacy_search"
+              - [307] AXStaticText expanded=false = "KWP 2000"
+            - [308] AXLink expanded=false "Multiple" url="https://www.reddit.com/r/CarHacking/search?q=flair%3A%27Multiple%27&restrict_sr=on&sort=relevance&t=all&feature=legacy_search"
+              - [309] AXStaticText expanded=false = "Multiple"
+            - [310] AXLink expanded=false "No Protocol" url="https://www.reddit.com/r/CarHacking/search?q=flair%3A%27No+Protocol%27&restrict_sr=on&sort=relevance&t=all&feature=legacy_search"
+              - [311] AXStaticText expanded=false = "No Protocol"
+        - [312] AXGroup expanded=false
+          - [313] AXStaticText expanded=false = "created by "
+          - [314] AXLink expanded=false "ScuderiaMacchina" url="https://old.reddit.com/user/ScuderiaMacchina"
+            - [315] AXStaticText expanded=false = "ScuderiaMacchina"
+          - [316] AXStaticText expanded=false = "a community for "
+          - [317] AXGroup subrole=AXTimeGroup expanded=false "Wed Feb 25 18:59:47 2015 UTC"
+            - [318] AXStaticText expanded=false = "11 years"
+        - [319] AXGroup expanded=false
+          - [320] AXHeading expanded=false "MODERATORS" = "1"
+            - [321] AXStaticText expanded=false = "MODERATORS"
+        - [322] AXGroup subrole=AXApplicationGroup expanded=false
+          - [323] AXGroup expanded=false
+            - [324] AXLink expanded=false "MESSAGE THE MODS" url="https://old.reddit.com/message/compose/?to=/r/CarHacking"
+              - [325] AXStaticText expanded=false = "MESSAGE THE MODS"
+          - [326] AXGroup expanded=false
+            - [327] AXLink expanded=false "ScuderiaMacchina" url="https://old.reddit.com/user/ScuderiaMacchina"
+              - [328] AXStaticText expanded=false = "ScuderiaMacchina"
+          - [329] AXGroup expanded=false = "Security Researcher"
+            - [330] AXLink expanded=false "CANBUSHOBO" url="https://old.reddit.com/user/CANBUSHOBO"
+              - [331] AXStaticText expanded=false = "CANBUSHOBO"
+            - [332] AXStaticText expanded=false = "Security Researcher"
+          - [333] AXGroup expanded=false
+            - [334] AXLink expanded=false "about moderation team »" url="https://old.reddit.com/r/CarHacking/about/moderators"
+              - [335] AXStaticText expanded=false = "about moderation team »"
+        - [336] AXGroup expanded=false
+          - [337] AXLink expanded=false "ACCOUNT ACTIVITY" url="https://old.reddit.com/account-activity"
+            - [338] AXStaticText expanded=false = "ACCOUNT ACTIVITY"
+        - [339] AXStaticText expanded=false = "This subreddit uses the /r/Naut theme."
+        - [340] AXGroup subrole=AXLandmarkMain expanded=false
+          - [341] AXGroup subrole=AXEmptyGroup expanded=false
+          - [342] AXButton expanded=false "upvote"
+          - [343] AXGroup expanded=false help="6"
+            - [344] AXStaticText expanded=false = "6"
+          - [345] AXButton expanded=false "downvote"
+          - [346] AXLink expanded=false url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/"
+          - [347] AXGroup expanded=false
+            - [348] AXStaticText expanded=false = "Original Project"
+            - [349] AXLink expanded=false "BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/"
+              - [350] AXStaticText expanded=false = "BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware"
+            - [351] AXLink expanded=false "self.CarHacking" url="https://old.reddit.com/r/CarHacking/"
+              - [352] AXStaticText expanded=false = "self.CarHacking"
+          - [353] AXGroup expanded=false
+            - [354] AXStaticText expanded=false = "Submitted "
+            - [355] AXGroup subrole=AXTimeGroup expanded=false "Fri Dec 4 03:35:09 2026 UTC"
+              - [356] AXStaticText expanded=false = "18 days ago"
+            - [357] AXStaticText expanded=false = " by "
+            - [358] AXLink expanded=false "its-tonyy" url="https://old.reddit.com/user/its-tonyy"
+              - [359] AXStaticText expanded=false = "its-tonyy"
+          - [360] AXGroup subrole=AXLandmarkForm expanded=false
+            - [361] AXGroup expanded=false
+              - [362] AXStaticText expanded=false = "Hey everyone!"
+            - [363] AXGroup expanded=false
+              - [364] AXStaticText expanded=false = "I\'ve been working on a personal reverse engineering project involving the original EntryNav head unit in my 2016 BMW. My ultimate goal is to develop and run my own native applications on its Linux operating system."
+            - [365] AXGroup expanded=false
+              - [366] AXStaticText expanded=false = "I\'ve spent quite a lot of time researching this unit, reverse engineering its firmware, and trying to understand its internal architecture."
+            - [367] AXGroup expanded=false
+              - [368] AXStaticText expanded=false = "Unfortunately, I haven\'t been able to establish a working Linux connection to the physical head unit through ENET. I\'ve also tried Bavarian SSH Client without success."
+            - [369] AXGroup expanded=false
+              - [370] AXStaticText expanded=false = "An engineer recently suggested disassembling the unit and investigating its hardware, particularly the UART interface and NAND/eMMC storage."
+            - [371] AXGroup expanded=false
+              - [372] AXStaticText expanded=false = "Before going further, I\'d love to hear from anyone who has experience with this particular head unit, older NVIDIA Tegra embedded systems, or automotive embedded Linux in general."
+            - [373] AXGroup expanded=false
+              - [374] AXStaticText expanded=false = "Has anyone worked with the first-generation Magneti Marelli EntryNav before? Is there any hardware documentation, board schematic, service documentation, or known development interface available for this platform?"
+            - [375] AXGroup expanded=false
+              - [376] AXStaticText expanded=false = "I\'d be happy to share my technical findings and discuss what I\'ve discovered so far. I\'m doing this primarily as a learning experience and because I genuinely enjoy understanding how these systems work."
+            - [377] AXGroup expanded=false
+              - [378] AXStaticText expanded=false = "Any help, advice, or direction would be greatly appreciated."
+            - [379] AXGroup expanded=false
+              - [380] AXStaticText expanded=false = "Thanks in advance!"
+          - [381] AXGroup subrole=AXApplicationGroup expanded=false
+            - [382] AXGroup expanded=false
+              - [383] AXLink expanded=false "10 comments" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/"
+                - [384] AXStaticText expanded=false = "10 comments"
+            - [385] AXGroup expanded=false
+              - [386] AXLink expanded=false "share" url="javascript:%20void%200;"
+                - [387] AXStaticText expanded=false = "share"
+            - [388] AXGroup expanded=false
+              - [389] AXLink expanded=false "save" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#"
+                - [390] AXStaticText expanded=false = "save"
+            - [391] AXGroup expanded=false
+              - [392] AXGroup subrole=AXLandmarkForm expanded=false
+                - [393] AXLink expanded=false "hide" url="javascript:void(0)"
+                  - [394] AXStaticText expanded=false = "hide"
+            - [395] AXGroup expanded=false
+              - [396] AXLink expanded=false "report" url="javascript:void(0)"
+                - [397] AXStaticText expanded=false = "report"
+            - [398] AXGroup expanded=false
+              - [399] AXLink expanded=false "crosspost" url="javascript:%20void%200;"
+                - [400] AXStaticText expanded=false = "crosspost"
+          - [401] AXGroup subrole=AXEmptyGroup expanded=false
+          - [402] AXGroup subrole=AXEmptyGroup expanded=false
+          - [403] AXGroup subrole=AXEmptyGroup expanded=false
+          - [404] AXGroup expanded=false
+            - [405] AXStaticText expanded=false = "all 10 comments"
+          - [406] AXGroup expanded=false
+            - [407] AXStaticText expanded=false = "sorted by: "
+            - [408] AXStaticText expanded=false = "new"
+            - [409] AXStaticText expanded=false = " ▼"
+          - [410] AXGroup subrole=AXLandmarkForm expanded=false
+            - [411] AXGroup expanded=false
+              - [412] AXTextArea expanded=false valueWritable=true selectionWritable=true value="" selection=[0,0]
+            - [413] AXLink expanded=false "formatting help" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#"
+              - [414] AXStaticText expanded=false = "formatting help"
+            - [415] AXLink expanded=false "content policy" url="https://old.reddit.com/help/contentpolicy"
+              - [416] AXStaticText expanded=false = "content policy"
+            - [417] AXGroup expanded=false
+              - [418] AXButton expanded=false "SAVE"
+          - [419] AXGroup subrole=AXEmptyGroup expanded=false
+          - [420] AXButton expanded=false "upvote"
+          - [421] AXButton expanded=false "downvote"
+          - [422] AXGroup expanded=false
+            - [423] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [424] AXStaticText expanded=false = "[–]"
+            - [425] AXLink expanded=false "OwnedDiesel" url="https://old.reddit.com/user/OwnedDiesel"
+              - [426] AXStaticText expanded=false = "OwnedDiesel"
+            - [427] AXStaticText expanded=false = "• "
+            - [428] AXStaticText expanded=false = "1 point"
+            - [429] AXGroup subrole=AXTimeGroup expanded=false "Mon Dec 21 21:22:20 2026 UTC"
+              - [430] AXStaticText expanded=false = "18 hours ago"
+            - [431] AXStaticText expanded=false = " "
+          - [432] AXGroup subrole=AXLandmarkForm expanded=false
+            - [433] AXGroup expanded=false
+              - [434] AXStaticText expanded=false = "is this promising or fake? it says ssh port access activation for EntryNav also"
+            - [435] AXGroup expanded=false
+              - [436] AXLink expanded=false "https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518" url="https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518"
+                - [437] AXStaticText expanded=false = "https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518"
+          - [438] AXGroup subrole=AXApplicationGroup expanded=false
+            - [439] AXGroup expanded=false
+              - [440] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19uh4ltvla39g/"
+                - [441] AXStaticText expanded=false = "permalink"
+            - [442] AXGroup expanded=false
+              - [443] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [444] AXStaticText expanded=false = "embed"
+            - [445] AXGroup expanded=false
+              - [446] AXLink expanded=false "save" url="javascript:void(0)"
+                - [447] AXStaticText expanded=false = "save"
+            - [448] AXGroup expanded=false
+              - [449] AXLink expanded=false "report" url="javascript:void(0)"
+                - [450] AXStaticText expanded=false = "report"
+            - [451] AXGroup expanded=false
+              - [452] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [453] AXStaticText expanded=false = "reply"
+          - [454] AXGroup subrole=AXEmptyGroup expanded=false
+          - [455] AXGroup subrole=AXEmptyGroup expanded=false
+          - [456] AXGroup subrole=AXEmptyGroup expanded=false
+          - [457] AXGroup subrole=AXEmptyGroup expanded=false
+          - [458] AXButton expanded=false "upvote"
+          - [459] AXButton expanded=false "downvote"
+          - [460] AXGroup expanded=false
+            - [461] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [462] AXStaticText expanded=false = "[–]"
+            - [463] AXLink expanded=false "Absolute_Boss" url="https://old.reddit.com/user/Absolute_Boss"
+              - [464] AXStaticText expanded=false = "Absolute_Boss"
+            - [465] AXStaticText expanded=false = "• "
+            - [466] AXStaticText expanded=false = "1 point"
+            - [467] AXGroup subrole=AXTimeGroup expanded=false "Thu Dec 17 10:45:25 2026 UTC"
+              - [468] AXStaticText expanded=false = "5 days ago"
+            - [469] AXStaticText expanded=false = " "
+          - [470] AXGroup subrole=AXLandmarkForm expanded=false
+            - [471] AXGroup expanded=false
+              - [472] AXStaticText expanded=false = "Any update? I also couldn\'t find a way to establish a connection"
+          - [473] AXGroup subrole=AXApplicationGroup expanded=false
+            - [474] AXGroup expanded=false
+              - [475] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19u97abmzco3n/"
+                - [476] AXStaticText expanded=false = "permalink"
+            - [477] AXGroup expanded=false
+              - [478] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [479] AXStaticText expanded=false = "embed"
+            - [480] AXGroup expanded=false
+              - [481] AXLink expanded=false "save" url="javascript:void(0)"
+                - [482] AXStaticText expanded=false = "save"
+            - [483] AXGroup expanded=false
+              - [484] AXLink expanded=false "report" url="javascript:void(0)"
+                - [485] AXStaticText expanded=false = "report"
+            - [486] AXGroup expanded=false
+              - [487] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [488] AXStaticText expanded=false = "reply"
+          - [489] AXGroup subrole=AXEmptyGroup expanded=false
+          - [490] AXGroup subrole=AXEmptyGroup expanded=false
+          - [491] AXGroup subrole=AXEmptyGroup expanded=false
+          - [492] AXGroup subrole=AXEmptyGroup expanded=false
+          - [493] AXButton expanded=false "upvote"
+          - [494] AXButton expanded=false "downvote"
+          - [495] AXGroup expanded=false
+            - [496] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [497] AXStaticText expanded=false = "[–]"
+            - [498] AXLink expanded=false "mrblahhh" url="https://old.reddit.com/user/mrblahhh"
+              - [499] AXStaticText expanded=false = "mrblahhh"
+            - [500] AXStaticText expanded=false = "• "
+            - [501] AXStaticText expanded=false = "1 point"
+            - [502] AXGroup subrole=AXTimeGroup expanded=false "Fri Dec 4 11:19:26 2026 UTC"
+              - [503] AXStaticText expanded=false = "18 days ago"
+            - [504] AXStaticText expanded=false = " "
+          - [505] AXGroup subrole=AXLandmarkForm expanded=false
+            - [506] AXGroup expanded=false
+              - [507] AXStaticText expanded=false = "following along, I really need a working steering wheel next button, and I would like the dumb idrive knob spin direction reversed"
+          - [508] AXGroup subrole=AXApplicationGroup expanded=false
+            - [509] AXGroup expanded=false
+              - [510] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19tm1ua5i7yf7/"
+                - [511] AXStaticText expanded=false = "permalink"
+            - [512] AXGroup expanded=false
+              - [513] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [514] AXStaticText expanded=false = "embed"
+            - [515] AXGroup expanded=false
+              - [516] AXLink expanded=false "save" url="javascript:void(0)"
+                - [517] AXStaticText expanded=false = "save"
+            - [518] AXGroup expanded=false
+              - [519] AXLink expanded=false "report" url="javascript:void(0)"
+                - [520] AXStaticText expanded=false = "report"
+            - [521] AXGroup expanded=false
+              - [522] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [523] AXStaticText expanded=false = "reply"
+          - [524] AXGroup subrole=AXEmptyGroup expanded=false
+          - [525] AXButton expanded=false "upvote"
+          - [526] AXButton expanded=false "downvote"
+          - [527] AXGroup expanded=false
+            - [528] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [529] AXStaticText expanded=false = "[–]"
+            - [530] AXLink expanded=false "Remarkable_Day_4325" url="https://old.reddit.com/user/Remarkable_Day_4325"
+              - [531] AXStaticText expanded=false = "Remarkable_Day_4325"
+            - [532] AXStaticText expanded=false = "• "
+            - [533] AXStaticText expanded=false = "1 point"
+            - [534] AXGroup subrole=AXTimeGroup expanded=false "Sat Dec 19 10:29:36 2026 UTC"
+              - [535] AXStaticText expanded=false = "3 days ago"
+            - [536] AXStaticText expanded=false = " "
+          - [537] AXGroup subrole=AXLandmarkForm expanded=false
+            - [538] AXGroup expanded=false
+              - [539] AXStaticText expanded=false = "Also following, I\'m hoping someone manages to gain access! I\'ve been looking out for cheap second hand units that I could bench test with"
+          - [540] AXGroup subrole=AXApplicationGroup expanded=false
+            - [541] AXGroup expanded=false
+              - [542] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19ucr1c3dbjep/"
+                - [543] AXStaticText expanded=false = "permalink"
+            - [544] AXGroup expanded=false
+              - [545] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [546] AXStaticText expanded=false = "embed"
+            - [547] AXGroup expanded=false
+              - [548] AXLink expanded=false "save" url="javascript:void(0)"
+                - [549] AXStaticText expanded=false = "save"
+            - [550] AXGroup expanded=false
+              - [551] AXLink expanded=false "parent" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#19tm1ua5i7yf7"
+                - [552] AXStaticText expanded=false = "parent"
+            - [553] AXGroup expanded=false
+              - [554] AXLink expanded=false "report" url="javascript:void(0)"
+                - [555] AXStaticText expanded=false = "report"
+            - [556] AXGroup expanded=false
+              - [557] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [558] AXStaticText expanded=false = "reply"
+          - [559] AXGroup subrole=AXEmptyGroup expanded=false
+          - [560] AXGroup subrole=AXEmptyGroup expanded=false
+          - [561] AXGroup subrole=AXEmptyGroup expanded=false
+          - [562] AXGroup subrole=AXEmptyGroup expanded=false
+          - [563] AXButton expanded=false "upvote"
+          - [564] AXButton expanded=false "downvote"
+          - [565] AXGroup expanded=false
+            - [566] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [567] AXStaticText expanded=false = "[–]"
+            - [568] AXLink expanded=false "its-tonyy" url="https://old.reddit.com/user/its-tonyy"
+              - [569] AXStaticText expanded=false = "its-tonyy"
+            - [570] AXStaticText expanded=false = "["
+            - [571] AXLink expanded=false "S" help="submitter" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/"
+              - [572] AXStaticText expanded=false = "S"
+            - [573] AXStaticText expanded=false = "]"
+            - [574] AXStaticText expanded=false = "• "
+            - [575] AXStaticText expanded=false = "1 point"
+            - [576] AXGroup subrole=AXTimeGroup expanded=false "Fri Dec 4 15:33:07 2026 UTC"
+              - [577] AXStaticText expanded=false = "18 days ago"
+            - [578] AXStaticText expanded=false = " "
+          - [579] AXGroup subrole=AXLandmarkForm expanded=false
+            - [580] AXGroup expanded=false
+              - [581] AXStaticText expanded=false = "I have almost all the system reversed engineering, I can help you with that"
+          - [582] AXGroup subrole=AXApplicationGroup expanded=false
+            - [583] AXGroup expanded=false
+              - [584] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19tmd5m6lorut/"
+                - [585] AXStaticText expanded=false = "permalink"
+            - [586] AXGroup expanded=false
+              - [587] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [588] AXStaticText expanded=false = "embed"
+            - [589] AXGroup expanded=false
+              - [590] AXLink expanded=false "save" url="javascript:void(0)"
+                - [591] AXStaticText expanded=false = "save"
+            - [592] AXGroup expanded=false
+              - [593] AXLink expanded=false "parent" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#19tm1ua5i7yf7"
+                - [594] AXStaticText expanded=false = "parent"
+            - [595] AXGroup expanded=false
+              - [596] AXLink expanded=false "report" url="javascript:void(0)"
+                - [597] AXStaticText expanded=false = "report"
+            - [598] AXGroup expanded=false
+              - [599] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [600] AXStaticText expanded=false = "reply"
+          - [601] AXGroup subrole=AXEmptyGroup expanded=false
+          - [602] AXButton expanded=false "upvote"
+          - [603] AXButton expanded=false "downvote"
+          - [604] AXGroup expanded=false
+            - [605] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [606] AXStaticText expanded=false = "[–]"
+            - [607] AXLink expanded=false "mrblahhh" url="https://old.reddit.com/user/mrblahhh"
+              - [608] AXStaticText expanded=false = "mrblahhh"
+            - [609] AXStaticText expanded=false = "• "
+            - [610] AXStaticText expanded=false = "1 point"
+            - [611] AXGroup subrole=AXTimeGroup expanded=false "Fri Dec 4 16:47:35 2026 UTC"
+              - [612] AXStaticText expanded=false = "17 days ago"
+            - [613] AXStaticText expanded=false = " "
+          - [614] AXGroup subrole=AXLandmarkForm expanded=false
+            - [615] AXGroup expanded=false
+              - [616] AXStaticText expanded=false = "have the program changes ready to flash, but without bmw\'s secret key I cant get it on the hardware"
+          - [617] AXGroup subrole=AXApplicationGroup expanded=false
+            - [618] AXGroup expanded=false
+              - [619] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19tmgh7c5m6mb/"
+                - [620] AXStaticText expanded=false = "permalink"
+            - [621] AXGroup expanded=false
+              - [622] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [623] AXStaticText expanded=false = "embed"
+            - [624] AXGroup expanded=false
+              - [625] AXLink expanded=false "save" url="javascript:void(0)"
+                - [626] AXStaticText expanded=false = "save"
+            - [627] AXGroup expanded=false
+              - [628] AXLink expanded=false "parent" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#19tmd5m6lorut"
+                - [629] AXStaticText expanded=false = "parent"
+            - [630] AXGroup expanded=false
+              - [631] AXLink expanded=false "report" url="javascript:void(0)"
+                - [632] AXStaticText expanded=false = "report"
+            - [633] AXGroup expanded=false
+              - [634] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [635] AXStaticText expanded=false = "reply"
+          - [636] AXGroup subrole=AXEmptyGroup expanded=false
+          - [637] AXButton expanded=false "upvote"
+          - [638] AXButton expanded=false "downvote"
+          - [639] AXGroup expanded=false
+            - [640] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [641] AXStaticText expanded=false = "[–]"
+            - [642] AXLink expanded=false "its-tonyy" url="https://old.reddit.com/user/its-tonyy"
+              - [643] AXStaticText expanded=false = "its-tonyy"
+            - [644] AXStaticText expanded=false = "["
+            - [645] AXLink expanded=false "S" help="submitter" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/"
+              - [646] AXStaticText expanded=false = "S"
+            - [647] AXStaticText expanded=false = "]"
+            - [648] AXStaticText expanded=false = "• "
+            - [649] AXStaticText expanded=false = "1 point"
+            - [650] AXGroup subrole=AXTimeGroup expanded=false "Fri Dec 4 22:52:51 2026 UTC"
+              - [651] AXStaticText expanded=false = "17 days ago"
+            - [652] AXStaticText expanded=false = " "
+          - [653] AXGroup subrole=AXLandmarkForm expanded=false
+            - [654] AXGroup expanded=false
+              - [655] AXStaticText expanded=false = "Do you know where we can find or buy that? i look that its very necesary"
+          - [656] AXGroup subrole=AXApplicationGroup expanded=false
+            - [657] AXGroup expanded=false
+              - [658] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19tmwrpn3n08w/"
+                - [659] AXStaticText expanded=false = "permalink"
+            - [660] AXGroup expanded=false
+              - [661] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [662] AXStaticText expanded=false = "embed"
+            - [663] AXGroup expanded=false
+              - [664] AXLink expanded=false "save" url="javascript:void(0)"
+                - [665] AXStaticText expanded=false = "save"
+            - [666] AXGroup expanded=false
+              - [667] AXLink expanded=false "parent" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#19tmgh7c5m6mb"
+                - [668] AXStaticText expanded=false = "parent"
+            - [669] AXGroup expanded=false
+              - [670] AXLink expanded=false "report" url="javascript:void(0)"
+                - [671] AXStaticText expanded=false = "report"
+            - [672] AXGroup expanded=false
+              - [673] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [674] AXStaticText expanded=false = "reply"
+          - [675] AXGroup subrole=AXEmptyGroup expanded=false
+          - [676] AXButton expanded=false "upvote"
+          - [677] AXButton expanded=false "downvote"
+          - [678] AXGroup expanded=false
+            - [679] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [680] AXStaticText expanded=false = "[–]"
+            - [681] AXLink expanded=false "mrblahhh" url="https://old.reddit.com/user/mrblahhh"
+              - [682] AXStaticText expanded=false = "mrblahhh"
+            - [683] AXStaticText expanded=false = "• "
+            - [684] AXStaticText expanded=false = "1 point"
+            - [685] AXGroup subrole=AXTimeGroup expanded=false "Fri Dec 4 23:04:11 2026 UTC"
+              - [686] AXStaticText expanded=false = "17 days ago"
+            - [687] AXStaticText expanded=false = " "
+          - [688] AXGroup subrole=AXLandmarkForm expanded=false
+            - [689] AXGroup expanded=false
+              - [690] AXStaticText expanded=false = "I don\'t, maybe ai will crack 256 encryption soon"
+          - [691] AXGroup subrole=AXApplicationGroup expanded=false
+            - [692] AXGroup expanded=false
+              - [693] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19tmx9wovjxms/"
+                - [694] AXStaticText expanded=false = "permalink"
+            - [695] AXGroup expanded=false
+              - [696] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [697] AXStaticText expanded=false = "embed"
+            - [698] AXGroup expanded=false
+              - [699] AXLink expanded=false "save" url="javascript:void(0)"
+                - [700] AXStaticText expanded=false = "save"
+            - [701] AXGroup expanded=false
+              - [702] AXLink expanded=false "parent" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#19tmwrpn3n08w"
+                - [703] AXStaticText expanded=false = "parent"
+            - [704] AXGroup expanded=false
+              - [705] AXLink expanded=false "report" url="javascript:void(0)"
+                - [706] AXStaticText expanded=false = "report"
+            - [707] AXGroup expanded=false
+              - [708] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [709] AXStaticText expanded=false = "reply"
+          - [710] AXGroup subrole=AXEmptyGroup expanded=false
+          - [711] AXButton expanded=false "upvote"
+          - [712] AXButton expanded=false "downvote"
+          - [713] AXGroup expanded=false
+            - [714] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [715] AXStaticText expanded=false = "[–]"
+            - [716] AXLink expanded=false "its-tonyy" url="https://old.reddit.com/user/its-tonyy"
+              - [717] AXStaticText expanded=false = "its-tonyy"
+            - [718] AXStaticText expanded=false = "["
+            - [719] AXLink expanded=false "S" help="submitter" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/"
+              - [720] AXStaticText expanded=false = "S"
+            - [721] AXStaticText expanded=false = "]"
+            - [722] AXStaticText expanded=false = "• "
+            - [723] AXStaticText expanded=false = "1 point"
+            - [724] AXGroup subrole=AXTimeGroup expanded=false "Sat Dec 5 00:36:04 2026 UTC"
+              - [725] AXStaticText expanded=false = "17 days ago"
+            - [726] AXStaticText expanded=false = " "
+          - [727] AXGroup subrole=AXLandmarkForm expanded=false
+            - [728] AXGroup expanded=false
+              - [729] AXStaticText expanded=false = "if you can, let me know please, i have with this project like 3 months stuck tbh"
+          - [730] AXGroup subrole=AXApplicationGroup expanded=false
+            - [731] AXGroup expanded=false
+              - [732] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19tn1dfwrq6tc/"
+                - [733] AXStaticText expanded=false = "permalink"
+            - [734] AXGroup expanded=false
+              - [735] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [736] AXStaticText expanded=false = "embed"
+            - [737] AXGroup expanded=false
+              - [738] AXLink expanded=false "save" url="javascript:void(0)"
+                - [739] AXStaticText expanded=false = "save"
+            - [740] AXGroup expanded=false
+              - [741] AXLink expanded=false "parent" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#19tmx9wovjxms"
+                - [742] AXStaticText expanded=false = "parent"
+            - [743] AXGroup expanded=false
+              - [744] AXLink expanded=false "report" url="javascript:void(0)"
+                - [745] AXStaticText expanded=false = "report"
+            - [746] AXGroup expanded=false
+              - [747] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [748] AXStaticText expanded=false = "reply"
+          - [749] AXGroup subrole=AXEmptyGroup expanded=false
+          - [750] AXGroup subrole=AXEmptyGroup expanded=false
+          - [751] AXGroup subrole=AXEmptyGroup expanded=false
+          - [752] AXGroup subrole=AXEmptyGroup expanded=false
+          - [753] AXGroup subrole=AXEmptyGroup expanded=false
+          - [754] AXGroup subrole=AXEmptyGroup expanded=false
+          - [755] AXGroup subrole=AXEmptyGroup expanded=false
+          - [756] AXGroup subrole=AXEmptyGroup expanded=false
+          - [757] AXGroup subrole=AXEmptyGroup expanded=false
+          - [758] AXGroup subrole=AXEmptyGroup expanded=false
+          - [759] AXGroup subrole=AXEmptyGroup expanded=false
+          - [760] AXGroup subrole=AXEmptyGroup expanded=false
+          - [761] AXGroup subrole=AXEmptyGroup expanded=false
+          - [762] AXGroup subrole=AXEmptyGroup expanded=false
+          - [763] AXButton expanded=false "upvote"
+          - [764] AXButton expanded=false "downvote"
+          - [765] AXGroup expanded=false
+            - [766] AXLink expanded=false "[–]" url="javascript:void(0)"
+              - [767] AXStaticText expanded=false = "[–]"
+            - [768] AXLink expanded=false "iGalati" url="https://old.reddit.com/user/iGalati"
+              - [769] AXStaticText expanded=false = "iGalati"
+            - [770] AXStaticText expanded=false = "• "
+            - [771] AXStaticText expanded=false = "2 points"
+            - [772] AXGroup subrole=AXTimeGroup expanded=false "Fri Dec 4 06:39:06 2026 UTC"
+              - [773] AXStaticText expanded=false = "18 days ago"
+            - [774] AXStaticText expanded=false = " "
+          - [775] AXGroup subrole=AXLandmarkForm expanded=false
+            - [776] AXGroup expanded=false
+              - [777] AXStaticText expanded=false = "Is indeed a pretty secure HU."
+              - [778] AXStaticText expanded=false = "I remember FSC codes for map updates couldn’t be generated using a normal generator from the Internet ( like the one that worked for NBT )."
+            - [779] AXGroup expanded=false
+              - [780] AXStaticText expanded=false = "Let us know if you manage to hack it."
+          - [781] AXGroup subrole=AXApplicationGroup expanded=false
+            - [782] AXGroup expanded=false
+              - [783] AXLink expanded=false "permalink" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/19tlpc5zet6gz/"
+                - [784] AXStaticText expanded=false = "permalink"
+            - [785] AXGroup expanded=false
+              - [786] AXLink expanded=false "embed" url="javascript:void(0)"
+                - [787] AXStaticText expanded=false = "embed"
+            - [788] AXGroup expanded=false
+              - [789] AXLink expanded=false "save" url="javascript:void(0)"
+                - [790] AXStaticText expanded=false = "save"
+            - [791] AXGroup expanded=false
+              - [792] AXLink expanded=false "report" url="javascript:void(0)"
+                - [793] AXStaticText expanded=false = "report"
+            - [794] AXGroup expanded=false
+              - [795] AXLink expanded=false "reply" url="javascript:void(0)"
+                - [796] AXStaticText expanded=false = "reply"
+          - [797] AXGroup subrole=AXEmptyGroup expanded=false
+          - [798] AXGroup subrole=AXEmptyGroup expanded=false
+          - [799] AXGroup subrole=AXEmptyGroup expanded=false
+        - [800] AXGroup subrole=AXApplicationGroup expanded=false
+          - [801] AXGroup expanded=false = "about"
+            - [802] AXStaticText expanded=false = "about"
+          - [803] AXGroup expanded=false
+            - [804] AXLink expanded=false "blog" url="https://redditblog.com/"
+              - [805] AXStaticText expanded=false = "blog"
+          - [806] AXGroup expanded=false
+            - [807] AXLink expanded=false "about" url="https://www.redditinc.com/"
+              - [808] AXStaticText expanded=false = "about"
+          - [809] AXGroup expanded=false
+            - [810] AXLink expanded=false "advertising" url="https://www.redditinc.com/advertising"
+              - [811] AXStaticText expanded=false = "advertising"
+          - [812] AXGroup expanded=false
+            - [813] AXLink expanded=false "careers" url="https://www.redditinc.com/careers"
+              - [814] AXStaticText expanded=false = "careers"
+        - [815] AXGroup subrole=AXApplicationGroup expanded=false
+          - [816] AXGroup expanded=false = "help"
+            - [817] AXStaticText expanded=false = "help"
+          - [818] AXGroup expanded=false
+            - [819] AXLink expanded=false "site rules" url="https://old.reddit.com/rules/"
+              - [820] AXStaticText expanded=false = "site rules"
+          - [821] AXGroup expanded=false
+            - [822] AXLink expanded=false "Reddit help center" url="https://www.reddithelp.com/"
+              - [823] AXStaticText expanded=false = "Reddit help center"
+          - [824] AXGroup expanded=false
+            - [825] AXLink expanded=false "reddiquette" url="https://old.reddit.com/wiki/reddiquette/"
+              - [826] AXStaticText expanded=false = "reddiquette"
+          - [827] AXGroup expanded=false
+            - [828] AXLink expanded=false "mod guidelines" url="https://old.reddit.com/help/healthycommunities/"
+              - [829] AXStaticText expanded=false = "mod guidelines"
+          - [830] AXGroup expanded=false
+            - [831] AXLink expanded=false "contact us" url="https://old.reddit.com/contact/"
+              - [832] AXStaticText expanded=false = "contact us"
+        - [833] AXGroup subrole=AXApplicationGroup expanded=false
+          - [834] AXGroup expanded=false = "apps & tools"
+            - [835] AXStaticText expanded=false = "apps & tools"
+          - [836] AXGroup expanded=false
+            - [837] AXLink expanded=false "Reddit for iPhone" url="https://itunes.apple.com/us/app/reddit-the-official-app/id1064216828?mt=8"
+              - [838] AXStaticText expanded=false = "Reddit for iPhone"
+          - [839] AXGroup expanded=false
+            - [840] AXLink expanded=false "Reddit for Android" url="https://play.google.com/store/apps/details?id=com.reddit.frontpage"
+              - [841] AXStaticText expanded=false = "Reddit for Android"
+          - [842] AXGroup expanded=false
+            - [843] AXLink expanded=false "mobile website" url="https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new#"
+              - [844] AXStaticText expanded=false = "mobile website"
+        - [845] AXGroup subrole=AXApplicationGroup expanded=false
+          - [846] AXGroup expanded=false = "<3"
+            - [847] AXStaticText expanded=false = "<3"
+          - [848] AXGroup expanded=false
+            - [849] AXLink expanded=false "reddit premium" url="https://old.reddit.com/premium/"
+              - [850] AXStaticText expanded=false = "reddit premium"
+        - [851] AXGroup expanded=false
+          - [852] AXStaticText expanded=false = "Use of this site constitutes acceptance of our "
+          - [853] AXLink expanded=false "User Agreement" url="https://old.reddit.com/help/useragreement"
+            - [854] AXStaticText expanded=false = "User Agreement"
+          - [855] AXStaticText expanded=false = " and "
+          - [856] AXLink expanded=false "Privacy Policy" url="https://old.reddit.com/help/privacypolicy"
+            - [857] AXStaticText expanded=false = "Privacy Policy"
+          - [858] AXStaticText expanded=false = ". © 2026 reddit inc. All rights reserved."
+        - [859] AXGroup expanded=false
+          - [860] AXStaticText expanded=false = "REDDIT and the ALIEN Logo are registered trademarks of reddit inc."
+      - [861] AXScrollBar expanded=false = "0"
+      - [862] AXScrollBar expanded=false = "0"
+  - [863] AXToolbar
+    - [864] AXButton "Seitenleiste einblenden"
+    - [865] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [866] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [867] AXButton "AdGuard for Safari"
+    - [868] AXButton "Seitenmenü"
+    - [869] AXButton "Seite zur Leseliste hinzufügen"
+    - [870] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://old.reddit.com/r/CarHacking/comments/1ycdyte/bmw_entrynav_1_magneti_marelli_looking_for_help/?sort=new" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [871] AXButton "Übersetzung verfügbar"
+    - [872] AXButton "Diese Seite neu laden"
+    - [873] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [874] AXButton "hinzufügen" help="Neuer Tab"
+    - [875] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 6 Tabs, 3 fixierte Tabs"
+    - [876] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [877] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [878] AXRadioButton subrole=AXTabButton valueWritable=false "Startseite" = "0" actions=["Tab schließen"]
+      - [879] AXButton "Tab schließen" description="Schließen"
+      - AXImage "Favorit"
+    - [880] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [881] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [882] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [883] AXRadioButton subrole=AXTabButton valueWritable=false "BMW EntryNav 1 (Magneti Marelli) – Looking for help with embedded Linux and hardware : CarHacking" = "1" actions=["Tab schließen"]
+      - [884] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+  - [885] AXButton subrole=AXCloseButton
+  - [886] AXButton subrole=AXFullScreenButton help="mit dieser Taste wird auch das Fenster vergrößert" actions=["ZoomWindow"]
+  - [887] AXButton subrole=AXMinimizeButton
+- [888] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [889] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [890] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [891] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [892] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [893] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [894] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [895] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [896] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [897] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [898] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

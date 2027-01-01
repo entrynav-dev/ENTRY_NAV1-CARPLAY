@@ -1,0 +1,123 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1722 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3628 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts
+    /workspace/carplay-f31-entrynav/research/f028-crypto/scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/gw (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/gw (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /gateway_va.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpManyVle.java '0x42A80' '40' '0x433B0' '30'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /workspace/carplay-f31-entrynav/research/f028-crypto/scripts/DumpManyVle.java (HeadlessAnalyzer)  
+INFO  DumpManyVle.java> vle context already set: Context register change conflicts with one or more instructions (GhidraScript)  
+INFO  DumpManyVle.java> ### DUMP 00042a80 count=40 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00042a80  se_isync (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00042a82  se_mtar r11,r0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00042a84  se_cmphl r1,r0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00042a86  se_mtar r12,r0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492c4  e_stwu r1,-0x20(r1) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492c8  se_mflr r0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492ca  e_stmw r28,0x10(r1) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492ce  se_stw r0,0x24(r1) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492d0  se_mr r30,r3 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492d2  se_mr r28,r4 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492d4  e_lis r29,0x4000 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492d8  e_add16i r29,r29,0x6763 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492dc  se_lbz r31,0x0(r29) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492de  se_addi r31,0x1 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492e0  se_stb r31,0x0(r29) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492e2  e_addi r3,r1,0x8 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492e6  e_bl 0x0016316c (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492ea  se_extzb r3 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492ec  e_bl 0x00165660 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492f0  se_lbz r31,0x8(r1) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492f2  se_cmpi r31,0x1f (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492f4  se_beq cr0,0x000492fc (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492f6  e_cmpi cr0,r31,0x24 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492fa  se_bne cr0,0x0004930a (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492fc  e_lis r31,0x4000 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049300  e_add16i r31,r31,0x2cb8 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049304  se_lwz r6,0x0(r31) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049306  se_cmpi r6,0x0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049308  se_beq cr0,0x00049318 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 0004930a  se_bgeni r3,0x17 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 0004930c  se_li r4,0x0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 0004930e  se_li r5,0x0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049310  se_li r6,0x0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049312  e_bl 0x00150264 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049316  se_b 0x0004934c (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049318  se_cmpi r28,0x1 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 0004931a  se_bne cr0,0x0004933c (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 0004931c  se_sth r30,0x4(r31) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 0004931e  se_li r7,0x1 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049320  se_stw r7,0x0(r31) (GhidraScript)  
+INFO  DumpManyVle.java> ### done i=40 (GhidraScript)  
+INFO  DumpManyVle.java> ### DUMP 000433b0 count=30 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000433b0  se_illegal (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492c4  e_stwu r1,-0x20(r1) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492c8  se_mflr r0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492ca  e_stmw r28,0x10(r1) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492ce  se_stw r0,0x24(r1) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492d0  se_mr r30,r3 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492d2  se_mr r28,r4 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492d4  e_lis r29,0x4000 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492d8  e_add16i r29,r29,0x6763 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492dc  se_lbz r31,0x0(r29) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492de  se_addi r31,0x1 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492e0  se_stb r31,0x0(r29) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492e2  e_addi r3,r1,0x8 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492e6  e_bl 0x0016316c (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492ea  se_extzb r3 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492ec  e_bl 0x00165660 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492f0  se_lbz r31,0x8(r1) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492f2  se_cmpi r31,0x1f (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492f4  se_beq cr0,0x000492fc (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492f6  e_cmpi cr0,r31,0x24 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492fa  se_bne cr0,0x0004930a (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 000492fc  e_lis r31,0x4000 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049300  e_add16i r31,r31,0x2cb8 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049304  se_lwz r6,0x0(r31) (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049306  se_cmpi r6,0x0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049308  se_beq cr0,0x00049318 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 0004930a  se_bgeni r3,0x17 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 0004930c  se_li r4,0x0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 0004930e  se_li r5,0x0 (GhidraScript)  
+INFO  DumpManyVle.java> DIS: 00049310  se_li r6,0x0 (GhidraScript)  
+INFO  DumpManyVle.java> ### done i=30 (GhidraScript)  
+INFO  REPORT: Discarding changes to the following read-only file: /gateway_va.bin (HeadlessAnalyzer)  

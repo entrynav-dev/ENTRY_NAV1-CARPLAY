@@ -1,0 +1,7 @@
+total 8
+-rw-r--r-- 1 root root 3297 Dec 31 02:43 CarPlay.xml
+-rw-r--r-- 1 root root  491 Dec 31 02:43 EntryNavCarPlay.manifest
+5:  <file>/tmp/carplay130-sw/libEntryNavCarPlay.so</file>
+2b41917dd4243891dd233ab989d19a99  /tmp/carplay130-sw/libEntryNavCarPlay.so
+
+=== STDERR ===

@@ -1,0 +1,43 @@
+===PROFILE baseline GST_RC=141 HELPER_RC=0===
+-rw-r--r-- 1 root root 1152000 Dec 30 22:15 /tmp/gst_baseline_5-6.yuv
+--- helper log
+captured 2 frames after skipping 5
+--- gst tail
+NvMMLiteBlockCreate : Block : BlockType = 261 
+BeginSequence 800x480
+pnvsi->nDecodeBuffers = 4 
+Display Resolution : (800x480) 
+Display Aspect Ratio : (800x480) 
+cbBeginSequence@431: SurfaceLayout = 2
+pStreamInfo->NumOfSurfaces = 8, MaxDPB = 24, InteraceStream = 0, InterlaceEnabled = 0 
+Allocating new output: 800x480 (x 10)
+===PROFILE main GST_RC=141 HELPER_RC=0===
+-rw-r--r-- 1 root root 1152000 Dec 30 22:15 /tmp/gst_main_5-6.yuv
+--- helper log
+captured 2 frames after skipping 5
+--- gst tail
+NvMMLiteBlockCreate : Block : BlockType = 261 
+BeginSequence 800x480
+pnvsi->nDecodeBuffers = 4 
+Display Resolution : (800x480) 
+Display Aspect Ratio : (800x480) 
+cbBeginSequence@431: SurfaceLayout = 2
+pStreamInfo->NumOfSurfaces = 8, MaxDPB = 24, InteraceStream = 0, InterlaceEnabled = 0 
+Allocating new output: 800x480 (x 10)
+===PROFILE high GST_RC=141 HELPER_RC=0===
+-rw-r--r-- 1 root root 1152000 Dec 30 22:15 /tmp/gst_high_5-6.yuv
+--- helper log
+captured 2 frames after skipping 5
+--- gst tail
+NvMMLiteBlockCreate : Block : BlockType = 261 
+BeginSequence 800x480
+pnvsi->nDecodeBuffers = 4 
+Display Resolution : (800x480) 
+Display Aspect Ratio : (800x480) 
+cbBeginSequence@431: SurfaceLayout = 2
+pStreamInfo->NumOfSurfaces = 8, MaxDPB = 24, InteraceStream = 0, InterlaceEnabled = 0 
+Allocating new output: 800x480 (x 10)
+===UPTIME===
+2158.74 3047.99
+
+===STDERR===

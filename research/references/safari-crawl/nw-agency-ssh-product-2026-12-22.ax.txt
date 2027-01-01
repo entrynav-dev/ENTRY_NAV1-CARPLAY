@@ -1,0 +1,376 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "SSH-Port öffnen | NBT, NBT Evo, EntryNav, EntryEvo – Tool & Anleitung – NW Agency – NW Digital Agency" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=53244"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "SSH-Port öffnen | NBT, NBT Evo, EntryNav, EntryEvo – Tool & Anleitung – NW Agency – NW Digital Agency" url="https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518"
+        - [3] AXLink expanded=false "Direkt zum Inhalt" url="https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518#MainContent"
+          - [4] AXStaticText expanded=false = "Direkt zum Inhalt"
+        - [5] AXGroup expanded=false
+          - [6] AXStaticText expanded=false = "Engineered for Drivers"
+        - [7] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [8] AXLink expanded=false "NW Digital Agency" url="https://nw-agency.de/"
+            - [9] AXImage expanded=false "NW Digital Agency" url="https://nw-agency.de/cdn/shop/files/nwagency-logo-transparent.png?v=1752681911&width=100"
+          - [10] AXGroup subrole=AXEmptyGroup expanded=false
+          - [11] AXButton expanded=false "Theme wechseln"
+          - [12] AXButton expanded=false "Suche"
+          - [13] AXLink expanded=false "Konto" url="https://nw-agency.de/account"
+          - [14] AXLink expanded=false "Warenkorb" url="https://nw-agency.de/cart"
+          - [15] AXButton expanded=false "Menü"
+        - [16] AXStaticText expanded=false = "MENÜ"
+        - [17] AXButton expanded=false "Menü schließen"
+        - [18] AXGroup subrole=AXLandmarkNavigation expanded=false
+          - [19] AXLink expanded=false "HOME" url="https://nw-agency.de/"
+            - [20] AXStaticText expanded=false = "HOME"
+          - [21] AXLink expanded=false "SERVICES" url="https://nw-agency.de/collections/all"
+            - [22] AXStaticText expanded=false = "SERVICES"
+          - [23] AXButton expanded=false "Untermenü öffnen"
+          - [24] AXLink expanded=false "Coding" url="https://nw-agency.de/collections/coding"
+            - [25] AXStaticText expanded=false = "Coding"
+          - [26] AXLink expanded=false "Beleuchtung" url="https://nw-agency.de/collections/beleuchtung"
+            - [27] AXStaticText expanded=false = "Beleuchtung"
+          - [28] AXLink expanded=false "Extended Dashboard & Performance Control" url="https://nw-agency.de/collections/extended-dashboard-performance-control"
+            - [29] AXStaticText expanded=false = "Extended Dashboard & Performance Control"
+          - [30] AXLink expanded=false "Multimedia" url="https://nw-agency.de/collections/multimedia"
+            - [31] AXStaticText expanded=false = "Multimedia"
+          - [32] AXLink expanded=false "Nachrüstungen" url="https://nw-agency.de/collections/nachrustungen"
+            - [33] AXStaticText expanded=false = "Nachrüstungen"
+          - [34] AXLink expanded=false "Performance" url="https://nw-agency.de/collections/performance"
+            - [35] AXStaticText expanded=false = "Performance"
+          - [36] AXLink expanded=false "Unlocks" url="https://nw-agency.de/collections/unlocks"
+            - [37] AXStaticText expanded=false = "Unlocks"
+          - [38] AXLink expanded=false "ReImport" url="https://nw-agency.de/collections/reimport"
+            - [39] AXStaticText expanded=false = "ReImport"
+          - [40] AXLink expanded=false "Repair & Care" url="https://nw-agency.de/collections/repair-care"
+            - [41] AXStaticText expanded=false = "Repair & Care"
+          - [42] AXLink expanded=false "Tools" url="https://nw-agency.de/collections/tools"
+            - [43] AXStaticText expanded=false = "Tools"
+          - [44] AXLink expanded=false "BLOG" url="https://nw-agency.de/blogs/news"
+            - [45] AXStaticText expanded=false = "BLOG"
+          - [46] AXLink expanded=false "THEMEN" url="https://nw-agency.de/pages/defekt-fussraummodul"
+            - [47] AXStaticText expanded=false = "THEMEN"
+          - [48] AXButton expanded=false "Untermenü öffnen"
+          - [49] AXLink expanded=false "Apple CarPlay" url="https://nw-agency.de/pages/carplay-fullscreen"
+            - [50] AXStaticText expanded=false = "Apple CarPlay"
+          - [51] AXLink expanded=false "Android Auto" url="https://nw-agency.de/pages/android-auto-1"
+            - [52] AXStaticText expanded=false = "Android Auto"
+          - [53] AXLink expanded=false "BMW & MINI Coding" url="https://nw-agency.de/pages/bmw-mini-codieren"
+            - [54] AXStaticText expanded=false = "BMW & MINI Coding"
+          - [55] AXLink expanded=false "Extended Dashboard" url="https://nw-agency.de/pages/extended-dash"
+            - [56] AXStaticText expanded=false = "Extended Dashboard"
+          - [57] AXLink expanded=false "Fußraummodul FRM - Defekt / Reparatur" url="https://nw-agency.de/pages/defekt-fussraummodul"
+            - [58] AXStaticText expanded=false = "Fußraummodul FRM - Defekt / Reparatur"
+          - [59] AXLink expanded=false "OBD Unlock" url="https://nw-agency.de/pages/obd-unlock"
+            - [60] AXStaticText expanded=false = "OBD Unlock"
+          - [61] AXLink expanded=false "Remote Coding - der Prozess" url="https://nw-agency.de/pages/remote-coding"
+            - [62] AXStaticText expanded=false = "Remote Coding - der Prozess"
+          - [63] AXLink expanded=false "Remote-Engine-Start" url="https://nw-agency.de/pages/remote-engine-start"
+            - [64] AXStaticText expanded=false = "Remote-Engine-Start"
+          - [65] AXLink expanded=false "KONTAKT" url="https://nw-agency.de/pages/contact"
+            - [66] AXStaticText expanded=false = "KONTAKT"
+          - [67] AXLink expanded=false "FAQ" url="https://nw-agency.de/pages/faq"
+            - [68] AXStaticText expanded=false = "FAQ"
+          - [69] AXLink expanded=false "MEDIA" url="https://nw-agency.de/pages/media"
+            - [70] AXStaticText expanded=false = "MEDIA"
+        - [71] AXButton expanded=false "Theme wechseln"
+        - [72] AXLink expanded=false "Konto / Login" url="https://nw-agency.de/account"
+          - [73] AXStaticText expanded=false = "Konto / Login"
+        - [74] AXGroup subrole=AXLandmarkMain expanded=false
+          - [75] AXGroup expanded=false
+            - [76] AXLink expanded=false "Home" url="https://nw-agency.de/"
+              - [77] AXStaticText expanded=false = "Home"
+            - [78] AXStaticText expanded=false = "  / "
+            - [79] AXLink expanded=false "Coding" url="https://nw-agency.de/collections/coding"
+              - [80] AXStaticText expanded=false = "Coding"
+            - [81] AXStaticText expanded=false = "  / "
+            - [82] AXStaticText expanded=false = "SSH-Port Öffnung für NBT, NBT Evo, EntryNav & EntryEvo – Tool inkl. Anleitung"
+          - [83] AXImage expanded=false "SSH-Port Öffnung für NBT, NBT Evo, EntryNav & EntryEvo – Tool inkl. Anleitung" url="https://nw-agency.de/cdn/shop/files/ssh_open.png?v=1777402699&width=900"
+          - [84] AXButton expanded=false "Bild vergrößern"
+          - [85] AXHeading expanded=false "SSH-Port Öffnung für NBT, NBT Evo, EntryNav & EntryEvo – Tool inkl. Anleitung" = "1"
+            - [86] AXStaticText expanded=false = "SSH-Port Öffnung für NBT, NBT Evo, EntryNav & EntryEvo – Tool inkl. Anleitung"
+          - [87] AXGroup subrole=AXApplicationGroup expanded=false
+            - [88] AXGroup expanded=false
+              - [89] AXStaticText expanded=false = "1:1-Anleitung inkl. Tool"
+            - [90] AXGroup expanded=false
+              - [91] AXStaticText expanded=false = "NBT, NBT Evo ID4 bis ID6, EntryNav, EntryEvo"
+            - [92] AXGroup expanded=false
+              - [93] AXStaticText expanded=false = "Fahrzeugspezifischer Zugangscode"
+            - [94] AXGroup expanded=false
+              - [95] AXStaticText expanded=false = "Digital per E-Mail"
+          - [96] AXGroup expanded=false
+            - [97] AXStaticText expanded=false = "€40,00 "
+            - [98] AXStaticText expanded=false = "inkl. MwSt."
+          - [99] AXGroup expanded=false
+            - [100] AXStaticText expanded=false = "LIEFERUNG WÄHLEN"
+          - [101] AXButton expanded=false "Tool + Anleitung (digital per E-Mail) €40,00"
+          - [102] AXGroup expanded=false
+            - [103] AXStaticText expanded=false = "VORAUSSETZUNGEN"
+          - [104] AXGroup subrole=AXApplicationGroup expanded=false
+            - [105] AXGroup expanded=false
+              - [106] AXStaticText expanded=false = "Headunit NBT, NBT Evo ID4, NBT Evo ID5 / ID6, EntryNav oder EntryEvo"
+            - [107] AXGroup expanded=false
+              - [108] AXStaticText expanded=false = "Fahrgestellnummer (VIN) bei der Bestellung angeben: Der Zugangscode für das Tool ist fahrzeugspezifisch"
+            - [109] AXGroup expanded=false
+              - [110] AXStaticText expanded=false = "Tool und Anleitung erhältst du nach der Bestellung per E-Mail"
+          - [111] AXGroup subrole=AXLandmarkForm expanded=false
+            - [112] AXButton expanded=false "🛒 In den Warenkorb"
+            - [113] AXStaticText expanded=false = "Nach der Buchung melden wir uns innerhalb von 24 h für deinen Termin."
+            - [114] AXGroup expanded=false
+              - [115] AXGroup expanded=false "Payment Button"
+                - [116] AXGroup expanded=false
+                  - [117] AXLink expanded=false "Mit PayPal zahlen"
+            - [118] AXLink expanded=false "Weitere Bezahlmöglichkeiten" url="https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518#"
+              - [119] AXStaticText expanded=false = "Weitere Bezahlmöglichkeiten"
+          - [120] AXStaticText expanded=false = "Du willst den SSH-Port deiner Headunit öffnen, zum Beispiel für eine eigene Fahrzeuggrafik oder ähnliche Anpassungen? Wir schicken dir eine"
+          - [121] AXGroup expanded=false
+            - [122] AXStaticText expanded=false = "1:1-ANLEITUNG INKLUSIVE TOOL"
+          - [123] AXStaticText expanded=false = ", mit der du den SSH-Port selbst öffnest – passend zu deinem Navigationssystem."
+          - [124] AXLink expanded=false "Alle Details ↓" url="https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518#details"
+            - [125] AXStaticText expanded=false = "Alle Details ↓"
+          - [126] AXLink expanded=false "Jetzt direkt anfragen" url="https://nw-agency.de/pages/contact"
+            - [127] AXStaticText expanded=false = "Jetzt direkt anfragen"
+          - [128] AXStaticText expanded=false = "🔒"
+          - [129] AXStaticText expanded=false = "Sichere Zahlung"
+          - [130] AXStaticText expanded=false = "⚡"
+          - [131] AXStaticText expanded=false = "Termin innerhalb 24h"
+          - [132] AXStaticText expanded=false = "🔄"
+          - [133] AXStaticText expanded=false = "Reversibel"
+          - [134] AXGroup expanded=false
+            - [135] AXStaticText expanded=false = "FUNKTIONEN"
+          - [136] AXHeading expanded=false "Das steckt drin" = "2"
+            - [137] AXStaticText expanded=false = "Das steckt drin"
+          - [138] AXGroup subrole=AXDocumentArticle expanded=false "1:1-Anleitung inkl. Tool"
+            - [139] AXHeading expanded=false "1:1-Anleitung inkl. Tool" = "3"
+              - [140] AXStaticText expanded=false = "1:1-Anleitung inkl. Tool"
+            - [141] AXGroup expanded=false
+              - [142] AXStaticText expanded=false = "Du bekommst von uns das Tool zur Öffnung des SSH-Ports und eine Schritt-für-Schritt-Anleitung, mit der du alles selbst erledigst."
+          - [143] AXGroup subrole=AXDocumentArticle expanded=false "Passend zu deinem Navi"
+            - [144] AXHeading expanded=false "Passend zu deinem Navi" = "3"
+              - [145] AXStaticText expanded=false = "Passend zu deinem Navi"
+            - [146] AXGroup expanded=false
+              - [147] AXStaticText expanded=false = "Anleitung und Tool sind navigationsspezifisch: für NBT, NBT Evo ID4, NBT Evo ID5 & ID6, EntryNav und EntryEvo."
+          - [148] AXGroup subrole=AXDocumentArticle expanded=false "Fahrzeugspezifischer Zugangscode"
+            - [149] AXHeading expanded=false "Fahrzeugspezifischer Zugangscode" = "3"
+              - [150] AXStaticText expanded=false = "Fahrzeugspezifischer Zugangscode"
+            - [151] AXGroup expanded=false
+              - [152] AXStaticText expanded=false = "Der Zugangscode für das Tool wird für dein Fahrzeug erstellt. Deshalb brauchen wir bei der Bestellung deine Fahrgestellnummer (VIN)."
+          - [153] AXGroup subrole=AXDocumentArticle expanded=false "Basis für Anpassungen"
+            - [154] AXHeading expanded=false "Basis für Anpassungen" = "3"
+              - [155] AXStaticText expanded=false = "Basis für Anpassungen"
+            - [156] AXGroup expanded=false
+              - [157] AXStaticText expanded=false = "Der offene SSH Port wird zum Beispiel für die Anpassung der HU Fahrzeuggrafik benötigt."
+          - [158] AXGroup expanded=false
+            - [159] AXStaticText expanded=false = "DETAILS"
+          - [160] AXHeading expanded=false "Alles im Überblick" = "2"
+            - [161] AXStaticText expanded=false = "Alles im Überblick"
+          - [162] AXGroup expanded=false
+            - [163] AXStaticText expanded=false = "DAS BEKOMMST DU"
+          - [164] AXGroup subrole=AXApplicationGroup expanded=false
+            - [165] AXGroup expanded=false = "Tool zur Öffnung des SSH-Ports deiner Headunit"
+              - [166] AXStaticText expanded=false = "Tool zur Öffnung des SSH-Ports deiner Headunit"
+            - [167] AXGroup expanded=false = "Schritt-für-Schritt-Anleitung (1:1), navigationsspezifisch"
+              - [168] AXStaticText expanded=false = "Schritt-für-Schritt-Anleitung (1:1), navigationsspezifisch"
+            - [169] AXGroup expanded=false = "Fahrzeugspezifischer Zugangscode für das Tool"
+              - [170] AXStaticText expanded=false = "Fahrzeugspezifischer Zugangscode für das Tool"
+            - [171] AXGroup expanded=false = "Lieferung digital per E-Mail"
+              - [172] AXStaticText expanded=false = "Lieferung digital per E-Mail"
+          - [173] AXGroup expanded=false
+            - [174] AXStaticText expanded=false = "FÜR WELCHE NAVIGATIONSSYSTEME?"
+          - [175] AXGroup subrole=AXApplicationGroup expanded=false
+            - [176] AXGroup expanded=false = "NBT"
+              - [177] AXStaticText expanded=false = "NBT"
+            - [178] AXGroup expanded=false = "NBT Evo ID4"
+              - [179] AXStaticText expanded=false = "NBT Evo ID4"
+            - [180] AXGroup expanded=false = "NBT Evo ID5 & ID6"
+              - [181] AXStaticText expanded=false = "NBT Evo ID5 & ID6"
+            - [182] AXGroup expanded=false = "EntryNav"
+              - [183] AXStaticText expanded=false = "EntryNav"
+            - [184] AXGroup expanded=false = "EntryEvo"
+              - [185] AXStaticText expanded=false = "EntryEvo"
+          - [186] AXGroup expanded=false
+            - [187] AXStaticText expanded=false = "WICHTIG: FAHRGESTELLNUMMER BEI DER BESTELLUNG"
+          - [188] AXStaticText expanded=false = "Der Zugangscode für das Tool ist fahrzeugspezifisch. Gib deshalb bei der Bestellung im Feld über dem Warenkorb-Button deine 17-stellige Fahrgestellnummer (VIN) an."
+          - [189] AXGroup expanded=false
+            - [190] AXStaticText expanded=false = "SO LÄUFT ES AB"
+          - [191] AXGroup subrole=AXApplicationGroup expanded=false
+            - [192] AXGroup expanded=false = "1Du bestellst und gibst deine Fahrgestellnummer an."
+              - [193] AXStaticText expanded=false = "Du bestellst und gibst deine Fahrgestellnummer an."
+            - [194] AXGroup expanded=false = "2Wir erstellen deinen Zugangscode und schicken dir Tool und Anleitung per E-Mail."
+              - [195] AXStaticText expanded=false = "Wir erstellen deinen Zugangscode und schicken dir Tool und Anleitung per E-Mail."
+            - [196] AXGroup expanded=false = "3Du öffnest den SSH-Port selbst, Schritt für Schritt nach Anleitung."
+              - [197] AXStaticText expanded=false = "Du öffnest den SSH-Port selbst, Schritt für Schritt nach Anleitung."
+          - [198] AXGroup expanded=false
+            - [199] AXStaticText expanded=false = "Alle Marken- und Modellbezeichnungen dienen ausschließlich der Kompatibilitätsangabe. NW Digital Agency steht in keinem Zusammenhang mit der BMW AG."
+          - [200] AXGroup expanded=false
+            - [201] AXStaticText expanded=false = "FAQ"
+          - [202] AXHeading expanded=false "Häufige Fragen" = "2"
+            - [203] AXStaticText expanded=false = "Häufige Fragen"
+          - [204] AXButton expanded=true "Wofür brauche ich den offenen SSH Port?"
+          - [205] AXGroup expanded=false
+            - [206] AXStaticText expanded=false = "Der offene SSH-Port wird zum Beispiel für die Anpassung der Fahrzeuggrafik in der Headunit oder ähnliche Anpassungen benötigt. Unser Tool unterstützt NBT, NBT Evo ID4, NBT Evo ID5 & ID6, EntryNav und EntryEvo."
+          - [207] AXButton expanded=false "Warum braucht ihr meine Fahrgestellnummer?"
+          - [208] AXGroup expanded=false
+            - [209] AXStaticText expanded=false = "Der Zugangscode für das Tool ist fahrzeugspezifisch und wird anhand deiner 17-stelligen Fahrgestellnummer (VIN) erstellt. Gib sie deshalb direkt bei der Bestellung im Feld über dem Warenkorb-Button an."
+          - [210] AXButton expanded=false "Beeinträchtigt die Anpassung meine Garantie?"
+          - [211] AXGroup expanded=false
+            - [212] AXStaticText expanded=false = "Jede Softwareanpassung am Fahrzeug kann Auswirkungen auf Garantie- oder Kulanzansprüche haben, vor allem wenn ein Schaden mit der Anpassung in Verbindung gebracht wird. Wie das im Einzelfall bewertet wird, kann am Ende nur dein Garantiegeber verbindlich beantworten, also Hersteller, Händler oder Anbieter deiner Anschlussgarantie. Wenn dir das wichtig ist, kläre es bitte vor der Freischaltung."
+          - [213] AXGroup expanded=false
+            - [214] AXStaticText expanded=false = "REMOTE CODING"
+          - [215] AXHeading expanded=false "Das brauchst du für die Remote-Session" = "2"
+            - [216] AXStaticText expanded=false = "Das brauchst du für die Remote-Session"
+          - [217] AXGroup expanded=false
+            - [218] AXStaticText expanded=false = "Wir verbinden uns per NW Remote Connect mit deinem Fahrzeug, ganz ohne Werkstattbesuch. Bitte lege dir diese Dinge vor dem Termin bereit."
+          - [219] AXLink expanded=false "So läuft Remote Coding ab →" url="https://nw-agency.de/pages/remote-coding#rc-process"
+            - [220] AXStaticText expanded=false = "So läuft Remote Coding ab →"
+          - [221] AXLink expanded=false "Passendes Kabel finden" url="https://nw-agency.de/pages/remote-coding#rc-cables"
+            - [222] AXStaticText expanded=false = "Passendes Kabel finden"
+          - [223] AXHeading expanded=false "Laptop oder Smartphone" = "3"
+            - [224] AXStaticText expanded=false = "Laptop oder Smartphone"
+          - [225] AXGroup expanded=false
+            - [226] AXStaticText expanded=false = "Windows, Mac, iPhone oder Android mit unserer App NW Remote Connect."
+          - [227] AXHeading expanded=false "Passendes Diagnosekabel" = "3"
+            - [228] AXStaticText expanded=false = "Passendes Diagnosekabel"
+          - [229] AXGroup expanded=false
+            - [230] AXStaticText expanded=false = "ENET für F- und G-Modelle, K+DCAN für E-Modelle, alternativ WiFi-ENET oder ICOM."
+          - [231] AXHeading expanded=false "Stabiles Internet" = "3"
+            - [232] AXStaticText expanded=false = "Stabiles Internet"
+          - [233] AXGroup expanded=false
+            - [234] AXStaticText expanded=false = "WLAN oder mobiler Hotspot direkt am Fahrzeug."
+          - [235] AXHeading expanded=false "Stabile Bordspannung" = "3"
+            - [236] AXStaticText expanded=false = "Stabile Bordspannung"
+          - [237] AXGroup expanded=false
+            - [238] AXStaticText expanded=false = "Geladene Batterie, Zündung an. Ein Ladegerät empfehlen wir."
+          - [239] AXGroup expanded=false
+            - [240] AXStaticText expanded=false = "Ohne passende Ausstattung kann die Session nicht stattfinden. Bei Fragen helfen wir dir vorab gerne weiter."
+          - [241] AXGroup expanded=false
+            - [242] AXStaticText expanded=false = "BEREIT?"
+          - [243] AXHeading expanded=false "Jetzt buchen, wir kümmern uns um den Rest." = "2"
+            - [244] AXStaticText expanded=false = "Jetzt buchen, wir kümmern uns um den Rest."
+          - [245] AXGroup expanded=false
+            - [246] AXStaticText expanded=false = "Nach der Buchung melden wir uns innerhalb von 24 h und vereinbaren deinen Termin."
+          - [247] AXGroup subrole=AXApplicationGroup expanded=false
+            - [248] AXGroup expanded=false
+              - [249] AXStaticText expanded=false = "1:1-Anleitung inkl. Tool"
+            - [250] AXGroup expanded=false
+              - [251] AXStaticText expanded=false = "NBT, NBT Evo ID4 bis ID6, EntryNav, EntryEvo"
+            - [252] AXGroup expanded=false
+              - [253] AXStaticText expanded=false = "Fahrzeugspezifischer Zugangscode"
+            - [254] AXGroup expanded=false
+              - [255] AXStaticText expanded=false = "Digital per E-Mail"
+          - [256] AXGroup expanded=false
+            - [257] AXStaticText expanded=false = "SSH-Port Öffnung für NBT, NBT Evo, EntryNav & EntryEvo – Tool inkl. Anleitung"
+          - [258] AXGroup expanded=false
+            - [259] AXStaticText expanded=false = "DEIN PAKET"
+          - [260] AXGroup expanded=false
+            - [261] AXStaticText expanded=false = "Tool + Anleitung (digital per E-Mail)"
+          - [262] AXGroup expanded=false
+            - [263] AXStaticText expanded=false = "€40,00"
+            - [264] AXStaticText expanded=false = "inkl. MwSt."
+          - [265] AXButton expanded=false "Jetzt buchen"
+          - [266] AXGroup expanded=false
+            - [267] AXStaticText expanded=false = "Sichere Zahlung · PayPal, Apple Pay, Google Pay"
+          - [268] AXLink expanded=false "Noch unsicher? Kurz per WhatsApp fragen" url="https://api.whatsapp.com/send?phone=4915126172076"
+            - [269] AXStaticText expanded=false = "Noch unsicher? Kurz per WhatsApp fragen"
+        - [270] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [271] AXLink expanded=false "NW Digital Agency" url="https://nw-agency.de/"
+            - [272] AXImage expanded=false "NW Digital Agency" url="https://nw-agency.de/cdn/shop/files/nwagency-logo-transparent.png?v=1752681911&width=120"
+          - [273] AXGroup expanded=false
+            - [274] AXStaticText expanded=false = "Maßgeschneiderte Softwarelösungen für BMW & MINI. Mit über 14 Jahren Erfahrung."
+          - [275] AXHeading expanded=false "LEGAL" = "4"
+            - [276] AXStaticText expanded=false = "LEGAL"
+          - [277] AXLink expanded=false "Impressum" url="https://nw-agency.de/policies/legal-notice"
+            - [278] AXStaticText expanded=false = "Impressum"
+          - [279] AXLink expanded=false "AGB" url="https://nw-agency.de/policies/terms-of-service"
+            - [280] AXStaticText expanded=false = "AGB"
+          - [281] AXLink expanded=false "Versand" url="https://nw-agency.de/policies/shipping-policy"
+            - [282] AXStaticText expanded=false = "Versand"
+          - [283] AXLink expanded=false "Datenschutzerklärung" url="https://nw-agency.de/policies/privacy-policy"
+            - [284] AXStaticText expanded=false = "Datenschutzerklärung"
+          - [285] AXLink expanded=false "Widerrufsbelehrung" url="https://nw-agency.de/policies/refund-policy"
+            - [286] AXStaticText expanded=false = "Widerrufsbelehrung"
+          - [287] AXLink expanded=false "Vertrag widerrufen" url="https://nw-agency.de/pages/vertrag-widerrufen"
+            - [288] AXStaticText expanded=false = "Vertrag widerrufen"
+          - [289] AXHeading expanded=false "MARKENHINWEIS" = "4"
+            - [290] AXStaticText expanded=false = "MARKENHINWEIS"
+          - [291] AXGroup expanded=false
+            - [292] AXStaticText expanded=false = "BMW, MINI sowie alle genannten Modell- und Produktbezeichnungen sind eingetragene Marken der Bayerische Motoren Werke AG. NW Digital Agency ist ein unabhängiger Softwaredienstleister und steht in keiner geschäftlichen oder rechtlichen Verbindung zur BMW AG oder deren Vertragspartnern. Wir sind kein offizieller BMW- oder MINI-Partner. Marken- und Modellnamen verwenden wir ausschließlich, um die Kompatibilität unserer Leistungen zu beschreiben. Alle Codierungen, Freischaltungen und Nachrüstungen sind eigenständige Dienstleistungen der NW Digital Agency und keine Leistungen des Herstellers."
+          - [293] AXStaticText expanded=false = "Sprache"
+            - [294] AXStaticText expanded=false = "Sprache"
+          - [295] AXGroup subrole=AXLandmarkForm expanded=false
+            - [296] AXPopUpButton expanded=false "Sprache" = "Deutsch"
+          - [297] AXStaticText expanded=false = "Land"
+            - [298] AXStaticText expanded=false = "Land"
+          - [299] AXGroup subrole=AXLandmarkForm expanded=false
+            - [300] AXPopUpButton expanded=false "Land" = "Deutschland (EUR €)"
+          - [301] AXImage expanded=false "American Express"
+          - [302] AXImage expanded=false "Apple Pay"
+          - [303] AXImage expanded=false "Bancontact"
+          - [304] AXImage expanded=false "BLIK"
+          - [305] AXImage expanded=false "EPS"
+          - [306] AXImage expanded=false "Google Pay"
+          - [307] AXImage expanded=false "iDEAL Wero"
+          - [308] AXImage expanded=false "Klarna"
+          - [309] AXImage expanded=false "Maestro"
+          - [310] AXImage expanded=false "Mastercard"
+          - [311] AXImage expanded=false "MobilePay"
+          - [312] AXImage expanded=false "PayPal"
+          - [313] AXImage expanded=false "Satispay"
+          - [314] AXImage expanded=false "Shop Pay"
+          - [315] AXImage expanded=false "Union Pay"
+          - [316] AXImage expanded=false "Visa"
+          - [317] AXStaticText expanded=false = "© 2026 NW Digital Agency. Alle Rechte vorbehalten."
+          - [318] AXLink expanded=false "Instagram" url="https://www.instagram.com/nwdigital.agency/"
+        - [319] AXGroup expanded=false
+          - [320] AXGroup expanded=false
+            - [321] AXGroup subrole=AXEmptyGroup expanded=false
+            - [322] AXButton expanded=false "Chat. Chat öffnen"
+      - [323] AXScrollBar expanded=false = "0"
+  - [324] AXToolbar
+    - [325] AXButton "Seitenleiste einblenden"
+    - [326] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [327] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [328] AXButton "AdGuard for Safari"
+    - [329] AXButton "Seitenmenü"
+    - [330] AXButton "Seite zur Leseliste hinzufügen"
+    - [331] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [332] AXButton "Diese Seite neu laden"
+    - [333] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [334] AXButton "hinzufügen" help="Neuer Tab"
+    - [335] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 6 Tabs, 3 fixierte Tabs"
+    - [336] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [337] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [338] AXRadioButton subrole=AXTabButton valueWritable=false "Startseite" = "0" actions=["Tab schließen"]
+      - [339] AXButton "Tab schließen" description="Schließen"
+      - AXImage "Favorit"
+    - [340] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [341] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [342] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [343] AXRadioButton subrole=AXTabButton valueWritable=false "SSH-Port öffnen | NBT, NBT Evo, EntryNav, EntryEvo – Tool & Anleitung – NW Agency – NW Digital Agency" = "1" actions=["Tab schließen"]
+      - [344] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+  - [345] AXButton subrole=AXCloseButton
+  - [346] AXButton subrole=AXFullScreenButton help="mit dieser Taste wird auch das Fenster vergrößert" actions=["ZoomWindow"]
+  - [347] AXButton subrole=AXMinimizeButton
+- [348] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [349] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [350] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [351] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [352] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [353] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [354] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [355] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [356] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [357] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [358] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

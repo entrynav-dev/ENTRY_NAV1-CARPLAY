@@ -10,8 +10,11 @@ publishing firmware, credentials or vehicle-specific data.
 - MFi certificates or private keys, pairing records, tokens, API keys,
   passwords, password hashes or root credentials.
 - VINs, phone identifiers, UDIDs, serial numbers, IP or MAC addresses from a
-  real car or phone, personal names or emails, home directory paths, raw
-  session logs, state dumps or diagnostic evidence.
+  real car or phone, private personal contact details or emails, home
+  directory paths, or raw uncurated session logs, state dumps and diagnostic
+  evidence. Curated, sanitized excerpts explicitly published under `research/`
+  are allowed; their rules and residual scan are documented in
+  `research/SANITIZATION.md`.
 - Anything whose license is unclear or incompatible with GPL-3.0-only.
 
 The sanitized installer source reads credentials only from the environment

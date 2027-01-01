@@ -1,0 +1,24 @@
+#!/bin/bash
+# Hard-float glibc 2.15 ARMv7 compiler for the OMX shim.  The target CPU name
+# "cortex_a9-neon" is Zig's way of selecting Cortex-A9 *without* NEON.  The
+# extra -neon/-d32 target features keep compiler-rt's FP helpers off D16-D31
+# as well.  Override the Zig executable with ZIG_BIN if needed.
+set -euo pipefail
+args=()
+skip=0
+is_asm=0
+for a in "$@"; do
+  if [ "$skip" -eq 1 ]; then skip=0; continue; fi
+  case "$a" in
+    -mcpu=*) continue ;;
+    -mcpu) skip=1; continue ;;
+    *.S|*.s|*.asm) is_asm=1; args+=("$a") ;;
+    *) args+=("$a") ;;
+  esac
+done
+extra=()
+if [ "$is_asm" -eq 0 ]; then
+  extra=(-Xclang -target-feature -Xclang -neon -Xclang -target-feature -Xclang -d32)
+fi
+ZIG_BIN="${ZIG_BIN:-/tmp/carplay-build-venv/lib/python3.13/site-packages/ziglang/zig}"
+exec "$ZIG_BIN" cc -target arm-linux-gnueabihf.2.15 -mcpu=cortex_a9-neon -mfloat-abi=hard "${args[@]}" -mfpu=vfpv3-d16 -mfloat-abi=hard "${extra[@]}"

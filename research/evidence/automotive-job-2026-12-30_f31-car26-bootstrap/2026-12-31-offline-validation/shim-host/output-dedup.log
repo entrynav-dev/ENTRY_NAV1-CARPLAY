@@ -1,0 +1,29 @@
+swomx: GetHandle -> 0x156606290
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=0 size=1566720
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: AllocateBuffer port=1 size=4194304
+swomx: SendCommand cmd=0 p1=2 state=1
+swomx: SendCommand cmd=0 p1=3 state=2
+swomx: helper started pid=89750 800x480 threads=2
+swomx: duplicate FillThisBuffer 0x156606650 state=1 ignored
+swomx: TRACE IN t=754593.951 hdr=0x156605ca0 len=4096 flags=0x10
+swomx: TRACE IN t=754593.951 hdr=0x156605d10 len=4096 flags=0x10
+swomx: TRACE WRITE t=754593.951 hdr=0x156605ca0 gen=0 seq=1 len=4096 flags=0x10
+swomx: TRACE IN t=754593.951 hdr=0x156606570 len=4096 flags=0x10
+swomx: TRACE WRITE t=754593.951 hdr=0x156605d10 gen=0 seq=2 len=4096 flags=0x10
+swomx: TRACE WRITE t=754593.951 hdr=0x156606570 gen=0 seq=3 len=4096 flags=0x10
+swomx: TRACE OUT t=754593.980 frame=1 gen=0 hdr=0x156606650
+swomx: TRACE OUT t=754593.981 frame=2 gen=0 hdr=0x1566066e0
+output-dedup after 3 inputs: valid=2 fills0=1 fills1=1 fills2=0
+swomx: TRACE OUT t=754594.487 frame=3 gen=0 hdr=0x1567040a0
+output-dedup final: valid=3 fills0=1 fills1=1 fills2=1
+swomx: SendCommand cmd=0 p1=2 state=3
+swomx: worker stopped, frames=3
+swomx: SendCommand cmd=0 p1=1 state=2
+swomx: FreeHandle state=1
+SELFTEST output-dedup PASS rc=0

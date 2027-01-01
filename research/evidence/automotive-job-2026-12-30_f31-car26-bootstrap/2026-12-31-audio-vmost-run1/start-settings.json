@@ -1,0 +1,8 @@
+{
+  "audio_backend": "alsa",
+  "audio_main": "dev_a4a",
+  "audio_alt": "dev_a4a_mix",
+  "audio_mic": "dev_mic",
+  "vmost_mode": "auto",
+  "jack_env": true
+}

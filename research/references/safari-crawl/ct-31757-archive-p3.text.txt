@@ -1,0 +1,140 @@
+CarTechnoloGY
+CarTechnoloGY
+ > 
+Discussions All about Software and Hardware
+ > 
+Automotive Help & Discussions / Software and Hardware
+ > 
+BMW - Mini - Rolls Royce
+ > NBT ssh access
+Full Version:
+NBT ssh access
+You\'re currently viewing a stripped down version of our content. 
+View the full version
+ with proper formatting.
+Pages:
+1
+2
+3
+jararak
+12-05-2022, 17:31 PM
+if you have telnet connection, than possible with "cp" command, but need to be local there
+usb is not active when hdd/dvdrom error
+Matthew53
+12-05-2022, 20:47 PM
+(12-05-2022, 17:31 PM)
+jararak Wrote: 
+[ -> ]
+if you have telnet connection, than possible with "cp" command, but need to be local there
+usb is not active when hdd/dvdrom error
+Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do
+claw
+12-05-2022, 20:58 PM
+(12-05-2022, 20:47 PM)
+Matthew53 Wrote: 
+[ -> ]
+(12-05-2022, 17:31 PM)
+jararak Wrote: 
+[ -> ]
+if you have telnet connection, than possible with "cp" command, but need to be local there
+usb is not active when hdd/dvdrom error
+Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do
+Which ратсн did you use?
+Matthew53
+13-05-2022, 14:52 PM
+(12-05-2022, 20:58 PM)
+claw Wrote: 
+[ -> ]
+(12-05-2022, 20:47 PM)
+Matthew53 Wrote: 
+[ -> ]
+(12-05-2022, 17:31 PM)
+jararak Wrote: 
+[ -> ]
+if you have telnet connection, than possible with "cp" command, but need to be local there
+usb is not active when hdd/dvdrom error
+Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do
+Which ратсн did you use?
+The one generated from ёиgїиёёяїяg Tool
+claw
+13-05-2022, 21:55 PM
+(13-05-2022, 14:52 PM)
+Matthew53 Wrote: 
+[ -> ]
+(12-05-2022, 20:58 PM)
+claw Wrote: 
+[ -> ]
+(12-05-2022, 20:47 PM)
+Matthew53 Wrote: 
+[ -> ]
+(12-05-2022, 17:31 PM)
+jararak Wrote: 
+[ -> ]
+if you have telnet connection, than possible with "cp" command, but need to be local there
+usb is not active when hdd/dvdrom error
+Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do
+Which ратсн did you use?
+The one generated from ёиgїиёёяїяg Tool
+That one should work fine on port 22.
+It\'s just that, no other steps are needed.
+Run a port scanner, see if other doors are open and running ssh. just in case
+Matthew53
+14-05-2022, 11:44 AM
+(13-05-2022, 21:55 PM)
+claw Wrote: 
+[ -> ]
+(13-05-2022, 14:52 PM)
+Matthew53 Wrote: 
+[ -> ]
+(12-05-2022, 20:58 PM)
+claw Wrote: 
+[ -> ]
+(12-05-2022, 20:47 PM)
+Matthew53 Wrote: 
+[ -> ]
+(12-05-2022, 17:31 PM)
+jararak Wrote: 
+[ -> ]
+if you have telnet connection, than possible with "cp" command, but need to be local there
+usb is not active when hdd/dvdrom error
+Ok, I got it. I wouldn\'t need that if I could have an access by usb. I have fully working NBT. It accepts ssh ратсн by usb (automatically restart after about a minute), but ssh is still closed. Is this really so difficult to open ssh by USB? Maybe it requires some additional steps to do
+Which ратсн did you use?
+The one generated from ёиgїиёёяїяg Tool
+That one should work fine on port 22.
+It\'s just that, no other steps are needed.
+Run a port scanner, see if other doors are open and running ssh.  just in case
+So probably something wrong with HU. I scanned ports and 22 is always closed. I\'ll try on another NBT
+RomeyRome
+05-01-2023, 23:06 PM
+For anyone that lands here through search, and connected via SёяїдL to NBT (not evo):
+1. #> sysetshell
+2. syset:> connect
+3. syset:> login Diagnose
+4. syset:> setk SYS_DEBUG=0x01
+5. syset:> store
+Reboot.
+RomeyRome
+07-01-2023, 20:31 PM
+For evo it\'s:
+1. #> sysetshellevo
+2. syset:> setk SYS_DEBUG=true
+3. syset:> store
+Airbus
+06-10-2026, 20:14 PM
+any1 knows how to enable SSH on a old EntryNav (not evo!)?
+Pages:
+1
+2
+3
+CarTechnoloGY
+ > 
+Discussions All about Software and Hardware
+ > 
+Automotive Help & Discussions / Software and Hardware
+ > 
+BMW - Mini - Rolls Royce
+ > NBT ssh access
+Powered By 
+MyBB
+, © 2002-2026 
+MyBB Group

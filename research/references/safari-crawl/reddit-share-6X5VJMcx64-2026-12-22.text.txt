@@ -1,0 +1,112 @@
+Skip to main content
+BMW EntryNav 1 CarPlay : r/hardwarehacking
+Search in ⁨r/hardwarehacking⁩
+Create
+Create post
+Open inbox
+Go to hardwarehacking
+r/hardwarehacking
+2d ago
+u/MastodonParty9065
+BMW EntryNav 1 CarPlay
+I have a 2018 BMW 3 series with HU_ENTRYNAV (EntryNav 1, ROUTE maps) and want to get CarPlay running. Research is done (Tegra, Linux, ARMv7 hard-float, I2C Apple auth at 0x10, offline HAL mock), but I am stuck on access.
+What I need:
+A working way to run code or get root/SSH. ENET only gives diagnostics, all TCP ports closed. Is the DUB-E100 / AX88772B USB-Ethernet lead real? What is BOLO?
+Plaintext for the DES hash [REDACTED-ROOT-HASH].
+SID/RID and SecurityAccess for the entrynav.prg Linux debug facility jobs.
+A full flash dump, partition layout or working recovery.
+Board photos or boot log: Apple auth chip, UART pads, Tegra RCM strap.
+Any thing is appreciated . Thanks a lot 🙏
+Repost to another community
+6
+3.7K views
+See More Insights
+Join the conversation
+Comments Section
+OwnedDiesel
+11h ago
+is this promising or fake? it says ssh port access activation for EntryNav also
+https://nw-agency.de/products/aktivierung-ssh-port-fur-headunit-bmw-nbt-evo?variant=47029171421518
+1
+MastodonParty9065
+OP
+9h ago
+Well you can’t really tell but my guess is they only do entry nav 2 because this is a similar architecture to the nbt evo and also there are open source repos for getting ssh on them so I don’t think that helps but you could write and email and ask for entry nav 1. if they confirm it I think that would make sense
+1
+More replies
+NIDGE11
+2d ago
+2018 is quite late for a ENTRY NAV maps. It shouldn\'t have the MFI I2C chip if it is an OG entrynav system you can use a file either way so that is not a blocker.
+As for getting SSH into the system its not well documented as I could find I also wanted to do this for my car.
+I\'d recommend getting your hands on PSdZData for the binary research. Also run and verify on QEMU rather than on your car.....
+MastodonParty9065
+OP
+2d ago
+I didn’t use my car as for now. I got someone that says he has reverse engineered the system completely and is willing to give me the files. We’ll see what this brings but I apreciate the input
+More replies
+Cosmic_Raymond
+1d ago
+If you have some QEMU tricks to share for emulating these kind of automotive system do not hesitate to share them
+More replies
+Cosmic_Raymond
+2d ago
+Is carplay even available on them as an option?
+MastodonParty9065
+OP
+2d ago
+No it’s not and one of the big problems are related to that. Actually there is the apple mfi fitted to them but for example no WiFi antenna. The reason they were no available with CarPlay makes it way more difficult as you need to find every port , uart connection and so on on your own.
+Community Info Section
+r/hardwarehacking
+Hardware Hacking
+The intersection of DIY, electrical engineering, repurposing, and security. Posts or discussions about improving, repurposing, hacking, or creating new devices out of old things are all welcome.
+Created Sep 18, 2013
+Public
+29K
+Weekly visitors
+369
+Weekly contributions
+COMMUNITY BOOKMARKS
+Wiki
+R/HARDWAREHACKING RULES
+1
+Minimize tech support
+2
+Only post in English
+3
+Irrelevant content
+4
+No unethical behavior
+5
+No phishing
+RELATED SUBREDDITS
+r/arduino
+795,807 members
+r/AskElectronics
+962,739 members
+r/DIY
+27,545,009 members
+r/ECE
+252,969 members
+r/electronics
+1,436,319 members
+r/maker
+81,995 members
+r/openhardware
+1,991 members
+r/repurpose
+40,484 members
+r/ReverseEngineering
+189,074 members
+r/netsec
+581,795 members
+MODERATORS
+Message Mods
+u/Gavekort
+u/Fuck_Birches
+View All Moderators
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Impressum
+Reddit, Inc. © 2026. All rights reserved.

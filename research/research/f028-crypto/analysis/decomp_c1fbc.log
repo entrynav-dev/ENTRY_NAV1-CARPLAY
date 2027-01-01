@@ -1,0 +1,105 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3065 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (7056 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts
+    /workspace/carplay-f31-entrynav/research/f028-crypto/scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /btld_va.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: Decomp.java '0xC1FBC'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /workspace/carplay-f31-entrynav/research/f028-crypto/scripts/Decomp.java (HeadlessAnalyzer)  
+INFO  Decomp.java> ===== FUNCTION @ 000c1fbc ===== (GhidraScript)  
+INFO  Decomp.java> 
+undefined8
+FUN_000c1fbc(undefined8 param_1,uint param_2,longlong param_3,int param_4,undefined8 param_5,
+            char *param_6)
+
+{
+  undefined8 uVar1;
+  undefined4 *puVar2;
+  uint uVar3;
+  char local_28 [2];
+  ushort local_26;
+  
+  if (param_6 == (char *)0x0) {
+    FUN_000c1d54();
+    uVar3 = 0;
+    if (param_2 != 0) {
+      puVar2 = (undefined4 *)(param_4 + -4);
+      param_3 = param_3 + -4;
+      do {
+        param_3 = param_3 + 4;
+        puVar2 = puVar2 + 1;
+        FUN_000c1d98(0,*(undefined4 *)param_3,*puVar2,0);
+        uVar3 = uVar3 + 1;
+      } while (uVar3 < param_2);
+    }
+    uVar1 = FUN_000c1ed0(param_5);
+  }
+  else {
+    if (*param_6 == '\0') {
+      local_26 = 0;
+      local_28[0] = '\0';
+      FUN_000c1d54();
+      param_6[6] = '\0';
+    }
+    else {
+      FUN_000c2210(local_28,param_6,6);
+    }
+    uVar3 = (uint)local_26;
+    while( true ) {
+      if ((param_2 <= uVar3) && (local_28[0] == '\0')) {
+        uVar1 = FUN_000c1ed0(param_5);
+        *param_6 = '\0';
+        return uVar1;
+      }
+      FUN_000c1d98(param_1,*(undefined4 *)((int)param_3 + uVar3 * 4),
+                   *(undefined4 *)(param_4 + uVar3 * 4),param_6 + 6);
+      if (param_6[6] != '\0') break;
+      local_28[0] = '\0';
+      uVar3 = uVar3 + 1;
+    }
+    FUN_000c2210(param_6,local_28,6);
+    uVar1 = 1;
+  }
+  return uVar1;
+}
+
+ (GhidraScript)  

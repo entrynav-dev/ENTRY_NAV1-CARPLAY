@@ -1,0 +1,18 @@
+vmost_bridge: libvmostclient.so.1 loaded
+vmost_bridge: vmostConnect -> 0
+vmost_bridge: fd=3 reading=- exit=-
+vmost_bridge: shadow E5.01 -> 0
+vmost_bridge: shadow E5.03 -> 0
+vmost_bridge: shadow E5.05 -> 0
+vmost_bridge: Get E5.01.c10 -> sent
+vmost_bridge: Get E5.01.c20 -> sent
+vmost_bridge: Get E5.03.c46 -> sent
+vmost_bridge: Get E5.03.c47 -> sent
+vmost_bridge: Get E5.03.c4f -> sent
+vmost_bridge: READY t=753650455
+vmost_bridge: F4.01.107 PhysicalAllocateEvo op=6 source=0x001e edsp=0x1a handle=0x1234 -> sent
+vmost_bridge: F4.01.100 reply op=0x09(ErrorAck) len=3 data=[34 12 02] handle=0x1234 error=0x02
+vmost_bridge: F4.01.107 reply op=0x0a(ProcessingAck) len=2 data=[34 12] handle=0x1234
+vmost_bridge: F4.01.107 reply op=0x0d(ResultAck) len=4 data=[34 12 1e 00] handle=0x1234 value=0x001e
+vmost_bridge: F4.01.107 reply op=0x09(ErrorAck) len=3 data=[34 12 09] handle=0x1234 error=0x09
+vmost_bridge: stopped raw=4 events=0 injected=0 f4_replies=4

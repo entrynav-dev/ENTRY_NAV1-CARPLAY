@@ -1,0 +1,1135 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=98798"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce" url="https://cartechnology.co.uk/showthread.php?tid=125203"
+        - [3] AXGroup expanded=false
+          - [4] AXLink expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/index.php"
+            - [5] AXImage expanded=false "CarTechnoloGY" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/logo.png"
+        - [6] AXGroup subrole=AXApplicationGroup expanded=false
+          - [7] AXGroup expanded=false
+            - [8] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=register"
+          - [9] AXGroup expanded=false
+            - [10] AXStaticText expanded=false = " "
+          - [11] AXGroup expanded=false
+            - [12] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=login"
+        - [13] AXGroup subrole=AXApplicationGroup expanded=false
+          - [14] AXGroup expanded=false
+            - [15] AXLink expanded=false "Home" url="https://cartechnology.co.uk/"
+              - [16] AXStaticText expanded=false = "Home"
+          - [17] AXGroup expanded=false
+            - [18] AXLink expanded=false "Member List" url="https://cartechnology.co.uk/memberlist.php"
+              - [19] AXStaticText expanded=false = "Member List"
+          - [20] AXGroup expanded=false
+            - [21] AXLink expanded=false "Calendar" url="https://cartechnology.co.uk/calendar.php"
+              - [22] AXStaticText expanded=false = "Calendar"
+          - [23] AXGroup expanded=false
+            - [24] AXLink expanded=false "Help" url="https://cartechnology.co.uk/misc.php?action=help"
+              - [25] AXStaticText expanded=false = "Help"
+          - [26] AXGroup expanded=false
+            - [27] AXLink expanded=false "Rules" url="https://cartechnology.co.uk/announcements.php?aid=3"
+              - [28] AXStaticText expanded=false = "Rules"
+        - [29] AXGroup subrole=AXLandmarkForm expanded=false
+          - [30] AXTextField subrole=AXSearchField expanded=false valueWritable=true selectionWritable=true "Enter your search keywords" value="" selection=[0,0]
+          - [31] AXButton subrole=AXSearchField expanded=false
+        - [32] AXGroup expanded=false
+          - [33] AXGroup expanded=false
+            - [34] AXLink expanded=false "Advanced Search" url="https://cartechnology.co.uk/search.php"
+              - [35] AXStaticText expanded=false = "Advanced Search"
+          - [36] AXStaticText expanded=false = "Hello There, Guest! "
+          - [37] AXLink expanded=false "Login" url="https://cartechnology.co.uk/member.php?action=login"
+            - [38] AXStaticText expanded=false = "Login"
+          - [39] AXStaticText expanded=false = " — "
+          - [40] AXLink expanded=false "Register" url="https://cartechnology.co.uk/member.php?action=register"
+            - [41] AXStaticText expanded=false = "Register"
+        - [42] AXGroup expanded=false
+          - [43] AXStaticText expanded=false = "Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to "
+          - [44] AXStaticText expanded=false = "[email-redacted]"
+        - [45] AXGroup expanded=false
+          - [46] AXStaticText expanded=false = "Pages (2):"
+          - [47] AXStaticText expanded=false = "1"
+          - [48] AXLink expanded=false "2" url="https://cartechnology.co.uk/showthread.php?tid=125203&page=2"
+            - [49] AXStaticText expanded=false = "2"
+          - [50] AXLink expanded=false "Next »" url="https://cartechnology.co.uk/showthread.php?tid=125203&page=2"
+            - [51] AXStaticText expanded=false = "Next »"
+        - [52] AXGroup expanded=false
+          - [53] AXLink expanded=false "Threaded Mode" url="https://cartechnology.co.uk/showthread.php?mode=threaded&tid=125203&pid=839118#pid839118"
+            - [54] AXStaticText expanded=false = "Threaded Mode"
+          - [55] AXStaticText expanded=false = " | "
+          - [56] AXLink expanded=false "Linear Mode" url="https://cartechnology.co.uk/showthread.php?mode=linear&tid=125203&pid=839118#pid839118"
+            - [57] AXStaticText expanded=false = "Linear Mode"
+        - [58] AXGroup expanded=false
+          - [59] AXStaticText expanded=false = "NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+        - [60] AXTable expanded=false
+          - [61] AXRow expanded=false
+            - [62] AXCell expanded=false
+              - [63] AXGroup expanded=false
+                - [64] AXStaticText expanded=false = "27-11-2026, 15:15 PM,"
+              - [65] AXGroup expanded=false
+                - [66] AXStaticText expanded=false = "Post: "
+                - [67] AXLink expanded=false "#1" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=839118#pid839118"
+                  - [68] AXStaticText expanded=false = "#1"
+          - [69] AXRow expanded=false
+            - [70] AXCell expanded=false
+              - [71] AXGroup expanded=false
+                - [72] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+              - [73] AXGroup expanded=false
+                - [74] AXLink expanded=false "Haug530d" url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+                  - [75] AXStaticText expanded=false = "Haug530d"
+                - [76] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [77] AXStaticText expanded=false = "Member"
+                - [78] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [79] AXGroup expanded=false
+                - [80] AXStaticText expanded=false = "Posts: 153"
+                - [81] AXStaticText expanded=false = "Threads: 20"
+                - [82] AXStaticText expanded=false = "Thanks Received: "
+                - [83] AXStaticText expanded=false = "4"
+                - [84] AXStaticText expanded=false = " in 3 posts"
+                - [85] AXStaticText expanded=false = "Thanks Given: 2"
+                - [86] AXStaticText expanded=false = "Joined: Aug 2018"
+                - [87] AXStaticText expanded=false = "Reputation: "
+                - [88] AXLink expanded=false "1" url="https://cartechnology.co.uk/reputation.php?uid=131230"
+                  - [89] AXStaticText expanded=false = "1"
+          - [90] AXRow expanded=false
+            - [91] AXCell expanded=false
+              - [92] AXStaticText expanded=false = "NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [93] AXStaticText expanded=false = "Hi everyone,"
+              - [94] AXStaticText expanded=false = "I\'m currently retrofitting an NBT EVO from a 2018 G01 into my 2011 F11 530d, which previously had an NBT retrofit."
+              - [95] AXStaticText expanded=false = "I\'m experiencing some issues with Component Protection and navigation, and I\'m hoping someone with deeper knowledge of NBT EVO and V850 can help me diagnose the problem."
+              - [96] AXStaticText expanded=false = "Head unit details:"
+              - [97] AXList subrole=AXContentList expanded=false
+                - [98] AXGroup expanded=false = "Software: NBTevo_Y22292I"
+                  - [99] AXListMarker expanded=false = "•"
+                  - [100] AXStaticText expanded=false = "Software: NBTevo_Y22292I"
+                - [101] AXGroup expanded=false = "Hardware: OMAP5432, 4 GB RAM"
+                  - [102] AXListMarker expanded=false = "•"
+                  - [103] AXStaticText expanded=false = "Hardware: OMAP5432, 4 GB RAM"
+                - [104] AXGroup expanded=false = "V850 Bolo version: 20051B"
+                  - [105] AXListMarker expanded=false = "•"
+                  - [106] AXStaticText expanded=false = "V850 Bolo version: 20051B"
+                - [107] AXGroup expanded=false = "V850 App version: 20051B"
+                  - [108] AXListMarker expanded=false = "•"
+                  - [109] AXStaticText expanded=false = "V850 App version: 20051B"
+                - [110] AXGroup expanded=false = "V850 EEPROM version: blank"
+                  - [111] AXListMarker expanded=false = "•"
+                  - [112] AXStaticText expanded=false = "V850 EEPROM version: blank"
+                - [113] AXGroup expanded=false = "Map version: Road Map EUROPE EVO 2021-3"
+                  - [114] AXListMarker expanded=false = "•"
+                  - [115] AXStaticText expanded=false = "Map version: Road Map EUROPE EVO 2021-3"
+              - [116] AXStaticText expanded=false = "Current problems:"
+              - [117] AXList subrole=AXContentList expanded=false
+                - [118] AXGroup expanded=false = "Navigation is stuck on \"Loading\"."
+                  - [119] AXListMarker expanded=false = "•"
+                  - [120] AXStaticText expanded=false = "Navigation is stuck on \"Loading\"."
+                - [121] AXGroup expanded=false = "Apple CarPlay is not available in the menu."
+                  - [122] AXListMarker expanded=false = "•"
+                  - [123] AXStaticText expanded=false = "Apple CarPlay is not available in the menu."
+                - [124] AXGroup expanded=false = "f5с 0x170 and 0x9E are rejected."
+                  - [125] AXListMarker expanded=false = "•"
+                  - [126] AXStaticText expanded=false = "f5с 0x170 and 0x9E are rejected."
+                - [127] AXGroup expanded=false = "i5тд reports B7F87A – Theft-proofing mode active."
+                  - [128] AXListMarker expanded=false = "•"
+                  - [129] AXStaticText expanded=false = "i5тд reports B7F87A – Theft-proofing mode active."
+                - [130] AXGroup expanded=false = "Tool32 STATUS_INITIALISIERUNG returns 0xFF (NIO initialisiert)."
+                  - [131] AXListMarker expanded=false = "•"
+                  - [132] AXStaticText expanded=false = "Tool32 STATUS_INITIALISIERUNG returns 0xFF (NIO initialisiert)."
+              - [133] AXStaticText expanded=false = "Navigation was already stuck on \"Loading\" before applying the f5с ратсн."
+              - [134] AXStaticText expanded=false = "What I have checked so far:"
+              - [135] AXList subrole=AXContentList expanded=false
+                - [136] AXGroup expanded=false = "The VIN returned by ReadDataByIdentifierVIN matches my F11."
+                  - [137] AXListMarker expanded=false = "•"
+                  - [138] AXStaticText expanded=false = "The VIN returned by ReadDataByIdentifierVIN matches my F11."
+                - [139] AXGroup expanded=false = "The VIN in the CAFD matches my F11."
+                  - [140] AXListMarker expanded=false = "•"
+                  - [141] AXStaticText expanded=false = "The VIN in the CAFD matches my F11."
+                - [142] AXGroup expanded=false = "Tool32 cps_lesen returns the correct short VIN."
+                  - [143] AXListMarker expanded=false = "•"
+                  - [144] AXStaticText expanded=false = "Tool32 cps_lesen returns the correct short VIN."
+                - [145] AXGroup expanded=false = "B7F87A returns after clearing the fault memory."
+                  - [146] AXListMarker expanded=false = "•"
+                  - [147] AXStaticText expanded=false = "B7F87A returns after clearing the fault memory."
+                - [148] AXGroup expanded=false = "The head unit is currently running on a bench setup."
+                  - [149] AXListMarker expanded=false = "•"
+                  - [150] AXStaticText expanded=false = "The head unit is currently running on a bench setup."
+                - [151] AXGroup expanded=false = "SSH access is working, and I can access both hu-jacinto and hu-omap."
+                  - [152] AXListMarker expanded=false = "•"
+                  - [153] AXStaticText expanded=false = "SSH access is working, and I can access both hu-jacinto and hu-omap."
+                - [154] AXGroup expanded=false = "V850 communication through /dev/ipc/ipc10 appears to be working."
+                  - [155] AXListMarker expanded=false = "•"
+                  - [156] AXStaticText expanded=false = "V850 communication through /dev/ipc/ipc10 appears to be working."
+                - [157] AXGroup expanded=false = "The sysettrans transfer of 4439 bytes completes successfully with a matching CRC."
+                  - [158] AXListMarker expanded=false = "•"
+                  - [159] AXStaticText expanded=false = "The sysettrans transfer of 4439 bytes completes successfully with a matching CRC."
+              - [160] AXStaticText expanded=false = "However, I found the following warnings in the Jacinto system log:"
+              - [161] AXStaticText expanded=false = "CSysetClientDataAccessor::getBuffer() invalid id: f0004101"
+              - [162] AXStaticText expanded=false = "CSysetClientDataAccessor::getBuffer() invalid id: f000410a"
+              - [163] AXStaticText expanded=false = "CSysetClientDataAccessor::getBuffer() invalid id: f0004202"
+              - [164] AXStaticText expanded=false = "There are also these messages:"
+              - [165] AXStaticText expanded=false = "CSysetIoJob::execute: Cannot close IPC: ioResult = 2, errNo = 0"
+              - [166] AXStaticText expanded=false = "CSysetProcess::sendDataToProxies: empty buffer is sent"
+              - [167] AXStaticText expanded=false = "My questions:"
+              - [168] AXList subrole=AXContentList expanded=false
+                - [169] AXGroup expanded=false = "Is anyone familiar with these invalid Syset IDs and what they represent?"
+                  - [170] AXListMarker expanded=false = "1"
+                  - [171] AXStaticText expanded=false = "Is anyone familiar with these invalid Syset IDs and what they represent?"
+                - [172] AXGroup expanded=false = "Is it normal for the V850 EEPROM version field to be blank?"
+                  - [173] AXListMarker expanded=false = "2"
+                  - [174] AXStaticText expanded=false = "Is it normal for the V850 EEPROM version field to be blank?"
+                - [175] AXGroup expanded=false = "Could the missing vehicle CAN messages in my bench setup be responsible for Component Protection remaining active?"
+                  - [176] AXListMarker expanded=false = "3"
+                  - [177] AXStaticText expanded=false = "Could the missing vehicle CAN messages in my bench setup be responsible for Component Protection remaining active?"
+                - [178] AXGroup expanded=false = "Does anyone know why STATUS_INITIALISIERUNG returns 0xFF?"
+                  - [179] AXListMarker expanded=false = "4"
+                  - [180] AXStaticText expanded=false = "Does anyone know why STATUS_INITIALISIERUNG returns 0xFF?"
+                - [181] AXGroup expanded=false = "What would be the recommended dїдgиo5тїc procedure to identify the root cause and correctly initialise a used NBT EVO for a retrofit?"
+                  - [182] AXListMarker expanded=false = "5"
+                  - [183] AXStaticText expanded=false = "What would be the recommended dїдgиo5тїc procedure to identify the root cause and correctly initialise a used NBT EVO for a retrofit?"
+              - [184] AXStaticText expanded=false = "I would prefer to understand the actual cause before making any changes to the V850 EEPROM, Flash or persistency."
+              - [185] AXStaticText expanded=false = "Any advice would be greatly appreciated."
+              - [186] AXStaticText expanded=false = "Thanks!"
+          - [187] AXRow expanded=false
+            - [188] AXCell expanded=false
+              - [189] AXGroup expanded=false
+                - [190] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=839118"
+                  - [191] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [192] AXRow expanded=false
+          - [193] AXColumn expanded=false
+          - [194] AXGroup subrole=AXEmptyGroup expanded=false
+        - [195] AXTable expanded=false
+          - [196] AXRow expanded=false
+            - [197] AXCell expanded=false
+              - [198] AXGroup expanded=false
+                - [199] AXStaticText expanded=false = "27-11-2026, 15:34 PM,"
+              - [200] AXGroup expanded=false
+                - [201] AXStaticText expanded=false = "Post: "
+                - [202] AXLink expanded=false "#2" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=839121#pid839121"
+                  - [203] AXStaticText expanded=false = "#2"
+          - [204] AXRow expanded=false
+            - [205] AXCell expanded=false
+              - [206] AXGroup expanded=false
+                - [207] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=42166"
+              - [208] AXGroup expanded=false
+                - [209] AXLink expanded=false "emhtuning" url="https://cartechnology.co.uk/member.php?action=profile&uid=42166"
+                  - [210] AXStaticText expanded=false = "emhtuning"
+                - [211] AXLink expanded=false "Away" url="https://cartechnology.co.uk/member.php?action=profile&uid=42166"
+                  - [212] AXImage expanded=false "Away" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_away.gif"
+                - [213] AXStaticText expanded=false = "Donator"
+                - [214] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [215] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [216] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [217] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [218] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [219] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [220] AXImage expanded=false "Donators" url="https://cartechnology.co.uk/images/groupimages/english/donator.png"
+              - [221] AXGroup expanded=false
+                - [222] AXStaticText expanded=false = "Posts: 863"
+                - [223] AXStaticText expanded=false = "Threads: 46"
+                - [224] AXStaticText expanded=false = "Thanks Received: "
+                - [225] AXStaticText expanded=false = "756"
+                - [226] AXStaticText expanded=false = " in 290 posts"
+                - [227] AXStaticText expanded=false = "Thanks Given: 587"
+                - [228] AXStaticText expanded=false = "Joined: Sep 2014"
+                - [229] AXStaticText expanded=false = "Reputation: "
+                - [230] AXLink expanded=false "461" url="https://cartechnology.co.uk/reputation.php?uid=42166"
+                  - [231] AXStaticText expanded=false = "461"
+          - [232] AXRow expanded=false
+            - [233] AXCell expanded=false
+              - [234] AXStaticText expanded=false = "RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [235] AXGroup expanded=false
+                - [236] AXStaticText expanded=false = "you simply need EVO Fxx software to be flashed on the headunit , now you are running EVO Gxx software ."
+          - [237] AXRow expanded=false
+            - [238] AXCell expanded=false
+              - [239] AXGroup expanded=false
+                - [240] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=839121"
+                  - [241] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [242] AXRow expanded=false
+          - [243] AXColumn expanded=false
+          - [244] AXGroup subrole=AXEmptyGroup expanded=false
+        - [245] AXTable expanded=false
+          - [246] AXRow expanded=false
+            - [247] AXCell expanded=false
+              - [248] AXGroup expanded=false
+                - [249] AXStaticText expanded=false = "27-11-2026, 15:41 PM,"
+              - [250] AXGroup expanded=false
+                - [251] AXStaticText expanded=false = "Post: "
+                - [252] AXLink expanded=false "#3" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=839122#pid839122"
+                  - [253] AXStaticText expanded=false = "#3"
+          - [254] AXRow expanded=false
+            - [255] AXCell expanded=false
+              - [256] AXGroup expanded=false
+                - [257] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+              - [258] AXGroup expanded=false
+                - [259] AXLink expanded=false "Haug530d" url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+                  - [260] AXStaticText expanded=false = "Haug530d"
+                - [261] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [262] AXStaticText expanded=false = "Member"
+                - [263] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [264] AXGroup expanded=false
+                - [265] AXStaticText expanded=false = "Posts: 153"
+                - [266] AXStaticText expanded=false = "Threads: 20"
+                - [267] AXStaticText expanded=false = "Thanks Received: "
+                - [268] AXStaticText expanded=false = "4"
+                - [269] AXStaticText expanded=false = " in 3 posts"
+                - [270] AXStaticText expanded=false = "Thanks Given: 2"
+                - [271] AXStaticText expanded=false = "Joined: Aug 2018"
+                - [272] AXStaticText expanded=false = "Reputation: "
+                - [273] AXLink expanded=false "1" url="https://cartechnology.co.uk/reputation.php?uid=131230"
+                  - [274] AXStaticText expanded=false = "1"
+          - [275] AXRow expanded=false
+            - [276] AXCell expanded=false
+              - [277] AXStaticText expanded=false = "RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [278] AXGroup subrole=AXCiteStyleGroup expanded=false
+                - [279] AXStaticText expanded=false = "(27-11-2026, 15:34 PM)"
+                - [280] AXStaticText expanded=false = "emhtuning Wrote: "
+                - [281] AXLink expanded=false " " url="https://cartechnology.co.uk/showthread.php?pid=839121#pid839121"
+                  - [282] AXStaticText expanded=false = " "
+              - [283] AXStaticText expanded=false = "you simply need EVO Fxx software to be flashed on the headunit , now you are running EVO Gxx software ."
+              - [284] AXStaticText expanded=false = "Thanks for your reply!"
+              - [285] AXStaticText expanded=false = "That makes sense, as my EVO originally came from a 2018 G01."
+              - [286] AXStaticText expanded=false = "The current software is NBTevo_Y22292I, with HWEL_00002479_001_004_001."
+              - [287] AXStaticText expanded=false = "Would you recommend flashing it using the F020 target in ё_5у5?"
+              - [288] AXStaticText expanded=false = "Is there a specific I-Step or SWFL version you would recommend for converting this unit from Gxx to Fxx software?"
+              - [289] AXStaticText expanded=false = "Would flashing Fxx software also resolve the Component Protection issue, or would that require a separate procedure afterwards?"
+              - [290] AXStaticText expanded=false = "Is the existing HWEL fully compatible with Fxx software?"
+          - [291] AXRow expanded=false
+            - [292] AXCell expanded=false
+              - [293] AXGroup expanded=false
+                - [294] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=839122"
+                  - [295] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [296] AXRow expanded=false
+          - [297] AXColumn expanded=false
+          - [298] AXGroup subrole=AXEmptyGroup expanded=false
+        - [299] AXTable expanded=false
+          - [300] AXRow expanded=false
+            - [301] AXCell expanded=false
+              - [302] AXGroup expanded=false
+                - [303] AXStaticText expanded=false = "28-11-2026, 06:44 AM,"
+              - [304] AXGroup expanded=false
+                - [305] AXStaticText expanded=false = "Post: "
+                - [306] AXLink expanded=false "#4" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=839195#pid839195"
+                  - [307] AXStaticText expanded=false = "#4"
+          - [308] AXRow expanded=false
+            - [309] AXCell expanded=false
+              - [310] AXGroup expanded=false
+                - [311] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=175923"
+              - [312] AXGroup expanded=false
+                - [313] AXLink expanded=false "Cro" url="https://cartechnology.co.uk/member.php?action=profile&uid=175923"
+                  - [314] AXStaticText expanded=false = "Cro"
+                - [315] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [316] AXStaticText expanded=false = "Donator"
+                - [317] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [318] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [319] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [320] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [321] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [322] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [323] AXImage expanded=false "Donators" url="https://cartechnology.co.uk/images/groupimages/english/donator.png"
+              - [324] AXGroup expanded=false
+                - [325] AXStaticText expanded=false = "Posts: 347"
+                - [326] AXStaticText expanded=false = "Threads: 23"
+                - [327] AXStaticText expanded=false = "Thanks Received: "
+                - [328] AXStaticText expanded=false = "169"
+                - [329] AXStaticText expanded=false = " in 118 posts"
+                - [330] AXStaticText expanded=false = "Thanks Given: 61"
+                - [331] AXStaticText expanded=false = "Joined: Feb 2025"
+                - [332] AXStaticText expanded=false = "Reputation: "
+                - [333] AXLink expanded=false "54" url="https://cartechnology.co.uk/reputation.php?uid=175923"
+                  - [334] AXStaticText expanded=false = "54"
+          - [335] AXRow expanded=false
+            - [336] AXCell expanded=false
+              - [337] AXStaticText expanded=false = "RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [338] AXGroup expanded=false
+                - [339] AXStaticText expanded=false = "1. use_gw_tr_vin -> nicht_aktiv"
+                - [340] AXStaticText expanded=false = "2. ратсн with 0x170"
+                - [341] AXStaticText expanded=false = "3. done"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [342] AXGroup expanded=false
+                - [343] AXStaticText expanded=false = "NBT / NBTevo OBD tool - VO fїж, f5с ратсн, Region циLoск, ..."
+                - [344] AXStaticText expanded=false = "Motorrad f5с retrofit, Motorrad BMS IMMO solutions"
+                - [345] AXStaticText expanded=false = "MRR 0x149 retrofit, EGS7 recover via J2534"
+                - [346] AXStaticText expanded=false = "ISN 5ёяvїcё, EGS ISN reset (including EGS7 via OBD)"
+                - [347] AXStaticText expanded=false = "Custom NBTEvo solutions, Physical NBTEvo repairs"
+                - [348] AXStaticText expanded=false = "MGU solutions (including CP/AA activation via SSH)"
+                - [349] AXStaticText expanded=false = "MG1 f5с retrofit by OBD, f5сs rejected by tuning repair"
+                - [350] AXStaticText expanded=false = "Remote coding 5ёяvїcёs"
+                - [351] AXStaticText expanded=false = "+REP"
+                - [352] AXStaticText expanded=false = " and "
+                - [353] AXStaticText expanded=false = "THANKS"
+                - [354] AXStaticText expanded=false = " if I have helped you"
+          - [355] AXRow expanded=false
+            - [356] AXCell expanded=false
+              - [357] AXGroup expanded=false
+                - [358] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=839195"
+                  - [359] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [360] AXRow expanded=false
+            - [361] AXCell expanded=false
+              - [362] AXGroup expanded=false
+                - [363] AXLink expanded=false "[+]" url="javascript:void(0)"
+                  - [364] AXImage expanded=false "[+]" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/collapse_collapsed.png"
+                - [365] AXStaticText expanded=false = "2 users say Thank You to "
+                - [366] AXLink expanded=false "Cro" url="https://cartechnology.co.uk/member.php?action=profile&uid=175923"
+                  - [367] AXStaticText expanded=false = "Cro"
+                - [368] AXStaticText expanded=false = " for this post"
+          - [369] AXColumn expanded=false
+          - [370] AXGroup subrole=AXEmptyGroup expanded=false
+        - [371] AXTable expanded=false
+          - [372] AXRow expanded=false
+            - [373] AXCell expanded=false
+              - [374] AXGroup expanded=false
+                - [375] AXStaticText expanded=false = "28-11-2026, 11:39 AM,"
+              - [376] AXGroup expanded=false
+                - [377] AXStaticText expanded=false = "Post: "
+                - [378] AXLink expanded=false "#5" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=839224#pid839224"
+                  - [379] AXStaticText expanded=false = "#5"
+          - [380] AXRow expanded=false
+            - [381] AXCell expanded=false
+              - [382] AXGroup expanded=false
+                - [383] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+              - [384] AXGroup expanded=false
+                - [385] AXLink expanded=false "Haug530d" url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+                  - [386] AXStaticText expanded=false = "Haug530d"
+                - [387] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [388] AXStaticText expanded=false = "Member"
+                - [389] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [390] AXGroup expanded=false
+                - [391] AXStaticText expanded=false = "Posts: 153"
+                - [392] AXStaticText expanded=false = "Threads: 20"
+                - [393] AXStaticText expanded=false = "Thanks Received: "
+                - [394] AXStaticText expanded=false = "4"
+                - [395] AXStaticText expanded=false = " in 3 posts"
+                - [396] AXStaticText expanded=false = "Thanks Given: 2"
+                - [397] AXStaticText expanded=false = "Joined: Aug 2018"
+                - [398] AXStaticText expanded=false = "Reputation: "
+                - [399] AXLink expanded=false "1" url="https://cartechnology.co.uk/reputation.php?uid=131230"
+                  - [400] AXStaticText expanded=false = "1"
+          - [401] AXRow expanded=false
+            - [402] AXCell expanded=false
+              - [403] AXStaticText expanded=false = "RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [404] AXGroup subrole=AXCiteStyleGroup expanded=false
+                - [405] AXStaticText expanded=false = "(28-11-2026, 06:44 AM)"
+                - [406] AXStaticText expanded=false = "Cro Wrote: "
+                - [407] AXLink expanded=false " " url="https://cartechnology.co.uk/showthread.php?pid=839195#pid839195"
+                  - [408] AXStaticText expanded=false = " "
+              - [409] AXStaticText expanded=false = "1. use_gw_tr_vin -> nicht_aktiv"
+              - [410] AXStaticText expanded=false = "2. ратсн with 0x170"
+              - [411] AXStaticText expanded=false = "3. done"
+              - [412] AXStaticText expanded=false = "Thanks! My f5с 0x170 is currently rejected. I also have RootCertStatus \"not available\" and V850 STATUS_INITIALISIERUNG returning 0xFF."
+              - [413] AXStaticText expanded=false = "Have you encountered these symptoms before, and could they indicate a separate problem with the V850 initialization?"
+          - [414] AXRow expanded=false
+            - [415] AXCell expanded=false
+              - [416] AXGroup expanded=false
+                - [417] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=839224"
+                  - [418] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [419] AXRow expanded=false
+          - [420] AXColumn expanded=false
+          - [421] AXGroup subrole=AXEmptyGroup expanded=false
+        - [422] AXTable expanded=false
+          - [423] AXRow expanded=false
+            - [424] AXCell expanded=false
+              - [425] AXGroup expanded=false
+                - [426] AXStaticText expanded=false = "28-11-2026, 15:08 PM,"
+              - [427] AXGroup expanded=false
+                - [428] AXStaticText expanded=false = "Post: "
+                - [429] AXLink expanded=false "#6" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=839252#pid839252"
+                  - [430] AXStaticText expanded=false = "#6"
+          - [431] AXRow expanded=false
+            - [432] AXCell expanded=false
+              - [433] AXGroup expanded=false
+                - [434] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=168907"
+              - [435] AXGroup expanded=false
+                - [436] AXLink expanded=false "HU_man" url="https://cartechnology.co.uk/member.php?action=profile&uid=168907"
+                  - [437] AXStaticText expanded=false = "HU_man"
+                - [438] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [439] AXStaticText expanded=false = "Donator"
+                - [440] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [441] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [442] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [443] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [444] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [445] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [446] AXImage expanded=false "Donators" url="https://cartechnology.co.uk/images/groupimages/english/donator.png"
+              - [447] AXGroup expanded=false
+                - [448] AXStaticText expanded=false = "Posts: 246"
+                - [449] AXStaticText expanded=false = "Threads: 54"
+                - [450] AXStaticText expanded=false = "Thanks Received: "
+                - [451] AXStaticText expanded=false = "42"
+                - [452] AXStaticText expanded=false = " in 31 posts"
+                - [453] AXStaticText expanded=false = "Thanks Given: 141"
+                - [454] AXStaticText expanded=false = "Joined: Jul 2019"
+                - [455] AXStaticText expanded=false = "Reputation: "
+                - [456] AXLink expanded=false "15" url="https://cartechnology.co.uk/reputation.php?uid=168907"
+                  - [457] AXStaticText expanded=false = "15"
+          - [458] AXRow expanded=false
+            - [459] AXCell expanded=false
+              - [460] AXStaticText expanded=false = "RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [461] AXGroup expanded=false
+                - [462] AXStaticText expanded=false = "buy remove CP code from Fi, run 8mins and CP will be removed."
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [463] AXGroup expanded=false
+                - [464] AXStaticText expanded=false = "EVO ID4/5/6 dumps: "
+                - [465] AXLink expanded=false "here" url="https://cartechnology.co.uk/showthread.php?tid=116516"
+                  - [466] AXStaticText expanded=false = "here"
+                - [467] AXStaticText expanded=false = "EVO adjust block edited and checksum: "
+                - [468] AXLink expanded=false "here" url="https://cartechnology.co.uk/showthread.php?tid=125214"
+                  - [469] AXStaticText expanded=false = "here"
+                - [470] AXStaticText expanded=false = "   "
+                - [471] AXStaticText expanded=false = "Original FA / NCD2.0 / f5с (repair pack 216, 1CR remote start 017c)"
+                - [472] AXStaticText expanded=false = "ECU certificate validation (JSON) Dkombi, MGU, ..."
+                - [473] AXStaticText expanded=false = "Bootmod3 NEW LїСёи5ё5"
+          - [474] AXRow expanded=false
+            - [475] AXCell expanded=false
+              - [476] AXGroup expanded=false
+                - [477] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=839252"
+                  - [478] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [479] AXRow expanded=false
+          - [480] AXColumn expanded=false
+          - [481] AXGroup subrole=AXEmptyGroup expanded=false
+        - [482] AXTable expanded=false
+          - [483] AXRow expanded=false
+            - [484] AXCell expanded=false
+              - [485] AXGroup expanded=false
+                - [486] AXStaticText expanded=false = "06-12-2026, 20:01 PM,"
+              - [487] AXGroup expanded=false
+                - [488] AXStaticText expanded=false = "Post: "
+                - [489] AXLink expanded=false "#7" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=840530#pid840530"
+                  - [490] AXStaticText expanded=false = "#7"
+          - [491] AXRow expanded=false
+            - [492] AXCell expanded=false
+              - [493] AXGroup expanded=false
+                - [494] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+              - [495] AXGroup expanded=false
+                - [496] AXLink expanded=false "Haug530d" url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+                  - [497] AXStaticText expanded=false = "Haug530d"
+                - [498] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [499] AXStaticText expanded=false = "Member"
+                - [500] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [501] AXGroup expanded=false
+                - [502] AXStaticText expanded=false = "Posts: 153"
+                - [503] AXStaticText expanded=false = "Threads: 20"
+                - [504] AXStaticText expanded=false = "Thanks Received: "
+                - [505] AXStaticText expanded=false = "4"
+                - [506] AXStaticText expanded=false = " in 3 posts"
+                - [507] AXStaticText expanded=false = "Thanks Given: 2"
+                - [508] AXStaticText expanded=false = "Joined: Aug 2018"
+                - [509] AXStaticText expanded=false = "Reputation: "
+                - [510] AXLink expanded=false "1" url="https://cartechnology.co.uk/reputation.php?uid=131230"
+                  - [511] AXStaticText expanded=false = "1"
+          - [512] AXRow expanded=false
+            - [513] AXCell expanded=false
+              - [514] AXStaticText expanded=false = "RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [515] AXGroup subrole=AXCiteStyleGroup expanded=false
+                - [516] AXStaticText expanded=false = "(28-11-2026, 15:08 PM)"
+                - [517] AXStaticText expanded=false = "HU_man Wrote: "
+                - [518] AXLink expanded=false " " url="https://cartechnology.co.uk/showthread.php?pid=839252#pid839252"
+                  - [519] AXStaticText expanded=false = " "
+              - [520] AXStaticText expanded=false = "buy remove CP code from Fi, run 8mins and CP will be removed."
+              - [521] AXStaticText expanded=false = "Thanks for your reply."
+              - [522] AXStaticText expanded=false = "Have you personally tested this on an NBT EVO running Y24073J?"
+              - [523] AXStaticText expanded=false = "My unit currently rejects f5с 0x170 and has previously been ратснёd and flashed."
+              - [524] AXStaticText expanded=false = "Do you know whether the underlying problem is related to the internal VIN, the certificate chain or the stored Component Protection state?"
+              - [525] AXStaticText expanded=false = "I\'m trying to understand the actual cause of the problem rather than just applying another ратсн."
+          - [526] AXRow expanded=false
+            - [527] AXCell expanded=false
+              - [528] AXGroup expanded=false
+                - [529] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=840530"
+                  - [530] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [531] AXRow expanded=false
+          - [532] AXColumn expanded=false
+          - [533] AXGroup subrole=AXEmptyGroup expanded=false
+        - [534] AXTable expanded=false
+          - [535] AXRow expanded=false
+            - [536] AXCell expanded=false
+              - [537] AXGroup expanded=false
+                - [538] AXStaticText expanded=false = "07-12-2026, 06:41 AM,"
+              - [539] AXGroup expanded=false
+                - [540] AXStaticText expanded=false = "Post: "
+                - [541] AXLink expanded=false "#8" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=840577#pid840577"
+                  - [542] AXStaticText expanded=false = "#8"
+          - [543] AXRow expanded=false
+            - [544] AXCell expanded=false
+              - [545] AXGroup expanded=false
+                - [546] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=178191"
+              - [547] AXGroup expanded=false
+                - [548] AXLink expanded=false "NikTOOL" url="https://cartechnology.co.uk/member.php?action=profile&uid=178191"
+                  - [549] AXStaticText expanded=false = "NikTOOL"
+                - [550] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [551] AXStaticText expanded=false = "Donator"
+                - [552] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [553] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [554] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [555] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [556] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [557] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [558] AXImage expanded=false "Donators" url="https://cartechnology.co.uk/images/groupimages/english/donator.png"
+              - [559] AXGroup expanded=false
+                - [560] AXStaticText expanded=false = "Posts: 10"
+                - [561] AXStaticText expanded=false = "Threads: 0"
+                - [562] AXStaticText expanded=false = "Thanks Received: "
+                - [563] AXStaticText expanded=false = "1"
+                - [564] AXStaticText expanded=false = " in 1 posts"
+                - [565] AXStaticText expanded=false = "Thanks Given: 15"
+                - [566] AXStaticText expanded=false = "Joined: Nov 2026"
+                - [567] AXStaticText expanded=false = "Reputation: "
+                - [568] AXLink expanded=false "0" url="https://cartechnology.co.uk/reputation.php?uid=178191"
+                  - [569] AXStaticText expanded=false = "0"
+          - [570] AXRow expanded=false
+            - [571] AXCell expanded=false
+              - [572] AXStaticText expanded=false = "RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [573] AXGroup expanded=false
+                - [574] AXStaticText expanded=false = "Hi. I was working with an NBT EVO G30. The f5с 170 code was factory and kept getting rejected. I cleared the V850 and flashed the iStep 2024 firmware. After that, everything worked. Most likely, it was a faulty CarPlay ратсн."
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [575] AXGroup expanded=false
+                - [576] AXStaticText expanded=false = "Аnythink is possible if you know how......"
+          - [577] AXRow expanded=false
+            - [578] AXCell expanded=false
+              - [579] AXGroup expanded=false
+                - [580] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=840577"
+                  - [581] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [582] AXRow expanded=false
+          - [583] AXColumn expanded=false
+          - [584] AXGroup subrole=AXEmptyGroup expanded=false
+        - [585] AXTable expanded=false
+          - [586] AXRow expanded=false
+            - [587] AXCell expanded=false
+              - [588] AXGroup expanded=false
+                - [589] AXStaticText expanded=false = "07-12-2026, 23:03 PM,"
+              - [590] AXGroup expanded=false
+                - [591] AXStaticText expanded=false = "Post: "
+                - [592] AXLink expanded=false "#9" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=840729#pid840729"
+                  - [593] AXStaticText expanded=false = "#9"
+          - [594] AXRow expanded=false
+            - [595] AXCell expanded=false
+              - [596] AXGroup expanded=false
+                - [597] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+              - [598] AXGroup expanded=false
+                - [599] AXLink expanded=false "Haug530d" url="https://cartechnology.co.uk/member.php?action=profile&uid=131230"
+                  - [600] AXStaticText expanded=false = "Haug530d"
+                - [601] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [602] AXStaticText expanded=false = "Member"
+                - [603] AXImage expanded=false "Members" url="https://cartechnology.co.uk/images/groupimages/english/member.png"
+              - [604] AXGroup expanded=false
+                - [605] AXStaticText expanded=false = "Posts: 153"
+                - [606] AXStaticText expanded=false = "Threads: 20"
+                - [607] AXStaticText expanded=false = "Thanks Received: "
+                - [608] AXStaticText expanded=false = "4"
+                - [609] AXStaticText expanded=false = " in 3 posts"
+                - [610] AXStaticText expanded=false = "Thanks Given: 2"
+                - [611] AXStaticText expanded=false = "Joined: Aug 2018"
+                - [612] AXStaticText expanded=false = "Reputation: "
+                - [613] AXLink expanded=false "1" url="https://cartechnology.co.uk/reputation.php?uid=131230"
+                  - [614] AXStaticText expanded=false = "1"
+          - [615] AXRow expanded=false
+            - [616] AXCell expanded=false
+              - [617] AXStaticText expanded=false = "RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [618] AXGroup subrole=AXCiteStyleGroup expanded=false
+                - [619] AXStaticText expanded=false = "(07-12-2026, 06:41 AM)"
+                - [620] AXStaticText expanded=false = "NikTOOL Wrote: "
+                - [621] AXLink expanded=false " " url="https://cartechnology.co.uk/showthread.php?pid=840577#pid840577"
+                  - [622] AXStaticText expanded=false = " "
+              - [623] AXStaticText expanded=false = "Hi. I was working with an NBT EVO G30. The f5с 170 code was factory and kept getting rejected. I cleared the V850 and flashed the iStep 2024 firmware. After that, everything worked. Most likely, it was a faulty CarPlay ратсн."
+              - [624] AXStaticText expanded=false = "Thanks, that\'s very interesting and quite similar to my situation."
+              - [625] AXStaticText expanded=false = "My unit is already running NBTevo_Y24073J, I-Step F010-24-07-515, but f5с 0x0170 is still rejected."
+              - [626] AXStaticText expanded=false = "Do you remember:"
+              - [627] AXList subrole=AXContentList expanded=false
+                - [628] AXGroup expanded=false = "Which hardware revision your G30 NBT EVO was?"
+                  - [629] AXListMarker expanded=false = "•"
+                  - [630] AXStaticText expanded=false = "Which hardware revision your G30 NBT EVO was?"
+                - [631] AXGroup expanded=false = "Which exact 2024 I-Step you flashed?"
+                  - [632] AXListMarker expanded=false = "•"
+                  - [633] AXStaticText expanded=false = "Which exact 2024 I-Step you flashed?"
+                - [634] AXGroup expanded=false = "Whether the original fault codes were present before the CarPlay ратсн?"
+                  - [635] AXListMarker expanded=false = "•"
+                  - [636] AXStaticText expanded=false = "Whether the original fault codes were present before the CarPlay ратсн?"
+                - [637] AXGroup expanded=false = "Whether you checked the f5с status between the V850 5ёяvїcё operation and the firmware flash?"
+                  - [638] AXListMarker expanded=false = "•"
+                  - [639] AXStaticText expanded=false = "Whether you checked the f5с status between the V850 5ёяvїcё operation and the firmware flash?"
+                - [640] AXGroup expanded=false = "Whether factory calibration and hardware-specific configuration data were preserved?"
+                  - [641] AXListMarker expanded=false = "•"
+                  - [642] AXStaticText expanded=false = "Whether factory calibration and hardware-specific configuration data were preserved?"
+              - [643] AXStaticText expanded=false = "Was the V850 operation рдят of a documented repair procedure?"
+              - [644] AXStaticText expanded=false = "I\'m рдятicularly interested in determining which operation actually resolved the issue."
+              - [645] AXStaticText expanded=false = "Thanks for sharing your experience."
+          - [646] AXRow expanded=false
+            - [647] AXCell expanded=false
+              - [648] AXGroup expanded=false
+                - [649] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=840729"
+                  - [650] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [651] AXRow expanded=false
+          - [652] AXColumn expanded=false
+          - [653] AXGroup subrole=AXEmptyGroup expanded=false
+        - [654] AXTable expanded=false
+          - [655] AXRow expanded=false
+            - [656] AXCell expanded=false
+              - [657] AXGroup expanded=false
+                - [658] AXStaticText expanded=false = "08-12-2026, 11:10 AM, "
+                - [659] AXStaticText expanded=false = "(This post was last modified: 08-12-2026, 11:15 AM by "
+                - [660] AXLink expanded=false "NikTOOL" url="https://cartechnology.co.uk/member.php?action=profile&uid=178191"
+                  - [661] AXStaticText expanded=false = "NikTOOL"
+                - [662] AXStaticText expanded=false = ".)"
+              - [663] AXGroup expanded=false
+                - [664] AXStaticText expanded=false = "Post: "
+                - [665] AXLink expanded=false "#10" url="https://cartechnology.co.uk/showthread.php?tid=125203&pid=840772#pid840772"
+                  - [666] AXStaticText expanded=false = "#10"
+          - [667] AXRow expanded=false
+            - [668] AXCell expanded=false
+              - [669] AXGroup expanded=false
+                - [670] AXLink expanded=false url="https://cartechnology.co.uk/member.php?action=profile&uid=178191"
+              - [671] AXGroup expanded=false
+                - [672] AXLink expanded=false "NikTOOL" url="https://cartechnology.co.uk/member.php?action=profile&uid=178191"
+                  - [673] AXStaticText expanded=false = "NikTOOL"
+                - [674] AXImage expanded=false "Offline" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/buddy_offline.png"
+                - [675] AXStaticText expanded=false = "Donator"
+                - [676] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [677] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [678] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [679] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [680] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [681] AXImage expanded=false "*" url="https://cartechnology.co.uk/images/star.png"
+                - [682] AXImage expanded=false "Donators" url="https://cartechnology.co.uk/images/groupimages/english/donator.png"
+              - [683] AXGroup expanded=false
+                - [684] AXStaticText expanded=false = "Posts: 10"
+                - [685] AXStaticText expanded=false = "Threads: 0"
+                - [686] AXStaticText expanded=false = "Thanks Received: "
+                - [687] AXStaticText expanded=false = "1"
+                - [688] AXStaticText expanded=false = " in 1 posts"
+                - [689] AXStaticText expanded=false = "Thanks Given: 15"
+                - [690] AXStaticText expanded=false = "Joined: Nov 2026"
+                - [691] AXStaticText expanded=false = "Reputation: "
+                - [692] AXLink expanded=false "0" url="https://cartechnology.co.uk/reputation.php?uid=178191"
+                  - [693] AXStaticText expanded=false = "0"
+          - [694] AXRow expanded=false
+            - [695] AXCell expanded=false
+              - [696] AXStaticText expanded=false = "RE: NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce"
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [697] AXGroup subrole=AXCiteStyleGroup expanded=false
+                - [698] AXStaticText expanded=false = "(07-12-2026, 23:03 PM)"
+                - [699] AXStaticText expanded=false = "Haug530d Wrote: "
+                - [700] AXLink expanded=false " " url="https://cartechnology.co.uk/showthread.php?pid=840729#pid840729"
+                  - [701] AXStaticText expanded=false = " "
+              - [702] AXGroup subrole=AXCiteStyleGroup expanded=false
+                - [703] AXStaticText expanded=false = "(07-12-2026, 06:41 AM)"
+                - [704] AXStaticText expanded=false = "NikTOOL Wrote: "
+                - [705] AXLink expanded=false " " url="https://cartechnology.co.uk/showthread.php?pid=840577#pid840577"
+                  - [706] AXStaticText expanded=false = " "
+              - [707] AXStaticText expanded=false = "Привет. Я работал с NBT EVO G30. Код f5с 170 был заводским и постоянно отклонялся. Я сбросил V850 и прошил прошивку iStep 2024. После этого все заработало. Скорее всего, проблема была в неисправном патче CarPlay."
+              - [708] AXStaticText expanded=false = "Спасибо, это очень интересно и довольно похоже на мою ситуацию."
+              - [709] AXStaticText expanded=false = "На моем устройстве уже активированы модули NBTevo_Y24073J, I-Step F010-24-07-515, но f5с 0x0170 по-прежнему отклоняется."
+              - [710] AXStaticText expanded=false = "Вы должны:"
+              - [711] AXList subrole=AXContentList expanded=false
+                - [712] AXGroup expanded=false = "Какая версия аппаратного обеспечения была на вашем G30 NBT EVO?"
+                  - [713] AXListMarker expanded=false = "•"
+                  - [714] AXStaticText expanded=false = "Какая версия аппаратного обеспечения была на вашем G30 NBT EVO?"
+                - [715] AXGroup expanded=false = "Какую именно модель I-Step 2024 года вы прошили?"
+                  - [716] AXListMarker expanded=false = "•"
+                  - [717] AXStaticText expanded=false = "Какую именно модель I-Step 2024 года вы прошили?"
+                - [718] AXGroup expanded=false = "Присутствовали ли исходные коды ошибок при установке обновлений для CarPlay?"
+                  - [719] AXListMarker expanded=false = "•"
+                  - [720] AXStaticText expanded=false = "Присутствовали ли исходные коды ошибок при установке обновлений для CarPlay?"
+                - [721] AXGroup expanded=false = "Проверяли ли вы состояние f5с в период между сервисным обслуживанием V850 и прошивкой?"
+                  - [722] AXListMarker expanded=false = "•"
+                  - [723] AXStaticText expanded=false = "Проверяли ли вы состояние f5с в период между сервисным обслуживанием V850 и прошивкой?"
+                - [724] AXGroup expanded=false = "Сохранились ли данные заводской конфигурации и конфигурации оборудования?"
+                  - [725] AXListMarker expanded=false = "•"
+                  - [726] AXStaticText expanded=false = "Сохранились ли данные заводской конфигурации и конфигурации оборудования?"
+              - [727] AXStaticText expanded=false = "Была ли эксплуатация двигателя V850 частью документированной процедуры ремонта?"
+              - [728] AXStaticText expanded=false = "Меня особенно интересует, какая именно операция решила проблему."
+              - [729] AXStaticText expanded=false = "Спасибо, что поделились своим опытом."
+              - [730] AXStaticText expanded=false = "Unfortunately, this was last year. The customer connected his NBT EVO_Y2...... to another G30 and received component protection. When when I pulled out the factory FSKs from the GU, including the 170, I tried to burn them. The GU rejected the 170, citing a VO HDD block. After digging around in hu-jacinto, I came across an астїvатёd carplay by a third-рдятy FSK that wouldn\'t be removed from the GU. I didn\'t investigate any further and simply reflashed the firmware. I\'ll describe what I remember below. More accurate data is on a working laptop."
+              - [731] AXStaticText expanded=false = "* 2019 FA-G30"
+              - [732] AXStaticText expanded=false = "* Rig assembled from an F25 ZGW CAS"
+              - [733] AXStaticText expanded=false = "* PszD data from 2020-2022 from i5тд 4.39"
+              - [734] AXStaticText expanded=false = "* Istep S15A_24_07_..."
+              - [735] AXStaticText expanded=false = "* f5с backup"
+              - [736] AXStaticText expanded=false = "* Clearing V850 and f5с using toll32"
+              - [737] AXStaticText expanded=false = "My work laptop should still have FA and f5с. I can share them if they help. Based on what you\'ve described, I would do the following: clean the v850, head unit data, f5с, erase the HDD as if creating a new drive, and then completely flash the iStep 22/24 firmware. This will return the head unit to its new state. After that, ратсн the FI x170 and encode it. Just don\'t update the HWEL if you\'re prompted to do so."
+              - [738] AXStaticText expanded=false = "It ran without errors, but the CAFD didn\'t accept it. After writing x170 saved from the head unit, the CAFD ran without problems. The other f5с files also applied without problems."
+              - [739] AXStaticText expanded=false = "I apologize for the mi5тдkes. I\'ll look for more precise data where the dots are. I wrote what I remember. I hope this helps you."
+              - AXSplitter subrole=AXContentSeparator disabled expanded=false
+              - [740] AXGroup expanded=false
+                - [741] AXStaticText expanded=false = "Аnythink is possible if you know how......"
+          - [742] AXRow expanded=false
+            - [743] AXCell expanded=false
+              - [744] AXGroup expanded=false
+                - [745] AXLink expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/newreply.php?tid=125203&replyto=840772"
+                  - [746] AXImage expanded=false "Quote this message in a reply" url="https://cartechnology.co.uk/images/CarTechnologyTheCure/english/postbit_quote.gif"
+          - [747] AXRow expanded=false
+          - [748] AXColumn expanded=false
+          - [749] AXGroup subrole=AXEmptyGroup expanded=false
+        - [750] AXGroup expanded=false
+          - [751] AXStaticText expanded=false = "« "
+          - [752] AXLink expanded=false "Next Oldest" url="https://cartechnology.co.uk/showthread.php?tid=125203&action=nextoldest"
+            - [753] AXStaticText expanded=false = "Next Oldest"
+          - [754] AXStaticText expanded=false = " | "
+          - [755] AXLink expanded=false "Next Newest" url="https://cartechnology.co.uk/showthread.php?tid=125203&action=nextnewest"
+            - [756] AXStaticText expanded=false = "Next Newest"
+          - [757] AXStaticText expanded=false = " »"
+        - [758] AXGroup expanded=false
+          - [759] AXStaticText expanded=false = "Pages (2):"
+          - [760] AXStaticText expanded=false = "1"
+          - [761] AXLink expanded=false "2" url="https://cartechnology.co.uk/showthread.php?tid=125203&page=2"
+            - [762] AXStaticText expanded=false = "2"
+          - [763] AXLink expanded=false "Next »" url="https://cartechnology.co.uk/showthread.php?tid=125203&page=2"
+            - [764] AXStaticText expanded=false = "Next »"
+        - [765] AXGroup expanded=false
+          - [766] AXStaticText expanded=false = "Possibly Related Threads…"
+        - [767] AXGroup expanded=false
+          - [768] AXStaticText expanded=false = "Thread"
+        - [769] AXGroup expanded=false
+          - [770] AXStaticText expanded=false = "Author"
+        - [771] AXGroup expanded=false
+          - [772] AXStaticText expanded=false = "Replies"
+        - [773] AXGroup expanded=false
+          - [774] AXStaticText expanded=false = "Views"
+        - [775] AXGroup expanded=false
+          - [776] AXStaticText expanded=false = "Last Post"
+        - [777] AXGroup expanded=false
+          - [778] AXStaticText expanded=false = " "
+        - [779] AXGroup expanded=false
+          - [780] AXLink expanded=false "Request BMW Apple CarPlay Active bin file for EVO" url="https://cartechnology.co.uk/showthread.php?tid=45176"
+            - [781] AXStaticText expanded=false = "Request BMW Apple CarPlay Active bin file for EVO"
+        - [782] AXGroup expanded=false
+          - [783] AXStaticText expanded=false = "M4Racing"
+        - [784] AXGroup expanded=false
+          - [785] AXLink expanded=false "212" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=45176"
+            - [786] AXStaticText expanded=false = "212"
+        - [787] AXGroup expanded=false
+          - [788] AXStaticText expanded=false = "66,530"
+        - [789] AXGroup expanded=false
+          - [790] AXStaticText expanded=false = "Yesterday"
+          - [791] AXStaticText expanded=false = ", 18:37 PM"
+          - [792] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=45176&action=lastpost"
+            - [793] AXStaticText expanded=false = "Last Post"
+          - [794] AXStaticText expanded=false = ": "
+          - [795] AXLink expanded=false "stecom90" url="https://cartechnology.co.uk/member.php?action=profile&uid=65067"
+            - [796] AXStaticText expanded=false = "stecom90"
+        - [797] AXGroup expanded=false
+          - [798] AXStaticText expanded=false = " "
+        - [799] AXGroup expanded=false
+          - [800] AXLink expanded=false "High Beam Assi5тдnt (5AC) retrofit on G20 320i" url="https://cartechnology.co.uk/showthread.php?tid=125854"
+            - [801] AXStaticText expanded=false = "High Beam Assi5тдnt (5AC) retrofit on G20 320i"
+        - [802] AXGroup expanded=false
+          - [803] AXLink expanded=false "brunoadbr" url="https://cartechnology.co.uk/member.php?action=profile&uid=177925"
+            - [804] AXStaticText expanded=false = "brunoadbr"
+        - [805] AXGroup expanded=false
+          - [806] AXLink expanded=false "2" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=125854"
+            - [807] AXStaticText expanded=false = "2"
+        - [808] AXGroup expanded=false
+          - [809] AXStaticText expanded=false = "122"
+        - [810] AXGroup expanded=false
+          - [811] AXStaticText expanded=false = "Yesterday"
+          - [812] AXStaticText expanded=false = ", 15:43 PM"
+          - [813] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=125854&action=lastpost"
+            - [814] AXStaticText expanded=false = "Last Post"
+          - [815] AXStaticText expanded=false = ": "
+          - [816] AXLink expanded=false "pcp1234" url="https://cartechnology.co.uk/member.php?action=profile&uid=123715"
+            - [817] AXStaticText expanded=false = "pcp1234"
+        - [818] AXGroup expanded=false
+          - [819] AXStaticText expanded=false = " "
+        - [820] AXGroup expanded=false
+          - [821] AXLink expanded=false "BMW G23 retrofit of LCI headlamps" url="https://cartechnology.co.uk/showthread.php?tid=99028"
+            - [822] AXStaticText expanded=false = "BMW G23 retrofit of LCI headlamps"
+        - [823] AXGroup expanded=false
+          - [824] AXLink expanded=false "anstr" url="https://cartechnology.co.uk/member.php?action=profile&uid=171658"
+            - [825] AXStaticText expanded=false = "anstr"
+        - [826] AXGroup expanded=false
+          - [827] AXLink expanded=false "3" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=99028"
+            - [828] AXStaticText expanded=false = "3"
+        - [829] AXGroup expanded=false
+          - [830] AXStaticText expanded=false = "424"
+        - [831] AXGroup expanded=false
+          - [832] AXStaticText expanded=false = "Yesterday"
+          - [833] AXStaticText expanded=false = ", 13:07 PM"
+          - [834] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=99028&action=lastpost"
+            - [835] AXStaticText expanded=false = "Last Post"
+          - [836] AXStaticText expanded=false = ": "
+          - [837] AXLink expanded=false "ahmadarifai" url="https://cartechnology.co.uk/member.php?action=profile&uid=65120"
+            - [838] AXStaticText expanded=false = "ahmadarifai"
+        - [839] AXGroup expanded=false
+          - [840] AXStaticText expanded=false = " "
+        - [841] AXGroup expanded=false
+          - [842] AXLink expanded=false "Nbt Evo id5 hw 3.1 dump request" url="https://cartechnology.co.uk/showthread.php?tid=80817"
+            - [843] AXStaticText expanded=false = "Nbt Evo id5 hw 3.1 dump request"
+        - [844] AXGroup expanded=false
+          - [845] AXLink expanded=false "parzo93" url="https://cartechnology.co.uk/member.php?action=profile&uid=122339"
+            - [846] AXStaticText expanded=false = "parzo93"
+        - [847] AXGroup expanded=false
+          - [848] AXLink expanded=false "9" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=80817"
+            - [849] AXStaticText expanded=false = "9"
+        - [850] AXGroup expanded=false
+          - [851] AXStaticText expanded=false = "1,829"
+        - [852] AXGroup expanded=false
+          - [853] AXStaticText expanded=false = "18-12-2026, 12:39 PM"
+          - [854] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=80817&action=lastpost"
+            - [855] AXStaticText expanded=false = "Last Post"
+          - [856] AXStaticText expanded=false = ": "
+          - [857] AXLink expanded=false "aejanow" url="https://cartechnology.co.uk/member.php?action=profile&uid=169813"
+            - [858] AXStaticText expanded=false = "aejanow"
+        - [859] AXGroup expanded=false
+          - [860] AXStaticText expanded=false = " "
+        - [861] AXGroup expanded=false
+          - [862] AXLink expanded=false "G60 5AT/9QV retrofit – MRR2 radar won’t register as KDS client on the BCP (0221B0)" url="https://cartechnology.co.uk/showthread.php?tid=124898"
+            - [863] AXStaticText expanded=false = "G60 5AT/9QV retrofit – MRR2 radar won’t register as KDS client on the BCP (0221B0)"
+        - [864] AXGroup expanded=false
+          - [865] AXLink expanded=false "smilo" url="https://cartechnology.co.uk/member.php?action=profile&uid=78638"
+            - [866] AXStaticText expanded=false = "smilo"
+        - [867] AXGroup expanded=false
+          - [868] AXLink expanded=false "4" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=124898"
+            - [869] AXStaticText expanded=false = "4"
+        - [870] AXGroup expanded=false
+          - [871] AXStaticText expanded=false = "418"
+        - [872] AXGroup expanded=false
+          - [873] AXStaticText expanded=false = "18-12-2026, 08:11 AM"
+          - [874] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=124898&action=lastpost"
+            - [875] AXStaticText expanded=false = "Last Post"
+          - [876] AXStaticText expanded=false = ": "
+          - [877] AXLink expanded=false "Cerhio" url="https://cartechnology.co.uk/member.php?action=profile&uid=172807"
+            - [878] AXStaticText expanded=false = "Cerhio"
+        - [879] AXGroup expanded=false
+          - [880] AXStaticText expanded=false = " "
+        - [881] AXGroup expanded=false
+          - [882] AXLink expanded=false "[Request] Open SSH Feature Installer Code" url="https://cartechnology.co.uk/showthread.php?tid=104659"
+            - [883] AXStaticText expanded=false = "[Request] Open SSH Feature Installer Code"
+        - [884] AXGroup expanded=false
+          - [885] AXLink expanded=false "XuLeTZ" url="https://cartechnology.co.uk/member.php?action=profile&uid=126657"
+            - [886] AXStaticText expanded=false = "XuLeTZ"
+        - [887] AXGroup expanded=false
+          - [888] AXLink expanded=false "124" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=104659"
+            - [889] AXStaticText expanded=false = "124"
+        - [890] AXGroup expanded=false
+          - [891] AXStaticText expanded=false = "12,563"
+        - [892] AXGroup expanded=false
+          - [893] AXStaticText expanded=false = "18-12-2026, 00:33 AM"
+          - [894] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=104659&action=lastpost"
+            - [895] AXStaticText expanded=false = "Last Post"
+          - [896] AXStaticText expanded=false = ": "
+          - [897] AXLink expanded=false "bmwkastela" url="https://cartechnology.co.uk/member.php?action=profile&uid=64433"
+            - [898] AXStaticText expanded=false = "bmwkastela"
+        - [899] AXGroup expanded=false
+          - [900] AXStaticText expanded=false = " "
+        - [901] AXGroup expanded=false
+          - [902] AXLink expanded=false "nbt ратсн fails" url="https://cartechnology.co.uk/showthread.php?tid=125736"
+            - [903] AXStaticText expanded=false = "nbt ратсн fails"
+        - [904] AXGroup expanded=false
+          - [905] AXLink expanded=false "redog4dy" url="https://cartechnology.co.uk/member.php?action=profile&uid=173538"
+            - [906] AXStaticText expanded=false = "redog4dy"
+        - [907] AXGroup expanded=false
+          - [908] AXLink expanded=false "5" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=125736"
+            - [909] AXStaticText expanded=false = "5"
+        - [910] AXGroup expanded=false
+          - [911] AXStaticText expanded=false = "461"
+        - [912] AXGroup expanded=false
+          - [913] AXStaticText expanded=false = "17-12-2026, 11:26 AM"
+          - [914] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=125736&action=lastpost"
+            - [915] AXStaticText expanded=false = "Last Post"
+          - [916] AXStaticText expanded=false = ": "
+          - [917] AXLink expanded=false "redog4dy" url="https://cartechnology.co.uk/member.php?action=profile&uid=173538"
+            - [918] AXStaticText expanded=false = "redog4dy"
+        - [919] AXGroup expanded=false
+          - [920] AXStaticText expanded=false = " "
+        - [921] AXGroup expanded=false
+          - [922] AXLink expanded=false "NBT enable SSH Telnet via OBD" url="https://cartechnology.co.uk/showthread.php?tid=80075"
+            - [923] AXStaticText expanded=false = "NBT enable SSH Telnet via OBD"
+        - [924] AXGroup expanded=false
+          - [925] AXLink expanded=false "bїшшёяSLO" url="https://cartechnology.co.uk/member.php?action=profile&uid=99232"
+            - [926] AXStaticText expanded=false = "bїшшёяSLO"
+        - [927] AXGroup expanded=false
+          - [928] AXLink expanded=false "19" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=80075"
+            - [929] AXStaticText expanded=false = "19"
+        - [930] AXGroup expanded=false
+          - [931] AXStaticText expanded=false = "6,438"
+        - [932] AXGroup expanded=false
+          - [933] AXStaticText expanded=false = "16-12-2026, 19:44 PM"
+          - [934] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=80075&action=lastpost"
+            - [935] AXStaticText expanded=false = "Last Post"
+          - [936] AXStaticText expanded=false = ": "
+          - [937] AXLink expanded=false "bїшшёяSLO" url="https://cartechnology.co.uk/member.php?action=profile&uid=99232"
+            - [938] AXStaticText expanded=false = "bїшшёяSLO"
+        - [939] AXGroup expanded=false
+          - [940] AXStaticText expanded=false = " "
+        - [941] AXGroup expanded=false
+          - [942] AXLink expanded=false "nbt id6 remote gps" url="https://cartechnology.co.uk/showthread.php?tid=125694"
+            - [943] AXStaticText expanded=false = "nbt id6 remote gps"
+        - [944] AXGroup expanded=false
+          - [945] AXLink expanded=false "pabloMG" url="https://cartechnology.co.uk/member.php?action=profile&uid=62126"
+            - [946] AXStaticText expanded=false = "pabloMG"
+        - [947] AXGroup expanded=false
+          - [948] AXLink expanded=false "0" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=125694"
+            - [949] AXStaticText expanded=false = "0"
+        - [950] AXGroup expanded=false
+          - [951] AXStaticText expanded=false = "193"
+        - [952] AXGroup expanded=false
+          - [953] AXStaticText expanded=false = "13-12-2026, 16:02 PM"
+          - [954] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=125694&action=lastpost"
+            - [955] AXStaticText expanded=false = "Last Post"
+          - [956] AXStaticText expanded=false = ": "
+          - [957] AXLink expanded=false "pabloMG" url="https://cartechnology.co.uk/member.php?action=profile&uid=62126"
+            - [958] AXStaticText expanded=false = "pabloMG"
+        - [959] AXGroup expanded=false
+          - [960] AXStaticText expanded=false = " "
+        - [961] AXGroup expanded=false
+          - [962] AXLink expanded=false "future installer code for nbt (next)" url="https://cartechnology.co.uk/showthread.php?tid=125246"
+            - [963] AXStaticText expanded=false = "future installer code for nbt (next)"
+        - [964] AXGroup expanded=false
+          - [965] AXLink expanded=false "mohb1" url="https://cartechnology.co.uk/member.php?action=profile&uid=177582"
+            - [966] AXStaticText expanded=false = "mohb1"
+        - [967] AXGroup expanded=false
+          - [968] AXLink expanded=false "2" url="https://cartechnology.co.uk/misc.php?action=whoposted&tid=125246"
+            - [969] AXStaticText expanded=false = "2"
+        - [970] AXGroup expanded=false
+          - [971] AXStaticText expanded=false = "566"
+        - [972] AXGroup expanded=false
+          - [973] AXStaticText expanded=false = "10-12-2026, 17:35 PM"
+          - [974] AXLink expanded=false "Last Post" url="https://cartechnology.co.uk/showthread.php?tid=125246&action=lastpost"
+            - [975] AXStaticText expanded=false = "Last Post"
+          - [976] AXStaticText expanded=false = ": "
+          - [977] AXLink expanded=false "mohb1" url="https://cartechnology.co.uk/member.php?action=profile&uid=177582"
+            - [978] AXStaticText expanded=false = "mohb1"
+        - [979] AXGroup subrole=AXApplicationGroup expanded=false
+          - [980] AXGroup expanded=false
+            - [981] AXLink expanded=false "View a Printable Version" url="https://cartechnology.co.uk/printthread.php?tid=125203"
+              - [982] AXStaticText expanded=false = "View a Printable Version"
+          - [983] AXGroup expanded=false
+            - [984] AXLink expanded=false "Send this Thread to a Friend" url="https://cartechnology.co.uk/sendthread.php?tid=125203"
+              - [985] AXStaticText expanded=false = "Send this Thread to a Friend"
+          - [986] AXGroup expanded=false
+            - [987] AXLink expanded=false "Subscribe to this thread" url="https://cartechnology.co.uk/usercp2.php?action=addsubscription&tid=125203&my_post_key=00388243e1159d159d36d221373d9817"
+              - [988] AXStaticText expanded=false = "Subscribe to this thread"
+        - [989] AXGroup subrole=AXLandmarkForm expanded=false
+          - [990] AXStaticText expanded=false = "Forum Jump:"
+          - [991] AXPopUpButton expanded=false = "---- BMW - Mini - Rolls Royce"
+          - [992] AXButton expanded=false "Go"
+        - [993] AXGroup expanded=false
+          - [994] AXStaticText expanded=false = "Users browsing this thread:"
+          - [995] AXStaticText expanded=false = "1 Guest(s)"
+        - [996] AXLink expanded=false "Return to Top" url="https://cartechnology.co.uk/showthread.php?tid=125203#top"
+          - [997] AXStaticText expanded=false = "Return to Top"
+        - [998] AXLink expanded=false "Return to Content" url="https://cartechnology.co.uk/showthread.php?tid=125203#content"
+          - [999] AXStaticText expanded=false = "Return to Content"
+        - [1000] AXHeading expanded=false "Contact Us" = "2"
+          - [1001] AXStaticText expanded=false = "Contact Us"
+        - [1002] AXGroup subrole=AXApplicationGroup expanded=false
+          - [1003] AXGroup expanded=false
+            - [1004] AXLink expanded=false "PM = Private Message" url="https://cartechnology.co.uk/private.php?action=send&uid=7"
+              - [1005] AXStaticText expanded=false = "PM = Private Message"
+          - [1006] AXGroup expanded=false
+            - [1007] AXLink expanded=false "Email: [email-redacted]" url="mailto:[email-redacted]"
+              - [1008] AXStaticText expanded=false = "Email: "
+              - [1009] AXStaticText expanded=false = "[email-redacted]"
+          - [1010] AXGroup expanded=false
+            - [1011] AXLink expanded=false "Skype ID:" url="https://cartechnology.co.uk/showthread.php?tid=125203"
+              - [1012] AXStaticText expanded=false = "Skype ID:"
+          - [1013] AXGroup expanded=false
+            - [1014] AXLink expanded=false "Facebook Fan Page" url="https://www.facebook.com/VolavkaOfficialPage"
+              - [1015] AXStaticText expanded=false = "Facebook Fan Page"
+          - [1016] AXGroup expanded=false
+            - [1017] AXLink expanded=false "subscribe me on youtube" url="https://www.youtube.com/channel/UC6zbZHt0UUKOPJm1hKzdEwQ"
+              - [1018] AXStaticText expanded=false = "subscribe me on youtube"
+          - [1019] AXGroup expanded=false
+            - [1020] AXLink expanded=false "Follow Us on Twitter" url="https://twitter.com/cartechnology1"
+              - [1021] AXStaticText expanded=false = "Follow Us on Twitter"
+        - [1022] AXGroup expanded=false
+          - [1023] AXStaticText expanded=false = "All content © Copyright CarTechnoloGY 2013 - 2022"
+        - [1024] AXStaticText expanded=false = "Powered By "
+        - [1025] AXLink expanded=false "MyBB" url="https://mybb.com/"
+          - [1026] AXStaticText expanded=false = "MyBB"
+        - [1027] AXStaticText expanded=false = ", © 2026 "
+        - [1028] AXLink expanded=false "MyBB Group" url="https://mybb.com/"
+          - [1029] AXStaticText expanded=false = "MyBB Group"
+        - [1030] AXStaticText expanded=false = "."
+        - [1031] AXStaticText expanded=false = "The Theme Modified By: "
+        - [1032] AXLink expanded=false "Mouad Amenchar (volavka)" help="Mouad Amenchar" url="https://cartechnology.co.uk/member.php?action=profile&uid=7"
+          - [1033] AXStaticText expanded=false = "Mouad Amenchar (volavka)"
+        - [1034] AXStaticText expanded=false = "."
+        - [1035] AXStaticText expanded=false = "CarTechnoloGY does not condone any illegal operations."
+        - [1036] AXStaticText expanded=false = "CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk"
+        - [1037] AXGroup expanded=false
+          - [1038] AXLink expanded=false "Back to Top" url="https://cartechnology.co.uk/showthread.php?tid=125203#top"
+            - [1039] AXImage expanded=false url="https://cartechnology.co.uk/images/CarTechnologyTheCure/top.png"
+      - [1040] AXScrollBar expanded=false = "0"
+  - [1041] AXToolbar
+    - [1042] AXButton "Seitenleiste einblenden"
+    - [1043] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [1044] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [1045] AXButton "AdGuard for Safari"
+    - [1046] AXButton "Seitenmenü"
+    - [1047] AXButton "Seite zur Leseliste hinzufügen"
+    - [1048] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://cartechnology.co.uk/showthread.php?tid=125203" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [1049] AXButton "Übersetzung verfügbar"
+    - [1050] AXButton "Diese Seite neu laden"
+    - [1051] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [1052] AXButton "hinzufügen" help="Neuer Tab"
+    - [1053] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [1054] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [1055] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1056] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [1057] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1058] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [1059] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1060] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [1061] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1062] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [1063] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1064] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [1065] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1066] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [1067] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1068] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [1069] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1070] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [1071] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1072] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [1073] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1074] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [1075] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1076] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [1077] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [1078] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [1079] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [1080] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [1081] AXRadioButton subrole=AXTabButton valueWritable=false "NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce" = "1" actions=["Tab schließen"]
+      - [1082] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [1083] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [1084] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [1085] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [1086] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [1087] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [1088] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [1089] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [1090] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [1091] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [1092] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [1093] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

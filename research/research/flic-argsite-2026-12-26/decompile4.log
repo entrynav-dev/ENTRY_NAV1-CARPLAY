@@ -1,0 +1,178 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1570 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3368 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/re-scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/ghidra/vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/flic-argsite-2026-12-26/ghidra/vmostAuxInUSB (HeadlessProject)  
+INFO  REPORT: Processing project file: /vmostAuxInUSB (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DecompileAt.java '0x150dd0' '0x151660'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /opt/re-scripts/DecompileAt.java (HeadlessAnalyzer)  
+INFO  DecompileAt.java> ===== FUNCTION @ 00150dd0 ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* CDeviceManager::cb_device_label(_DBusGProxy*, char*, int, _GError*, void*) */
+
+void CDeviceManager::cb_device_label
+               (_DBusGProxy *param_1,char *param_2,int param_3,_GError *param_4,void *param_5)
+
+{
+  bool bVar1;
+  char cVar2;
+  int *piVar3;
+  CDeviceManager aCStack_20 [4];
+  string asStack_1c [4];
+  string asStack_18 [4];
+  allocator aaStack_14 [4];
+  string asStack_10 [4];
+  int *local_c;
+  
+  if (param_4 == (_GError *)0x0) {
+    CSimAuxiliaryInput::manageLabelError(gFBlock,param_3);
+    local_c = param_5;
+    cVar2 = hasDevice(gDeviceManager);
+    if ((cVar2 == '\x01') && (piVar3 = (int *)device(gDeviceManager), piVar3 == local_c)) {
+      bVar1 = false;
+    }
+    else {
+      bVar1 = true;
+    }
+    if (bVar1) {
+      if (fbPrettyFunction == '\0') {
+        implFBLog(0,3,"cb_device_label",0x587,&DAT_001776a0,
+                  "ignore late callback - device_name = %s",param_2);
+      }
+      else {
+        implFBLog(0,3,
+                  "static void CDeviceManager::cb_device_label(DBusGProxy*, char*, gint, GError*, void*)"
+                  ,0x587,&DAT_001776a0,"ignore late callback - device_name = %s",param_2);
+      }
+    }
+    else {
+      std::allocator<char>::allocator();
+      std::string::string(asStack_18,param_2,aaStack_14);
+      unescapeUdev(asStack_1c);
+      std::string::~string(asStack_18);
+      std::allocator<char>::~allocator((allocator<char> *)aaStack_14);
+      std::string::string(asStack_10,asStack_1c);
+      decodeLabel(aCStack_20,asStack_10);
+      std::string::~string(asStack_10);
+      (**(code **)(*local_c + 0x14))(local_c,aCStack_20);
+      std::string::~string((string *)aCStack_20);
+      std::string::~string(asStack_1c);
+    }
+  }
+  else if (fbPrettyFunction == '\0') {
+    implFBLog(0,2,"cb_device_label",0x57e,&DAT_001776a0,"D-Bus Error! ( reported: %s)",
+              *(undefined4 *)(param_4 + 8));
+  }
+  else {
+    implFBLog(0,2,
+              "static void CDeviceManager::cb_device_label(DBusGProxy*, char*, gint, GError*, void*)"
+              ,0x57e,&DAT_001776a0,"D-Bus Error! ( reported: %s)",*(undefined4 *)(param_4 + 8));
+  }
+  return;
+}
+
+ (GhidraScript)  
+INFO  DecompileAt.java> ===== FUNCTION @ 00151660 ===== (GhidraScript)  
+INFO  DecompileAt.java> 
+/* CDeviceManager::decodeLabel(std::string) */
+
+CDeviceManager * __thiscall CDeviceManager::decodeLabel(CDeviceManager *this,string *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  char *pcVar4;
+  
+  iVar1 = CSimAuxiliaryInput::getSystemLanguage(gFBlock);
+  std::string::string((string *)this,param_2);
+  if (iVar1 == 0xff) {
+    uVar2 = std::string::c_str();
+    uVar3 = std::string::size();
+    iVar1 = g_utf8_validate(uVar2,uVar3,0);
+    if (iVar1 == 1) {
+      std::string::operator=((string *)this,param_2);
+      if (fbPrettyFunction == '\0') {
+        uVar2 = std::string::c_str();
+        implFBLog(0,3,"decodeLabel",0x5d8,&DAT_001776a0,
+                  "HMI language not retrieved yet, but label seems to be valid UTF8. Returning %s",
+                  uVar2);
+      }
+      else {
+        uVar2 = std::string::c_str();
+        implFBLog(0,3,"static std::string CDeviceManager::decodeLabel(std::string)",0x5d8,
+                  &DAT_001776a0,
+                  "HMI language not retrieved yet, but label seems to be valid UTF8. Returning %s",
+                  uVar2);
+      }
+    }
+    else {
+      std::string::operator=((string *)this,"Generic device");
+      if (fbPrettyFunction == '\0') {
+        uVar2 = std::string::c_str();
+        implFBLog(0,3,"decodeLabel",0x5dd,&DAT_001776a0,
+                  "HMI language not retrieved yet. Sending placeholder %s",uVar2);
+      }
+      else {
+        uVar2 = std::string::c_str();
+        implFBLog(0,3,"static std::string CDeviceManager::decodeLabel(std::string)",0x5dd,
+                  &DAT_001776a0,"HMI language not retrieved yet. Sending placeholder %s",uVar2);
+      }
+    }
+  }
+  else {
+    uVar2 = std::string::c_str();
+    uVar3 = std::string::size();
+    pcVar4 = (char *)guess_and_convert_string_by_prio(uVar2,uVar3,iVar1);
+    if (pcVar4 == (char *)0x0) {
+      std::string::operator=((string *)this,param_2);
+    }
+    else {
+      std::string::operator=((string *)this,pcVar4);
+      g_free(pcVar4);
+    }
+  }
+  return this;
+}
+
+ (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /vmostAuxInUSB (HeadlessAnalyzer)  

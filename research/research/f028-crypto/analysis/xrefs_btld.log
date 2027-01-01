@@ -1,0 +1,73 @@
+openjdk version "25.0.5.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /root/.config/ghidra/ghidra_12.2_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /root/.config/ghidra/ghidra_12.2_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1609 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 148 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 148 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 117 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3591 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (19 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /root/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts
+    /workspace/carplay-f31-entrynav/research/f028-crypto/scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessAnalyzer)  
+INFO  Opening project: /workspace/carplay-f31-entrynav/research/f028-crypto/ghidra/btldvle (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /btld_va.bin (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: Xrefs.java '0x6D850' '0x6D7A4' '0xC1378' '0xC12F8' '0xC1A00' '0xC1860' '0xC19BC' '0xC9A6A'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /workspace/carplay-f31-entrynav/research/f028-crypto/scripts/Xrefs.java (HeadlessAnalyzer)  
+INFO  Xrefs.java> ### XREFS to 0006d850 (GhidraScript)  
+INFO  Xrefs.java> ### count=0 (GhidraScript)  
+INFO  Xrefs.java> ### XREFS to 0006d7a4 (GhidraScript)  
+INFO  Xrefs.java> ### count=0 (GhidraScript)  
+INFO  Xrefs.java> ### XREFS to 000c1378 (GhidraScript)  
+INFO  Xrefs.java> REF from=0006d894 type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> ### count=1 (GhidraScript)  
+INFO  Xrefs.java> ### XREFS to 000c12f8 (GhidraScript)  
+INFO  Xrefs.java> REF from=000c13f0 type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> REF from=000c143a type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> ### count=2 (GhidraScript)  
+INFO  Xrefs.java> ### XREFS to 000c1a00 (GhidraScript)  
+INFO  Xrefs.java> REF from=000c1332 type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> REF from=000c1348 type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> REF from=000c135e type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> ### count=3 (GhidraScript)  
+INFO  Xrefs.java> ### XREFS to 000c1860 (GhidraScript)  
+INFO  Xrefs.java> REF from=000c1a50 type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> REF from=000c1a98 type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> ### count=2 (GhidraScript)  
+INFO  Xrefs.java> ### XREFS to 000c19bc (GhidraScript)  
+INFO  Xrefs.java> REF from=000c1a7c type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> REF from=000c1aac type=UNCONDITIONAL_CALL (GhidraScript)  
+INFO  Xrefs.java> ### count=2 (GhidraScript)  
+INFO  Xrefs.java> ### XREFS to 000c9a6a (GhidraScript)  
+INFO  Xrefs.java> ### count=0 (GhidraScript)  

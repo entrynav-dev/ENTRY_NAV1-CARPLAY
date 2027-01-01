@@ -1,0 +1,332 @@
+Title: ​BMW 的Head Unit主机 - 与非网
+
+URL Source: https://www.eefocus.com/article/467746.html
+
+Final URL: https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s
+
+Published Time: 2020-06-15T11:21:03+08:00
+
+Markdown Content:
+[Supplyframe](https://cn.supplyframe.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=top "Supplyframe｜四方维")[Supplyframe XQ](https://www.myxq.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=top "智能化BOM分析，数字化询报价")[Datasheet5](https://www.datasheet5.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=top "Datasheet5｜集成电路查询网")[![Image 2](https://assets.eefcdn.com/app/themes/eefocus/dist/images/logo-Atlas-shape-white.svg) 芯耀](https://www.eefocus.com/special/1819775.html)[Findchips](https://www.findchips.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=top "Findchips｜findchips.com")[![Image 3](https://assets.eefcdn.com/app/themes/eefocus/dist/images/logo-AI-icon.png) 与非AI](https://www.eefocus.com/ai-chat/ "与非AI")
+
+ 关注我们 
+
+*    技术群 
+*    地域群 
+*    活动群 
+
+[换一换](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s)
+
+*   电源技术交流群
+
+[加入](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s "电源技术交流群")
+*   单片机技术交流群
+
+[加入](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s "单片机技术交流群")
+*   电子技术交流群
+
+[加入](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s "电子技术交流群")
+*   机器人技术交流群
+
+[加入](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s "机器人技术交流群")
+*   AI人工智能技术交流群
+
+[加入](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s "AI人工智能技术交流群")
+
+设计助手 
+
+![Image 4: 电子硬件助手](https://assets.eefcdn.com/app/themes/eefocus/dist/images/weapp-ee-assistant.png)电子硬件助手
+
+![Image 5: 元器件查询](https://assets.eefcdn.com/app/themes/eefocus/dist/images/weapp-part-tool.png)元器件查询
+
+[EN](https://global.eefocus.com/ "Switch to English site")/中文
+
+[![Image 6](https://assets.eefcdn.com/app/themes/eefocus/dist/images/logo-eefocus-dark.svg)](https://www.eefocus.com/)
+
+*   [资讯](https://www.eefocus.com/)
+*   [设计资源](https://www.eefocus.com/design/)
+*   [技术前沿](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s)
+*   [产业研究](https://www.eefocus.com/industry-map/)
+*   [直播](https://www.eefocus.com/live/)
+*   [课程](https://www.eefocus.com/course/)
+*   [社区](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s)
+*   [企业专区](https://www.eefocus.com/manufacturer/)
+*   [活动](https://www.eefocus.com/event/)
+*   [](https://www.eefocus.com/ai-chat/)
+
+[](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s)
+
+存储芯片
+
+PLC
+
+电源设计
+
+stm32
+
+LED灯
+
+热搜
+
+搜索历史 清空
+
+[创作中心](https://www.eefocus.com/creator/)
+
+加入与非网，您可以享受以下权益：
+
+*    创作内容快速变现 
+*    行业影响力扩散 
+*    作品版权保护 
+*    300W+ 专业用户 
+*    1.5W+ 优质创作者 
+*    5000+ 长期合作伙伴 
+
+[立即加入](https://www.eefocus.com/account/application/)
+
+*   [用户主页](https://www.eefocus.com/creator/)
+*   [发布内容](https://www.eefocus.com/creator/creation/)
+*   [内容管理](https://www.eefocus.com/creator/content/)
+*   [用户数据](https://www.eefocus.com/creator/user-data/)
+*   [草稿箱](https://www.eefocus.com/creator/draft/)
+*   [收益管理](https://www.eefocus.com/creator/profit/)
+*   [收款信息](https://www.eefocus.com/account/payout/)
+
+[![Image 7](https://assets.eefcdn.com/app/themes/eefocus/dist/images/avatar-default.5a29ec5ef1d8097b.svg)登录/注册](https://www.eefocus.com/wp-login.php?redirect_to=https%3A%2F%2Fwww.eefocus.com%2Farticle%2F467746.html%3Fx%3D7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8%26y%3Ds)
+
+![Image 8](https://assets.eefcdn.com/app/themes/eefocus/dist/images/gift.c364651f8ff67e6b.png)[立即注册，领取新人专属福利！](https://www.eefocus.com/account/notification?message_type=system)
+
+*   [推荐](https://www.eefocus.com/)[文章](https://www.eefocus.com/article/)[视讯](https://www.eefocus.com/video/)[原创](https://www.eefocus.com/insights/)[专题](https://www.eefocus.com/special/)  
+*   [推荐](https://www.eefocus.com/design/)[电路方案](https://www.eefocus.com/circuit/)[技术资料](https://www.eefocus.com/document/)[原厂专区](https://www.eefocus.com/resource/)  
+*   [新品发布](https://www.eefocus.com/NPI/)[技术子站](https://www.eefocus.com/minisite/)[技术文章](https://www.eefocus.com/article/?type=technical_article)[拆解](https://www.eefocus.com/tag/%E6%8B%86%E8%A7%A3/)[评测](https://www.eefocus.com/tag/%E8%AF%84%E6%B5%8B/)  
+*   [产业推荐](https://www.eefocus.com/industry-map/)[产业地图](https://www.eefocus.com/research/?series=tax_series_industry_map)[研究报告](https://www.eefocus.com/research/?series=tax_series_research_report)[供需商情](https://www.eefocus.com/insights/?series=tax_series_index_analytics)  产业图谱
+
+[汽车电子](https://www.eefocus.com/industry-map/industry99657/)[工业电子](https://www.eefocus.com/industry-map/industry99511/)[消费电子](https://www.eefocus.com/industry-map/industry99783/)[通信/网络](https://www.eefocus.com/industry-map/industry99894/)[半导体](https://www.eefocus.com/industry-map/industry100025/)[人形机器人](https://www.eefocus.com/industry-map/industry131550/)[低空经济](https://www.eefocus.com/industry-map/industry133608/)   
+
+*   [![Image 9](https://assets.eefcdn.com/app/themes/eefocus/dist/images/forum-logo/eefocus.png)](https://www.eefocus.com/forum/)[与非网论坛](https://www.eefocus.com/forum/)[点击进入](https://www.eefocus.com/forum/)  [![Image 10](https://assets.eefcdn.com/app/themes/eefocus/dist/images/forum-logo/nxp.png)](https://www.nxpic.org.cn/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)[NXP社区](https://www.nxpic.org.cn/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)[点击进入](https://www.nxpic.org.cn/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)  [![Image 11](https://assets.eefcdn.com/app/themes/eefocus/dist/images/forum-logo/rf.png)](https://rf.eefocus.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)[RF社区](https://rf.eefocus.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)[点击进入](https://rf.eefocus.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)  [![Image 12](https://assets.eefcdn.com/app/themes/eefocus/dist/images/forum-logo/rohm.png)](https://rohm.eefocus.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)[ROHM社区](https://rohm.eefocus.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)[点击进入](https://rohm.eefocus.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)  [![Image 13](https://assets.eefcdn.com/app/themes/eefocus/dist/images/forum-logo/st.png)](https://shequ.stmicroelectronics.cn/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)[ST中文论坛](https://shequ.stmicroelectronics.cn/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)[点击进入](https://shequ.stmicroelectronics.cn/?utm_source=eefocus&utm_medium=referral&utm_campaign=navibar)    
+*   [企业中心](https://www.eefocus.com/manufacturer/)[企业入驻](https://www.eefocus.com/manufacturer/quanyi/)  
+*   [行业活动](https://www.eefocus.com/event/)[板卡申请](https://www.eefocus.com/board/)  
+
+*   [首页](https://www.eefocus.com/)
+*   [文章](https://www.eefocus.com/article/)
+*    ​BMW 的Head Unit主机 
+
+*    正文 
+    *   01
+    *   早期的 Head Unit 主机
+    *   02
+    *   MGU 现在的 HEAD UNIT
+
+*    相关推荐 
+
+[申请入驻](https://www.eefocus.com/manufacturer/quanyi/)[产业图谱](https://www.eefocus.com/industry-map/)
+
+# ​BMW 的Head Unit主机
+
+2020/06/15 作者：[芝能汽车](https://www.eefocus.com/user/3876846/)
+
+![Image 14](https://assets.eefcdn.com/app/themes/eefocus/dist/images/hot-num.png)44
+
+加入交流群 
+
+![Image 15](https://file.eefcdn.com/campaign/eefocus/images/kefu20231204.png)扫码加入  
+获取工程师必备礼包  
+参与热点资讯讨论
+
+接昨天的文章，我们主要把目光聚焦于 BMW 的 Head Unit 主机，这个系统的功能分配也确实比较有意思，我花了很多的时间来整理，有错漏的地方各位读者也请担待。
+
+## **01**
+
+## **早期的 Head Unit 主机**
+
+BMW 早期的代号是这么排列的
+
+2003-2007 MASK
+
+2008-2010 ID1CHAMP
+
+2008-2013 ID2 CIC MID
+
+2011-2014 ID3 CHAMP2
+
+2011-2014 ID4Entry
+
+2014-2017 ID5 Entry Nav
+
+2016-2018 ID6 Entry Nav EVO（NBT EVO）
+
+2018- 现在 ID7 MGU
+
+整个 Head Unit 的主机的系统架构如下，这个是 ID5 Entry Nav 做的版本。这个 2015 年左右的产品，系统核心为： [CPU](https://www.eefocus.com/baike/1552575.html)：nViDIA ESOC3 RAM 1GB [DDR](https://www.eefocus.com/tag/DDR/)II [SDRAM](https://www.eefocus.com/baike/1552468.html) Flash 512 MB SLC [NAND Flash](https://www.eefocus.com/tag/NAND%20Flash/) 备注：从 Entry Nav EV0 开始，处理核心改为了 Xilinx [FPGA](https://www.eefocus.com/article/1664978.html); [英特尔](https://www.eefocus.com/manufacturer/1000203/) Atom CPU; nViDIA GPU
+
+图 1 Entry Navi 的系统框图概览
+
+图 2 Entry Navi 结构图
+
+图 3 Entry Navi 的主板的正反面
+
+## **02**
+
+## **MGU 现在的 HEAD UNIT**
+
+MGU 是由哈曼生产，这个系统是和 RAM（Receiver Audio Module）一起使用的，是由 1 块主板组成。如下图的结构来看，舍弃了 MOST [总线](https://www.eefocus.com/baike/1542179.html)，全部采用[以太网](https://www.eefocus.com/baike/481744.html) OABR 进行连接，与之前的系统相比，一部分的功能从 Head Unit 上进行了分离，例如 AM，FM，DAB，SDARS，这些功能，模拟[电动汽车](https://www.eefocus.com/tag/%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6/)的声音发生器也做在了里面。
+
+图 4 信息系统的示意图
+
+该单元位于中央[显示屏](https://www.eefocus.com/tag/%E6%98%BE%E7%A4%BA%E5%B1%8F/)背面，内置储存了导航地图数据的 320Gbyte 硬盘（HDD），可从 USB 将音乐数据保存在 HDD 上。 NGU 的控制主板上搭载的主[处理器](https://www.eefocus.com/tag/%E5%A4%84%E7%90%86%E5%99%A8/)采用了英特尔公司的 Atom，主板上搭载的子处理器是[瑞萨](https://www.eefocus.com/manufacturer/1000219/)的 [MPU](https://www.eefocus.com/article/503831.html) 以及 100Mbps 的 Ether Net Chip。
+
+图 5 MGU 的系统图
+
+我个人觉得，并不是目前 BBA 的很多娱乐信息系统在[硬件设计](https://www.eefocus.com/tag/%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1/)上和 Tesla 有多大的差异化，很多的地方在于[软件](https://www.eefocus.com/tag/%E8%BD%AF%E4%BB%B6/)的系统结构和呈现的方式，在阅读 BBA 在导航、娱乐、仪表和总线系统的内容中，能看到发展到一定阶段以后，为了工程化需求所支出的很多成本。为用户考虑的部分，反而没那么多，就像昨天有位朋友留言说，BMW 做的手势识别用起来感觉自己是个弱智。这套基于用户交互和用户体验出发，然后重构一套软件系统的能力，短期内德系很难从现有的产品[工程师](https://www.eefocus.com/tag/%E5%B7%A5%E7%A8%8B%E5%B8%88/)里面发掘出来，这个是最大的问题。
+
+图 6 MGU 系统的主板
+
+小结：周末下载了不少 BBA 三家的导航和信息系统，在硬件的架构选择和未来的发展来看，随着集中[算力](https://www.eefocus.com/tag/%E7%AE%97%E5%8A%9B/)的流行，未来这种基于类似工控电脑的集中式设计方法还是会重新流行，甚至总布置工程师需要为这些核心计算系统留下足够的空间，所以未来预期这块的硬件迭代和集成会很快，也慢慢为[软件开发](https://www.eefocus.com/tag/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/)进行服务，三家都在做汽车级别的 OS，到底出来什么的效果，我们拭目以待
+
+ 阅读全文 
+
+*    技术群 
+*    地域群 
+*    活动群 
+
+*   汽车电子技术交流群
+
+![Image 16](https://assets.eefcdn.com/app/uploads/2026/04/1775712652-%E6%B1%BD%E8%BD%A6%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF%E4%BA%A4%E6%B5%81%E7%BE%A4.png)
+
+ 版权声明：与非网经原作者授权转载，版权属于原作者。文章观点仅代表作者本人，不代表与非网立场。文章及其配图仅供工程师学习之用，如有侵权或者其他问题，请联系本站作侵删。  侵权投诉 
+
+![Image 17](https://file.eefcdn.com/campaign/eefocus/images/kefu20231204.png)人工客服  
+（售后/吐槽/合作/交友）
+
+*   [宝马](https://www.eefocus.com/tag/%E5%AE%9D%E9%A9%AC/ "宝马")
+*   [BMW](https://www.eefocus.com/tag/BMW/ "BMW")
+*   [《汽车电子瞭望台》系列](https://www.eefocus.com/tag/%E3%80%8A%E6%B1%BD%E8%BD%A6%E7%94%B5%E5%AD%90%E7%9E%AD%E6%9C%9B%E5%8F%B0%E3%80%8B%E7%B3%BB%E5%88%97/ "《汽车电子瞭望台》系列")
+*   [汽车电子](https://www.eefocus.com/article/automobile-electronics/ "汽车电子")
+*   [宝马](https://www.eefocus.com/manufacturer/1000007/ "宝马")
+
+[![Image 18: 宝马](https://assets.eefcdn.com/app/uploads/2022/11/1670319463-1.png)](https://www.eefocus.com/manufacturer/1000007)
+
+[宝马](https://www.eefocus.com/manufacturer/1000007)
+
+宝马集团是全世界成功的汽车和摩托车制造商之一，旗下拥有BMW、MINI和Rolls-Royce三大品牌；同时提供汽车金融和高档出行服务。作为一家全球性公司，宝马集团在14个国家拥有31家生产和组装厂，销售网络遍及140多个国家和地区。
+
+宝马集团是全世界成功的汽车和摩托车制造商之一，旗下拥有BMW、MINI和Rolls-Royce三大品牌；同时提供汽车金融和高档出行服务。作为一家全球性公司，宝马集团在14个国家拥有31家生产和组装厂，销售网络遍及140多个国家和地区。收起
+
+[查看更多](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s)
+
+点赞
+
+收藏
+
+评论
+
+复制链接 
+
+新浪微博 
+
+微信/QQ扫码 
+
+![Image 19](blob:http://localhost/14ccec76f289fc5c9b29b511e04dede4)
+
+分享 
+
+加入交流群 
+
+![Image 20](https://file.eefcdn.com/campaign/eefocus/images/kefu20231204.png)扫码加入  
+获取工程师必备礼包  
+参与热点资讯讨论
+
+ 举报 
+
+![Image 21](https://file.eefcdn.com/campaign/eefocus/images/kefu20231204.png)人工客服  
+（售后/吐槽/合作/交友）
+
+## 相关推荐
+
+*   [BMW集团Q1财报：利润回落之下，电动化能撑起来吗？](https://www.eefocus.com/article/1840318.html "BMW集团Q1财报：利润回落之下，电动化能撑起来吗？")[文章](https://www.eefocus.com/article/)[芝能汽车](https://www.eefocus.com/user/3876846/)510 2025/05/19 
+*    
+*   [宝马2024年财报：营收和利润双下降](https://www.eefocus.com/article/1816486.html "宝马2024年财报：营收和利润双下降")[文章](https://www.eefocus.com/article/)[芝能汽车](https://www.eefocus.com/user/3876846/)371 2025/03/20 
+*   [德国汽车工业的衰弱-整车篇（下）:德系车企如何解局？](https://www.eefocus.com/article/1758196.html "德国汽车工业的衰弱-整车篇（下）:德系车企如何解局？")[文章](https://www.eefocus.com/article/)[芝能汽车](https://www.eefocus.com/user/3876846/)704 2024/10/08 
+*   [西门子 AUTOSAR 助力宝马“新世代”车型实现自研电子控制单元创新](https://www.eefocus.com/article/2138967.html "西门子 AUTOSAR 助力宝马“新世代”车型实现自研电子控制单元创新")[文章](https://www.eefocus.com/article/)[与非网编辑](https://www.eefocus.com/user/3877750/)671 12/18 10:31 
+*   [2026年11月电池月报：销量261.5GWh出口53.2GWh，乘用车电池装机量只增12.2%](https://www.eefocus.com/article/2136547.html "2026年11月电池月报：销量261.5GWh出口53.2GWh，乘用车电池装机量只增12.2%")[文章](https://www.eefocus.com/article/)[芝能汽车](https://www.eefocus.com/user/3876846/)978 12/16 15:25 
+*   [特斯拉做了六年4680，负责电池生产的副总裁离职，独立向马斯克汇报的4680团队拆分](https://www.eefocus.com/article/2135717.html "特斯拉做了六年4680，负责电池生产的副总裁离职，独立向马斯克汇报的4680团队拆分")[文章](https://www.eefocus.com/article/)[芝能汽车](https://www.eefocus.com/user/3876846/)779 12/15 09:17 
+*   [“车-桩-站”立体协同：中国车企的电气化跟全球已经拉开代际差](https://www.eefocus.com/article/2132428.html "“车-桩-站”立体协同：中国车企的电气化跟全球已经拉开代际差")[文章](https://www.eefocus.com/article/)[芝能汽车](https://www.eefocus.com/user/3876846/)789 12/09 09:39 
+
+![Image 22: 芝能汽车](https://file.eefcdn.com/article/upload_article_author_34_4423.jpeg)
+
+[芝能汽车](https://www.eefocus.com/user/3876846/)
+
+笔者 朱玉龙，一名汽车行业的工程师，2008年入行，做的是让人看不透的新能源汽车行业。我学的是测试和电路，从汽车电子硬件开始起步，现在在做子系统和产品方面的工作。汽车产业虽然已经被人视为夕阳产业，不过我相信未来衣食住行中的行，汽车仍是实现个人自由的不二工具，愿在汽车电子电气的工程方面耕耘和努力，更愿与同行和感兴趣的朋友分享见解。
+
+ 相关文章 
+
+*   [![Image 23: BMW集团Q1财报：利润回落之下，电动化能撑起来吗？](https://assets.eefcdn.com/app/uploads/2025/04/1745804286-freepik-5-scaled.jpg?x-oss-process=image/resize,m_fill,w_128,h_96) BMW集团Q1财报：利润回落之下，电动化能撑起来吗？](https://www.eefocus.com/article/1840318.html)
+*   [![Image 24: 宝马2024年财报：营收和利润双下降](https://assets.eefcdn.com/app/uploads/2023/09/1693893984-%E6%91%84%E5%9B%BE%E7%BD%91_402447357_banner_AI%E8%99%9A%E6%8B%9F%E6%B1%BD%E8%BD%A6%E6%95%B0%E5%AD%97%E8%89%BA%E6%9C%AF%EF%BC%88%E4%BC%81%E4%B8%9A%E5%95%86%E7%94%A8%EF%BC%89-1.jpg?x-oss-process=image/resize,m_fill,w_128,h_96) 宝马2024年财报：营收和利润双下降](https://www.eefocus.com/article/1816486.html)
+*   [![Image 25: 德国汽车工业的衰弱-整车篇（下）:德系车企如何解局？](https://assets.eefcdn.com/app/uploads/2023/07/1689585024-%E6%91%84%E5%9B%BE%E7%BD%91_600059069_banner_%E6%A6%82%E5%BF%B5%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6%E6%B8%B2%E6%9F%93%E5%9B%BE%EF%BC%88%E4%BC%81%E4%B8%9A%E5%95%86%E7%94%A8%EF%BC%89-%E5%89%AF%E6%9C%AC.jpg?x-oss-process=image/resize,m_fill,w_128,h_96) 德国汽车工业的衰弱-整车篇（下）:德系车企如何解局？](https://www.eefocus.com/article/1758196.html)
+*   [![Image 26: 西门子 AUTOSAR 助力宝马“新世代”车型实现自研电子控制单元创新](https://assets.eefcdn.com/app/uploads/2026/12/1797563132-%E9%85%8D%E5%9B%BE.jpg?x-oss-process=image/resize,m_fill,w_128,h_96) 西门子 AUTOSAR 助力宝马“新世代”车型实现自研电子控制单元创新](https://www.eefocus.com/article/2138967.html)
+*   [![Image 27: 特斯拉做了六年4680，负责电池生产的副总裁离职，独立向马斯克汇报的4680团队拆分](https://assets.eefcdn.com/app/uploads/2026/06/1780558198-blue-box-with-blue-background-blue-background-with-blue-background-scaled.jpg?x-oss-process=image/resize,m_fill,w_128,h_96) 2026年11月电池月报：销量261.5GWh出口53.2GWh，乘用车电池装机量只增12.2%](https://www.eefocus.com/article/2136547.html)
+*   [![Image 28: 特斯拉做了六年4680，负责电池生产的副总裁离职，独立向马斯克汇报的4680团队拆分](https://assets.eefcdn.com/app/uploads/2026/06/1780558198-blue-box-with-blue-background-blue-background-with-blue-background-scaled.jpg?x-oss-process=image/resize,m_fill,w_128,h_96) 特斯拉做了六年4680，负责电池生产的副总裁离职，独立向马斯克汇报的4680团队拆分](https://www.eefocus.com/article/2135717.html)
+*   [![Image 29: “车-桩-站”立体协同：中国车企的电气化跟全球已经拉开代际差](https://assets.eefcdn.com/app/uploads/2025/04/1744967831-Freepik-89-scaled.jpg?x-oss-process=image/resize,m_fill,w_128,h_96) “车-桩-站”立体协同：中国车企的电气化跟全球已经拉开代际差](https://www.eefocus.com/article/2132428.html)
+*   [![Image 30](https://assets.eefcdn.com/app/themes/eefocus/dist/images/default-pic-new.e78c84f7e4e80637.png) 七年前全资建厂，七年后FSD入华：特斯拉两次搅动中国汽车行业](https://www.eefocus.com/article/2131271.html)
+*   [![Image 31: 蔚来NIO IN 2026 ：AI Native组织如何更好的经营？](https://assets.eefcdn.com/app/uploads/2025/06/1750300710-freepik-%E6%B1%BD%E8%BD%A6-18-scaled.jpg?x-oss-process=image/resize,m_fill,w_128,h_96) 蔚来NIO IN 2026 ：AI Native组织如何更好的经营？](https://www.eefocus.com/article/2126379.html)
+*   [![Image 32: 中国汽车出口快 1000 万辆了，除了中国车企，钱还被谁赚走了？](https://assets.eefcdn.com/app/uploads/2025/06/1750300778-freepik-19-scaled.jpg?x-oss-process=image/resize,m_fill,w_128,h_96) 中国汽车出口快 1000 万辆了，除了中国车企，钱还被谁赚走了？](https://www.eefocus.com/article/2122795.html)
+
+热门内容
+
+*   [[文章]4D成像雷达的演进：开启自动驾驶的未来](https://www.eefocus.com/article/1887410.html "4D成像雷达的演进：开启自动驾驶的未来")
+*   [[文章]软件定义汽车进入“核心战”：S32N7打响中央计算第一枪](https://www.eefocus.com/article/1957391.html "软件定义汽车进入“核心战”：S32N7打响中央计算第一枪")
+*   [[直播]MLCC赋能AI汽车创新](https://www.eefocus.com/live/1900439.html "MLCC赋能AI汽车创新")
+*   [[文章]国产AUTOSAR三巨头：东软睿驰、经纬恒润、普华基础软件](https://www.eefocus.com/article/520591.html "国产AUTOSAR三巨头：东软睿驰、经纬恒润、普华基础软件")
+*   [[直播]破解开发复杂性：DRIVECORE™ TC4 IT2 赋能ADAS、AD和机器人应用创新](https://www.eefocus.com/live/2044388.html "破解开发复杂性：DRIVECORE™ TC4 IT2 赋能ADAS、AD和机器人应用创新")
+*   [[文章]你应该了解的BMS涉及到的X和Y电容](https://www.eefocus.com/article/471681.html "你应该了解的BMS涉及到的X和Y电容")
+*   [[文章]增芯 SOI BCD 技术路线图曝光，锚定国产车规芯片高端化](https://www.eefocus.com/article/1899619.html "增芯 SOI BCD 技术路线图曝光，锚定国产车规芯片高端化")
+*   [[直播]高压+12V BMS全栈方案，一次解决“精度、成本、安全”三大痛点！](https://www.eefocus.com/live/1906968.html "高压+12V BMS全栈方案，一次解决“精度、成本、安全”三大痛点！")
+
+*   [![Image 33](https://assets.eefcdn.com/app/themes/eefocus/dist/images/logo-AI-icon.0be97112adcf2149.png)与非AI](https://www.eefocus.com/ai-chat/)
+*   点赞 
+*   评论 
+*   收藏 
+*   分享 复制链接  新浪微博  微信/QQ扫码  ![Image 34](blob:http://localhost/14ccec76f289fc5c9b29b511e04dede4)   
+*   帮助[与非网功能介绍](https://www.eefocus.com/page/%e4%b8%8e%e9%9d%9e%e7%bd%91%e5%8a%9f%e8%83%bd%e4%bb%8b%e7%bb%8d/)
+遇到问题？  
+点击上方按钮查询 ![Image 35](https://file.eefcdn.com/campaign/eefocus/images/kefu20231204.png)人工客服  
+（售后/吐槽/合作/交友）   
+
+*   顶部 
+
+*   最新热点
+*   热门推荐
+*   热门方案
+*   热门视频
+*   产品
+*   技术
+*   企业
+*   芯片
+
+*   [热扩散工艺：锌扩散非吸收窗口制备揭秘](https://www.eefocus.com/article/1989543.html "热扩散工艺：锌扩散非吸收窗口制备揭秘")[单片机 APP 应该如何调试？](https://www.eefocus.com/article/1990276.html "单片机 APP 应该如何调试？")[射频PCB走线 9 大高频致命坑！踩中一个，匹配直接报废](https://www.eefocus.com/article/1990318.html "射频PCB走线 9 大高频致命坑！踩中一个，匹配直接报废")[人工智能在射频领域的创新应用与顶刊论文解析](https://www.eefocus.com/article/1990320.html "人工智能在射频领域的创新应用与顶刊论文解析")[自动驾驶传感器前融合与后融合技术上有何区别？](https://www.eefocus.com/article/2009944.html "自动驾驶传感器前融合与后融合技术上有何区别？")[SMT设备综合效率(OEE)计算有很多版本，这个版本最直接明了全面！](https://www.eefocus.com/article/1990487.html "SMT设备综合效率(OEE)计算有很多版本，这个版本最直接明了全面！")[【秒懂承载】热点技术名词 -“SerDes”](https://www.eefocus.com/article/1990427.html "【秒懂承载】热点技术名词 -“SerDes”")[读论文 | Navigation World Models: 构建机器人视觉导航的“想象力引擎“](https://www.eefocus.com/article/1990530.html "读论文 | Navigation World Models: 构建机器人视觉导航的“想象力引擎“")[自动驾驶中占据感知网络是如何识别障碍物的？](https://www.eefocus.com/article/1991299.html "自动驾驶中占据感知网络是如何识别障碍物的？")[路由器双机热备Gateway重定向不通问题](https://www.eefocus.com/article/1991410.html "路由器双机热备Gateway重定向不通问题")[你知道什么是CCDF吗？它有什么用？](https://www.eefocus.com/article/1991478.html "你知道什么是CCDF吗？它有什么用？")[STM32串口通信如何处理不定长数据？这两种方法你都了解嘛？](https://www.eefocus.com/article/1991474.html "STM32串口通信如何处理不定长数据？这两种方法你都了解嘛？")[单晶硅在mems和IC中作用的区别](https://www.eefocus.com/article/1991465.html "单晶硅在mems和IC中作用的区别")[Nginx | 磁盘IO层面性能优化：error日志内存环形缓冲区及小文件sendfile零拷贝技术](https://www.eefocus.com/article/1991490.html "Nginx | 磁盘IO层面性能优化：error日志内存环形缓冲区及小文件sendfile零拷贝技术")[EtherCAT从站开发避坑指南：30分钟搞定ESI XML（上）](https://www.eefocus.com/article/1991280.html "EtherCAT从站开发避坑指南：30分钟搞定ESI XML（上）")[传感器端的 ESD 防线：编码器接口静电保护实战](https://www.eefocus.com/circuit/2127225.html "传感器端的 ESD 防线：编码器接口静电保护实战")[一道题直接打通灵敏度・链路预算・传播模型任督二脉](https://www.eefocus.com/article/1991274.html "一道题直接打通灵敏度・链路预算・传播模型任督二脉")[爆肝 36 张图彻底解释清楚 AI 圈 136 个造词艺术！](https://www.eefocus.com/article/1991257.html "爆肝 36 张图彻底解释清楚 AI 圈 136 个造词艺术！")[硬核干货｜AC-DC工作原理 + PCB设计要点，看完秒懂电源设计！](https://www.eefocus.com/article/1991251.html "硬核干货｜AC-DC工作原理 + PCB设计要点，看完秒懂电源设计！")[到底什么是OTDR？](https://www.eefocus.com/article/1991209.html "到底什么是OTDR？")[SiC MOSFET的并联设计要点](https://www.eefocus.com/article/1991238.html "SiC MOSFET的并联设计要点")[如何在KEIL MDK调试时避免看门狗引起的复位？](https://www.eefocus.com/article/1992195.html "如何在KEIL MDK调试时避免看门狗引起的复位？")[射频入门核心！一文搞懂阻抗匹配到底是什么](https://www.eefocus.com/article/1992215.html "射频入门核心！一文搞懂阻抗匹配到底是什么")[自动驾驶多传感器前融合，到底提前融合了什么？](https://www.eefocus.com/article/1992246.html "自动驾驶多传感器前融合，到底提前融合了什么？")[自动驾驶占用网络还需要数据标注吗？](https://www.eefocus.com/article/1992564.html "自动驾驶占用网络还需要数据标注吗？")[【意法半导体(ST)】KNX无线](https://www.eefocus.com/circuit/2040166.html "【意法半导体(ST)】KNX无线")[一个核XIP，另一个核如何IAP？](https://www.eefocus.com/article/1993490.html "一个核XIP，另一个核如何IAP？")[如何让自动驾驶接管设计更合理？](https://www.eefocus.com/article/1993598.html "如何让自动驾驶接管设计更合理？")[详解射频发射机三大架构：原理、应用与设计要点](https://www.eefocus.com/article/1993564.html "详解射频发射机三大架构：原理、应用与设计要点")[环路补偿如何影响你的电源稳定性](https://www.eefocus.com/article/1993570.html "环路补偿如何影响你的电源稳定性")[用简单的例子，来理解C指针](https://www.eefocus.com/article/1993596.html "用简单的例子，来理解C指针")[印刷电路板PCB是怎么设计出来的？第二篇：进阶篇细说Layout流程](https://www.eefocus.com/article/1994406.html "印刷电路板PCB是怎么设计出来的？第二篇：进阶篇细说Layout流程")
+*   [一文详解PCIe总线4种复位](https://www.eefocus.com/article/1994386.html "一文详解PCIe总线4种复位")[如何快速可靠的计算出BUCK电路的电感感值？](https://www.eefocus.com/article/1994355.html "如何快速可靠的计算出BUCK电路的电感感值？")[6G的功能和性能需求有哪些？](https://www.eefocus.com/article/1994353.html "6G的功能和性能需求有哪些？")[【瑞萨电子】便携式 Wi-Fi 控制 RGBW 照明解决方案](https://www.eefocus.com/circuit/1999863.html "【瑞萨电子】便携式 Wi-Fi 控制 RGBW 照明解决方案")[异质集成与晶圆键合](https://www.eefocus.com/article/1994347.html "异质集成与晶圆键合")[自动驾驶有了占用网络还需要卷积神经网络吗？](https://www.eefocus.com/article/1994204.html "自动驾驶有了占用网络还需要卷积神经网络吗？")[CPK是什么意思？](https://www.eefocus.com/article/2010110.html "CPK是什么意思？")[CW32多玩法平衡车——具体步骤及其内容](https://www.eefocus.com/article/1994359.html "CW32多玩法平衡车——具体步骤及其内容")[金刻蚀液的配方及原理](https://www.eefocus.com/article/1994345.html "金刻蚀液的配方及原理")[Linux C编程 | 从0实现telnet获取程序终端控制权](https://www.eefocus.com/article/1994154.html "Linux C编程 | 从0实现telnet获取程序终端控制权")[【黑金云课堂】FPGA技术教程Linux开发：Petalinux安装](https://www.eefocus.com/article/1994097.html "【黑金云课堂】FPGA技术教程Linux开发：Petalinux安装")[小知识 | BUCK电路反馈电阻配置要点，不止分压这么简单](https://www.eefocus.com/article/1994896.html "小知识 | BUCK电路反馈电阻配置要点，不止分压这么简单")[印刷电路板PCB是怎么设计出来的？第一篇？PCB Layout基础知识介绍](https://www.eefocus.com/article/1994914.html "印刷电路板PCB是怎么设计出来的？第一篇？PCB Layout基础知识介绍")[印刷电路板PCB是怎么设计出来的？第三篇终结篇PCB制造课程](https://www.eefocus.com/article/1994912.html "印刷电路板PCB是怎么设计出来的？第三篇终结篇PCB制造课程")[变压器中性点接地电阻柜：告警“连环炸”，到底咋回事？](https://www.eefocus.com/article/1994908.html "变压器中性点接地电阻柜：告警“连环炸”，到底咋回事？")[100V耐压SL8701B内置MOS 降压LED 恒流芯片方案](https://www.eefocus.com/circuit/2127123.html "100V耐压SL8701B内置MOS 降压LED 恒流芯片方案")[【基础理论相关】 对比开关电源与线性电源](https://www.eefocus.com/article/1984943.html "【基础理论相关】 对比开关电源与线性电源")[射频接收机核心参数指标详解](https://www.eefocus.com/article/1995747.html "射频接收机核心参数指标详解")[为了5G基站散热，KMW把 “相变均热板” 塞进天线里，这设计到底有多拼？](https://www.eefocus.com/article/1995749.html "为了5G基站散热，KMW把 “相变均热板” 塞进天线里，这设计到底有多拼？")[自动驾驶中激光雷达搭载越多融合越困难吗？](https://www.eefocus.com/article/1995975.html "自动驾驶中激光雷达搭载越多融合越困难吗？")[蓝牙IC更改固件蓝牙名称及升级烧录方法](https://www.eefocus.com/article/1996322.html "蓝牙IC更改固件蓝牙名称及升级烧录方法")[CW32L012的FOC电机驱动的运放电路设计解析](https://www.eefocus.com/article/1996313.html "CW32L012的FOC电机驱动的运放电路设计解析")[波形为什么杂乱无章？SPI为什么可观不可测？](https://www.eefocus.com/article/1996310.html "波形为什么杂乱无章？SPI为什么可观不可测？")[硅的湿法刻蚀常用的碱](https://www.eefocus.com/article/1996307.html "硅的湿法刻蚀常用的碱")[EMC电磁兼容诊断用近场探头的校准](https://www.eefocus.com/article/1570169.html "EMC电磁兼容诊断用近场探头的校准")[【解决方案】如何通过IoT云监测分析ZigBee的通信情况？](https://www.eefocus.com/article/1567380.html "【解决方案】如何通过IoT云监测分析ZigBee的通信情况？")[纯视觉自动驾驶如何在夜晚感知场景？](https://www.eefocus.com/article/1996151.html "纯视觉自动驾驶如何在夜晚感知场景？")[FPGA实现QPSK调制解调(九)——基于Gardner算法的定时误差检测](https://www.eefocus.com/article/1996440.html "FPGA实现QPSK调制解调(九)——基于Gardner算法的定时误差检测")[从matlab到FPGA：一阶卡尔曼滤波的matlab工程实现](https://www.eefocus.com/article/1996438.html "从matlab到FPGA：一阶卡尔曼滤波的matlab工程实现")[ORT是什么意思？](https://www.eefocus.com/article/2010108.html "ORT是什么意思？")[智元D1开发教程 | Sim2Real全指南（下）——从训练诊断到Jetson Orin实机部署](https://www.eefocus.com/article/1996421.html "智元D1开发教程 | Sim2Real全指南（下）——从训练诊断到Jetson Orin实机部署")[6个月，15家具身智能创企，估值突破100亿](https://www.eefocus.com/article/2042252.html "6个月，15家具身智能创企，估值突破100亿")
+*   [150W 和 500W，驱动电路有什么区别？ 同样一颗 FP7126，做小功率和大功率 LED 驱动，电路设计有什么区别？](https://www.eefocus.com/circuit/2134471.html "150W 和 500W，驱动电路有什么区别？ 同样一颗 FP7126，做小功率和大功率 LED 驱动，电路设计有什么区别？")[大型洗地机刷盘电机驱动方案：轴向磁通电机+无感FOC控制](https://www.eefocus.com/circuit/2107492.html "大型洗地机刷盘电机驱动方案：轴向磁通电机+无感FOC控制")[Proteus仿真-基于51单片机烟雾温度报警Proteus仿真系统设计](https://www.eefocus.com/circuit/1905275.html "Proteus仿真-基于51单片机烟雾温度报警Proteus仿真系统设计")[基于STM32F103C8T6的指纹、密码电子锁设计](https://www.eefocus.com/circuit/2112052.html "基于STM32F103C8T6的指纹、密码电子锁设计")[苏州如易微SAH2622规格书|替代SGM8262-2，双通道超低噪声双极型输入音频运放](https://www.eefocus.com/document/2126935.html "苏州如易微SAH2622规格书|替代SGM8262-2，双通道超低噪声双极型输入音频运放")[基于STM32F103C8T6的OLED万年历设计(二)](https://www.eefocus.com/circuit/2112039.html "基于STM32F103C8T6的OLED万年历设计(二)")[苏州如易微SAH2642规格书|替代SGM8264-2，双通道超低噪声双极型输入音频运放](https://www.eefocus.com/document/2126932.html "苏州如易微SAH2642规格书|替代SGM8264-2，双通道超低噪声双极型输入音频运放")[矽联微 XL3126-R：显示桥接芯片设计资料｜含规格解析 + 参考原理图等](https://www.eefocus.com/document/2108288.html "矽联微 XL3126-R：显示桥接芯片设计资料｜含规格解析 + 参考原理图等")[兆易创新汽车UWB解决方案](https://www.eefocus.com/circuit/2040878.html "兆易创新汽车UWB解决方案")[基于兆易创新GD32的工业HMI解决方案](https://www.eefocus.com/circuit/2040911.html "基于兆易创新GD32的工业HMI解决方案")[极海G32R502 1kW全数字双向储能逆变电源参考方案](https://www.eefocus.com/circuit/2113916.html "极海G32R502 1kW全数字双向储能逆变电源参考方案   ")[什么是PD受电(Sink)协议芯片？如何使充电器输出5V9V10V11V12V15V20V快充电压](https://www.eefocus.com/circuit/2104746.html "什么是PD受电(Sink)协议芯片？如何使充电器输出5V9V10V11V12V15V20V快充电压")[USB3.0显示接口SOC方案，USB转2路HDMI+DP全4K多屏显示方案设计PCB文件](https://www.eefocus.com/circuit/2130581.html "USB3.0显示接口SOC方案，USB转2路HDMI+DP全4K多屏显示方案设计PCB文件")[兆易创新90W Buck可调数字电源解决方案](https://www.eefocus.com/circuit/2040897.html "兆易创新90W Buck可调数字电源解决方案")[苏州如易微SAH2622规格书|替代SGM8262-2，双通道超低噪声双极型输入音频运放](https://www.eefocus.com/document/2126891.html "苏州如易微SAH2622规格书|替代SGM8262-2，双通道超低噪声双极型输入音频运放")[EOCRFDE-05/80DUH_EOCRFE420-05/80DUH_EOCRFEZ-05/80AUH施耐德电机保护器选型操作手册](https://www.eefocus.com/document/2104690.html "EOCRFDE-05/80DUH_EOCRFE420-05/80DUH_EOCRFEZ-05/80AUH施耐德电机保护器选型操作手册")[恩智浦汽车电泵解决方案](https://www.eefocus.com/circuit/2027294.html "恩智浦汽车电泵解决方案")[家用便携式超声波清洗机电源方案：5V升12V，FP6296升压设计解析](https://www.eefocus.com/circuit/2108369.html "家用便携式超声波清洗机电源方案：5V升12V，FP6296升压设计解析")[基于超低功耗DC/DC转换器SGM6040的静态电流测量方法](https://www.eefocus.com/document/2128706.html "基于超低功耗DC/DC转换器SGM6040的静态电流测量方法")[工业千兆以太网通信系统](https://www.eefocus.com/circuit/2117030.html "工业千兆以太网通信系统")[基于兆易创新GD32的直流拉弧检测解决方案](https://www.eefocus.com/circuit/2040907.html "基于兆易创新GD32的直流拉弧检测解决方案")[英飞凌主动悬架控制解决方案](https://www.eefocus.com/circuit/2045631.html "英飞凌主动悬架控制解决方案")[36W碳化硅反激适配器参考设计——3颗国产IC实现91.4%峰值效率](https://www.eefocus.com/circuit/2120090.html "36W碳化硅反激适配器参考设计——3颗国产IC实现91.4%峰值效率")[EOCR-3DE-05/80DUH_EOCR-3E420-05/80DUH_EOCR-3EZ-05/80AUH施耐德电机保护选型手册](https://www.eefocus.com/document/2104529.html "EOCR-3DE-05/80DUH_EOCR-3E420-05/80DUH_EOCR-3EZ-05/80AUH施耐德电机保护选型手册")[PD 受电芯片选型｜HAP140 DFN2×2 8L，硬件电阻免代码实现 5 28V](https://www.eefocus.com/circuit/2109301.html "PD 受电芯片选型｜HAP140 DFN2×2 8L，硬件电阻免代码实现 5 28V")[HA L100 一拖二 PD 协议 SoC｜2 IN 1 iWatch 充电线线缆芯片方案解析](https://www.eefocus.com/circuit/2109532.html "HA L100 一拖二 PD 协议 SoC｜2 IN 1 iWatch 充电线线缆芯片方案解析")[德州仪器 (TI)ESS – 无线电池管理系统 (wBMS)解决方案](https://www.eefocus.com/circuit/2037582.html "德州仪器 (TI)ESS – 无线电池管理系统 (wBMS)解决方案")[瑞萨电子高效数字电源解决方案](https://www.eefocus.com/circuit/2000542.html "瑞萨电子高效数字电源解决方案")[基于STM32F103C8T6的OLED温度补偿超声波测距设计](https://www.eefocus.com/circuit/2112045.html "基于STM32F103C8T6的OLED温度补偿超声波测距设计")[基于STM32F103C8T6的OLED温湿度显示设计](https://www.eefocus.com/circuit/2112035.html "基于STM32F103C8T6的OLED温湿度显示设计")[【应用方案】USB3.2 GEN1 一转四 Hub 方案设计指南](https://www.eefocus.com/circuit/2111118.html "【应用方案】USB3.2 GEN1 一转四 Hub 方案设计指南")[LaKi 中低速无线接入网技术白皮书（2026年11月版）](https://www.eefocus.com/document/2128013.html "LaKi 中低速无线接入网技术白皮书（2026年11月版）")
+*   [破解开发复杂性：DRIVECORE™ TC4 IT2 赋能ADAS、AD和机器人应用创新](https://www.eefocus.com/live/2044388.html "破解开发复杂性：DRIVECORE™ TC4 IT2 赋能ADAS、AD和机器人应用创新")[详解Keysight全新计量级Pro XG7信号发生器 – SG6311A](https://www.eefocus.com/live/2105641.html "详解Keysight全新计量级Pro XG7信号发生器 – SG6311A")[GMSL 高速串行链路：赋能人形机器人与多传感器视觉系统的下一代连接方案](https://www.eefocus.com/live/2072182.html "GMSL 高速串行链路：赋能人形机器人与多传感器视觉系统的下一代连接方案")[Edge AI-万物互联边缘算力 | 2026英飞凌消费、计算与通讯创新大会（深圳）](https://www.eefocus.com/live/2062606.html "Edge AI-万物互联边缘算力 | 2026英飞凌消费、计算与通讯创新大会（深圳）")[安森美面向汽车和工业电机驱动的智能功率模块](https://www.eefocus.com/live/2050917.html "安森美面向汽车和工业电机驱动的智能功率模块")[边缘Physical AI：FPGA赋能工业机器人与运动控制](https://www.eefocus.com/live/2059450.html "边缘Physical AI：FPGA赋能工业机器人与运动控制")[第五届物联网技术论坛](https://www.eefocus.com/live/2048058.html "第五届物联网技术论坛")[感知网络新范式：ISAC 通感一体化标准化、场景仿真与工程验证网络研讨会](https://www.eefocus.com/live/2055240.html "感知网络新范式：ISAC 通感一体化标准化、场景仿真与工程验证网络研讨会")[瑞萨无线连接技术月：超低功耗蓝牙SoC DA1453x介绍及开发环境搭建教程](https://www.eefocus.com/live/2053715.html "瑞萨无线连接技术月：超低功耗蓝牙SoC DA1453x介绍及开发环境搭建教程")[安森美(onsemi)Elite SiC技术和驱动方案助力测试电源更加稳定高效](https://www.eefocus.com/live/2115755.html "安森美(onsemi)Elite SiC技术和驱动方案助力测试电源更加稳定高效")[重塑精密感知：安森美高精度 Rotary & Linear 电感式位置传感器方案](https://www.eefocus.com/live/2068676.html "重塑精密感知：安森美高精度 Rotary & Linear 电感式位置传感器方案")[从意图到方案：Lattice Prompt赋能AI辅助FPGA设计](https://www.eefocus.com/live/2123966.html "从意图到方案：Lattice Prompt赋能AI辅助FPGA设计")[工厂自动化：加速边缘 AI 与机器视觉，实现智能自动化](https://www.eefocus.com/live/2063834.html "工厂自动化：加速边缘 AI 与机器视觉，实现智能自动化")[工厂自动化：构建智能运动控制与软件定义工厂](https://www.eefocus.com/live/2063870.html "工厂自动化：构建智能运动控制与软件定义工厂")[可靠连接 · 生态共建——无线短距生态论坛 2026 · 深圳](https://www.eefocus.com/live/2074180.html "可靠连接 · 生态共建——无线短距生态论坛 2026 · 深圳")[艾迈斯欧司朗 - CIOE 中国光博会2026展台直击](https://www.eefocus.com/live/2074168.html "艾迈斯欧司朗 - CIOE 中国光博会2026展台直击")[【深圳站 | 在线直播】2026 安富利智慧科技生态圈论坛](https://www.eefocus.com/live/2068296.html "【深圳站 | 在线直播】2026 安富利智慧科技生态圈论坛")[瑞萨RA软件力直播月 | FSP 以太网开发实战：基于 LWIP 快速构建网络应用](https://www.eefocus.com/live/2070419.html "瑞萨RA软件力直播月 | FSP 以太网开发实战：基于 LWIP 快速构建网络应用")[瑞萨无线连接技术月：超低功耗蓝牙 SoC DA1459x 介绍及开发环境搭建教程](https://www.eefocus.com/live/2057448.html "瑞萨无线连接技术月：超低功耗蓝牙 SoC DA1459x 介绍及开发环境搭建教程")[影石Luna Ultra暴力拆解：全结构/芯片揭秘](https://www.eefocus.com/video/2051498.html "影石Luna Ultra暴力拆解：全结构/芯片揭秘")[2026 贸泽技术创新论坛——智能机器人（首日场）](https://www.eefocus.com/live/2066279.html "2026 贸泽技术创新论坛——智能机器人（首日场）")[特斯拉车载无线终端拆解：国产芯替代的可能性](https://www.eefocus.com/video/2089223.html "特斯拉车载无线终端拆解：国产芯替代的可能性")[瑞萨无线连接技术月：瑞萨NFC无线充方案简介及目标应用分享](https://www.eefocus.com/live/2068677.html "瑞萨无线连接技术月：瑞萨NFC无线充方案简介及目标应用分享")[瑞萨智慧健康技术月：瑞萨家用医疗健康监测设备方案介绍](https://www.eefocus.com/live/2133162.html "瑞萨智慧健康技术月：瑞萨家用医疗健康监测设备方案介绍")[瑞萨RA软件力直播月 | RA MCU 触摸方案开发实战：FSP 与 QE 工具应用指南](https://www.eefocus.com/live/2075368.html "瑞萨RA软件力直播月 | RA MCU 触摸方案开发实战：FSP 与 QE 工具应用指南")[2026蓝牙趋势应用研讨会——北京场](https://www.eefocus.com/live/2109038.html "2026蓝牙趋势应用研讨会——北京场")[瑞萨RA软件力直播月 | 基于 LVGL 与 FSP 构建现代嵌入式 GUI 界面](https://www.eefocus.com/live/2080010.html "瑞萨RA软件力直播月 | 基于 LVGL 与 FSP 构建现代嵌入式 GUI 界面")[2026 贸泽技术创新论坛——智能机器人（次日场）](https://www.eefocus.com/live/2066285.html "2026 贸泽技术创新论坛——智能机器人（次日场）")[英飞凌面向未来汽车的高度集成BLDC电机控制解决方案](https://www.eefocus.com/course/2048070.html "英飞凌面向未来汽车的高度集成BLDC电机控制解决方案")[PCB设计如何降低开关电源干扰](https://www.eefocus.com/course/2045555.html "PCB设计如何降低开关电源干扰")[基于STM32单片机车牌识别（OpenMv）软硬件设计（附件含资料）](https://www.eefocus.com/course/2054639.html "基于STM32单片机车牌识别（OpenMv）软硬件设计（附件含资料）")[瑞萨无线连接技术月：超低功耗WiFi6双频SoC RA6Wx 介绍及开发环境搭建教程](https://www.eefocus.com/live/2064528.html "瑞萨无线连接技术月：超低功耗WiFi6双频SoC RA6Wx 介绍及开发环境搭建教程")
+*   [生鲜配送柜智能通信服务解决方案](https://www.eefocus.com/circuit/1586767.html "生鲜配送柜智能通信服务解决方案")[【代码库】MCXW236B-Click 板上运行的蓝牙 LE FSCI 主机应用程序](https://www.eefocus.com/circuit/1897014.html "【代码库】MCXW236B-Click 板上运行的蓝牙 LE FSCI 主机应用程序")[M-BUS短路保护方案设计](https://kb.eefocus.com/1022.html "M-BUS短路保护方案设计")[输电导线、线夹发热隐蔽，悬挂式导线温度监测装置提前规避断线风险](https://www.eefocus.com/product/2138950.html "输电导线、线夹发热隐蔽，悬挂式导线温度监测装置提前规避断线风险")[AOTE/奥特 AT213-CuH-S 光耦-光继电器 5000 Vrms 高隔离](https://www.eefocus.com/product/2136746.html "AOTE/奥特 AT213-CuH-S 光耦-光继电器 5000 Vrms 高隔离")[AOTE/奥特 AT176-CuH-S 光耦-光继电器 =3750Vrms 高隔离耐压](https://www.eefocus.com/product/2136157.html "AOTE/奥特 AT176-CuH-S 光耦-光继电器 =3750Vrms 高隔离耐压")[CM7506L替代DAC8831/AD5542——16位，无缓冲，快速建立、双极性电压输出数模转换器(DAC)](https://www.eefocus.com/product/2134395.html "CM7506L替代DAC8831/AD5542——16位，无缓冲，快速建立、双极性电压输出数模转换器(DAC)")[CM7351替代AD5412——精密、完全集成、低成本、12位数模转换器(DAC)](https://www.eefocus.com/product/2134389.html "CM7351替代AD5412——精密、完全集成、低成本、12位数模转换器(DAC)")[CM7551替代AD5422——精密、完全集成、低成本、16位数模转换器(DAC)](https://www.eefocus.com/product/2134385.html "CM7551替代AD5422——精密、完全集成、低成本、16位数模转换器(DAC)")[极海发布G32F464/463/462系列工业级高性能MCU：覆盖控制、传感与连接需求](https://www.eefocus.com/product/2131239.html "极海发布G32F464/463/462系列工业级高性能MCU：覆盖控制、传感与连接需求")[AOTE/奥特 AT223-CuH-S 光耦-光继电器 5000Vrms 高隔离](https://www.eefocus.com/product/2131037.html "AOTE/奥特 AT223-CuH-S 光耦-光继电器 5000Vrms 高隔离")[工业智造“芯”引擎！AiP894XR高压高速运放硬核上新！——AiP8941R/AiP8942R/AiP8944R](https://www.eefocus.com/product/2126842.html "工业智造“芯”引擎！AiP894XR高压高速运放硬核上新！——AiP8941R/AiP8942R/AiP8944R")[中微爱芯推出四款车规级电平转换与模拟开关，赋能汽车电子升级](https://www.eefocus.com/product/2126831.html "中微爱芯推出四款车规级电平转换与模拟开关，赋能汽车电子升级")[RFID资产管理系统｜RFID软硬件一体化固定资产管理方案](https://www.eefocus.com/product/2123376.html "RFID资产管理系统｜RFID软硬件一体化固定资产管理方案")[小麦物联 RFID 智能仓储管理系统｜软硬件一体化 WMS 仓储数字化方案](https://www.eefocus.com/product/2123388.html "小麦物联 RFID 智能仓储管理系统｜软硬件一体化 WMS 仓储数字化方案")[SM8S85CA车规级TVS二极管 抛负载浪涌防护器件](https://www.eefocus.com/product/2120549.html "SM8S85CA车规级TVS二极管 抛负载浪涌防护器件")[UFS-300S UFS专用烧录器_支持UFS3.1_极速880MB/s](https://www.eefocus.com/product/2119246.html "UFS-300S UFS专用烧录器_支持UFS3.1_极速880MB/s")[Hilo ALL-300S 工程型万用烧录器_eMMC/NAND提速3倍](https://www.eefocus.com/product/2119231.html "Hilo ALL-300S 工程型万用烧录器_eMMC/NAND提速3倍")[Hilo ALL-300G2 高速量产型万用烧录器_UFS/eMMC专用](https://www.eefocus.com/product/2119153.html "Hilo ALL-300G2 高速量产型万用烧录器_UFS/eMMC专用")[中微爱芯发布八款车规级缓冲器与总线驱动器芯片，助力汽车电子升级](https://www.eefocus.com/product/2119139.html "中微爱芯发布八款车规级缓冲器与总线驱动器芯片，助力汽车电子升级")[250MS/s采样率，16位 2通道同步采样数字化仪](https://www.eefocus.com/product/2116831.html "250MS/s采样率，16位 2通道同步采样数字化仪")[高速数据采集卡-500MS/s采样率](https://www.eefocus.com/product/2115234.html "高速数据采集卡-500MS/s采样率")[PQPF100静止无功补偿器](https://www.eefocus.com/product/2112639.html "PQPF100静止无功补偿器")[PQA100有源动态滤波器](https://www.eefocus.com/product/2112617.html "PQA100有源动态滤波器")[iMeter 5供配电异常信息捕捉及故障诊断分析装置](https://www.eefocus.com/product/2112611.html "iMeter 5供配电异常信息捕捉及故障诊断分析装置")[商业航天低成本通信接口芯片-ASM1042S](https://www.eefocus.com/product/2111754.html "商业航天低成本通信接口芯片-ASM1042S")[商业航天低成本电源芯片-ASP3605S](https://www.eefocus.com/product/2111749.html "商业航天低成本电源芯片-ASP3605S")[商业航天低成本电源芯片-ASP7A84AS](https://www.eefocus.com/product/2110539.html "商业航天低成本电源芯片-ASP7A84AS")[24位声音振动采集卡](https://www.eefocus.com/product/2104843.html "24位声音振动采集卡")[iMLite Map两轮车离线地图方案](https://www.eefocus.com/product/2076183.html "iMLite Map两轮车离线地图方案")[1206蓝光贴片LED XL-3216UBBC 无极双极性 100-200mcd 120°广角](https://www.eefocus.com/product/2074483.html "1206蓝光贴片LED XL-3216UBBC 无极双极性 100-200mcd 120°广角")[0805高亮自然白贴片LED XL-2012UWWC-A 无极双极性 500-1100mcd高亮 120°广角](https://www.eefocus.com/product/2074481.html "0805高亮自然白贴片LED XL-2012UWWC-A 无极双极性 500-1100mcd高亮 120°广角")
+*   [网关](https://www.eefocus.com/tag/%E7%BD%91%E5%85%B3/ "网关")[usb](https://www.eefocus.com/tag/usb/ "usb")[DC-DC](https://www.eefocus.com/tag/DC-DC/ "DC-DC")[机器视觉](https://www.eefocus.com/tag/%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/ "机器视觉")[电机控制](https://www.eefocus.com/tag/%E7%94%B5%E6%9C%BA%E6%8E%A7%E5%88%B6/ "电机控制")[mems](https://www.eefocus.com/tag/mems/ "mems")[拆解报告](https://www.eefocus.com/tag/%E6%8B%86%E8%A7%A3%E6%8A%A5%E5%91%8A/ "拆解报告")[与非研究院](https://www.eefocus.com/tag/%E4%B8%8E%E9%9D%9E%E7%A0%94%E7%A9%B6%E9%99%A2/ "与非研究院")[国际消费电子展（CES）](https://www.eefocus.com/tag/%E5%9B%BD%E9%99%85%E6%B6%88%E8%B4%B9%E7%94%B5%E5%AD%90%E5%B1%95%EF%BC%88CES%EF%BC%89/ "国际消费电子展（CES）")[操作系统](https://www.eefocus.com/tag/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/ "操作系统")[NFC](https://www.eefocus.com/tag/NFC/ "NFC")[DeepSeek](https://www.eefocus.com/tag/DeepSeek/ "DeepSeek")[编码器](https://www.eefocus.com/tag/%E7%BC%96%E7%A0%81%E5%99%A8/ "编码器")[联发科](https://www.eefocus.com/tag/%E8%81%94%E5%8F%91%E7%A7%91/ "联发科")[物联网](https://www.eefocus.com/tag/%E7%89%A9%E8%81%94%E7%BD%91/ "物联网")[反激电源](https://www.eefocus.com/tag/%E5%8F%8D%E6%BF%80%E7%94%B5%E6%BA%90/ "反激电源")[放大器](https://www.eefocus.com/tag/%E6%94%BE%E5%A4%A7%E5%99%A8/ "放大器")[PROFIBUS](https://www.eefocus.com/tag/PROFIBUS/ "PROFIBUS")[SMT](https://www.eefocus.com/tag/SMT/ "SMT")[国产芯片](https://www.eefocus.com/tag/%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87/ "国产芯片")[EMC](https://www.eefocus.com/tag/EMC/ "EMC")[NAND](https://www.eefocus.com/tag/NAND/ "NAND")[NVIDIA](https://www.eefocus.com/tag/NVIDIA/ "NVIDIA")[英特尔](https://www.eefocus.com/tag/%E8%8B%B1%E7%89%B9%E5%B0%94/ "英特尔")[机器人](https://www.eefocus.com/tag/%E6%9C%BA%E5%99%A8%E4%BA%BA/ "机器人")[逆变器](https://www.eefocus.com/tag/%E9%80%86%E5%8F%98%E5%99%A8/ "逆变器")[英飞凌](https://www.eefocus.com/tag/%E8%8B%B1%E9%A3%9E%E5%87%8C/ "英飞凌")[连接器](https://www.eefocus.com/tag/%E8%BF%9E%E6%8E%A5%E5%99%A8/ "连接器")[功率半导体](https://www.eefocus.com/tag/%E5%8A%9F%E7%8E%87%E5%8D%8A%E5%AF%BC%E4%BD%93/ "功率半导体")[核心板](https://www.eefocus.com/tag/%E6%A0%B8%E5%BF%83%E6%9D%BF/ "核心板")[汽车电子](https://www.eefocus.com/tag/%E6%B1%BD%E8%BD%A6%E7%94%B5%E5%AD%90/ "汽车电子")[SK海力士](https://www.eefocus.com/tag/SK%E6%B5%B7%E5%8A%9B%E5%A3%AB/ "SK海力士")
+*   [芯视界](https://www.eefocus.com/manufacturer/1538780/ "芯视界")[新恒汇电子](https://www.eefocus.com/manufacturer/1776406/ "新恒汇电子")[帝人](https://www.eefocus.com/manufacturer/2086862/ "帝人")[恩湃电子](https://www.eefocus.com/manufacturer/1776169/ "恩湃电子")[泰芯半导体](https://www.eefocus.com/manufacturer/1775809/ "泰芯半导体")[纳祥科技](https://www.eefocus.com/manufacturer/1844355/ "纳祥科技")[温彻斯特电子](https://www.eefocus.com/manufacturer/1776005/ "温彻斯特电子")[亚威股份](https://www.eefocus.com/manufacturer/1000693/ "亚威股份")[Mozilla](https://www.eefocus.com/manufacturer/1765280/ "Mozilla")[通用原子航空系统](https://www.eefocus.com/manufacturer/2087088/ "通用原子航空系统")[海栎创](https://www.eefocus.com/manufacturer/1001212/ "海栎创")[美格纳](https://www.eefocus.com/manufacturer/1000629/ "美格纳")[芯华章](https://www.eefocus.com/manufacturer/1776193/ "芯华章")[陕西公众智能](https://www.eefocus.com/manufacturer/2081237/ "陕西公众智能")[因赛泰](https://www.eefocus.com/manufacturer/1776166/ "因赛泰")[Wingtra](https://www.eefocus.com/manufacturer/2087067/ "Wingtra")[威健实业](https://www.eefocus.com/manufacturer/1776470/ "威健实业")[Nuance](https://www.eefocus.com/manufacturer/1000514/ "Nuance")[上海英晖科技](https://www.eefocus.com/manufacturer/1911273/ "上海英晖科技")[零跑汽车](https://www.eefocus.com/manufacturer/1000021/ "零跑汽车")[贺利氏](https://www.eefocus.com/manufacturer/1776407/ "贺利氏")[酷狗公司](https://www.eefocus.com/manufacturer/1001176/ "酷狗公司")[诺沃斯](https://www.eefocus.com/manufacturer/1992808/ "诺沃斯")[共达电声](https://www.eefocus.com/manufacturer/1001183/ "共达电声")[纳杰微电子](https://www.eefocus.com/manufacturer/1776168/ "纳杰微电子")[韩华系统](https://www.eefocus.com/manufacturer/2086999/ "韩华系统")[赛恩斯科](https://www.eefocus.com/manufacturer/2086867/ "赛恩斯科")[元创华芯微](https://www.eefocus.com/manufacturer/1776128/ "元创华芯微")[思腾合力](https://www.eefocus.com/manufacturer/1001514/ "思腾合力")[东京应化](https://www.eefocus.com/manufacturer/1776329/ "东京应化")[Ascendance Flight Technologies](https://www.eefocus.com/manufacturer/2087096/ "Ascendance Flight Technologies")[飞翼科技](https://www.eefocus.com/manufacturer/1001232/ "飞翼科技")
+*   [DS28E04S-224-BB%2BT](https://www.bom2buy.com/search/DS28E04S-224-BB%2BT "DS28E04S-224-BB%2BT")[STM32H753XIH6](https://www.bom2buy.com/search/STM32H753XIH6 "STM32H753XIH6")[NCV8445DR2G](https://www.bom2buy.com/search/NCV8445DR2G "NCV8445DR2G")[VCNT2020](https://www.bom2buy.com/search/VCNT2020 "VCNT2020")[DMN3190LDW](https://www.bom2buy.com/search/DMN3190LDW "DMN3190LDW")[LTC2945](https://www.bom2buy.com/search/LTC2945 "LTC2945")[BMI-S-205-C](https://www.bom2buy.com/search/BMI-S-205-C "BMI-S-205-C")[SIR610DP-T1-RE3](https://www.bom2buy.com/search/SIR610DP-T1-RE3 "SIR610DP-T1-RE3")[ADF4351BCPZ](https://www.bom2buy.com/search/ADF4351BCPZ "ADF4351BCPZ")[LMZ14201HTZ](https://www.bom2buy.com/search/LMZ14201HTZ "LMZ14201HTZ")[RC0402JR-070RL](https://www.bom2buy.com/search/RC0402JR-070RL "RC0402JR-070RL")[BAT54SLT1G](https://www.bom2buy.com/search/BAT54SLT1G "BAT54SLT1G")[VNH7070](https://www.bom2buy.com/search/VNH7070 "VNH7070")[MC34072VDR2G](https://www.bom2buy.com/search/MC34072VDR2G "MC34072VDR2G")[FDS3672](https://www.bom2buy.com/search/FDS3672 "FDS3672")[DAC8812](https://www.bom2buy.com/search/DAC8812 "DAC8812")[TPS2421-2DDA](https://www.bom2buy.com/search/TPS2421-2DDA "TPS2421-2DDA")[A3P600](https://www.bom2buy.com/search/A3P600 "A3P600")[SI7852ADP-T1-GE3](https://www.bom2buy.com/search/SI7852ADP-T1-GE3 "SI7852ADP-T1-GE3")[GRM32EC72A106KE05L](https://www.bom2buy.com/search/GRM32EC72A106KE05L "GRM32EC72A106KE05L")[LP2950CDT-5.0RKG](https://www.bom2buy.com/search/LP2950CDT-5.0RKG "LP2950CDT-5.0RKG")[SI4532CDY-T1-GE3](https://www.bom2buy.com/search/SI4532CDY-T1-GE3 "SI4532CDY-T1-GE3")[AD5725ARSZ](https://www.bom2buy.com/search/AD5725ARSZ "AD5725ARSZ")[TPSM53604RDA](https://www.bom2buy.com/search/TPSM53604RDA "TPSM53604RDA")[ADS7953SBRHBR](https://www.bom2buy.com/search/ADS7953SBRHBR "ADS7953SBRHBR")[LTC2983](https://www.bom2buy.com/search/LTC2983 "LTC2983")[LTC185](https://www.bom2buy.com/search/LTC185 "LTC185")[74AHC1G126SE-7](https://www.bom2buy.com/search/74AHC1G126SE-7 "74AHC1G126SE-7")[LM317MBDTRKG](https://www.bom2buy.com/search/LM317MBDTRKG "LM317MBDTRKG")[SI4178DY-T1-GE3](https://www.bom2buy.com/search/SI4178DY-T1-GE3 "SI4178DY-T1-GE3")[UC2906DWTR](https://www.bom2buy.com/search/UC2906DWTR "UC2906DWTR")[MBRS410LT3G](https://www.bom2buy.com/search/MBRS410LT3G "MBRS410LT3G")
+
+企业社区[RF中文社区](https://rf.eefocus.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[ROHM技术社区](https://rohm.eefocus.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[恩智浦技术社区](https://www.nxpic.org.cn/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[ST中文论坛](https://shequ.stmicroelectronics.cn/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)产品矩阵[Datasheet5](https://www.datasheet5.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[Supplyframe XQ](https://www.myxq.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[Supplyframe CIQ](https://cn.supplyframe.com/saas/ciq/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[Atlas 芯耀计划](https://www.eefocus.com/special/1819775.html)特色服务[产业图谱](https://www.eefocus.com/industry-map/)[企业入驻](https://www.eefocus.com/account/application)[客户服务](https://www.eefocus.com/page/OnlineService/)[内容合作](https://www.eefocus.com/page/cooperation/)[电子新闻信](https://www.eefocus.com/newsletter/)[与非AI](https://www.eefocus.com/ai-chat/)关于我们[公司介绍](https://www.eefocus.com/about_us/)[联系我们](https://www.eefocus.com/page/contact/)[加入我们](https://www.eefocus.com/page/eefocushr/)[使用指南](https://www.eefocus.com/page/%e4%b8%8e%e9%9d%9e%e7%bd%91%e5%8a%9f%e8%83%bd%e4%bb%8b%e7%bb%8d/)[用户使用协议](https://www.eefocus.com/page/user-agreement/)[网站地图](https://www.eefocus.com/page/sitemap/)[隐私政策](https://intelligence.supplyframe.com/privacy-policy/)[Do not sell or share my personal information](https://www.eefocus.com/article/467746.html?x=7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8&y=s)集团旗下[Supplyframe DesignSense](https://cn.supplyframe.com/saas/designsense/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[Supplyframe Commodity IQ](https://cn.supplyframe.com/saas/ciq/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[Supplyframe DirectSource](https://cn.supplyframe.com/saas/directsource/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[Supplyframe CPQ](https://www.supplyframe.com/for-suppliers-distributors/#supplyframe_cpq?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[OEMsTRADE](http://www.oemstrade.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[Samacsys](https://www.samacsys.com/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)[Hackaday](https://hackaday.io/?utm_source=eefocus&utm_medium=referral&utm_campaign=footer)
+
+[![Image 36](https://assets.eefcdn.com/app/themes/eefocus/dist/images/logo-eefocus-white.svg)](https://www.eefocus.com/)[![Image 37](https://assets.eefcdn.com/app/themes/eefocus/dist/images/logo-supplyframe-white.svg)](https://cn.supplyframe.com/)
+
+© 2010 - 2026 苏州灵动帧格网络科技有限公司 版权所有
+
+ICP经营许可证 苏B2-20140176 | [苏ICP备14012660号-6](https://beian.miit.gov.cn/) | [苏公网安备 32059002001874号](http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=32059002001874)
+
+[![Image 38](https://assets.eefcdn.com/app/themes/eefocus/dist/images/business-license.png)](https://zzlz.gsxt.gov.cn/businessCheck/verifKey.do?showType=p&serial=91320594091520764E-SAIC_SHOW_10000091320594091520764E1663145436994&signData=MEYCIQDBxBUTVbhLK1tIcl8r7tsu0kr+zM5v260WJhlQQRpvfAIhANU6YiiwxYNEf2s8uoCzDNqfQ49ejkxPbyp6rsBM4r1p)
+
+*   ![Image 39](https://assets.eefcdn.com/app/themes/eefocus/dist/images/followus.jpeg)扫码关注  
+获取工程师必备礼包  
+板卡试用/精品课   公众号 
+*   ![Image 40](https://file.eefcdn.com/campaign/eefocus/images/kefu20231204.png)扫码加入  
+获取工程师必备礼包  
+参与热点资讯讨论   官方群 
+*   ![Image 41: 电子硬件助手](https://assets.eefcdn.com/app/themes/eefocus/dist/images/weapp-ee-assistant.png)电子硬件助手 ![Image 42: 元器件查询](https://assets.eefcdn.com/app/themes/eefocus/dist/images/weapp-part-tool.png)元器件查询   小程序 
+
+![Image 43](https://gg.eefocus.com/www/delivery/lg.php?bannerid=0&campaignid=0&zoneid=339&loc=https%3A%2F%2Fwww.eefocus.com%2Farticle%2F467746.html%3Fx%3D7cf6f8582251a15ee494932a8bef61f33d841b07614fdef9478f58885692b1b8%26y%3Ds&cb=a1c035b02f)

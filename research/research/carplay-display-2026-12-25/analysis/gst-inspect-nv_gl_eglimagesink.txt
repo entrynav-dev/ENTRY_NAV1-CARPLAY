@@ -1,0 +1,166 @@
+
+(gst-inspect-0.10:491693): GStreamer-WARNING **: External plugin loader failed. This most likely means that the plugin loader helper binary was not found or could not be run. If you are running an uninstalled GStreamer setup, you might need to update your gst-uninstalled script so that the GST_PLUGIN_SCANNER environment variable gets set.
+
+
+
+****nvrm_init failed****
+
+
+Error: Can't open /dev/nvhost-ctrl
+
+** (gst-inspect-0.10:491693): WARNING **: could not find config file '/root/.config/gst-openmax.conf'.. using defaults!
+Factory Details:
+  Long name:	OpenMAX IL videosink element
+  Class:	Video/Sink
+  Description:	Renders video
+  Author(s):	Felipe Contreras
+  Rank:		none (0)
+
+Plugin Details:
+  Name:			omx
+  Description:		OpenMAX IL
+  Filename:		/workspace/carplay-f31-entrynav/extract/afs_root/1410191851/app_fs/media/lib/gstreamer-0.10/libgstomx.so
+  Version:		0.10.1
+  License:		LGPL
+  Source module:	gst-openmax
+  Binary package:	gst-openmax 0.10.1 nvidia-version 0.0004
+  Origin URL:		Unknown package origin
+
+GObject
+ +----GstObject
+       +----GstElement
+             +----GstBaseSink
+                   +----GstVideoSink
+                         +----GstGlVideoSink
+
+Implemented Interfaces:
+  GstImplementsInterface
+  GstXOverlay
+
+Pad Templates:
+  SINK template: 'sink'
+    Availability: Always
+    Capabilities:
+      video/x-raw-gl
+                  width: [ 16, 4096 ]
+                 height: [ 16, 4096 ]
+              framerate: [ 0/1, 2147483647/1 ]
+                 format: { RGBA }
+
+
+Element Flags:
+  no flags set
+
+Element Implementation:
+  Has change_state() function: 0x3ebf71c0
+  Has custom save_thyself() function: gst_element_save_thyself
+  Has custom restore_thyself() function: gst_element_restore_thyself
+
+Element has no clocking capabilities.
+Element has no indexing capabilities.
+Element has no URI handling capabilities.
+
+Pads:
+  SINK: 'sink'
+    Implementation:
+      Has chainfunc(): gst_base_sink_chain
+      Has custom eventfunc(): gst_base_sink_event
+      Has custom queryfunc(): 0x3ebf6364
+      Has bufferallocfunc(): gst_base_sink_pad_buffer_alloc
+      Has getcapsfunc(): gst_base_sink_pad_getcaps
+      Has setcapsfunc(): gst_base_sink_pad_setcaps
+      Has acceptcapsfunc(): gst_pad_acceptcaps_default
+      Has fixatecapsfunc(): gst_base_sink_pad_fixate
+    Pad Template: 'sink'
+
+Element Properties:
+  name                : The name of the object
+                        flags: readable, writable
+                        String. Default: "glvideosink0"
+  preroll-queue-len   : Number of buffers to queue during preroll
+                        flags: readable, writable
+                        Unsigned Integer. Range: 0 - 4294967295 Default: 0 
+  sync                : Sync on the clock
+                        flags: readable, writable
+                        Boolean. Default: true
+  max-lateness        : Maximum number of nanoseconds that a buffer can be late before it is dropped (-1 unlimited)
+                        flags: readable, writable
+                        Integer64. Range: -1 - 9223372036854775807 Default: 20000000 
+  qos                 : Generate Quality-of-Service events upstream
+                        flags: readable, writable
+                        Boolean. Default: true
+  async               : Go asynchronously to PAUSED
+                        flags: readable, writable
+                        Boolean. Default: true
+  ts-offset           : Timestamp offset in nanoseconds
+                        flags: readable, writable
+                        Integer64. Range: -9223372036854775808 - 9223372036854775807 Default: 0 
+  enable-last-buffer  : Enable the last-buffer property
+                        flags: readable, writable
+                        Boolean. Default: true
+  last-buffer         : The last buffer received in the sink
+                        flags: readable
+                        MiniObject of type "GstBuffer"
+  blocksize           : Size in bytes to pull per buffer (0 = default)
+                        flags: readable, writable
+                        Unsigned Integer. Range: 0 - 4294967295 Default: 4096 
+  render-delay        : Additional render delay of the sink in nanoseconds
+                        flags: readable, writable
+                        Unsigned Integer64. Range: 0 - 18446744073709551615 Default: 0 
+  throttle-time       : The time to keep between rendered buffers (unused)
+                        flags: readable, writable
+                        Unsigned Integer64. Range: 0 - 18446744073709551615 Default: 0 
+  show-preroll-frame  : Whether to render video frames during preroll
+                        flags: readable, writable
+                        Boolean. Default: true
+  x-scale             : How much to scale the image in the X axis (100 means nothing)
+                        flags: readable, writable
+                        Unsigned Integer. Range: 0 - 4294967295 Default: 0 
+  y-scale             : How much to scale the image in the Y axis (100 means nothing)
+                        flags: readable, writable
+                        Unsigned Integer. Range: 0 - 4294967295 Default: 0 
+  rotation            : Rotation angle
+                        flags: readable, writable
+                        Unsigned Integer. Range: 0 - 4294967295 Default: 0 
+  display             : X Display name
+                        flags: readable, writable
+                        String. Default: null
+  force-aspect-ratio  : When enabled, scaling will respect original aspect ratio
+                        flags: readable, writable
+                        Boolean. Default: true
+  contrast            : The contrast of the video
+                        flags: readable, writable
+                        Integer. Range: -1000 - 1000 Default: 0 
+  brightness          : The brightness of the video
+                        flags: readable, writable
+                        Integer. Range: -1000 - 1000 Default: 0 
+  hue                 : The hue of the video
+                        flags: readable, writable
+                        Integer. Range: -1000 - 1000 Default: 0 
+  saturation          : The saturation of the video
+                        flags: readable, writable
+                        Integer. Range: -1000 - 1000 Default: 0 
+  enable-framedump    : When enabled certain frames will be dumped
+                        flags: readable, writable
+                        Boolean. Default: false
+  start               : Start Frame Number for dumping
+                        flags: readable, writable
+                        Unsigned Integer. Range: 0 - 4294967295 Default: 0 
+  end                 : End Frame Number for dumping
+                        flags: readable, writable
+                        Unsigned Integer. Range: 0 - 4294967295 Default: 0 
+  step                : Step to increment By
+                        flags: readable, writable
+                        Unsigned Integer. Range: 0 - 4294967295 Default: 0 
+  videodumpfile       : Video dump file
+                        flags: readable, writable
+                        String. Default: null
+  disablevideo        : Disables the Video Disiplay
+                        flags: readable, writable
+                        Boolean. Default: false
+  handle-events       : When enabled, XEvents will be selected and handled
+                        flags: readable, writable
+                        Boolean. Default: true
+  force-fullscreen    : When enabled, fullscreen window will be created
+                        flags: readable, writable
+                        Boolean. Default: true

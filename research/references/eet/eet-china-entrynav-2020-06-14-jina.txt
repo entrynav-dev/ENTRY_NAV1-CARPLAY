@@ -1,0 +1,406 @@
+Title: ​BMW 的Head Unit主机-电子工程专辑
+
+URL Source: https://www.eet-china.com/mp/a19216.html
+
+Markdown Content:
+[![Image 8: 面包板](https://mbb.eet-china.com//static/image/mianbaoban/specialcolumn/mianbaoban_logo.png)](https://mbb.eet-china.com/)
+
+*   [社区首页](https://mbb.eet-china.com/)
+*   [博客](https://mbb.eet-china.com/blog)
+*   [论坛](https://mbb.eet-china.com/forum)
+*   [下载](https://mbb.eet-china.com/download)
+*   [文库](https://mbb.eet-china.com/tech)
+*   [评测](https://mbb.eet-china.com/evaluating)
+*   [芯语](https://www.eet-china.com/mp)
+*   [研讨会](https://www.eet-china.com/webinars/#upcoming)
+*   [商城](https://estore.eet-china.com/)
+*   [EE直播间](https://www.eet-china.com/ee-live)
+*   [芯视频](https://u.eet-china.com/)
+*   [E聘](https://job.eet-china.com/)
+*   [更多](javascript:void(0))
+
+    *   社区[论坛](https://mbb.eet-china.com/)[博客](https://mbb.eet-china.com/blog)[下载](https://mbb.eet-china.com/download)[评测中心](https://mbb.eet-china.com/evaluating)[面包芯语](https://www.eet-china.com/mp)[问答](https://mbb.eet-china.com/forum/cat/8_1.html)[E币商城](https://estore.eet-china.com/)[社区活动](https://mbb.eet-china.com/activity)[ASPENCORE学院](https://u.eet-china.com/) 
+    *   资讯[电子工程专辑](http://www.eet-china.com/)[国际电子商情](http://www.esmchina.com/)[电子技术设计](http://www.ednchina.com/)[CEO专栏](http://site.eet-china.com/ceo/index.html)[eeTV](https://www.eet-china.com/eetv)[EE|Times全球联播](https://www.eet-china.com/radio) 
+    *   资源[EE直播间](https://www.eet-china.com/ee-live)[在线研讨会](https://www.eet-china.com/webinars)[视频](https://u.eet-china.com/)[白皮书](https://www.eet-china.com/downloads)[小测验](https://www.eet-china.com/iqs)[供应商资源](https://www.eet-china.com/rc)[ASPENCORE Studio](https://www.eet-china.com/ACSTUDIO) 
+    *   活动[2026国际集成电路展览会暨研讨会（IIC Shenzhen）](https://iic.eet-china.com/iic-sz2026/index.html)[2026 第七届中国国际汽车电子高峰论坛](https://site.eet-china.com/events/auto2026/index.html)[第六届电机驱动与控制技术及应用论坛](https://site.eet-china.com/events/mcu2026/index.html)[2026 MCU及嵌入式技术论坛](https://site.eet-china.com/events/mcu2026/index.html)[2026第七届国际 AI+loT生态发展大会](https://site.esmchina.com/events/AIoT2026/index.html)[电源管理与功率器件技术论坛](https://www.eet-china.com/events/power2026/index.html)[2026国际集成电路展览会暨研讨会IIC Shanghai](https://iic.eet-china.com/iic-sh2026/index.html)[更多活动预告](http://site.eet-china.com/events/index.html) 
+    *   杂志与服务[免费订阅杂志](https://mbb.eet-china.com/subscription.php)[电子工程专辑电子杂志](https://www.eet-china.com/downloads/tag/emagazine)[电子技术设计电子杂志](https://www.ednchina.com/downloads/tag/emagazine)[国际电子商情电子杂志](https://www.esmchina.com/downloads/tag/emagazine) 
+
+*   帖子
+*   博文
+*   电子工程专辑
+*   电子技术设计
+*   国际电子商情
+*   资料
+*   白皮书
+*   研讨会
+*   芯语
+*   文库
+
+
+
+[![Image 9: 面包芯语](https://www.eet-china.com/static/image/mianbaoban/specialcolumn/xinyu_logo.png)](https://www.eet-china.com/mp)
+
+
+
+
+
+*   [首页](https://www.eet-china.com/mp)
+*   [专栏作家](https://www.eet-china.com/mp/writers)
+*   [CEO专栏](http://site.eet-china.com/ceo/index.html)
+*   [论坛](https://mbb.eet-china.com/forum)
+*   [博客](https://mbb.eet-china.com/blog)
+*   [E币商城](https://estore.eet-china.com/)
+*   [资讯](javascript:void(0))
+    *   [电子工程专辑](https://www.eet-china.com/)
+    *   [国际电子商情](https://www.esmchina.com/)
+    *   [电子技术设计](https://www.ednchina.com/)
+
+![Image 10](https://www.eet-china.com/static/image/portal/ad.png)
+
+[![Image 11](https://www.eet-china.com/static/image/mianbaoban/2.0/close-ad-btn.png)](javascript:void(0))
+
+# ​BMW 的Head Unit主机
+
+[**![Image 12](https://mbb.eet-china.com/uc_server/avatar.php?uid=3887903&size=small)** 汽车电子设计](https://www.eet-china.com/mp/u3887903)2020-06-14 00:00 3149浏览 0评论 1点赞
+
+[**“傻瓜式”高密度电源设计**](http://pubads.g.doubleclick.net/gampad/clk?id=7185295890&iu=/122049170/TEXT_AD)[**选示波器别只看带宽，这场直播讲透选型**](https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.eet-china.com/webinars/Tektronix_20270112.html&event=840&type=3&host=https://www.eet-china.com&source=textad)
+
+  
+  
+
+![Image 13](https://static.mianbaoban-assets.eet-china.com/2020/6/MBNj6j.jpeg)
+
+  
+  
+
+引
+
+言
+
+接昨天的文章，我们主要把目光聚焦于BMW的Head Unit主机，这个系统的功能分配也确实比较有意思，我花了很多的时间来整理，有错漏的地方各位读者也请担待。
+
+**01**
+
+  
+早期的Head Unit主机  
+
+BMW早期的代号是这么排列的
+
+2003-2007 MASK
+
+2008-2010 ID1CHAMP
+
+2008-2013 ID2 CIC MID
+
+2011-2014 ID3 CHAMP2
+
+2011-2014 ID4Entry
+
+2014-2017 ID5 Entry Nav
+
+2016-2018 ID6 Entry Nav EVO（NBT EVO）
+
+2018-现在 ID7 MGU
+
+整个Head Unit的主机的系统架构如下，这个是ID5 Entry Nav做的版本。这个2015年左右的产品，系统核心为： CPU：nViDIA ESOC3 RAM 1GB DDRII SDRAM Flash 512 MB SLC NAND Flash 备注：从Entry Nav EV0开始，处理核心改为了Xilinx FPGA; 英特尔 Atom CPU; nViDIA GPU
+
+![Image 14](https://static.mianbaoban-assets.eet-china.com/2020/6/BrEjAb.png)
+
+图1 Entry Navi的系统框图概览
+
+![Image 15](https://static.mianbaoban-assets.eet-china.com/2020/6/EBVzmq.png)
+
+图2 Entry Navi结构图
+
+![Image 16](https://static.mianbaoban-assets.eet-china.com/2020/6/jMZJbm.png)
+
+图 3 Entry Navi的主板的正反面
+
+**02**
+
+  
+MGU 现在的HEAD UNIT  
+
+MGU是由哈曼生产，这个系统是和RAM（Receiver Audio Module）一起使用的，是由1块主板组成。如下图的结构来看，舍弃了MOST总线，全部采用以太网OABR进行连接，与之前的系统相比，一部分的功能从Head Unit上进行了分离，例如AM，FM，DAB，SDARS，这些功能，模拟电动汽车的声音发生器也做在了里面。
+
+![Image 17](https://static.mianbaoban-assets.eet-china.com/2020/6/EBfUva.png)
+
+图4 信息系统的示意图
+
+该单元位于中央显示屏背面，内置储存了导航地图数据的320Gbyte硬盘（HDD），可从USB将音乐数据保存在HDD上。 NGU的控制主板上搭载的主处理器采用了英特尔公司的Atom，主板上搭载的子处理器是瑞萨的MPU以及100Mbps的Ether Net Chip。
+
+![Image 18](https://static.mianbaoban-assets.eet-china.com/2020/6/aYvye2.png)
+
+图5 MGU的系统图
+
+我个人觉得，并不是目前BBA的很多娱乐信息系统在硬件设计上和Tesla有多大的差异化，很多的地方在于软件的系统结构和呈现的方式，在阅读BBA在导航、娱乐、仪表和总线系统的内容中，能看到发展到一定阶段以后，为了工程化需求所支出的很多成本。为用户考虑的部分，反而没那么多，就像昨天有位朋友留言说，BMW做的手势识别用起来感觉自己是个弱智。这套基于用户交互和用户体验出发，然后重构一套软件系统的能力，短期内德系很难从现有的产品工程师里面发掘出来，这个是最大的问题。
+
+![Image 19](https://static.mianbaoban-assets.eet-china.com/2020/6/Z32eYf.png)
+
+图6 MGU系统的主板
+
+小结：周末下载了不少BBA三家的导航和信息系统，在硬件的架构选择和未来的发展来看，随着集中算力的流行，未来这种基于类似工控电脑的集中式设计方法还是会重新流行，甚至总布置工程师需要为这些核心计算系统留下足够的空间，所以未来预期这块的硬件迭代和集成会很快，也慢慢为软件开发进行服务，三家都在做汽车级别的OS，到底出来什么的效果，我们拭目以待
+
+[登录阅读全文](https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.eet-china.com/mp/a19216.html)
+
+
+*   [head](https://www.eet-china.com/mp/tags/73286)
+*   [Unit](https://www.eet-china.com/mp/tags/75187)
+
+免责声明： 该内容由专栏作者授权发布或作者转载，目的在于传递更多信息，并不代表本网赞同其观点，本站亦不保证或承诺内容真实性等。若内容或图片侵犯您的权益，请及时联系本站删除。侵权投诉联系：[email-redacted]！ 
+
+[![Image 20](https://mbb.eet-china.com/uc_server/avatar.php?uid=3887903&size=small)](https://www.eet-china.com/mp/u3887903)
+
+[汽车电子设计](https://www.eet-china.com/mp/u3887903)本公众号是博主和汽车电子的行业的工程师们一起交流、探讨、思考的小结，以作为技术交流和沟通的桥梁
+
+[进入专栏](https://www.eet-china.com/mp/u3887903)
+
+评论（0）
+
+请登录后参与评论回复[登录](https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.eet-china.com/mp/a19216.html)
+
+*   [芯语](https://www.eet-china.com/mp/a19216.html#r-mp)
+*   [帖子](https://www.eet-china.com/mp/a19216.html#r-forum)
+*   [文库](https://www.eet-china.com/mp/a19216.html#r-tech)
+*   [下载](https://www.eet-china.com/mp/a19216.html#r-down)
+*   [博文](https://www.eet-china.com/mp/a19216.html#r-blog)
+
+*   [](https://www.eet-china.com/mp/a547693.html)  ## [Google 真的杀疯了，Gemini Helium 全员免费了](https://www.eet-china.com/mp/a547693.html)
+
+[程序员cxuan](https://www.eet-china.com/mp/u3969831)2026-12-19 591浏览   
+*   [](https://www.eet-china.com/mp/a547582.html)  ## [美国要求芯片制造商在芯片中安装位置验证软件，以便进行更多的控制](https://www.eet-china.com/mp/a547582.html)
+
+[芯通社](https://www.eet-china.com/mp/u3951011)2026-12-18 377浏览   
+*   [](https://www.eet-china.com/mp/a547543.html)  ## [大疆老兵创业，国产UWB跟拍机器人来了](https://www.eet-china.com/mp/a547543.html)
+
+[物联传媒](https://www.eet-china.com/mp/u3985075)2026-12-18 294浏览   
+*   [](https://www.eet-china.com/mp/a547607.html)  ## [从1700万套芯片到千公里级接管，地平线正把智驾规模化推向下一程](https://www.eet-china.com/mp/a547607.html)
+
+[高工智能汽车](https://www.eet-china.com/mp/u3993422)2026-12-18 288浏览   
+*   [](https://www.eet-china.com/mp/a547575.html)  ## [美国拟要求芯片厂商在芯片中安装位置验证软件，外交部回应](https://www.eet-china.com/mp/a547575.html)
+
+[科创板日报](https://www.eet-china.com/mp/u3982736)2026-12-18 264浏览   
+*   [](https://www.eet-china.com/mp/a547580.html)  ## [沪硅产业，被半导体ETF举牌](https://www.eet-china.com/mp/a547580.html)
+
+[科创板日报](https://www.eet-china.com/mp/u3982736)2026-12-18 260浏览   
+*   [](https://www.eet-china.com/mp/a547627.html)  ## [光电集成｜224 Gbps 的分量：三星把光引擎搬进封装，赌注在 2029 年](https://www.eet-china.com/mp/a547627.html)
+
+[今日光电](https://www.eet-china.com/mp/u4038938)2026-12-18 214浏览   
+*   [](https://www.eet-china.com/mp/a547532.html)  ## [合计约2.2亿！新增三起碳化硅融资](https://www.eet-china.com/mp/a547532.html)
+
+[行家说三代半](https://www.eet-china.com/mp/u3955766)2026-12-18 212浏览   
+
+*   ## [国产AI芯片和GPU替代进度](https://mbb.eet-china.com/forum/topic/165816_1_1.html)
+
+[天涯书生](https://mbb.eet-china.com/home/me-1696038.html)2026-12-07 1237浏览   
+*   ## [闲话说负阻](https://mbb.eet-china.com/forum/topic/165697_1_1.html)
+
+[MrCU204](https://mbb.eet-china.com/home/me-4066346.html)2026-12-03 2410浏览   
+*   ## [【2026第二季拆解】拆开大卖场 7W COB 射灯，看 LIS8712 怎么把光耦、431 和辅助绕组全省掉](https://mbb.eet-china.com/forum/topic/166066_1_1.html)
+
+[电子阔少](https://mbb.eet-china.com/home/me-1551875.html)2026-12-13 1125浏览   
+*   ## [【2026总结】 + 乱序回放](https://mbb.eet-china.com/forum/topic/165764_1_1.html)
+
+[劉一手](https://mbb.eet-china.com/home/me-4025218.html)2026-12-04 1467浏览   
+*   ## [【2026第二季拆解】电动牙刷主控被“磨了脸”！拆开只剩两颗芯片，五档声波全靠那颗8脚H桥](https://mbb.eet-china.com/forum/topic/165806_1_1.html)
+
+[电子阔少](https://mbb.eet-china.com/home/me-1551875.html)2026-12-06 2048浏览   
+*   ## [【2026第二季拆解】睡在220V交流电上 南方没有 北方常用 电热魔毯拆解](https://mbb.eet-china.com/forum/topic/166058_1_1.html)
+
+[ecoren](https://mbb.eet-china.com/home/me-438956.html)2026-12-13 981浏览   
+*   ## [固化稳定、低析出，双组份导热凝胶在AI服务器/动力电池的应用](https://mbb.eet-china.com/forum/topic/166098_1_1.html)
+
+[导热材料18153780016](https://mbb.eet-china.com/home/me-3952055.html)2026-12-14 200浏览   
+*   ## [【2026第二季拆解】没有 MCU 也敢叫“自停充”？AMAZONAS NK-801 拆开看](https://mbb.eet-china.com/forum/topic/165966_1_1.html)
+
+[电子阔少](https://mbb.eet-china.com/home/me-1551875.html)2026-12-10 1407浏览   
+*   ## [《高级数字IC与模拟版的“地基”：从晶向(100)到点缺陷的工程哲学》](https://mbb.eet-china.com/forum/topic/165872_1_1.html)
+
+[用户1763084357985](https://mbb.eet-china.com/home/me-4130852.html)2026-12-08 1372浏览   
+*   ## [这些细节，坑过无数硬件PCB工程师](https://mbb.eet-china.com/forum/topic/165882_1_1.html)
+
+[搞硬件的项磊](https://mbb.eet-china.com/home/me-4127148.html)2026-12-08 1221浏览   
+*   ## [电流探头测量尖峰失真的可能原因判断与规避](https://mbb.eet-china.com/forum/topic/165773_1_1.html)
+
+[prbtek](https://mbb.eet-china.com/home/me-3966811.html)2026-12-04 1634浏览   
+*   ## [CCA3116 是一款双通道模拟输入 D 类音频功率放大器](https://mbb.eet-china.com/forum/topic/166004_1_1.html)
+
+[RichardLXQ](https://mbb.eet-china.com/home/me-3998057.html)2026-12-11 948浏览   
+
+*   [森美特/SUNMATE ESD5Z3.3-ESD5Z12系列 ESD保护二极管规格书](https://mbb.eet-china.com/download/322811.html)所需E币: 0 2026-12-01 17:08 大小: 747.38KB 上传者：[深圳冠荣电子](https://mbb.eet-china.com/home/me-4160664.html)  [![Image 21](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322811.html) 
+*   [全球投行研报观点汇编-科技趋势](https://mbb.eet-china.com/download/322812.html)所需E币: 0 2026-12-03 17:47 大小: 15.08MB 上传者：[YT_](https://mbb.eet-china.com/home/me-4160810.html)  [![Image 22](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322812.html) 
+*   [森美特/SUNMATE SMA2EZ3V6-SMA2EZ200系列 稳压二极管规格书](https://mbb.eet-china.com/download/322826.html)所需E币: 0 2026-12-15 09:50 大小: 113.95KB 上传者：[深圳冠荣电子](https://mbb.eet-china.com/home/me-4160664.html)  [![Image 23](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322826.html) 
+*   [干货！面向增强型汽车通信的_5G_NR-V2X_R&S](https://mbb.eet-china.com/download/322803.html)所需E币: 1 2026-11-28 21:35 大小: 2.79MB 上传者：[电子阔少](https://mbb.eet-china.com/home/me-1551875.html)  [![Image 24](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322803.html) 
+*   [亚马逊产品因 DOE 合规问题下架？](https://mbb.eet-china.com/download/322825.html)所需E币: 0 2026-12-14 16:31 大小: 449.4KB 上传者：[JSTEST](https://mbb.eet-china.com/home/me-4148965.html)  [![Image 25](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322825.html) 
+*   [AD安装包|工具|资料|文档 免费分享](https://mbb.eet-china.com/download/322829.html)所需E币: 0 2026-12-16 16:29 大小: 3.93MB 上传者：[小白佛系工程师](https://mbb.eet-china.com/home/me-4152768.html)  [![Image 26](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322829.html) 
+*   [星闪创为_XSCW63_COM控制器板使用手册_Rev1.1](https://mbb.eet-china.com/download/322810.html)所需E币: 0 2026-11-29 17:23 大小: 1.2MB 上传者：[星闪创为](https://mbb.eet-china.com/home/me-4160527.html)  [![Image 27](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322810.html) 
+*   [森美特/SUNMATE Z2SMBF3V6-Z2SMBF200系列 贴片稳压二极管规格书](https://mbb.eet-china.com/download/322813.html)所需E币: 0 2026-12-04 09:31 大小: 112.01KB 上传者：[深圳冠荣电子](https://mbb.eet-china.com/home/me-4160664.html)  [![Image 28](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322813.html) 
+*   [干干货！台达 电源环路控制设计](https://mbb.eet-china.com/download/322805.html)所需E币: 2 2026-11-28 21:48 大小: 2.93MB 上传者：[电子阔少](https://mbb.eet-china.com/home/me-1551875.html)  [![Image 29](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322805.html) 
+*   [森美特/SUNMATE Z1SMA3.3-Z1SMA400系列 贴片稳压二极管规格书](https://mbb.eet-china.com/download/322821.html)所需E币: 0 2026-12-11 10:52 大小: 150.04KB 上传者：[深圳冠荣电子](https://mbb.eet-china.com/home/me-4160664.html)  [![Image 30](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322821.html) 
+*   [5G专利](https://mbb.eet-china.com/download/322815.html)所需E币: 0 2026-12-06 21:46 大小: 3.71MB 上传者：[天涯书生](https://mbb.eet-china.com/home/me-1696038.html)  [![Image 31](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322815.html) 
+*   [森美特/SUNMATE SMB2EZ3V6-SMB2EZ200系列 稳压二极管规格书](https://mbb.eet-china.com/download/322830.html)所需E币: 0 2026-12-17 10:49 大小: 122.3KB 上传者：[深圳冠荣电子](https://mbb.eet-china.com/home/me-4160664.html)  [![Image 32](https://www.eet-china.com/static/css/dl/icon/PDF.png)](https://mbb.eet-china.com/download/322830.html) 
+
+*   [不用 GPS 的资产定位怎么做：LoRaWAN 网络侧定位原理](https://mbb.eet-china.com/blog/4106866-481435.html)  资产追踪方案是最早实现规模化发展的物联网应用之一，其初期主要依托点对点直连的通信能力率先落地于机器对机器（M2M）市场，而后随着物联网技术的不断成熟，其应用体量与产业价值持续抬升。在早期落地阶段，资产追踪通信链路主要以蜂窝网络、卫星通信为主，功能定位相对单一，核心目标仅为实现资产位置的远程查询与可视化。而随着物联网技术的持续迭代，低功耗广域网（LPWAN）等新型通信技术逐步走向成熟普及，资产追踪的应用边界持续拓宽，场景覆盖更为多元，业务逻辑也日趋复杂；时至今日，资产追踪方案已不再局限于位置信息的  [华普微HOPERF](https://mbb.eet-china.com/blog/uid-me-4106866.html)2026-12-16 10:36 584浏览  [](https://mbb.eet-china.com/blog/uid-me-4106866.html)  
+*   [三防漆性能评估：防潮耐腐蚀耐温绝缘 |铬锐特实业](https://mbb.eet-china.com/blog/4136782-481421.html)  三防漆性能怎么看：防潮、耐腐蚀、耐温与绝缘能力电子产品在潮湿、粉尘或化学环境中工作，电路板很容易出问题。三防漆就是给电路板穿上一层保护膜，把潮气、腐蚀性物质和灰尘挡在外面。选对三防漆，关键要看它的防潮、耐腐蚀、耐温和绝缘这几项核心能力。下面用通俗的方式讲讲怎么判断这些性能。防潮能力是基础潮湿是电路板最常见的敌人。水汽渗进去后，容易引起漏电、短路甚至元器件锈蚀。好的三防漆成膜后，水汽透过率要足够低。行业里常用吸水率来衡量，一般要求24小时吸水率低于0.5%，有的优质产品能控制在0.2%以下。测试时  [铬锐特实业](https://mbb.eet-china.com/blog/uid-me-4136782.html)2026-12-15 20:17 676浏览  [](https://mbb.eet-china.com/blog/uid-me-4136782.html)  
+*   [【2026第二季拆解】一款电动车震动警示灯，看一看内部结构](https://mbb.eet-china.com/blog/468701-481424.html)  这是一款行车必备神器，车辆行驶震动就会自动闪光，还特别的醒目，能有效的提醒后方车辆，让你的行驶更安全。还可以装在自行车和电动车以及背包上，夜晚出行也可以醒目的提醒后方的车和人注意一下前方。外面有塑料外壳进行包裹密封，防止进水，透明的塑料外壳有利于光的发射。破开壳子，拿出PCB板。可以明显看到上面有3颗LED灯珠，一颗晶振。中间是蛇形铜箔，用PCB印刷天线，走线长度匹配网络，决定晶振的发射效率。SMD贴片轻触按键，其中间深色方格有内部弹片，原理是外壳按下去，内部金属弹片闭合，给编码芯片一个按键触发  [短歌行](https://mbb.eet-china.com/blog/uid-me-468701.html)2026-12-15 23:28 904浏览  [](https://mbb.eet-china.com/blog/uid-me-468701.html)  
+*   [12月手机面板行情：促销季收官需求仍弱，柔性AMOLED延续下行](https://mbb.eet-china.com/blog/3962317-481505.html)  导语：进入12月，随着国内外促销季相继收官，终端拉货动能进一步回落，整体需求延续低位运行，各技术路线产线稼动率持续承压。本月价格走势延续分化：a-Si价格持平，LTPS面板稳中有降，刚性AMOLED趋于稳定，柔性AMOLED延续下行。CINNO Research 简评1、进入12月，随着国内外促销季相继收官，终端拉货动能进一步回落，整体需求延续低位运行。叠加前期订单透支效应延续、上游存储器成本高企，各技术路线产线稼动率持续承压，终端厂商压价诉求依旧强烈。预计12月价格走势延续分化：a-Si价格持  [CINNOResearch](https://mbb.eet-china.com/blog/uid-me-3962317.html)2026-12-17 11:35 571浏览  [](https://mbb.eet-china.com/blog/uid-me-3962317.html)  
+*   [智能马桶接近检测传感器怎么选 WT4101B](https://mbb.eet-china.com/blog/4118868-481504.html)  走到马桶前，盖子自己打开。手不用伸出去，也不用弯腰按哪里。卫生间里手常常是湿的，或者正拎着东西，少这一步确实方便。盖子什么时候开，取决于装在马桶上的传感器有没有判断出你走近了，判断出来之后主控再去驱动翻盖电机。开盖动作本身怎么实现，之前那篇已经写过，这里不重复。这篇只回答一个前置问题，这颗感应器件到底选什么。雷达还是红外，先看卫生间的使用环境不少人第一反应是红外。红外的对射和反射方案便宜，装起来也省事。麻烦出在卫生间的环境上。洗完澡温度高，水汽重，镜子和瓷砖一层雾，光照又从暗到亮来回变。红外碰上  [唯创知音语音芯片](https://mbb.eet-china.com/blog/uid-me-4118868.html)2026-12-17 11:32 624浏览  [](https://mbb.eet-china.com/blog/uid-me-4118868.html)  
+*   [电驱 NVH 与阶次分析：西门子 LMS 在电动车高频噪声里的用法](https://mbb.eet-china.com/blog/4158160-481429.html)  燃油车的噪声以低频为主，电驱的噪声是另一套谱：电机的高频电磁噪声、减速器的啮合阶次、逆变器的开关频率，主频可以从几百赫兹一直铺到一两万赫兹，而且和转速严格相关。用固定频率轴去看，这些成分会随转速跑；必须把频率轴换成阶次轴，才能看清哪一阶在哪个转速区间突出。西门子 LMS 在这件事上的成熟度来自工具链的完整性：SCADAS 前端带转速输入通道，软件做转速跟踪与阶次切片，可以把振动、噪声、电流、转速放在同一时间轴上对齐；再往下走，阶次谱可以叠加成 Colormap，一眼看出某个阶次在哪个转速段被激励  [邦盟集团](https://mbb.eet-china.com/blog/uid-me-4158160.html)2026-12-16 09:55 632浏览  [](https://mbb.eet-china.com/blog/uid-me-4158160.html)  
+*   [【2026第二季拆解】一款两键卷帘门遥控器，看一看内部结构](https://mbb.eet-china.com/blog/468701-481423.html)  废品站拾到一款外表挺好看的，大概是两键卷帘门遥控器，拆开看一看内部结构。遥控器的正面是这样的。有两个按键，关锁和开锁。背面有3个螺丝锁定。中间用的金属边框做结构和装饰，显得格外上档次。顶端开孔穿钥匙圈。找个工具，拧下螺丝，拆开上盖，可以进一步看到内部结构。可以看到电池，芯片，PCB板，硅胶按键垫等。硅胶按键垫，表面那些双椭圆是按键凸起，用来定位结构。硅胶按键垫正面。硅胶按键垫背面。去掉硅胶按键垫，可以看到PCB上的按键。取出整个PCB板，可以研究一下有哪些电子元件。PCB板背面。贴片轻触按键 ，  [短歌行](https://mbb.eet-china.com/blog/uid-me-468701.html)2026-12-15 21:47 842浏览  [](https://mbb.eet-china.com/blog/uid-me-468701.html)  
+*   [3.3V单片机接5V模块，先看输入阈值而不是只看能不能亮](https://mbb.eet-china.com/blog/4161531-481553.html)  课设里最常见的接法之一，是 3.3V 的单片机去控制 5V 供电的模块：继电器板、超声波、某些传感器。接上能动，很多人就直接交差了，但“能动”和“可靠”是两回事，差别就藏在输入阈值里。先看方向一：单片机输出 3.3V，模块输入端认不认。数字输入通常有两个门限：高于 VIH 保证认作高电平，低于 VIL 保证认作低电平，中间是未定义区。以常见的 5V CMOS 输入为例，VIH 往往是 0.7×VCC，也就是 3.5V。单片机满幅输出也只有 3.3V，还没算上走线压降和电源波动，理论上就已经落在未  [BruceQ](https://mbb.eet-china.com/blog/uid-me-4161531.html)2026-12-18 08:33 122287浏览  [](https://mbb.eet-china.com/blog/uid-me-4161531.html)  
+*   [浴霸语音控制方案怎么设计 WTK6900P离线识别方案](https://mbb.eet-china.com/blog/4118868-481506.html)  洗澡洗到一半，手上全是沐浴露的泡沫，想调一下浴霸，够着面板按一通，泡沫蹭得到处都是。有时候手里抱着孩子，或者拎着毛巾，腾不出手去按那排小键。浴室里手不方便按键的时候，比想象中多。喊一声就动作，在这里不是噱头，是实打实的方便。浴霸怎么语音控制，说到底就是让取暖这件事在手腾不开、够不到面板的时候照样做得了。该方案用WTK6900P离线语音识别芯片来做。它是一颗本地语音触发引擎，识别在芯片内部完成，不联网，不看手机。说出取暖、换气、照明这些词，片上识别后由IO输出控制信号驱动继电器，再用一句话回读确认  [唯创知音语音芯片](https://mbb.eet-china.com/blog/uid-me-4118868.html)2026-12-17 11:43 557浏览  [](https://mbb.eet-china.com/blog/uid-me-4118868.html)  
+*   [混动与传动系统：Simcenter Amesim 在动力总成匹配里的用法](https://mbb.eet-china.com/blog/4158160-481442.html)  混动系统的匹配问题，本质上是在一堆互相牵制的约束里找平衡：发动机的高效区窄，电机的低速扭矩好但高速弱，电池的充放电窗口有限，变速箱的挡位与速比还要照顾动力性与经济性。把这些约束同时摆上桌，只靠经验试凑会很慢。Simcenter Amesim 在动力总成上的用法，是把整车、动力源、传动、控制放在同一个一维模型里，按工况跑能量流。发动机可以选不同的建模层级——从查表的效率模型到带换气过程的细节模型；电机可以带效率 MAP 与热特性；电池可以带电化学或等效电路模型；变速箱可以带挡位逻辑与离合器特性。层  [邦盟集团](https://mbb.eet-china.com/blog/uid-me-4158160.html)2026-12-16 11:30 844浏览  [](https://mbb.eet-china.com/blog/uid-me-4158160.html)  
+*   [ES622 脉冲IV曲线系统数据手册](https://mbb.eet-china.com/blog/4110399-481536.html)  ES622 脉冲 IV 曲线系统数据手册ES622 系列 TLP 脉冲 IV 曲线系统（可选外部模块：HMM、HBM、MM）（附件与软件可能变更，恕不另行通知）1. 描述ES622 系列 TLP 脉冲 IV 曲线系统是一款先进的 IV 曲线表征系统，用于模拟 ESD 事件（TLP/ VF-TLP/ HMM/ HBM/MM 脉冲），并在高功率时域中监测器件（半导体、分立器件、电路模块等）。与前款 ES620 及 ES621 相比，ES622 具有更高的规格、更强的功能、更大的扩展能力以及更优的软件  [ESDEMC静电放电电磁兼容](https://mbb.eet-china.com/blog/uid-me-4110399.html)2026-12-17 16:40 123303浏览  [](https://mbb.eet-china.com/blog/uid-me-4110399.html)  
+*   [去耦电容不是越大越好：100nF为什么要贴着芯片电源脚放](https://mbb.eet-china.com/blog/4161531-481426.html)  很多初学者画板子时有个习惯：电源入口放一个大电解，芯片旁边再随手塞几个 100nF，位置离芯片一两厘米也觉得无所谓。结果板子平时能跑，一到电机启动、无线模块发射或者 MCU 全速运算时就偶发复位，查程序查半天，最后发现是电源脚上的瞬态压降。去耦电容解决的不是“电量不够”，而是“电流来不及”。芯片内部开关动作在纳秒级抽取电流，电源走线和过孔都有电感，电流变化越快，电感两端压降越大。电容离芯片越远，这段走线的电感就串在供电回路里，电容再大也补不上那一瞬间的缺口。所以布局顺序应该是：电容尽量贴近电源脚  [BruceQ](https://mbb.eet-china.com/blog/uid-me-4161531.html)2026-12-16 08:34 211486浏览  [](https://mbb.eet-china.com/blog/uid-me-4161531.html)  
+
+[![Image 33](https://mbb.eet-china.com/uc_server/avatar.php?uid=3887903&size=small)](https://www.eet-china.com/mp/u3887903)
+
+[汽车电子设计](https://www.eet-china.com/mp/u3887903)本公众号是博主和汽车电子的行业的工程师们一起交流、探讨、思考的小结，以作为技术交流和沟通的桥梁
+
+ 文章：5568篇  粉丝：98人 
+
+[关注](javascript:void (0))[ 私信](https://mbb.eet-china.com/home.php?mod=spacecp&ac=pm&op=showmsg&handlekey=showmsg_0&touid=3887903&pmid=0&daterange=2)
+
+## 最近文章
+
+*   [欧洲车市 | 捷克2026年6月：奇瑞系欧萌达与捷途挤进前12](https://www.eet-china.com/mp/a513442.html)
+*   [Arm 和Unity 中国的合作，从游戏到汽车](https://www.eet-china.com/mp/a513441.html)
+*   [美国FCC 封杀中国人形机器人：封得住市场，封不住供应链](https://www.eet-china.com/mp/a513440.html)
+*   [欧洲车市 | 芬兰2026年6月：比亚迪增速553.8%全场最快，中国品牌逆势突围](https://www.eet-china.com/mp/a513439.html)
+*   [澎程 N90 到底哪些技术是真难做到的？｜课代表总结小米技术发布会](https://www.eet-china.com/mp/a513438.html)
+
+## 热门文章
+
+ 广告 
+
+## 推荐
+
+*   [**低空经济、通感一体化、卫星通信，复杂电磁场景怎么测？**](https://mbb.eet-china.com/member.php?mod=logging&action=login&next=https://www.eet-china.com/webinars/KSW_20261223.html&event=831&type=3&host=https://www.eet-china.com&source=MBB)
+*   [**3D IC爆发前夜，你的EDA Flow准备好了吗？？**](http://pubads.g.doubleclick.net/gampad/clk?id=7494261988&iu=/122049170/TEXT_AD)
+*   [**让您的MCU设计放心迁移**](http://pubads.g.doubleclick.net/gampad/clk?id=7202126359&iu=/122049170/TEXT_AD)
+*   [**200W 到 4kW+：一场讲透高压 GaN 落地与成本账的研讨会**](https://www.eet-china.com/webinars/entry/PI_20261222.html?source=zdgg)
+
+**在线研讨会**
+
+*   [](https://www.eet-china.com/webinars/PI_20261222.html)  [从快充到AI数据中心:高压PowiGaN带来显著优势](https://www.eet-china.com/webinars/PI_20261222.html)  
+*   [](https://www.eet-china.com/webinars/KSW_20261223.html)  [一仪多用，智测随心——一体化矢量信号多场景复现回放方案](https://www.eet-china.com/webinars/KSW_20261223.html)  
+*   [](https://www.eet-china.com/webinars/Tektronix_20270112.html)  [从入门到旗舰，探索测量新边界 — 泰克新世代DPO推介会](https://www.eet-china.com/webinars/Tektronix_20270112.html)  
+*   [](https://www.eet-china.com/webinars/COMSOL_20270113.html)  [多物理场仿真优化半导体制程工艺](https://www.eet-china.com/webinars/COMSOL_20270113.html)  
+
+**EE直播间**
+
+*   [](https://www.eet-china.com/ee-live/Geehy_20261223.html)  [芯品星期三 — MCU专场](https://www.eet-china.com/ee-live/Geehy_20261223.html)直播时间：12月23日 15:00  
+*   [](https://www.eet-china.com/ee-live/jfvny_20270105.html)  [商业航天晶振的选型和应用](https://www.eet-china.com/ee-live/jfvny_20270105.html)直播时间：01月05日 10:00  
+*   [](https://www.eet-china.com/ee-live/Renesas_20270106.html)  [【AI赋能・无限可能 | 2027瑞萨智慧健康线上技术月】第一讲：瑞萨家用医疗健康监测设备方案介绍](https://www.eet-china.com/ee-live/Renesas_20270106.html)直播时间：01月06日 19:30  
+*   [](https://www.eet-china.com/ee-live/Keysight_20270107.html)  [是德科技 PCB 材料介电常数测量方法与实操系列一：高频低损耗时代，如何精准测准材料的 Dk 与 Df？](https://www.eet-china.com/ee-live/Keysight_20270107.html)直播时间：01月07日 10:00  
+
+E聘热招职位
+
+资料
+
+文库
+
+帖子
+
+博文
+
+*   1 [国产替代产品选型](https://mbb.eet-china.com/download/322774.html)
+*   2 [干干货！台达 电源环路控制设计](https://mbb.eet-china.com/download/322805.html)
+*   3 [星闪创为_XSCW63开发板使用手册_Rev1.](https://mbb.eet-china.com/download/322808.html)
+*   4 [猛！有刷直流电机的无传感器位置控制](https://mbb.eet-china.com/download/322776.html)
+*   5 [Altium Develop 产品手册](https://mbb.eet-china.com/download/322828.html)
+*   6 [星闪创为_XSCW63_COM控制器板使用手册_Rev1.1](https://mbb.eet-china.com/download/322810.html)
+*   7 [亚马逊 SDWA 认证攻略](https://mbb.eet-china.com/download/322775.html)
+*   8 [AD安装包|工具|资料|文档 免费分享](https://mbb.eet-china.com/download/322829.html)
+*   9 [森美特/SUNMATE Z2SMAF3V6-Z2SMAF200系列 贴片稳压二极管规格书](https://mbb.eet-china.com/download/322818.html)
+*   10 [CPO白皮书](https://mbb.eet-china.com/download/322816.html)
+
+*    1  [【2026第二季拆解】拆开TP-LINK大厂商的交换机，看看 8 口百兆是怎么设计的！](https://mbb.eet-china.com/forum/topic/166168_1_1.html)
+*    2  [【2026第二季拆解】睡在220V交流电上 南方没有 北方常用 电热魔毯拆解](https://mbb.eet-china.com/forum/topic/166058_1_1.html)
+*    3  [【2026第二季拆解】一款20多年历史的51单片机RF-1848 通用编程测试器拆解](https://mbb.eet-china.com/forum/topic/165730_1_1.html)
+*    4  [闲话说负阻](https://mbb.eet-china.com/forum/topic/165697_1_1.html)
+*    5  [【2026第二季拆解】电动牙刷主控被“磨了脸”！拆开只剩两颗芯片，五档声波全靠那颗8脚H桥](https://mbb.eet-china.com/forum/topic/165806_1_1.html)
+*    6  [【2026第二季拆解】18 位 ADC和毫欧分流片：拆开 D71 功率计，看看 130A 是怎么算出来的](https://mbb.eet-china.com/forum/topic/166056_1_1.html)
+*    7  [四开关Buck-Boost电路](https://mbb.eet-china.com/forum/topic/166157_1_1.html)
+*    8  [【2026第二季拆解】没有 MCU 也敢叫“自停充”？AMAZONAS NK-801 拆开看](https://mbb.eet-china.com/forum/topic/165966_1_1.html)
+
+*    1  [3.3V单片机接5V模块，先看输入阈值而不是只看能不能亮](https://mbb.eet-china.com//blog/4161531-481553.html)
+*    2  [ES622 脉冲IV曲线系统数据手册](https://mbb.eet-china.com//blog/4110399-481536.html)
+*    3  [浴霸语音控制方案怎么设计 WTK6900P离线识别方案](https://mbb.eet-china.com//blog/4118868-481506.html)
+*    4  [12月手机面板行情：促销季收官需求仍弱，柔性AMOLED延续下行](https://mbb.eet-china.com//blog/3962317-481505.html)
+*    5  [智能马桶接近检测传感器怎么选 WT4101B](https://mbb.eet-china.com//blog/4118868-481504.html)
+*    6  [混动与传动系统：Simcenter Amesim 在动力总成匹配里的用法](https://mbb.eet-china.com//blog/4158160-481442.html)
+*    7  [不用 GPS 的资产定位怎么做：LoRaWAN 网络侧定位原理](https://mbb.eet-china.com//blog/4106866-481435.html)
+*    8  [电驱 NVH 与阶次分析：西门子 LMS 在电动车高频噪声里的用法](https://mbb.eet-china.com//blog/4158160-481429.html)
+
+*    1  [高压直流采样电路设计思考](https://mbb.eet-china.com//tech/t1/192495.html)
+*    2  [学习STM32单片机，绕不开的串口](https://mbb.eet-china.com//tech/t8/192518.html)
+*    3  [直流有刷电机驱动各功能电路分析](https://mbb.eet-china.com//tech/t1/192521.html)
+*    4  [过冲、振铃、串扰：从反弹图看懂传输线反射](https://mbb.eet-china.com//tech/t13/192526.html)
+*    5  [高压母线隔离采集通道电路工作原理与设计思考](https://mbb.eet-china.com//tech/t1/192610.html)
+*    6  [基于STC8G单片机的三线制PT100测温模块电路设计与考量](https://mbb.eet-china.com//tech/t1/192638.html)
+*    7  [负载开关：SGM25007 评估解析](https://mbb.eet-china.com//tech/t2/192641.html)
+*    8  [光耦隔离NMOS斩波式PWM—0～10 V转换电路分析](https://mbb.eet-china.com//tech/t1/192647.html)
+*    9  [二线制PT100测温调理电路结构、工作原理及设计思考](https://mbb.eet-china.com//tech/t2/192672.html)
+*    10  [0～55V模拟电压隔离采样电路原理与应用](https://mbb.eet-china.com//tech/t1/192678.html)
+
+分享到
+
+[ ![Image 34](https://mbb.eet-china.com/source/plugin/wechatshare/index.php?text=https%3A%2F%2Fwww.eet-china.com%2Fmp%2Fa19216.html)微信扫一扫，立即分享](javascript:void (0) "分享到微信")
+
+评论
+
+![Image 35](https://www.eet-china.com/static/image/mianbaoban/specialcolumn/23.png)0
+
+点赞
+
+1
+
+[电子工程专辑](https://www.eet-china.com/)[电子技术设计](https://www.ednchina.com/)[国际电子商情](https://www.esmchina.com/)[面包板社区](https://mbb.eet-china.com/)
+
+ Copyright © 2000- 2026 eMedia Asia Ltd. All rights reserved. 北京科能广告有限公司深圳分公司 版权所有 
+
+[](https://weibo.com/edchina)  
+
+![Image 36](https://www.eet-china.com/static/image/mianbaoban/specialcolumn/15.png) 扫码关注面包板社区 
+
+[点击跳转](javascript:location.reload();)
+
+×
+
+ 广告 
+
+本网页已闲置超过10分钟，按键盘任意键或点击空白处，即可回到网页 
+
+X [](javascript:void(0))
+
+### 最新资讯
+
+*   [手机钱包里的卡越来越多，华为想用iTAP结束“靠猜”的时代](https://www.eet-china.com/news/202612182462.html)
+*   [《科学》年度第一易主：AI杀进数学，电子人该盯这四处](https://www.ednchina.com/news/a15263.html)
+*   [Meta发布“读心术”？不钻孔也能读出你看到的画面](https://www.ednchina.com/news/a15262.html)
+*   [从12V到800V：AI服务器电源的三级台阶与四家厂商的站位](https://www.eet-china.com/news/202612183069.html)
+*   [美光宣布投资250亿美元，建设美国首座HBM先进封装基地](https://www.eet-china.com/news/202612181609.html)
+
+
+
+我要评论 
+
+  **0**
+
+**1**
+
+
+
+*   分享到微信 
+
+点击右上角，分享到朋友圈 我知道啦
+
+请使用浏览器分享功能 我知道啦
+
+×
+#### 提示！
+
+ 您尚未开通专栏，立即申请专栏入驻 
+
+关闭[立即申请](https://mbb.eet-china.com/specialcolumn.php?mod=special&ac=entry_column)

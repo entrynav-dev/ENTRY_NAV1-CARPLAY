@@ -1,0 +1,576 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "EN2 Bluetooth Module User Manual - FCC ID RX2EN2" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99177"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "EN2 Bluetooth Module User Manual - FCC ID RX2EN2" url="https://fccid.io/RX2EN2/User-Manual/User-manual-2678195"
+        - [3] AXLink expanded=false "Skip to main content" url="https://fccid.io/RX2EN2/User-Manual/User-manual-2678195#main"
+          - [4] AXStaticText expanded=false = "Skip to main content"
+        - [5] AXGroup subrole=AXLandmarkNavigation expanded=false "Primary"
+          - [6] AXGroup expanded=false
+            - [7] AXLink expanded=false "FCC ID" url="https://fccid.io/"
+              - [8] AXStaticText expanded=false = "FCC ID"
+            - [9] AXLink expanded=false "News" url="https://fccid.io/news"
+              - [10] AXStaticText expanded=false = "News"
+            - [11] AXLink expanded=false "Statistics" url="https://fccid.io/status"
+              - [12] AXStaticText expanded=false = "Statistics"
+            - [13] AXLink expanded=false "API" url="https://api.fccid.io/"
+              - [14] AXStaticText expanded=false = "API"
+          - [15] AXGroup subrole=AXLandmarkSearch expanded=false "Site search"
+            - [16] AXStaticText expanded=false = "FCC ID"
+              - [17] AXStaticText expanded=false = "FCC ID"
+            - [18] AXTextField subrole=AXSearchField expanded=false valueWritable=true selectionWritable=true "FCC ID" value="" placeholder="FCC ID, company, model" selection=[0,0]
+              - [19] AXGroup expanded=false
+                - [20] AXStaticText expanded=false = "FCC ID, company, model"
+            - [21] AXButton expanded=false "Search"
+        - [22] AXGroup subrole=AXLandmarkMain expanded=false
+          - [23] AXList subrole=AXContentList expanded=false
+            - [24] AXGroup expanded=false
+              - [25] AXLink expanded=false "FCC ID" url="https://fccid.io/"
+                - [26] AXStaticText expanded=false = "FCC ID"
+            - [27] AXGroup expanded=false = "/"
+              - [28] AXStaticText expanded=false = "/"
+              - [29] AXLink expanded=false "RX2" url="https://fccid.io/RX2"
+                - [30] AXStaticText expanded=false = "RX2"
+            - [31] AXGroup expanded=false = "/"
+              - [32] AXStaticText expanded=false = "/"
+              - [33] AXLink expanded=false "RX2EN2" url="https://fccid.io/RX2EN2"
+                - [34] AXStaticText expanded=false = "RX2EN2"
+            - [35] AXGroup expanded=false = "/User manual"
+              - [36] AXStaticText expanded=false = "/"
+              - [37] AXStaticText expanded=false = "User manual"
+          - [38] AXHeading expanded=false "EN2 Bluetooth Module User Manual - FCC ID RX2EN2" = "1"
+            - [39] AXStaticText expanded=false = "EN2 Bluetooth Module User Manual - FCC ID RX2EN2"
+          - [40] AXGroup expanded=false
+            - [41] AXStaticText expanded=false = "FCC ID RX2EN2"
+          - [42] AXGroup expanded=false
+            - [43] AXStaticText expanded=false = "User manual"
+          - [44] AXGroup expanded=false
+            - [45] AXStaticText expanded=false = "Bluetooth Module"
+          - [46] AXGroup expanded=false
+            - [47] AXStaticText expanded=false = "by "
+            - [48] AXLink expanded=false "Marelli Europe S.p.A." url="https://fccid.io/RX2"
+              - [49] AXStaticText expanded=false = "Marelli Europe S.p.A."
+          - [50] AXImage expanded=false "Document page 1"
+          - [51] AXStaticText expanded=false = "Page 2"
+          - [52] AXStaticText expanded=false = "Page 3"
+          - [53] AXStaticText expanded=false = "Page 4"
+          - [54] AXStaticText expanded=false = "Page 5"
+          - [55] AXStaticText expanded=false = "Page 6"
+          - [56] AXStaticText expanded=false = "Page 7"
+          - [57] AXStaticText expanded=false = "Page 8"
+          - [58] AXStaticText expanded=false = "Page 9"
+          - [59] AXStaticText expanded=false = "Page 10"
+          - [60] AXStaticText expanded=false = "Page 11"
+          - [61] AXStaticText expanded=false = "Page 12"
+          - [62] AXStaticText expanded=false = "Page 13"
+          - [63] AXStaticText expanded=false = "Page 14"
+          - [64] AXStaticText expanded=false = "Page 15"
+          - [65] AXStaticText expanded=false = "Page 16"
+          - [66] AXStaticText expanded=false = "Page 17"
+          - [67] AXStaticText expanded=false = "Page 18"
+          - [68] AXStaticText expanded=false = "Page 19"
+          - [69] AXStaticText expanded=false = "Page 20"
+          - [70] AXStaticText expanded=false = "Page 21"
+          - [71] AXStaticText expanded=false = "Page 22"
+          - [72] AXStaticText expanded=false = "Page 23"
+          - [73] AXStaticText expanded=false = "Page 24"
+          - [74] AXStaticText expanded=false = "Page 25"
+          - [75] AXHeading expanded=false "Document Details" = "2"
+            - [76] AXStaticText expanded=false = "Document Details"
+          - [77] AXTable expanded=false
+            - [78] AXRow expanded=false
+              - [79] AXCell expanded=false
+                - [80] AXStaticText expanded=false = "FCC ID"
+              - [81] AXCell expanded=false
+                - [82] AXLink expanded=false "RX2EN2" url="https://fccid.io/RX2EN2"
+                  - [83] AXStaticText expanded=false = "RX2EN2"
+            - [84] AXRow expanded=false
+              - [85] AXCell expanded=false
+                - [86] AXStaticText expanded=false = "Document ID"
+              - [87] AXCell expanded=false
+                - [88] AXStaticText expanded=false = "2678195"
+            - [89] AXRow expanded=false
+              - [90] AXCell expanded=false
+                - [91] AXStaticText expanded=false = "Document Type"
+              - [92] AXCell expanded=false
+                - [93] AXStaticText expanded=false = "Users Manual"
+            - [94] AXRow expanded=false
+              - [95] AXCell expanded=false
+                - [96] AXStaticText expanded=false = "Description"
+              - [97] AXCell expanded=false
+                - [98] AXStaticText expanded=false = "User manual"
+            - [99] AXRow expanded=false
+              - [100] AXCell expanded=false
+                - [101] AXStaticText expanded=false = "Applicant"
+              - [102] AXCell expanded=false
+                - [103] AXStaticText expanded=false = "Marelli Europe S.p.A."
+            - [104] AXRow expanded=false
+              - [105] AXCell expanded=false
+                - [106] AXStaticText expanded=false = "Equipment Class"
+              - [107] AXCell expanded=false
+                - [108] AXStaticText expanded=false = "Bluetooth Module"
+            - [109] AXRow expanded=false
+              - [110] AXCell expanded=false
+                - [111] AXStaticText expanded=false = "Product Code"
+              - [112] AXCell expanded=false
+                - [113] AXStaticText expanded=false = "EN2"
+            - [114] AXRow expanded=false
+              - [115] AXCell expanded=false
+                - [116] AXStaticText expanded=false = "Application ID"
+              - [117] AXCell expanded=false
+                - [118] AXStaticText expanded=false = "FxYpVW4vym4wbiJxUAOtYw=="
+            - [119] AXRow expanded=false
+              - [120] AXCell expanded=false
+                - [121] AXStaticText expanded=false = "Application Purpose"
+              - [122] AXCell expanded=false
+                - [123] AXStaticText expanded=false = "Original Equipment"
+            - [124] AXRow expanded=false
+              - [125] AXCell expanded=false
+                - [126] AXStaticText expanded=false = "Application Date"
+              - [127] AXCell expanded=false
+                - [128] AXStaticText expanded=false = "2015-07-16"
+            - [129] AXRow expanded=false
+              - [130] AXCell expanded=false
+                - [131] AXStaticText expanded=false = "Frequency Range"
+              - [132] AXCell expanded=false
+                - [133] AXStaticText expanded=false = "2402-2480 MHz"
+            - [134] AXRow expanded=false
+              - [135] AXCell expanded=false
+                - [136] AXStaticText expanded=false = "FRN"
+              - [137] AXCell expanded=false
+                - [138] AXStaticText expanded=false = "0010553956"
+            - [139] AXRow expanded=false
+              - [140] AXCell expanded=false
+                - [141] AXStaticText expanded=false = "Test Firm"
+              - [142] AXCell expanded=false
+                - [143] AXStaticText expanded=false = "7layers AG"
+            - [144] AXRow expanded=false
+              - [145] AXCell expanded=false
+                - [146] AXStaticText expanded=false = "Certified By"
+              - [147] AXCell expanded=false
+                - [148] AXStaticText expanded=false = "Abdellah Ahakki Project Manager"
+            - [149] AXRow expanded=false
+              - [150] AXCell expanded=false
+                - [151] AXStaticText expanded=false = "Short-Term Confidentiality"
+              - [152] AXCell expanded=false
+                - [153] AXStaticText expanded=false = "No"
+            - [154] AXRow expanded=false
+              - [155] AXCell expanded=false
+                - [156] AXStaticText expanded=false = "Long-Term Confidentiality"
+              - [157] AXCell expanded=false
+                - [158] AXStaticText expanded=false = "No"
+            - [159] AXRow expanded=false
+              - [160] AXCell expanded=false
+                - [161] AXStaticText expanded=false = "Short-Term Confidentiality Date"
+              - [162] AXCell expanded=false
+                - [163] AXStaticText expanded=false = "01/11/2016"
+            - [164] AXRow expanded=false
+              - [165] AXCell expanded=false
+                - [166] AXStaticText expanded=false = "Grant Deferral"
+              - [167] AXCell expanded=false
+                - [168] AXStaticText expanded=false = "No"
+            - [169] AXRow expanded=false
+              - [170] AXCell expanded=false
+                - [171] AXStaticText expanded=false = "Modular Equipment"
+              - [172] AXCell expanded=false
+                - [173] AXStaticText expanded=false = "Does not apply"
+            - [174] AXRow expanded=false
+              - [175] AXCell expanded=false
+                - [176] AXStaticText expanded=false = "Composite Device"
+              - [177] AXCell expanded=false
+                - [178] AXStaticText expanded=false = "No"
+            - [179] AXRow expanded=false
+              - [180] AXCell expanded=false
+                - [181] AXStaticText expanded=false = "Composite Part"
+              - [182] AXCell expanded=false
+                - [183] AXStaticText expanded=false = "No"
+            - [184] AXRow expanded=false
+              - [185] AXCell expanded=false
+                - [186] AXStaticText expanded=false = "Submitted"
+              - [187] AXCell expanded=false
+                - [188] AXStaticText expanded=false = "2015-07-14"
+            - [189] AXRow expanded=false
+              - [190] AXCell expanded=false
+                - [191] AXStaticText expanded=false = "Available"
+              - [192] AXCell expanded=false
+                - [193] AXStaticText expanded=false = "2016-01-11"
+            - [194] AXRow expanded=false
+              - [195] AXCell expanded=false
+                - [196] AXStaticText expanded=false = "Created"
+              - [197] AXCell expanded=false
+                - [198] AXStaticText expanded=false = "2012-09-12"
+            - [199] AXRow expanded=false
+              - [200] AXCell expanded=false
+                - [201] AXStaticText expanded=false = "Modified"
+              - [202] AXCell expanded=false
+                - [203] AXStaticText expanded=false = "2012-12-03"
+            - [204] AXRow expanded=false
+              - [205] AXCell expanded=false
+                - [206] AXStaticText expanded=false = "Pages"
+              - [207] AXCell expanded=false
+                - [208] AXStaticText expanded=false = "25"
+            - [209] AXRow expanded=false
+              - [210] AXCell expanded=false
+                - [211] AXStaticText expanded=false = "File Type"
+              - [212] AXCell expanded=false
+                - [213] AXStaticText expanded=false = "Adobe Acrobat PDF"
+            - [214] AXRow expanded=false
+              - [215] AXCell expanded=false
+                - [216] AXStaticText expanded=false = "File Size"
+              - [217] AXCell expanded=false
+                - [218] AXStaticText expanded=false = "648176"
+            - [219] AXRow expanded=false
+              - [220] AXCell expanded=false
+                - [221] AXStaticText expanded=false = "File SHA-256"
+              - [222] AXCell expanded=false
+                - [223] AXStaticText expanded=false = "6e7a4b4dfefbdd80501a4ad888f13f7f9628b1b1a8689d9104fe1752d62962a6"
+            - [224] AXRow expanded=false
+              - [225] AXCell expanded=false
+                - [226] AXStaticText expanded=false = "PDF Metadata Producer"
+              - [227] AXCell expanded=false
+                - [228] AXStaticText expanded=false = "XSL Formatter V4.3 MR8 (4,3,2009,0626) for Windows Antenna House PDF Output Library 2.6.0 (Windows)"
+            - [229] AXRow expanded=false
+              - [230] AXCell expanded=false
+                - [231] AXStaticText expanded=false = "FCC.gov Sources"
+              - [232] AXCell expanded=false
+                - [233] AXLink expanded=false "FCC.gov 2678195" url="https://fccid.io/ViewExhibitReport.cfm?id=2678195"
+                  - [234] AXStaticText expanded=false = "FCC.gov 2678195"
+            - [235] AXColumn expanded=false
+            - [236] AXColumn expanded=false
+            - [237] AXGroup expanded=false
+          - [238] AXHeading expanded=false "Related FCC Exhibits" = "2"
+            - [239] AXStaticText expanded=false = "Related FCC Exhibits"
+          - [240] AXTable expanded=false
+            - [241] AXRow expanded=false
+              - [242] AXCell expanded=false
+                - [243] AXStaticText expanded=false = "Document"
+              - [244] AXCell expanded=false
+                - [245] AXStaticText expanded=false = "Type"
+              - [246] AXCell expanded=false
+                - [247] AXStaticText expanded=false = "Available"
+              - [248] AXCell expanded=false
+                - [249] AXStaticText expanded=false = "File"
+            - [250] AXRow expanded=false
+              - [251] AXCell expanded=false
+                - [252] AXStaticText expanded=false = "User manual"
+              - [253] AXCell expanded=false
+                - [254] AXStaticText expanded=false = "Users Manual"
+              - [255] AXCell expanded=false
+                - [256] AXStaticText expanded=false = "2016-01-11"
+              - [257] AXCell expanded=false
+                - [258] AXStaticText expanded=false = "PDF 633 KB"
+            - [259] AXRow expanded=false
+              - [260] AXCell expanded=false
+                - [261] AXLink expanded=false "User manual_Declaration_Warning_Statements_15c_15b" url="https://fccid.io/RX2EN2/User-Manual/User-manual-Declaration-Warning-Statements-15c-15b-2678194"
+                  - [262] AXStaticText expanded=false = "User manual_Declaration_Warning_Statements_15c_15b"
+              - [263] AXCell expanded=false
+                - [264] AXStaticText expanded=false = "Users Manual"
+              - [265] AXCell expanded=false
+                - [266] AXStaticText expanded=false = "2016-01-11"
+              - [267] AXCell expanded=false
+                - [268] AXStaticText expanded=false = "PDF 74.7 KB"
+            - [269] AXRow expanded=false
+              - [270] AXCell expanded=false
+                - [271] AXLink expanded=false "Internal photo" url="https://fccid.io/RX2EN2/Internal-Photos/Internal-photo-2678197"
+                  - [272] AXStaticText expanded=false = "Internal photo"
+              - [273] AXCell expanded=false
+                - [274] AXStaticText expanded=false = "Internal Photos"
+              - [275] AXCell expanded=false
+                - [276] AXStaticText expanded=false = "2016-01-11"
+              - [277] AXCell expanded=false
+                - [278] AXStaticText expanded=false = "PDF 3.8 MB"
+            - [279] AXRow expanded=false
+              - [280] AXCell expanded=false
+                - [281] AXLink expanded=false "External photo" url="https://fccid.io/RX2EN2/External-Photos/External-photo-2678196"
+                  - [282] AXStaticText expanded=false = "External photo"
+              - [283] AXCell expanded=false
+                - [284] AXStaticText expanded=false = "External Photos"
+              - [285] AXCell expanded=false
+                - [286] AXStaticText expanded=false = "2016-01-11"
+              - [287] AXCell expanded=false
+                - [288] AXStaticText expanded=false = "PDF 851.8 KB"
+            - [289] AXRow expanded=false
+              - [290] AXCell expanded=false
+                - [291] AXLink expanded=false "ID label/Location info" url="https://fccid.io/RX2EN2/Label/ID-label-Location-info-2678198"
+                  - [292] AXStaticText expanded=false = "ID label/Location info"
+              - [293] AXCell expanded=false
+                - [294] AXStaticText expanded=false = "ID Label/Location Info"
+              - [295] AXCell expanded=false
+                - [296] AXStaticText expanded=false = "2015-07-16"
+              - [297] AXCell expanded=false
+                - [298] AXStaticText expanded=false = "PDF 450.5 KB"
+            - [299] AXRow expanded=false
+              - [300] AXCell expanded=false
+                - [301] AXLink expanded=false "Test setup photo" url="https://fccid.io/RX2EN2/Test-Setup-Photos/Test-setup-photo-2678199"
+                  - [302] AXStaticText expanded=false = "Test setup photo"
+              - [303] AXCell expanded=false
+                - [304] AXStaticText expanded=false = "Test Setup Photos"
+              - [305] AXCell expanded=false
+                - [306] AXStaticText expanded=false = "2016-01-11"
+              - [307] AXCell expanded=false
+                - [308] AXStaticText expanded=false = "PDF 725.2 KB"
+            - [309] AXRow expanded=false
+              - [310] AXCell expanded=false
+                - [311] AXLink expanded=false "Test report" url="https://fccid.io/RX2EN2/Test-Report/Test-report-2678200"
+                  - [312] AXStaticText expanded=false = "Test report"
+              - [313] AXCell expanded=false
+                - [314] AXStaticText expanded=false = "Test Report"
+              - [315] AXCell expanded=false
+                - [316] AXStaticText expanded=false = "2015-07-16"
+              - [317] AXCell expanded=false
+                - [318] AXStaticText expanded=false = "PDF 1.5 MB"
+            - [319] AXRow expanded=false
+              - [320] AXCell expanded=false
+                - [321] AXLink expanded=false "Antenna specification" url="https://fccid.io/RX2EN2/Letter/Antenna-specification-2678187"
+                  - [322] AXStaticText expanded=false = "Antenna specification"
+              - [323] AXCell expanded=false
+                - [324] AXStaticText expanded=false = "Cover Letter(s)"
+              - [325] AXCell expanded=false
+                - [326] AXStaticText expanded=false = "2015-07-16"
+              - [327] AXCell expanded=false
+                - [328] AXStaticText expanded=false = "PDF 86.2 KB"
+            - [329] AXRow expanded=false
+              - [330] AXCell expanded=false
+                - [331] AXLink expanded=false "BT Kabelantenne" url="https://fccid.io/RX2EN2/Letter/BT-Kabelantenne-2678188"
+                  - [332] AXStaticText expanded=false = "BT Kabelantenne"
+              - [333] AXCell expanded=false
+                - [334] AXStaticText expanded=false = "Cover Letter(s)"
+              - [335] AXCell expanded=false
+                - [336] AXStaticText expanded=false = "2015-07-16"
+              - [337] AXCell expanded=false
+                - [338] AXStaticText expanded=false = "PDF 54.3 KB"
+            - [339] AXRow expanded=false
+              - [340] AXCell expanded=false
+                - [341] AXLink expanded=false "Declaration for product names equivalence" url="https://fccid.io/RX2EN2/Letter/Declaration-for-product-names-equivalence-2678202"
+                  - [342] AXStaticText expanded=false = "Declaration for product names equivalence"
+              - [343] AXCell expanded=false
+                - [344] AXStaticText expanded=false = "Cover Letter(s)"
+              - [345] AXCell expanded=false
+                - [346] AXStaticText expanded=false = "2015-07-16"
+              - [347] AXCell expanded=false
+                - [348] AXStaticText expanded=false = "PDF 50.2 KB"
+            - [349] AXRow expanded=false
+              - [350] AXCell expanded=false
+                - [351] AXLink expanded=false "Declaration of authorization" url="https://fccid.io/RX2EN2/Letter/Declaration-of-authorization-2678204"
+                  - [352] AXStaticText expanded=false = "Declaration of authorization"
+              - [353] AXCell expanded=false
+                - [354] AXStaticText expanded=false = "Cover Letter(s)"
+              - [355] AXCell expanded=false
+                - [356] AXStaticText expanded=false = "2015-07-16"
+              - [357] AXCell expanded=false
+                - [358] AXStaticText expanded=false = "PDF 67.2 KB"
+            - [359] AXRow expanded=false
+              - [360] AXCell expanded=false
+                - [361] AXLink expanded=false "Power of Attorney" url="https://fccid.io/RX2EN2/Letter/Power-of-Attorney-2678203"
+                  - [362] AXStaticText expanded=false = "Power of Attorney"
+              - [363] AXCell expanded=false
+                - [364] AXStaticText expanded=false = "Cover Letter(s)"
+              - [365] AXCell expanded=false
+                - [366] AXStaticText expanded=false = "2015-07-16"
+              - [367] AXCell expanded=false
+                - [368] AXStaticText expanded=false = "PDF 48 KB"
+            - [369] AXRow expanded=false
+              - [370] AXCell expanded=false
+                - [371] AXLink expanded=false "confidentiality" url="https://fccid.io/RX2EN2/Letter/confidentiality-2678205"
+                  - [372] AXStaticText expanded=false = "confidentiality"
+              - [373] AXCell expanded=false
+                - [374] AXStaticText expanded=false = "Cover Letter(s)"
+              - [375] AXCell expanded=false
+                - [376] AXStaticText expanded=false = "2015-07-16"
+              - [377] AXCell expanded=false
+                - [378] AXStaticText expanded=false = "PDF 39.3 KB"
+            - [379] AXRow expanded=false
+              - [380] AXCell expanded=false
+                - [381] AXLink expanded=false "MPE" url="https://fccid.io/RX2EN2/RF-Exposure-Info/MPE-2678201"
+                  - [382] AXStaticText expanded=false = "MPE"
+              - [383] AXCell expanded=false
+                - [384] AXStaticText expanded=false = "RF Exposure Info"
+              - [385] AXCell expanded=false
+                - [386] AXStaticText expanded=false = "2015-07-16"
+              - [387] AXCell expanded=false
+                - [388] AXStaticText expanded=false = "PDF 106.9 KB"
+            - [389] AXRow expanded=false
+              - [390] AXCell expanded=false
+                - [391] AXLink expanded=false "Parts list (BOM)" url="https://fccid.io/RX2EN2/Parts-List/Tune-Up-Info/Parts-list-BOM-2678189"
+                  - [392] AXStaticText expanded=false = "Parts list (BOM)"
+              - [393] AXCell expanded=false
+                - [394] AXStaticText expanded=false = "Parts List/Tune Up Info"
+              - [395] AXCell expanded=false
+                - [396] AXStaticText expanded=false = "2015-07-16"
+              - [397] AXCell expanded=false
+                - [398] AXStaticText expanded=false = "PDF 24.7 KB"
+            - [399] AXRow expanded=false
+              - [400] AXCell expanded=false
+                - [401] AXStaticText expanded=false = "Block diagram "
+                - [402] AXStaticText expanded=false = "Metadata only"
+              - [403] AXCell expanded=false
+                - [404] AXStaticText expanded=false = "Block Diagram"
+              - [405] AXCell expanded=false
+              - [406] AXCell expanded=false
+                - [407] AXStaticText expanded=false = "PDF 35.6 KB"
+            - [408] AXRow expanded=false
+              - [409] AXCell expanded=false
+                - [410] AXStaticText expanded=false = "Schematics "
+                - [411] AXStaticText expanded=false = "Metadata only"
+              - [412] AXCell expanded=false
+                - [413] AXStaticText expanded=false = "Schematics"
+              - [414] AXCell expanded=false
+              - [415] AXCell expanded=false
+                - [416] AXStaticText expanded=false = "PDF 1.4 MB"
+            - [417] AXRow expanded=false
+              - [418] AXCell expanded=false
+                - [419] AXStaticText expanded=false = "Operational description "
+                - [420] AXStaticText expanded=false = "Metadata only"
+              - [421] AXCell expanded=false
+                - [422] AXStaticText expanded=false = "Operational Description"
+              - [423] AXCell expanded=false
+              - [424] AXCell expanded=false
+                - [425] AXStaticText expanded=false = "PDF 28.7 KB"
+            - [426] AXRow expanded=false
+              - [427] AXCell expanded=false
+                - [428] AXStaticText expanded=false = "Short product description "
+                - [429] AXStaticText expanded=false = "Metadata only"
+              - [430] AXCell expanded=false
+                - [431] AXStaticText expanded=false = "Operational Description"
+              - [432] AXCell expanded=false
+              - [433] AXCell expanded=false
+                - [434] AXStaticText expanded=false = "PDF 248.6 KB"
+            - [435] AXColumn expanded=false
+            - [436] AXColumn expanded=false
+            - [437] AXColumn expanded=false
+            - [438] AXColumn expanded=false
+            - [439] AXGroup expanded=false
+        - [440] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [441] AXGroup expanded=false
+            - [442] AXStaticText expanded=false = "FCC ID"
+            - [443] AXStaticText expanded=false = " — wireless certification records, FCC applications, exhibits, and device documents."
+          - [444] AXGroup expanded=false
+            - [445] AXLink expanded=false "Search" url="https://fccid.io/"
+              - [446] AXStaticText expanded=false = "Search"
+            - [447] AXStaticText expanded=false = " | "
+            - [448] AXLink expanded=false "News" url="https://fccid.io/news"
+              - [449] AXStaticText expanded=false = "News"
+            - [450] AXStaticText expanded=false = " | "
+            - [451] AXLink expanded=false "Statistics" url="https://fccid.io/status"
+              - [452] AXStaticText expanded=false = "Statistics"
+            - [453] AXStaticText expanded=false = " | "
+            - [454] AXLink expanded=false "Developer API" url="https://api.fccid.io/"
+              - [455] AXStaticText expanded=false = "Developer API"
+            - [456] AXStaticText expanded=false = " | "
+            - [457] AXLink expanded=false "Grantees" url="https://fccid.io/grantees"
+              - [458] AXStaticText expanded=false = "Grantees"
+            - [459] AXStaticText expanded=false = " | "
+            - [460] AXLink expanded=false "FRNs" url="https://fccid.io/frn/"
+              - [461] AXStaticText expanded=false = "FRNs"
+            - [462] AXStaticText expanded=false = " | "
+            - [463] AXLink expanded=false "Filings by country" url="https://fccid.io/country"
+              - [464] AXStaticText expanded=false = "Filings by country"
+            - [465] AXStaticText expanded=false = " | "
+            - [466] AXLink expanded=false "Frequency search" url="https://fccid.io/frequency"
+              - [467] AXStaticText expanded=false = "Frequency search"
+            - [468] AXStaticText expanded=false = " | "
+            - [469] AXLink expanded=false "MAC lookup" url="https://fccid.io/mac/"
+              - [470] AXStaticText expanded=false = "MAC lookup"
+            - [471] AXStaticText expanded=false = " | "
+            - [472] AXLink expanded=false "IMEI / TAC lookup" url="https://fccid.io/TAC"
+              - [473] AXStaticText expanded=false = "IMEI / TAC lookup"
+            - [474] AXStaticText expanded=false = " | "
+            - [475] AXLink expanded=false "Japan Giteki" url="https://fccid.io/giteki/"
+              - [476] AXStaticText expanded=false = "Japan Giteki"
+            - [477] AXStaticText expanded=false = " | "
+            - [478] AXLink expanded=false "News RSS" url="https://fccid.io/news.rss"
+              - [479] AXStaticText expanded=false = "News RSS"
+            - [480] AXStaticText expanded=false = " | "
+            - [481] AXLink expanded=false "FRN RSS" url="https://fccid.io/frn.rss"
+              - [482] AXStaticText expanded=false = "FRN RSS"
+            - [483] AXStaticText expanded=false = " | "
+            - [484] AXLink expanded=false "Documents RSS" url="https://fccid.io/documents.rss"
+              - [485] AXStaticText expanded=false = "Documents RSS"
+            - [486] AXStaticText expanded=false = " | "
+            - [487] AXLink expanded=false "Applications RSS" url="https://fccid.io/feed.rss"
+              - [488] AXStaticText expanded=false = "Applications RSS"
+            - [489] AXStaticText expanded=false = " | "
+            - [490] AXLink expanded=false "Contact" url="https://fccid.io/contact"
+              - [491] AXStaticText expanded=false = "Contact"
+            - [492] AXStaticText expanded=false = " | "
+            - [493] AXLink expanded=false "Privacy" url="https://fccid.io/privacy"
+              - [494] AXStaticText expanded=false = "Privacy"
+      - [495] AXScrollBar expanded=false = "0"
+  - [496] AXToolbar
+    - [497] AXButton "Seitenleiste einblenden"
+    - [498] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [499] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [500] AXButton "AdGuard for Safari"
+    - [501] AXButton "Seitenmenü"
+    - [502] AXButton "Seite zur Leseliste hinzufügen"
+    - [503] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://fccid.io/RX2EN2/User-Manual/User-manual-2678195" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [504] AXButton "Übersetzung verfügbar"
+    - [505] AXButton "Diese Seite neu laden"
+    - [506] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [507] AXButton "hinzufügen" help="Neuer Tab"
+    - [508] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [509] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [510] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [511] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [512] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [513] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [514] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [515] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [516] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [517] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [518] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [519] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [520] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [521] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [522] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [523] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [524] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [525] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [526] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [527] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [528] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [529] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [530] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [531] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [532] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [533] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [534] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [535] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [536] AXRadioButton subrole=AXTabButton valueWritable=false "EN2 Bluetooth Module User Manual - FCC ID RX2EN2" = "1" actions=["Tab schließen"]
+      - [537] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [538] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [539] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [540] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [541] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [542] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [543] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [544] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [545] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [546] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [547] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [548] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

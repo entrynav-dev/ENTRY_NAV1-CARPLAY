@@ -1,0 +1,32 @@
+{
+  "entrynav_carplayd_entrynav.alloc4m": {
+    "size": 295912,
+    "md5": "2b225a7a5a43b305c11e4b6c1fb9e5b6",
+    "sha256": "d3a67768538dfbb63db68d506ff0ce322035efe5747710488d9b1dbc90107f26"
+  },
+  "libEntryNavCarPlay.so": {
+    "size": 21524,
+    "md5": "2b41917dd4243891dd233ab989d19a99",
+    "sha256": "4ea712edaf4d1f43e024f465e58b9522997663811417c6170752aacd8b5402ec"
+  },
+  "CarPlay.xml": {
+    "size": 3297,
+    "md5": "424f2bb08d19ef3019562be8c0892c4a",
+    "sha256": "c89b24be9b8c7b465e30312ccf5a71df24a7f6566e3e657d5cb919b0c70aafc9"
+  },
+  "libnvomx.so": {
+    "size": 816996,
+    "md5": "763699fec5bad85ac8a61d827c8a6cea",
+    "sha256": "2c28cebd8f4fe50e2249d4ad0516058902d0a09c54cd438c7a9f25e88e4154c6"
+  },
+  "h264sb": {
+    "size": 1868392,
+    "md5": "03f70eb4b97a4ab6e0bde361eab33e1d",
+    "sha256": "1a9c2d7c22f78a4cb6a83482f48c3354ecdb499191eff308f88d5b6a2a73e398"
+  },
+  "EntryNavCarPlay.manifest": {
+    "size": 491,
+    "md5": "9c8bbecb79c424ce9353c3be875b1a66",
+    "sha256": "e13934e5c061e6b69d6ec3f9942eddeb0024376070fda6cef53dd5647c2aa097"
+  }
+}

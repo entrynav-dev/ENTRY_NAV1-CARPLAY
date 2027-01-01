@@ -1,0 +1,10 @@
+[Thu Dec 31 02:56:27 UTC 2026] watchdog armed secs=300
+[Thu Dec 31 02:59:29 UTC 2026] watchdog exit requested
+[Thu Dec 31 02:59:29 UTC 2026] watchdog firing
+[Thu Dec 31 02:59:30 UTC 2026] stop daemon pid=6423
+[Thu Dec 31 02:59:36 UTC 2026] plugin moved to /tmp/EntryNavCarPlay.disabled.1798685976
+[Thu Dec 31 02:59:37 UTC 2026] HMI restart rc=0
+[Thu Dec 31 02:59:37 UTC 2026] HMI_STATE=active WAIT=0
+[Thu Dec 31 02:59:37 UTC 2026] fw input removed
+[Thu Dec 31 02:59:37 UTC 2026] fw output removed
+[Thu Dec 31 02:59:37 UTC 2026] WATCHDOG_DONE

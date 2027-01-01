@@ -1,0 +1,1 @@
+The white screen originates from the MSR subsystem (msr-whitescreen.sh, OnFailure=msr-fake-action@%n.service). I am going to examine those scripts, as well as HasAppleAuth, to distinguish between actual CarPlay functionality and the Apple authentication process for iPods.

@@ -1,0 +1,13 @@
+TIME=2026-12-31T01:39:30
+HU_IP=203.0.113.146
+UP=2330.08
+HMI=active CECONN=active
+PLUGIN_DIR=absent
+IPHONE:
+PROCS:
+  PID=188 COMM=HmiMain3D
+USB0_FW:
+TMP=tmp                    32M   12M   21M  37% /tmp
+MEM:
+MemTotal:         859632 kB
+MemFree:           30292 kB

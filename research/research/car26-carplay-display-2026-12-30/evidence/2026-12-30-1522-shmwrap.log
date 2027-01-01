@@ -1,0 +1,8 @@
+[entrynav_carplayd] mfi: mock oracle enabled
+[entrynav_carplayd] video: backend=2 ready (800x480)
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: generated persistent identity [UUID-REDACTED]
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:33147
+[entrynav_carplayd] rhmi: listening on /tmp/native-cp/rhmi4.sock
+ENTRYNAV_CARPLAYD_READY port=33147
+[entrynav_carplayd] ready mode=tcp port=33147 fps=30 kombi_target=REAL_HW

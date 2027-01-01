@@ -1,0 +1,11 @@
+UP=1834.56
+TMP=tmp                    32M   11M   22M  32% /tmp
+HMI=active CECONN=active
+-n PLUGIN=
+absent
+PROCS:
+OLD_DIRS:
+ls: cannot access /tmp/carplay130-patched: No such file or directory
+drwxr-xr-x 3 root root 140 Dec 31 00:30 /tmp/carplay130-sw
+
+=== STDERR ===

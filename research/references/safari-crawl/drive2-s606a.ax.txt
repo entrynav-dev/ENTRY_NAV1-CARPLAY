@@ -1,0 +1,407 @@
+AX scope=window offsets=UTF-16
+- [0] AXWindow "Быть, а не казаться, или EntryNav с навигацией (S606A) — BMW 1 series (F21) бензин, 1,6 л, 2013 года | Мультимедиа | DRIVE2" actions=["Raise"]
+  - AXSplitter disabled expanded=false = "-1"
+  - AXGroup id="BrowserView?IsPageLoaded=true&WebViewProcessID=99560"
+    - [1] AXScrollArea expanded=false
+      - [2] AXWebArea expanded=false "Быть, а не казаться, или EntryNav с навигацией (S606A) — BMW 1 series (F21) бензин, 1,6 л, 2013 года | Мультимедиа | DRIVE2" url="https://www.drive2.ru/l/10044520/"
+        - [3] AXGroup subrole=AXLandmarkBanner expanded=false
+          - [4] AXLink expanded=false url="https://www.drive2.ru/"
+          - [5] AXGroup expanded=false
+            - [6] AXStaticText expanded=false = "Автомобильная социальная сеть"
+          - [7] AXLink expanded=false "Войти" url="https://www.drive2.ru/reception/?.AMRU=https%3A%2F%2Fwww.drive2.ru%2Fl%2F10044520%2F"
+            - [8] AXStaticText expanded=false = "Войти"
+          - [9] AXLink expanded=false "Зарегистрироваться" url="https://www.drive2.ru/signup/"
+            - [10] AXStaticText expanded=false = "Зарегистрироваться"
+        - [11] AXGroup subrole=AXLandmarkMain expanded=false
+          - [12] AXGroup subrole=AXLandmarkNavigation expanded=false
+            - [13] AXLink expanded=false "Поиск" url="https://www.drive2.ru/search/"
+              - [14] AXStaticText expanded=false = "Поиск"
+            - [15] AXLink expanded=false "Купить машину на Дроме" url="https://www.drive2.ru/_api/drom/navigate"
+              - [16] AXStaticText expanded=false = "Купить машину"
+              - [17] AXStaticText expanded=false = " на Дроме"
+            - [18] AXLink expanded=false "Каталог машин" url="https://www.drive2.ru/cars/"
+              - [19] AXStaticText expanded=false = "Каталог машин"
+            - [20] AXLink expanded=false "Бортжурналы" url="https://www.drive2.ru/experience/"
+              - [21] AXStaticText expanded=false = "Бортжурналы"
+            - [22] AXLink expanded=false "Журнал" url="https://www.drive2.ru/journal/"
+              - [23] AXStaticText expanded=false = "Журнал"
+            - [24] AXLink expanded=false "Гид покупателя" url="https://www.drive2.ru/guide"
+              - [25] AXStaticText expanded=false = "Гид покупателя"
+            - [26] AXLink expanded=false "Сообщества" url="https://www.drive2.ru/communities/"
+              - [27] AXStaticText expanded=false = "Сообщества"
+          - [28] AXGroup subrole=AXLandmarkNavigation expanded=false
+            - [29] AXHeading expanded=false "BMW 1 SERIES (F21)" = "3"
+              - [30] AXStaticText expanded=false = "BMW 1 SERIES (F21)"
+              - [31] AXGroup subrole=AXEmptyGroup expanded=false
+            - [32] AXLink expanded=false "Все 1 series (F21) на DRIVE2" url="https://www.drive2.ru/cars/bmw/1_series/g4008/"
+              - [33] AXStaticText expanded=false = "Все 1 series (F21) на DRIVE2"
+            - [34] AXLink expanded=false "Бортжурналы владельцев" url="https://www.drive2.ru/experience/bmw/g4008/"
+              - [35] AXStaticText expanded=false = "Бортжурналы владельцев"
+            - [36] AXLink expanded=false "Запчасти в Барахолке 37" url="https://www.drive2.ru/market/?generation=4008"
+              - [37] AXStaticText expanded=false = "Запчасти в Барахолке "
+              - [38] AXStaticText expanded=false = "37"
+          - [39] AXGroup expanded=false
+            - [40] AXGroup subrole=AXSectionHeader expanded=false
+              - [41] AXGroup subrole=AXApplicationGroup expanded=false
+                - [42] AXGroup expanded=false
+                  - [43] AXLink expanded=false "Машины" url="https://www.drive2.ru/cars/"
+                    - [44] AXStaticText expanded=false = "Машины"
+                  - [45] AXStaticText expanded=false = "    "
+                - [46] AXGroup expanded=false
+                  - [47] AXLink expanded=false "BMW" url="https://www.drive2.ru/cars/bmw/"
+                    - [48] AXStaticText expanded=false = "BMW"
+                  - [49] AXStaticText expanded=false = "    "
+                - [50] AXGroup expanded=false
+                  - [51] AXLink expanded=false "1 series" url="https://www.drive2.ru/cars/bmw/1_series/m41/"
+                    - [52] AXStaticText expanded=false = "1 series"
+                  - [53] AXStaticText expanded=false = "    "
+                - [54] AXGroup expanded=false
+                  - [55] AXLink expanded=false "F21" url="https://www.drive2.ru/cars/bmw/1_series/g4008/"
+                    - [56] AXStaticText expanded=false = "F21"
+                  - [57] AXStaticText expanded=false = "    "
+                - [58] AXGroup expanded=false
+                  - [59] AXLink expanded=false "BMW 1 series CEBEP_SPB_service" url="https://www.drive2.ru/r/bmw/1_series/885562/"
+                    - [60] AXStaticText expanded=false = "BMW 1 series CEBEP_SPB_service"
+            - [61] AXLink expanded=false url="https://www.drive2.ru/r/bmw/1_series/885562/"
+              - [62] AXImage expanded=false url="https://a1.drive-data.ru/52a4e9es-480.jpg"
+            - [63] AXGroup expanded=false
+              - [64] AXLink expanded=false "Бензин 1.6 л (237 л. с.), автомат, задний, 2013" url="https://www.drive2.ru/r/bmw/1_series/885562/"
+                - [65] AXStaticText expanded=false = "Бензин 1.6 л (237 л. с.), автомат, задний, 2013"
+            - [66] AXGroup expanded=false
+              - [67] AXStaticText expanded=false = "Санкт-Петербург, Россия"
+            - [68] AXHeading expanded=false "Быть, а не казаться, или EntryNav с навигацией (S606A)" = "1"
+              - [69] AXStaticText expanded=false = "Быть, а не казаться, или EntryNav с навигацией (S606A)"
+            - [70] AXLink expanded=false url="https://www.drive2.ru/users/cebep-spb/"
+              - [71] AXImage expanded=false url="https://a1.drive-data.ru/J-L5FeZXk55AqNm-UGiiNMw6Tik-100.jpg"
+            - [72] AXLink expanded=false "CEBEP-SPB" url="https://www.drive2.ru/users/cebep-spb/"
+              - [73] AXStaticText expanded=false = "CEBEP-SPB"
+            - [74] AXGroup expanded=false
+              - [75] AXStaticText expanded=false = "26 мая 2016"
+            - [76] AXGroup expanded=false
+              - [77] AXStaticText expanded=false = "До сих пор у многих вызывает недоумение факт, что в головном устройстве "
+              - [78] AXLink expanded=false "ЕнтриНАВ" url="https://www.drive2.ru/l/5891204/"
+                - [79] AXStaticText expanded=false = "ЕнтриНАВ"
+              - [80] AXStaticText expanded=false = " может не быть навигации. Вернее её там в 99 процентах случаев как раз и нету, а навигация есть только в названии. Но есть оставшийся один процент. И она существует."
+            - [81] AXGroup expanded=false
+              - [82] AXStaticText expanded=false = "EntryNav с навигацией!"
+              - [83] AXStaticText expanded=false = "Очень редкий зверь на территории РФ. Опция S606A."
+            - [84] AXGroup expanded=false
+              - [85] AXStaticText expanded=false = "С фронта выглядит также как обычный Ентринав, отличия только в дополнительном разъеме GPS. Смотрите на фото Ентринав с навигацией сверху — самый левый FAKRA разъем синего цвета."
+            - [86] AXGroup expanded=false
+              - [87] AXLink expanded=false "EntryNav с навигацией (S606A) — BMW 1 series (F21)" url="https://a1.drive-data.ru/eca2f56s-1920.jpg"
+                - [88] AXImage expanded=false "EntryNav с навигацией (S606A) — BMW 1 series (F21)" url="https://a1.drive-data.ru/eca2f56s-1920.jpg"
+              - [89] AXGroup expanded=false
+                - [90] AXStaticText expanded=false = "EntryNav с навигацией (S606A)"
+            - [91] AXGroup expanded=false
+              - [92] AXStaticText expanded=false = "Идет в коплекте с монитором с антибликовым покрытием (у меня разбился). Такой же на Champ2 используется:"
+            - [93] AXGroup expanded=false
+              - [94] AXLink expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/4a2f56s-1920.jpg"
+                - [95] AXImage expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/4a2f56s-1920.jpg"
+            - [96] AXGroup expanded=false
+              - [97] AXStaticText expanded=false = "Умеет все то же самое, что и "
+              - [98] AXLink expanded=false "простой EntryNav" url="https://www.drive2.ru/l/5891204/"
+                - [99] AXStaticText expanded=false = "простой EntryNav"
+              - [100] AXStaticText expanded=false = " плюс навигация:"
+            - [101] AXGroup expanded=false
+              - [102] AXLink expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/c4a2f56s-1920.jpg"
+                - [103] AXImage expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/c4a2f56s-1920.jpg"
+            - [104] AXGroup expanded=false
+              - [105] AXStaticText expanded=false = "Использует свою версию карт Europe Route, генерация кодов для обновления которой слегка более сложная задача, чем обычно."
+            - [106] AXGroup expanded=false
+              - [107] AXLink expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/44a2f56s-1920.jpg"
+                - [108] AXImage expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/44a2f56s-1920.jpg"
+            - [109] AXGroup expanded=false
+              - [110] AXStaticText expanded=false = "Прекрасно работает с базовым монитором вместо разбитого:"
+            - [111] AXGroup expanded=false
+              - [112] AXLink expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/94a2f56s-1920.jpg"
+                - [113] AXImage expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/94a2f56s-1920.jpg"
+            - [114] AXGroup expanded=false
+              - [115] AXStaticText expanded=false = "Когда голова эта была у меня, с экраном от НБТ "
+              - [116] AXLink expanded=false "по известному алгоритму" url="https://www.drive2.ru/l/9076668/"
+                - [117] AXStaticText expanded=false = "по известному алгоритму"
+              - [118] AXStaticText expanded=false = " она работать отказалась. Однако, уважаемый "
+              - [119] AXLink expanded=false "irshat5177" url="https://www.drive2.ru/users/irshat5177/"
+                - [120] AXStaticText expanded=false = "irshat5177"
+              - [121] AXStaticText expanded=false = ", после обновления прошивки смог подружить ее с 8.8 дюймовым экраном от NBT. "
+              - [122] AXStaticText expanded=false = "Фоточек к сожалению нет, "
+              - [123] AXStaticText expanded=false = "но работает все корректно. Полиэкран и т.д.</i>"
+              - [124] AXStaticText expanded=false = "Добавил фотки с большим экраном!"
+            - [125] AXGroup expanded=false
+              - [126] AXStaticText expanded=false = "Показывает трехмерные картинки как старший брат НБТ:"
+            - [127] AXGroup expanded=false
+              - [128] AXLink expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/4ca2f56s-1920.jpg"
+                - [129] AXImage expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/4ca2f56s-1920.jpg"
+            - [130] AXGroup expanded=false
+              - [131] AXStaticText expanded=false = "В столице умеет принимать дорожную информацию через RDS (для RTTI даже разъема нет):"
+            - [132] AXGroup expanded=false
+              - [133] AXLink expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/a8a2f56s-1920.jpg"
+                - [134] AXImage expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/a8a2f56s-1920.jpg"
+            - [135] AXGroup expanded=false
+              - [136] AXLink expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/48a2f56s-1920.jpg"
+                - [137] AXImage expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/48a2f56s-1920.jpg"
+            - [138] AXGroup expanded=false
+              - [139] AXStaticText expanded=false = "Жесткого диска внутри нет. Вообще для любителей конспирологии и рассуждений о возможности добавления навигации в простой EntryNav вот сравнительные фотки внутренностей. Отличить платы можно только по разъемам:"
+            - [140] AXGroup expanded=false
+              - [141] AXLink expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/aca2f56s-1920.jpg"
+                - [142] AXImage expanded=false "Фото в бортжурнале BMW 1 series (F21)" url="https://a1.drive-data.ru/aca2f56s-1920.jpg"
+            - [143] AXGroup expanded=false
+              - [144] AXStaticText expanded=false = "UPD 08.06.16, вот так ентринав с навигацией работает с дисплеем 8.8 дюйма от NBT(CIC):"
+            - [145] AXGroup expanded=false
+              - [146] AXLink expanded=false "EntryNav + 8.8 дюймов дисплей — BMW 1 series (F21)" url="https://a1.drive-data.ru/dbd7836s-1920.jpg"
+                - [147] AXImage expanded=false "EntryNav + 8.8 дюймов дисплей — BMW 1 series (F21)" url="https://a1.drive-data.ru/dbd7836s-1920.jpg"
+              - [148] AXGroup expanded=false
+                - [149] AXStaticText expanded=false = "EntryNav + 8.8 дюймов дисплей"
+            - [150] AXGroup expanded=false
+              - [151] AXLink expanded=false "EntryNav + 8.8 дюймов дисплей — BMW 1 series (F21)" url="https://a1.drive-data.ru/3bd7836s-1920.jpg"
+                - [152] AXImage expanded=false "EntryNav + 8.8 дюймов дисплей — BMW 1 series (F21)" url="https://a1.drive-data.ru/3bd7836s-1920.jpg"
+              - [153] AXGroup expanded=false
+                - [154] AXStaticText expanded=false = "EntryNav + 8.8 дюймов дисплей"
+            - [155] AXGroup expanded=false
+              - [156] AXLink expanded=false "EntryNav + 8.8 дюймов дисплей — BMW 1 series (F21)" url="https://a1.drive-data.ru/c7d7836s-1920.jpg"
+                - [157] AXImage expanded=false "EntryNav + 8.8 дюймов дисплей — BMW 1 series (F21)" url="https://a1.drive-data.ru/c7d7836s-1920.jpg"
+              - [158] AXGroup expanded=false
+                - [159] AXStaticText expanded=false = "EntryNav + 8.8 дюймов дисплей"
+            - [160] AXGroup expanded=false
+              - [161] AXStaticText expanded=false = "Вот такое недостающее звено эволюции существует, между простой Entrynav и мажорским NBT."
+            - [162] AXGroup expanded=false
+              - [163] AXStaticText expanded=false = "#занесеновкраснуюкнигу"
+            - [164] AXGroup expanded=false
+              - [165] AXStaticText expanded=false = "26 мая 2016"
+            - [166] AXGroup expanded=false
+              - [167] AXButton expanded=false "169"
+              - [168] AXStaticText expanded=false = "169"
+            - [169] AXLink expanded=false "102" url="https://www.drive2.ru/l/10044520/#comments"
+              - [170] AXStaticText expanded=false = "102"
+            - [171] AXGroup expanded=false
+              - [172] AXButton expanded=false
+            - [173] AXHeading expanded=false "Смотрите также" = "3"
+              - [174] AXStaticText expanded=false = "Смотрите также"
+            - [175] AXLink expanded=false "Навигация, IPad mini & iOBD2 BMW 1 series (F21)\n\n10\n\n53 27 марта 2014" url="https://www.drive2.ru/l/3310848/"
+              - [176] AXHeading expanded=false "Навигация, IPad mini & iOBD2" = "4"
+                - [177] AXStaticText expanded=false = "Навигация, IPad mini & iOBD2"
+              - [178] AXGroup expanded=false
+                - [179] AXStaticText expanded=false = "BMW 1 series (F21)"
+              - [180] AXStaticText expanded=false = "10"
+              - [181] AXStaticText expanded=false = "53"
+              - [182] AXGroup expanded=false
+                - [183] AXStaticText expanded=false = "27 марта 2014"
+            - [184] AXLink expanded=false "Установка радио BMW Professional вместо Bisness CD — Часть 4. BMW 1 series (F21)\n\n14\n\n91 3 августа 2014" url="https://www.drive2.ru/l/4271103/"
+              - [185] AXHeading expanded=false "Установка радио BMW Professional вместо Bisness CD — Часть 4." = "4"
+                - [186] AXStaticText expanded=false = "Установка радио BMW Professional вместо Bisness CD — Часть 4."
+              - [187] AXGroup expanded=false
+                - [188] AXStaticText expanded=false = "BMW 1 series (F21)"
+              - [189] AXStaticText expanded=false = "14"
+              - [190] AXStaticText expanded=false = "91"
+              - [191] AXGroup expanded=false
+                - [192] AXStaticText expanded=false = "3 августа 2014"
+            - [193] AXLink expanded=false "Замена Головного устройства и установка климата. BMW 1 series (F21)\n\n6\n\n0 10 мая 2019" url="https://www.drive2.ru/l/530682586754712254/"
+              - [194] AXHeading expanded=false "Замена Головного устройства и установка климата." = "4"
+                - [195] AXStaticText expanded=false = "Замена Головного устройства и установка климата."
+              - [196] AXGroup expanded=false
+                - [197] AXStaticText expanded=false = "BMW 1 series (F21)"
+              - [198] AXStaticText expanded=false = "6"
+              - [199] AXStaticText expanded=false = "0"
+              - [200] AXGroup expanded=false
+                - [201] AXStaticText expanded=false = "10 мая 2019"
+            - [202] AXHeading expanded=false "Машины в продаже" = "3"
+              - [203] AXStaticText expanded=false = "Машины в продаже"
+            - [204] AXLink expanded=false "Дром" url="https://auto.drom.ru/?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [205] AXStaticText expanded=false = "Дром"
+            - [206] AXButton expanded=false
+            - [207] AXLink expanded=false "Кемерово BMW 1-Series, 2018 1 450 000 ₽" url="https://auto.drom.ru/kemerovo/bmw/1-series/823720485.html?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [208] AXGroup expanded=false
+                - [209] AXStaticText expanded=false = "Кемерово"
+              - [210] AXHeading expanded=false "BMW 1-Series, 2018" = "4"
+                - [211] AXStaticText expanded=false = "BMW 1-Series, 2018"
+              - [212] AXStaticText expanded=false = "1 450 000 ₽"
+            - [213] AXLink expanded=false "Новороссийск BMW 1-Series, 2012 1 100 000 ₽" url="https://auto.drom.ru/novorossiysk/bmw/1-series/785255251.html?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [214] AXGroup expanded=false
+                - [215] AXStaticText expanded=false = "Новороссийск"
+              - [216] AXHeading expanded=false "BMW 1-Series, 2012" = "4"
+                - [217] AXStaticText expanded=false = "BMW 1-Series, 2012"
+              - [218] AXStaticText expanded=false = "1 100 000 ₽"
+            - [219] AXLink expanded=false "Красноярск BMW 1-Series, 2015 1 250 000 ₽" url="https://auto.drom.ru/krasnoyarsk/bmw/1-series/933379424.html?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [220] AXGroup expanded=false
+                - [221] AXStaticText expanded=false = "Красноярск"
+              - [222] AXHeading expanded=false "BMW 1-Series, 2015" = "4"
+                - [223] AXStaticText expanded=false = "BMW 1-Series, 2015"
+              - [224] AXStaticText expanded=false = "1 250 000 ₽"
+            - [225] AXLink expanded=false "Екатеринбург BMW 1-Series, 2013 830 000 ₽" url="https://auto.drom.ru/ekaterinburg/bmw/1-series/326553373.html?utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [226] AXGroup expanded=false
+                - [227] AXStaticText expanded=false = "Екатеринбург"
+              - [228] AXHeading expanded=false "BMW 1-Series, 2013" = "4"
+                - [229] AXStaticText expanded=false = "BMW 1-Series, 2013"
+              - [230] AXStaticText expanded=false = "830 000 ₽"
+            - [231] AXLink expanded=false "Посмотреть ещё" url="https://auto.drom.ru/bmw/1-series/generation2/?ph=1&unsold=1&utm_source=drive2&utm_medium=cpt&utm_campaign=drom_00_russia_integration_desktop_media_handmade&utm_content=desktop_integration_logbook&erid=S4Ssbqz46iH2eGDJtKZsvraaAMLn6eMX8DpWbrbGQUhmdM6tpRNvnx"
+              - [232] AXStaticText expanded=false = "Посмотреть ещё"
+            - [233] AXStaticText expanded=false = "Реклама"
+            - [234] AXHeading expanded=false "Комменты 102" = "3"
+              - [235] AXStaticText expanded=false = "Комменты "
+              - [236] AXStaticText expanded=false = "102"
+            - [237] AXStaticText expanded=false = "Войдите или зарегистрируйтесь, чтобы писать комментарии, задавать вопросы и участвовать в обсуждении."
+            - [238] AXLink expanded=false "Войти" url="https://www.drive2.ru/reception/?.AMRU=https%3A%2F%2Fwww.drive2.ru%2Fl%2F10044520%2F"
+              - [239] AXStaticText expanded=false = "Войти"
+            - [240] AXLink expanded=false "Зарегистрироваться" url="https://www.drive2.ru/signup/"
+              - [241] AXStaticText expanded=false = "Зарегистрироваться"
+            - [242] AXLink expanded=false url="https://www.drive2.ru/users/alchikov-bma/"
+            - [243] AXLink expanded=false "Alchikov-BMA" url="https://www.drive2.ru/users/alchikov-bma/"
+              - [244] AXStaticText expanded=false = "Alchikov-BMA"
+            - [245] AXGroup expanded=false
+              - [246] AXStaticText expanded=false = "Я езжу на "
+              - [247] AXLink expanded=false "BMW X5 (E70)" url="https://www.drive2.ru/r/bmw/x5/605194840501656896/"
+                - [248] AXStaticText expanded=false = "BMW X5 (E70)"
+            - [249] AXGroup expanded=false
+              - [250] AXStaticText expanded=false = "Алексей здравствуйте, подскажите пожалуйста, F10 2015г.в с штатной entrynav."
+              - [251] AXStaticText expanded=false = "Без снятия головы, например через диагностику можно понять поддерживает башка навигацию? Или легче голову скинуть?))"
+              - [252] AXStaticText expanded=false = "Спасибо."
+            - [253] AXButton expanded=false "Ответить"
+            - [254] AXGroup expanded=false
+              - [255] AXButton expanded=false
+            - [256] AXLink expanded=false "4 года" url="https://www.drive2.ru/l/10044520/#a642758830630922025"
+              - [257] AXStaticText expanded=false = "4 года"
+            - [258] AXLink expanded=false url="https://www.drive2.ru/users/cebep-spb/"
+            - [259] AXLink expanded=false "CEBEP-SPB" url="https://www.drive2.ru/users/cebep-spb/"
+              - [260] AXStaticText expanded=false = "CEBEP-SPB"
+            - [261] AXStaticText expanded=false = "Автор"
+            - [262] AXGroup expanded=false
+              - [263] AXLink expanded=false "Я могу помочь : чип, карплей, bmw id, русификация BMW. Сервис в СПб и удаленно." url="https://www.drive2.ru/users/cebep-spb/"
+                - [264] AXStaticText expanded=false = "Я могу помочь : чип, карплей, bmw id, русификация BMW. Сервис в СПб и удаленно."
+            - [265] AXGroup expanded=false
+              - [266] AXStaticText expanded=false = "Добрый день."
+            - [267] AXGroup expanded=false
+              - [268] AXStaticText expanded=false = "Если там нет навигации, то она ее не поддерживает."
+            - [269] AXButton expanded=false "Ответить"
+            - [270] AXGroup expanded=false
+              - [271] AXButton expanded=false
+            - [272] AXLink expanded=false "4 года" url="https://www.drive2.ru/l/10044520/#a642765427700678933"
+              - [273] AXStaticText expanded=false = "4 года"
+            - [274] AXButton expanded=false
+            - [275] AXLink expanded=false url="https://www.drive2.ru/users/segavss/"
+            - [276] AXLink expanded=false "SegaVSS" url="https://www.drive2.ru/users/segavss/"
+              - [277] AXStaticText expanded=false = "SegaVSS"
+            - [278] AXGroup expanded=false
+              - [279] AXLink expanded=false "Я могу помочь c BMW: Carplay, русификация, кодирование, обновление ПО, чип-тюнинг" url="https://www.drive2.ru/users/segavss/"
+                - [280] AXStaticText expanded=false = "Я могу помочь c BMW: Carplay, русификация, кодирование, обновление ПО, чип-тюнинг"
+            - [281] AXGroup expanded=false
+              - [282] AXStaticText expanded=false = "Алексей, если entrynav2 с f серии (Carplay активирован) поставить на другую машину — F30 (где сейчас стоит entry) и закодировать, Carplay слетит?"
+            - [283] AXButton expanded=false "Ответить"
+            - [284] AXGroup expanded=false
+              - [285] AXButton expanded=false
+            - [286] AXLink expanded=false "4 года" url="https://www.drive2.ru/l/10044520/#a641734360671716775"
+              - [287] AXStaticText expanded=false = "4 года"
+            - [288] AXGroup expanded=false
+              - [289] AXStaticText expanded=false = "Пожалуйста, войдите, чтобы пользоваться всеми функциями Drive2"
+            - [290] AXLink expanded=false "Войти" url="https://www.drive2.ru/reception/?.AMRU=https%3A%2F%2Fwww.drive2.ru%2Fl%2F10044520%2F"
+              - [291] AXStaticText expanded=false = "Войти"
+        - [292] AXGroup subrole=AXLandmarkContentInfo expanded=false
+          - [293] AXGroup expanded=false
+            - [294] AXLink expanded=false "Помощь" url="https://www.drive2.ru/help/"
+              - [295] AXStaticText expanded=false = "Помощь"
+            - [296] AXLink expanded=false "Написать в поддержку" url="https://www.drive2.ru/help/support"
+              - [297] AXStaticText expanded=false = "Написать в поддержку"
+            - [298] AXLink expanded=false "Символика" url="https://www.drive2.ru/o/BrandSupport"
+              - [299] AXStaticText expanded=false = "Символика"
+            - [300] AXLink expanded=false "VK" url="https://vk.ru/drive2"
+              - [301] AXStaticText expanded=false = "VK"
+            - [302] AXLink expanded=false "Телеграм" url="https://telegram.me/drive2russia"
+              - [303] AXStaticText expanded=false = "Телеграм"
+            - [304] AXLink expanded=false "Макс" url="https://max.ru/drive2russia"
+              - [305] AXStaticText expanded=false = "Макс"
+            - [306] AXLink expanded=false "Мобильный DRIVE2" url="https://www.drive2.ru/mobile/"
+              - [307] AXStaticText expanded=false = "Мобильный DRIVE2"
+          - [308] AXGroup expanded=false
+            - [309] AXLink expanded=false "О проекте" url="https://www.drive2.ru/about/"
+              - [310] AXStaticText expanded=false = "О проекте"
+            - [311] AXLink expanded=false "Бизнес-аккаунт" url="https://www.drive2.ru/business/"
+              - [312] AXStaticText expanded=false = "Бизнес-аккаунт"
+            - [313] AXLink expanded=false "Реклама и сотрудничество" url="https://www.drive2.ru/promo/"
+              - [314] AXStaticText expanded=false = "Реклама и сотрудничество"
+          - [315] AXGroup expanded=false
+            - [316] AXLink expanded=false "Правила сайта" url="https://www.drive2.ru/rules/"
+              - [317] AXStaticText expanded=false = "Правила сайта"
+            - [318] AXLink expanded=false "Пользовательское соглашение" url="https://www.drive2.ru/agreement/"
+              - [319] AXStaticText expanded=false = "Пользовательское соглашение"
+            - [320] AXLink expanded=false "Политика конфиденциальности" url="https://www.drive2.ru/data-use/"
+              - [321] AXStaticText expanded=false = "Политика конфиденциальности"
+            - [322] AXLink expanded=false "Применяются рекомендательные технологии" url="https://www.drive2.ru/agreement/recommendations/"
+              - [323] AXStaticText expanded=false = "Применяются рекомендательные технологии"
+          - [324] AXGroup expanded=false
+            - [325] AXStaticText expanded=false = "© ООО «Драйв», 2008–2026"
+      - [326] AXScrollBar expanded=false = "0"
+  - [327] AXToolbar
+    - [328] AXButton "Seitenleiste einblenden"
+    - [329] AXMenuButton "Tabgruppenauswahl"
+    - AXGroup id="BackForwardSegmentedControl"
+      - [330] AXButton subrole=AXSegment "Zurück" help="Die vorherige Seite anzeigen"
+      - AXButton subrole=AXSegment disabled "Weiter" help="Die nächste Seite anzeigen"
+    - AXButton "AdGuard for Safari"
+      - AXButton "AdGuard for Safari"
+        - [331] AXButton "AdGuard for Safari"
+    - [332] AXButton "Seitenmenü"
+    - [333] AXButton "Seite zur Leseliste hinzufügen"
+    - [334] AXTextField valueWritable=true selectionWritable=false "Intelligentes Suchfeld" = "https://www.drive2.ru/l/10044520/" selection=[0,0] actions=["Confirm","ShowDefaultUI","ShowAlternateUI"]
+    - [335] AXButton "Übersetzung verfügbar"
+    - [336] AXButton "Diese Seite neu laden"
+    - [337] AXButton "Teilen"
+    - AXButton "Neuer Tab"
+      - AXButton "Neuer Tab"
+        - [338] AXButton "hinzufügen" help="Neuer Tab"
+    - [339] AXButton "Tabübersicht"
+  - AXGroup "Tab-Leiste" description="Tableiste, 16 Tabs, 3 fixierte Tabs"
+    - [340] AXRadioButton subrole=AXTabButton valueWritable=false "Apple CarPlay running on CIC native | SpoolStreet Forums" = "0" actions=["Tab schließen"]
+      - [341] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [342] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [343] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [344] AXRadioButton subrole=AXTabButton valueWritable=false "deep research and problem solving — DeepSeek Harness" = "0" actions=["Tab schließen"]
+      - [345] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [346] AXRadioButton subrole=AXTabButton valueWritable=false "ZimaOS" = "0" actions=["Tab schließen"]
+      - [347] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [348] AXRadioButton subrole=AXTabButton valueWritable=false "Dateien" = "0" actions=["Tab schließen"]
+      - [349] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [350] AXRadioButton subrole=AXTabButton valueWritable=false "JayJay3071/nbt-android-auto: Wired Android Auto and Apple CarPlay for the original BMW NBT head unit (QNX 6.5 x86): sharp full-screen picture, iDrive controller, sound with title and cover, cluster navigation" = "0" actions=["Tab schließen"]
+      - [351] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [352] AXRadioButton subrole=AXTabButton valueWritable=false "how to share website as pdf mac - Google Suche" = "0" actions=["Tab schließen"]
+      - [353] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [354] AXRadioButton subrole=AXTabButton valueWritable=false "Bmw Nbt Evo F30 online kaufen | eBay" = "0" actions=["Tab schließen"]
+      - [355] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [356] AXRadioButton subrole=AXTabButton valueWritable=false "BMW F45 Navi Rechner Head Unit HU ENTRY NAV US 6822083 | eBay.de" = "0" actions=["Tab schließen"]
+      - [357] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [358] AXRadioButton subrole=AXTabButton valueWritable=false "AX88772B - Google Suche" = "0" actions=["Tab schließen"]
+      - [359] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [360] AXRadioButton subrole=AXTabButton valueWritable=false "Asix AX88772B AX88772B AX88772 USB auf RJ45 LAN-Konverter 10 m 100 m: Amazon.de: Computer & Zubehör" = "0" actions=["Tab schließen"]
+      - [361] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [362] AXRadioButton subrole=AXTabButton valueWritable=false "Home | OpenCode Console" = "0" actions=["Tab schließen"]
+      - [363] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+    - [364] AXRadioButton subrole=AXTabButton valueWritable=false "Free Online Video Downloader - Download Any Video via link" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [365] AXRadioButton subrole=AXTabButton valueWritable=false "Rave Game Search" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [366] AXRadioButton subrole=AXTabButton valueWritable=false "Programmable Search Engine" value=unavailable actions=["Tab schließen"]
+      - AXImage id="FaviconImageView"
+    - [367] AXRadioButton subrole=AXTabButton valueWritable=false "Быть, а не казаться, или EntryNav с навигацией (S606A) — BMW 1 series (F21) бензин, 1,6 л, 2013 года | Мультимедиа | DRIVE2" = "1" actions=["Tab schließen"]
+      - [368] AXButton "Tab schließen" description="Schließen"
+      - AXImage id="FaviconImageView"
+- [369] AXMenuBar expanded=false id="_NS:1292" actions=["Cancel"]
+  - [370] AXMenuBarItem expanded=false "Apple" actions=["Cancel"]
+  - [371] AXMenuBarItem expanded=false "Safari" actions=["Cancel"]
+  - [372] AXMenuBarItem expanded=false "Ablage" actions=["Cancel"]
+  - [373] AXMenuBarItem expanded=false "Bearbeiten" actions=["Cancel"]
+  - [374] AXMenuBarItem expanded=false "Darstellung" actions=["Cancel"]
+  - [375] AXMenuBarItem expanded=false "Verlauf" actions=["Cancel"]
+  - [376] AXMenuBarItem expanded=false "Lesezeichen" actions=["Cancel"]
+  - [377] AXMenuBarItem expanded=false "Entwickler" actions=["Cancel"]
+  - [378] AXMenuBarItem expanded=false "Fenster" actions=["Cancel"]
+  - [379] AXMenuBarItem expanded=false "Hilfe" actions=["Cancel"]
+Menu contents omitted; request includeMenus=true to expand.

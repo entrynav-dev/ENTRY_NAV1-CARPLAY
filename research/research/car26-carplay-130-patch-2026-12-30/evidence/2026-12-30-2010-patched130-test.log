@@ -1,0 +1,30 @@
+BEFORE_UPTIME=456.11
+HMI=active
+===LOG===
+[entrynav_carplayd] mfi: mock oracle enabled
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+NvxLiteH264DecoderInit : Opening TVMR H264 block 
+[entrynav_carplayd] video: backend unavailable (rc=-4), continuing headless
+[entrynav_carplayd] audio: backend=1 started
+[entrynav_carplayd] airplay: airplay: generated persistent identity [UUID-REDACTED]
+[entrynav_carplayd] airplay: airplay: listening on 127.0.0.1:46396
+[entrynav_carplayd] rhmi: listening on /tmp/carplay130-patched/rhmi.sock
+DbusIpcmodule: using system bus
+ENTRYNAV_CARPLAYD_READY port=46396
+[entrynav_carplayd] ready mode=tcp port=46396 fps=30 kombi_target=REAL_HW
+AFTER_UPTIME=465.16
+HMI=active
+CECONN=active
+===SURFACES===
+method return sender=:1.1 -> dest=:1.62 reply_serial=2
+   array [
+      uint32 0
+      uint32 131072
+      uint32 196609
+      uint32 458752
+      uint32 589824
+      uint32 589825
+   ]
+===USB===
+/sys/bus/usb/devices/1-1 05ac:12a8 cfg=2

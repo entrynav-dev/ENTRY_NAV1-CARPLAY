@@ -1,0 +1,158 @@
+Skip to main content
+Modifying MINI Visual Boost Software : r/MINI
+Search in ⁨r/MINI⁩
+Advertise on Reddit
+Create
+Create post
+Open inbox
+6
+Skip to Navigation
+Skip to Right Sidebar
+Go to MINI
+r/MINI
+2mo ago
+u/alfiestutoring
+Modifying MINI Visual Boost Software
+Hey guys, apologies if this is the wrong place to ask but would appreciate some help with this.
+It\'s probably a bit of an ambitious project, but I want to mod the software in my MINI Visual Boost unit (my MINI is 2016, F56 model). I know I could get a new unit, but I want to try to mod it if possible. I would like to code my own UI, apps, etc. Not trying to modify the car\'s software or anything, just the infotainment unit. If anyone has tried this, or knows where to start, any help is appreciated!
+(Not my picture, but my display is identical to this - so I assume it is Visual Boost due to age of the car)
+1
+Join the conversation
+Comments Section
+geekypenguin91
+2mo ago
+F55
+Best of luck but I don\'t believe what you\'re asking is possible
+alfiestutoring
+OP
+2mo ago
+thanks, I need it haha
+Eastern_Team6904
+2mo ago
+Top 1% Poster
+Why would you want to upgrade. That\'s state of the art UX!
+alfiestutoring
+OP
+2mo ago
+It\'s nice don\'t get me wrong! But I don\'t particularly love the Spotify integration, which I would like to rewrite and there\'s no navigation on my one. MINI Connected is discontinued for my MINI :(
+Also would be cool to do some things with the lights while playing songs, custom UI stuff etc
+schakoska
+2mo ago
+R56
+Top 1% Commenter
+Ignore the sub\'s troll
+schakoska
+2mo ago
+R56
+Top 1% Commenter
+Good luck, someone did something similar to a BMW, idk how
+Community Info Section
+r/MINI
+MINI - Where life gets larger behind the wheel
+For owners and fans of the mighty Mini Cooper. Both new MINIs and Classic Minis are welcome here.
+Created Jun 19, 2010
+Public
+120K
+Weekly visitors
+2.6K
+Weekly contributions
+USER FLAIR
+R/MINI RULES
+1
+No Spam
+2
+No "Hate Speech"
+3
+No Political Arguments
+4
+No "Doxxing"
+5
+Keep it PG
+MODERATORS
+Message Mods
+u/MrDerk
+R56
+u/oneinfour
+Mk7 Classic
+u/chickenmaster04
+R50 SQUADDD (Turbo Edition)
+Me.r50
+View all moderators
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Impressum
+Reddit, Inc. © 2026. All rights reserved.
+Home
+Popular
+News
+Explore
+GAMES ON REDDIT
+Hexa Stack
+Winter Magic Event
+137K
+ monthly players
+Auto Forge
+Death by AI
+Romantish
+Discover More
+CUSTOM FEEDS
+RECENT
+r/F30
+r/opencode
+r/ClaudeWorkflows
+r/selfhosted
+r/Piracy
+COMMUNITIES
+Manage Communities
+r/AirReps
+r/announcements
+r/ArchaedinsWatchBox
+r/BambuLab
+r/buildapc
+r/CarHacking
+r/ChinaTime
+r/CoutureReps
+r/DecorReps
+r/DeepSeek
+r/DeepSeekHarness
+r/DesignerReps
+r/FashionReps
+r/fpv
+r/fragranceclones
+r/Kennzeichensammler
+r/lepin
+r/LocalLLaMA
+r/meshtastic
+r/Piracy
+r/PiratedGames
+r/QualityReps
+r/RepTime
+r/RLREPS
+r/SeikoMods
+r/selfhosted
+r/sideloaded
+r/SteamDeck
+r/SteamDeckPirates
+r/stocks
+r/Stremio
+r/StremioAddons
+r/wallstreetbets
+RESOURCES
+About Reddit
+Advertise
+Developer Platform
+Reddit Pro
+BETA
+Help
+Blog
+Careers
+Press
+Best of Reddit
+Impressum
+Reddit Rules
+Privacy Policy
+User Agreement
+Accessibility
+Reddit, Inc. © 2026. All rights reserved.

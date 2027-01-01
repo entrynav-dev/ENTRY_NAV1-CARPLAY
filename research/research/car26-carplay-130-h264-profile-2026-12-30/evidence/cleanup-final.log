@@ -1,0 +1,31 @@
+===STOP_DAEMON_IF_ANY===
+===REMOVE_TEMP_FIREWALL===
+===FW_AFTER===
+NO_USB_INPUT
+NO_USB_OUTPUT
+===DISABLE_PLUGIN===
+DISABLED_TO=/tmp/EntryNavCarPlay.disabled.1798669153
+===RESTART_HMI===
+HMI_STATE=active CECONN=active WAIT=0
+===ILM===
+ilm_init rc=0
+on-screen rc=0 len=8
+  layer[0]=0x80010000
+  layer[1]=0x80020000
+  layer[2]=0x80090000
+  layer[3]=0x80030000
+  layer[4]=0x80070000
+  layer[5]=0x80060000
+  layer[6]=0x80040000
+  layer[7]=0x80000000
+===PROCS===
+PID=5958 COMM=HmiMain3D STATE=S
+===CLEAN_TMP===
+===DF===
+tmp                    32M  4.7M   28M  15% /tmp
+===PLUGIN_DIR===
+ls: cannot access /var/opt/hmi/data/rw/Plugins/EntryNavCarPlay: No such file or directory
+===UPTIME===
+2403.79 3439.96
+
+===STDERR===

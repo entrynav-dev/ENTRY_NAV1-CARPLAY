@@ -1,0 +1,3 @@
+STOP_PID=11310 CMD=./entrynav_carplayd_entrynav.alloc4m --mode usb --state-dir /tmp/carplay130-sw/state --rhmi-sock /tmp/entrynav-rhmi.sock --acp-i2c /dev/i2c-0 --width 800 --height 480 --video-backend tegra --audio-backend null --vmost-mode none 
+DAEMON_STOPPED
+
