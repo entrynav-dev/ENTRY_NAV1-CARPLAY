@@ -86,7 +86,7 @@ and the final `docs/AUDIO.md` above.
 
 ## Counts and integrity
 
-- Curated archive payload: **1,067 imported files, 12,837,082 bytes**
+- Curated archive payload: **1,067 imported files, 12,837,097 bytes**
   (12.84 MB), plus this README, `SANITIZATION.md`, `EXCLUSIONS.md` and
   `MANIFEST.tsv` (1,071 files, 13.25 MB in total). The stored files are UTF-8
   text; no firmware, binaries, certificates, private keys or build artifacts
