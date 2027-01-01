@@ -10,8 +10,9 @@ in bereinigter Form (ohne Foren-Handles, Personennamen oder private Kontodaten):
   0x0088/0x008C/0x008D sind RSE_USB; echte A4A-IDs sind 0x0100 ff. Der
   CM-Build 0x0100 scheitert am Allocate an AuxIn 24.0C (kein bereites Geraet,
   DLT: "Allocate received before device ready"), Error 0x20. Die Stock-Quelle
-  nutzt F4.01.103 CreateConnection und F4.01.107 Evo; die Ersatzquelle ist in
-  Arbeit. Dazu Artefakte mit aktivem Audio-Backend und offene Punkte.
+  nutzt F4.01.103 CreateConnection mit echten Kanaelen und F4.01.107 Evo; die
+  Ersatzquelle ist implementiert und host-getestet, der Live-Test steht aus.
+  Dazu Artefakte mit aktivem Audio-Backend und offene Punkte.
 - [AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md](AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md) -
   Externe und eigene Recherche: CIC-Nachruestungen nutzen AUX/BT-Hardware;
   EntryNav2 loest Audio per ConnectionMaster (0x03) mit AuxiliaryInput-Quelle
@@ -232,7 +233,7 @@ in bereinigter Form (ohne Foren-Handles, Personennamen oder private Kontodaten):
   Input-Buffer-Clamp 8 statt 10; nach zwei Binary-Patches `video:
   backend=1 ready (800x480)`. USB/NCM, Pairing, iAP2/MFi und
   `CarPlayStartSession` funktionieren; die IPv6-Firewall blockiert
-  AirPlay auf Port 7000. Mit temporärer usb0-Regel steht TCP 7000, der
+  AirPlay auf Port 7000. Mit temporaerer usb0-Regel steht TCP 7000, der
   verschluesselte AirPlay-/HAP-Handshake mit iOS 27.2.1 schliesst aber
   nicht ab. Patch-Skript, Tools und Evidenz unter
   `../research/car26-carplay-130-patch-2026-12-30/`; englische

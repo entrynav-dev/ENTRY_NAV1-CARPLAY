@@ -183,23 +183,35 @@ isA4ABlockingSourceActive(0xC) = false
   hat keine HID-Schnittstelle und wird deshalb nicht als Apple erkannt;
   cfg 2 waere der iPod-Modus, nicht CarPlay. Eine reine D-Bus-Injektion
   scheidet damit aus.
-- **Stock-Allocate-Kette (statische Analyse, REPORT9):**
+- **Stock-Allocate-Kette (bytegenau, REPORT4):**
   `onAllocate_startResult` sendet an den AudioRoutingManager selbst
   F4.01.103 CreateConnection (Op 6, 6 Byte: eigener Handle BE, SourceId
   `0x001E`, SourceNr `0x03`, Bandwidth 0) und wartet auf dessen ResultAck.
-  Der Kanal-Stream dieses ResultAcks wird in die CM-Antwort
-  `[03][delay/status][channels...]` kopiert. Die frueheren Dummy-Kanaele
-  `01 02` sind daher kein Stock-Verhalten. Erst
-  `onSourceActivity_startResult` (`0xcef44`) sendet fuer Quelle 30 die
-  F4.01.107 PhysicalAllocateEvo; der CM ruft das nicht von selbst auf.
-  Ein Ersatz muss daher auf den CM-eigenen `0x103`-SourceActivity-Befehl
-  warten und dann F4-Evo senden. Die exakte F4-ResultAck-Formatierung und
-  die Abbau-Calls werden derzeit aus den Binaries verifiziert.
+  Genau: `F4 01 103 Op6 Payload 24 3C 00 1E 03 00`; der ResultAck
+  (Op `0x0D`) ist `[Handle 0x243C][A u8][B u8][roher Kanal-Stream]` ohne
+  Laengenbyte. Die CM-Antwort ist Result (Op `0x0C`) mit
+  `[SourceNr 03][B][roher Kanal-Stream]`. Die frueheren Dummy-Kanaele
+  `01 02` waren kein Stock-Verhalten. CreateConnection wird einmal gesendet;
+  Duplikate waehrend des Wartens werden ignoriert, nach Erfolg mit dem
+  gecachten Result beantwortet.
+- **SourceActivity/DeAllocate:** Bei neuer Activity sendet Stock zuerst CM
+  Processing (Op `0x0B`), dann F4.01.107 PhysicalAllocateEvo (Handle
+  `0x240C`, SourceId `0x001E`, edsp `0x1A`) fuer Activity 2 (on) bzw.
+  F4.01.101 PhysicalDeallocate (Handle `0x241C`) fuer 0/1 (off/pause).
+  Das CM-Result `[Source][Activity]` folgt erst nach dem F4-Result/Error.
+  Bei gleicher Activity kommt sofort das CM-Result ohne F4. DeAllocate
+  sendet Processing, dann F4.01.104 RemoveConnection (Handle `0x244C`,
+  SourceId, SourceNr), dann CM-Result `[Source]`. F4-Create-Error wird als
+  CM-Error (Op `0x0F`) weitergegeben; ein lokaler F4-Timeout (8 s) setzt
+  nur den Zustand zurueck und schweigt.
 - **Ersatzquelle:** Das Hilfsprogramm liegt in
   `automotive/jobs/2026-12-30_f31-car26-bootstrap/tools/auxin24c/`
-  (Host-Protokolltests gruen, ARM-Cross-Build erstellt). Es muss noch um
-  die F4.01.103/Evo-Kette und das F4-Result-Handling erweitert werden;
-  kein Live-Test bis zur ausdruecklichen Freigabe des Nutzers.
+  (`vmost_auxin_source.c` mit Protokollmodul). Die F4-Kette ist
+  implementiert; Host-Protokolltest und Host-Zustandsmaschinentest sind
+  gruen, der ARM-Cross-Build ist erstellt. Der Orchestrator
+  `test_auxin_24c.py` und ein Sicherheits-Timer sind vorbereitet. Es gab
+  nach der Nutzerfreigabe-Anforderung keinen HU-Zugriff und keinen
+  Live-Test; dieser wartet auf das ausdrueckliche Go.
 - Der AudioRoutingManager verbindet die JACK-Ports selbst; ein separater
   manueller `jack_connect` ist nicht noetig und bleibt untersagt.
 
@@ -242,6 +254,11 @@ berichtete der Nutzer durchgaengig starke Bildartefakte. Im Video-Lauf mit
 Die Ursache (CPU-Konkurrenz zwischen Decoder und Audio/JACK, Prioritaet,
 Pufferverhalten oder eine andere Wechselwirkung) ist nicht isoliert. Die
 Artefakte koennen nicht als reines 15/20-fps-Problem abgetan werden.
+In Lauf 11 (16:25 UTC) meldete der Nutzer waehrend des fehlgeschlagenen
+CM-Builds ein stehendes Bild ("Bild ist nicht bewegt"). Der Test wurde
+sofort abgebrochen, das HMI-Plugin entfernt und das HMI neu gestartet.
+Ein Zusammenhang mit der etwa 11 s langen CM-Wartezeit ist plausibel,
+aber nicht isoliert.
 
 ## Einordnung der Ergebnisqualitaet
 
@@ -249,7 +266,8 @@ Artefakte koennen nicht als reines 15/20-fps-Problem abgetan werden.
   fehlende Quelle.
 - Evo + JACK sind live nachgewiesen; Ton und Lautstaerke sind es nicht.
 - Der CM-Timeout `0x20` ist auf die fehlende Geraetebereitschaft der
-  Stock-AuxIn-Quelle `24.0C` zurueckgefuehrt; die Ersatzquelle ist in Arbeit.
+  Stock-AuxIn-Quelle `24.0C` zurueckgefuehrt. Die Ersatzquelle ist
+  implementiert und host-getestet; der Live-Test steht aus.
 - Die AudioProcess-/DSI-Fokusstrecke ist nicht gebaut. Nach externer
   EntryNav2-Erfahrung ist sie fuer den ersten vollstaendigen CM-/F4-Test
   voraussichtlich nicht noetig.

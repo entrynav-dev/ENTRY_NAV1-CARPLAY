@@ -137,8 +137,13 @@ Auf unserem EntryNav1 nicht machbar:
   Quelle 30. Der CM ruft letzteres nicht selbst auf. Ein Ersatz fuer
   `24.0C` muss daher die F4.01.103/Evo-Kette nachbilden; Dummy-Kanaele
   `01 02` waeren nur ein Grant-Diagnosebehelf, kein vollstaendiger
-  Audiopfad. Die exakte ResultAck-Bytefolge und die Abbau-Calls werden
-  derzeit aus den Binaries verifiziert.
+  Audiopfad. Die Bytefolge ist inzwischen bytegenau belegt: Der F4-ResultAck
+  ist `[Handle 0x243C][A][B][roher Kanal-Stream]` (kein Laengenbyte); die
+  CM-Antwort ist `[03][B][roher Kanal-Stream]`. F4 CreateConnection wird
+  einmal gesendet; SourceActivity fuehrt zu CM-Processing, F4 Evo/Dealloc
+  und erst danach zum CM-Result; DeAllocate zu F4.01.104 RemoveConnection.
+  Oeffentliche Doku zu F4.01.103 liess sich nicht finden; die Spezifikation
+  stammt aus dem EntryNav1-Binary.
 - **Was live bereits steht:** F4 `PhysicalAllocateEvo` mit korrektem
   Big-Endian-Payload und F4 `PhysicalDeallocate` funktionieren;
   AudioRoutingManager und JACK verbinden `J_a4aP.out_000/001` mit
@@ -146,12 +151,17 @@ Auf unserem EntryNav1 nicht machbar:
   bisherige manuelle Evo-Pfad war also nur die halbe Kette. Nach externer
   Evidenz ist ein DSI-Fokus erst zu untersuchen, wenn nach vollstaendiger
   AuxIn-/F4-Kette und CM-Grant Ton oder Lautstaerke fehlen.
-- **Naechste Schritte:** Ersatzquelle mit F4.01.103/Evo und sauberem
-  Teardown fertigstellen und offline pruefen; danach mit ausdruecklicher
-  Freigabe ein kurzer Live-Test: CM-Grant, echte F4-Kanaele, SourceActivity,
-  Evo, JACK, Ton und Lautstaerkeknopf. Parallel bleibt der PCM-Nachweis
-  (nicht-invasives Tee) offen. Die CIC-/Bluetooth-Fallbacks sind fuer
-  diesen Weg nicht erforderlich.
+- **Stand der Ersatzquelle:** Die F4.01.103/Evo-/Remove-Kette ist in
+  `automotive/jobs/2026-12-30_f31-car26-bootstrap/tools/auxin24c/`
+  implementiert; Host-Protokoll- und Zustandsmaschinentests laufen, das
+  ARM-Binary ist gebaut. Ein Orchestrator mit Sicherheits-Timer und
+  Rueckfall-Cleanup ist vorbereitet. Nach der Nutzeranforderung "teste
+  jetzt ohne Auto, ich gebe dann das Go" gab es keine HU-Zugriffe.
+- **Naechste Schritte:** Mit ausdruecklicher Freigabe ein kurzer Live-Test:
+  Stock-24.0C stoppen, Ersatz starten, CM-Build 0x0100, echte F4-Kanaele,
+  SourceActivity, Evo, JACK, Ton und Lautstaerkeknopf; danach vollstaendiger
+  Rueckbau. Parallel bleibt der PCM-Nachweis (nicht-invasives Tee) offen.
+  Die CIC-/Bluetooth-Fallbacks sind fuer diesen Weg nicht erforderlich.
 
 ## Quellen
 

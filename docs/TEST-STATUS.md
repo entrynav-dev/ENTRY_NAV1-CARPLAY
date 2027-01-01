@@ -42,7 +42,8 @@ table stays `0x0084`/`0x0085`. DLT shows the cause at AuxIn `24.0C`
 (`vmostAuxInUSB`): `Allocate received before device ready`. The same occurs
 without a prior Evo allocation. Stock then uses F4.01.103 CreateConnection
 for the real channels and F4.01.107 PhysicalAllocateEvo on CM SourceActivity.
-A replacement source is under development and has not been live-tested.
+A replacement source implementing this chain is built and host-tested; it has
+not been live-tested.
 Audio and volume therefore remain unsolved. With the ALSA audio backend
 active and the HMI plugin installed, the tester also reported severe video
 artifacts at 20 fps/2 and 15 fps/2; the clean 20 fps/2 result was with audio
@@ -119,8 +120,9 @@ The host model and tool need that correction.
   work live with the BE-corrected protocol, but no sound or volume response
   was obtained. The CM A4A build `0x0100` currently fails at AuxIn `24.0C`
   because no ready USB/A4A device is reported; stock then uses F4
-  CreateConnection and Evo. A replacement source is in development and is not
-  yet live-tested. Source rate, channel count, resampling behaviour and
+  CreateConnection and Evo. A replacement source is implemented and
+  offline-tested but not yet live-tested. Source rate, channel count,
+  resampling behaviour and
   physical volume binding remain unmeasured live. No focus helper exists; DSI
   focus is a fallback if sound or volume still fail after the complete
   AuxIn/F4/CM chain. The AudioProcess-DSI candidates and open items are listed

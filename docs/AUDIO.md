@@ -31,9 +31,9 @@ immediately after it and the detailed audio test note.
   SourceActivity it sends F4.01.107 PhysicalAllocateEvo. Its device state
   requires a ready Apple or AndroidA4A USB device; the iPhone in CarPlay mode
   is not classified as Apple. A replacement source reproducing the AuxIn/F4
-  sequence is in development and is not yet live-tested. DSI focus is a
-  fallback if sound or volume still fail after that chain. The detailed log
-  and open questions are in
+  sequence is implemented and host-tested, but not yet live-tested. DSI focus
+  is a fallback if sound or volume still fail after that chain. The detailed
+  log and open questions are in
   [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](../research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
 
 ## Format and sink
@@ -147,7 +147,8 @@ safe live parameters.
    The CM A4A build `0x0100` fails at AuxIn `24.0C` because no ready USB/A4A
    device is reported. Replace that source and reproduce the stock F4.01.103
    CreateConnection plus F4.01.107 Evo chain, using the real F4 channel stream
-   rather than dummy channels. This helper is not yet live-tested.
+   rather than dummy channels. This helper is implemented and offline-tested,
+   but not yet live-tested.
 3. After a successful CM grant and F4 chain, check JACK and PCM flow, then
    verify the physical volume control and vehicle volume UI. If sound or
    volume still fail, examine the AudioProcess/DSI focus path.

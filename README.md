@@ -34,7 +34,8 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   reports `Allocate received before device ready`; the same happens without
   a prior Evo allocation. The stock source then uses F4 CreateConnection for
   the real channels and F4 PhysicalAllocateEvo on CM SourceActivity. An
-  offline replacement helper is under development and is not yet live-tested.
+  offline replacement helper now implements this chain; its host tests pass,
+  but it has not been live-tested.
   With the ALSA audio backend active the tester also reported severe video
   artifacts at 20 fps/2 and 15 fps/2 (the clean 20 fps/2 result above was
   with audio backend `null`).
@@ -70,17 +71,18 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   earlier `0x0088` attempts were RSE_USB, not A4A. Details and DLT evidence
   are in
   [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
-  The F4 CreateConnection/Evo chain and the AuxIn source response are now
-  the primary work item.
-- **AuxIn 24.0C and the F4 chain: root cause found, replacement in work.**
+  The AuxIn source response and the F4 CreateConnection/Evo chain were the
+  missing pieces.
+- **AuxIn 24.0C and the F4 chain: root cause found, replacement built.**
   On a CM Allocate for source 3 (`A4A_1_Ent_MultiMedia`), stock
   `vmostAuxInUSB` checks that a ready Apple or AndroidA4A device is present,
   sends F4.01.103 CreateConnection and forwards the returned channel stream
   to the CM; on CM SourceActivity it sends F4.01.107 PhysicalAllocateEvo.
   The phone in CarPlay mode is not classified as an Apple USB device, and
   D-Bus injection is not provided by CEConn. The replacement source answers
-  those AuxIn requests and reproduces the F4 sequence; it is being built and
-  offline-tested, with no live claim yet.
+  those AuxIn requests and reproduces the F4 sequence. Its protocol and state
+  machine pass host tests and the ARM cross-build is done; there is no live
+  claim yet.
 - **AudioProcess/DSI focus: fallback, no helper built.** There is no
   offline-proven, live-capable focus trigger; no focus helper was built and
   no head-unit change was made. Identified: AudioProcess-DSI interface
@@ -218,8 +220,9 @@ Key entry points:
   The live test reached Evo/JACK but no audible sound or volume control; the
   real A4A build `0x0100` fails at AuxIn `24.0C` with "Allocate received
   before device ready" (Error 0x20). A software replacement source and the
-  EntryNav1-specific F4 CreateConnection/Evo chain are under development and
-  not yet live-tested. There is no offline-proven live focus trigger and no
+  EntryNav1-specific F4 CreateConnection/Evo chain are implemented and
+  host-tested, but not yet live-tested. There is no offline-proven live focus
+  trigger and no
   focus helper; the AudioProcess DSI details remain documented as a fallback.
   Transport, service IDs, serialization and ConnectionIdTable remain open,
   and the volume solution is not finished.
