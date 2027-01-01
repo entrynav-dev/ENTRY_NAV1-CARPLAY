@@ -69,16 +69,16 @@ and the final `docs/AUDIO.md` above.
 | Path | Contents |
 |---|---|
 | `docs/` | 120 historical working documents from `docs/` (the binary PDF duplicate of the dossier is not included). |
-| `knowledge/` | 7 top-level knowledge files: findings DB (Markdown + JSON), full snapshot, CAFD/HUTR trace, master prompt, sanitization script, README. The older `knowledge/clean/` copies were omitted as superseded duplicates. |
+| `knowledge/` | 6 stored top-level files: findings DB (Markdown + JSON), full snapshot, CAFD/HUTR trace, sanitization script and README. The seventh selected file (master prompt) is byte-identical to `docs/contact-deepseek-master-prompt-2026-12-23.md` and is mapped there. The older `knowledge/clean/` copies were omitted as superseded duplicates. |
 | `reports/` | All 61 reports from `reports/`, including archive reports. |
-| `research/` | 294 selected files from source `research/`: notes, decompilation output, helper sources, tests, logs and patch scripts. |
+| `research/` | 269 stored files from source `research/` (294 selected; 22 were already present identically at root and 3 are duplicates mapped to kept copies): notes, decompilation output, helper sources, tests, logs and patch scripts. |
 | `scripts/` | 37 shell/Python/Markdown sources from source `scripts/`. |
-| `installer/` | 24 installer-related text/source files; identical files already in the root `installer/` are not duplicated. |
-| `exploit/` | 50 exploit/test/report text files; identical files already at root are not duplicated, vendored pyelftools and recovery key material are excluded. |
-| `repro/` | All 12 text files; three identical copies already in the root tree are referenced from the manifest only. |
+| `installer/` | 14 stored installer-related text/source files (24 selected; 10 identical files already in the root `installer/` are not duplicated). |
+| `exploit/` | 45 stored exploit/test/report text files (50 selected; 4 identical files already at root and 1 internal duplicate); vendored pyelftools and recovery key material are excluded. |
+| `repro/` | 9 stored text files (12 selected; three identical copies already in the root tree are referenced from the manifest only). |
 | `tools/` | 8 text/source files (Tool32 README, automation, LZMA helper); third-party executables, CHM/HTML/PRG and configs are excluded. |
-| `references/` | 395 curated notes/docs/captures from source `references/`; matching text files only. |
-| `evidence/` | Selected job reports, test summaries and small logs from `automotive/jobs/2026-12-30_f31-car26-bootstrap/`. |
+| `references/` | 394 stored curated notes/docs/captures from source `references/` (395 selected; one duplicate mapped); matching text files only. |
+| `evidence/` | 102 stored selected job reports, test summaries and small logs from `automotive/jobs/2026-12-30_f31-car26-bootstrap/` (113 selected; 11 duplicates mapped). |
 | `README-SOURCE.md` | Snapshot of the source repository README (2026-12-31 working tree), sanitized. |
 | `MANIFEST.tsv` | Per-file import manifest: source path, repo path or dedupe target, SHA-256 of the stored file, sizes, redaction counts. Source-side pre-redaction hashes are deliberately not published. |
 | `EXCLUSIONS.md` | Coverage table and exclusion reasons for the whole source repository. |

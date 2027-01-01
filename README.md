@@ -150,11 +150,11 @@ Index:
 | Path | Contents |
 |---|---|
 | [`research/docs/`](research/docs/) | 120 historical working documents. |
-| [`research/knowledge/`](research/knowledge/) | Findings DB (MD/JSON), full knowledge snapshot, CAFD/HUTR trace, master prompt, sanitizer. |
+| [`research/knowledge/`](research/knowledge/) | Findings DB (MD/JSON), full knowledge snapshot, CAFD/HUTR trace, sanitizer (the byte-identical master prompt is mapped into `research/docs/`). |
 | [`research/reports/`](research/reports/) | All 61 reports, including the 2026-12-31 software-decoder work. |
 | [`research/research/`](research/research/) | Notes, decompilation output, helper sources, tests and patch scripts. |
 | [`research/scripts/`](research/scripts/), [`research/installer/`](research/installer/), [`research/exploit/`](research/exploit/), [`research/repro/`](research/repro/), [`research/tools/`](research/tools/) | Historical sources/notes; final current code is in the root directories. |
-| [`research/references/`](research/references/) | 395 reference texts; catalogue with upstream URLs in [`research/references/README.md`](research/references/README.md). |
+| [`research/references/`](research/references/) | 394 stored reference texts (395 selected; one duplicate mapped); catalogue with upstream URLs in [`research/references/README.md`](research/references/README.md). |
 | [`research/evidence/`](research/evidence/automotive-job-2026-12-30_f31-car26-bootstrap/) | Selected evidence and reports from the 2026-12-30 bootstrap job, incl. offline validation, h264sb/shim tests, audio-bridge results and audio-quality report. |
 | [`research/README-SOURCE.md`](research/README-SOURCE.md), [`research/MANIFEST.tsv`](research/MANIFEST.tsv), [`research/EXCLUSIONS.md`](research/EXCLUSIONS.md) | Working README snapshot, per-file manifest, coverage/exclusions. |
 
