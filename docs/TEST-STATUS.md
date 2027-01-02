@@ -1,8 +1,29 @@
 # Test status: what is verified and what is not
 
-Status date: 2027-01-01 (CET). Test vehicle: BMW F31 LCI 2018, EntryNav1
+Status date: 2027-01-02 (CET). Test vehicle: BMW F31 LCI 2018, EntryNav1
 (`HU_ENTRYNAV`), SW `130.026.001`, 800x480 display, root SSH. Only this one
 vehicle was used for live tests.
+
+## Current live status (2027-01-02, best run so far)
+
+Audio, a reacting volume knob, a moving CarPlay picture and working iDrive
+menu input were demonstrated together on the F31. The reference
+configuration is maxFPS 15, two decoder threads, ALSA/JACK audio, CM build
+`0x0100` with the live-tested AuxIn 24.0C replacement plus its F4 chain,
+and RHMI proxy with the persistent E5 controller bridge. The daemon decoded
+858 frames; CM/F4 returned real channels `f0..f3`; JACK linked
+`J_a4aP.out_000 -> system:playback_2` and `out_001 -> playback_1`. X-root
+screenshots taken before, immediately after and late in the run all changed
+substantially; the visible selection moved and the playing track's progress
+advanced. The user confirmed sound and volume response and rated fluidity
+as not completely smooth but by far the best attempt so far.
+
+The full evidence and open points (latency, a CM table transition from
+`0x0100` to `0xC7`, HMI auto-connect menu) are in
+[LIVE-CARPLAY-2027-01-02-BEST-RUN.md](../research/knowledge/LIVE-CARPLAY-2027-01-02-BEST-RUN.md).
+The sections below preserve the earlier 2027-01-01 findings; their
+statements that audio/volume are unsolved or that the replacement was not
+live-tested are superseded.
 
 ## Live status (new decoder generation, 2027-01-01)
 

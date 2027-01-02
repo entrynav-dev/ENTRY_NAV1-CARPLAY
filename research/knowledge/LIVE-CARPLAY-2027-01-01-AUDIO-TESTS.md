@@ -1,5 +1,11 @@
 # Audio-Tests 2027-01-01 (Abend): Byte-Order, Evo/JACK, ConnectionMaster
 
+> **Nachtrag 2027-01-02:** Der AuxIn-Ersatz wurde live getestet. Mit
+> RHMI-Proxy und dauerhafter Controller-Bridge sind Ton, Lautstaerkeregler,
+> bewegtes Bild und iDrive-Eingabe gleichzeitig belegt. Der aktuelle Stand
+> steht in [LIVE-CARPLAY-2027-01-02-BEST-RUN.md](LIVE-CARPLAY-2027-01-02-BEST-RUN.md).
+> Die Aussagen "kein Ton" und "Live-Test steht aus" unten sind historisch.
+
 Zwischenstand der Audio-Tests am eigenen F31 (HU_ENTRYNAV, SW 130.026.001).
 Die Tests laufen am 2027-01-01 abends; dieser Stand ersetzt die
 Audio-Aussagen der ersten Live-Notiz, soweit sie auf dem falsch dekodierten

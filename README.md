@@ -6,14 +6,37 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
 
 - Target / test vehicle: BMW F31 LCI 2018, EntryNav1 (`HU_ENTRYNAV`),
   SW `130.026.001`, 800x480 display, root SSH available.
-- Status date: 2027-01-01 (CET).
+- Status date: 2027-01-02 (CET).
 - Repository state: final source plus a curated, sanitized knowledge archive.
   No firmware, stock or patched binaries, MFi material, credentials, VINs or
   raw logs are published here.
 
-## Known Issues / Problems
+## Current live status (2027-01-02)
 
-- **New decoder generation: live-tested on 2027-01-01, with limits.** The
+The best run so far achieved audible CarPlay audio, a responding volume
+knob, a moving picture and working iDrive menu input at the same time on
+the F31. Configuration: EntryNav1 130.026.001, maxFPS 15, two decoder
+threads, ALSA/JACK audio, CM build `0x0100` with the live-tested AuxIn
+24.0C replacement and its F4 CreateConnection/Evo chain, plus the RHMI
+proxy and persistent E5 controller bridge for input. The run decoded 858
+frames, produced CM/F4 results with real channels `f0..f3`, linked
+`J_a4aP.out_000 -> system:playback_2` and `out_001 -> playback_1`, and
+showed screenshot changes in all three captured phases. The tester rated
+fluidity as not completely smooth but clearly the best attempt so far.
+The stock HMI/AuxIn state was restored after the run.
+
+Details and the open latency, CM-table and HMI-menu items:
+[research/knowledge/LIVE-CARPLAY-2027-01-02-BEST-RUN.md](research/knowledge/LIVE-CARPLAY-2027-01-02-BEST-RUN.md).
+
+## Known Issues / Problems (dated research log)
+
+> The bullets below preserve the dated research history. Where they say
+> that audio/volume are missing, that the AuxIn replacement was not
+> live-tested, or that the working chain is limited to 20 fps/audio-null,
+> the 2027-01-02 live status above supersedes them.
+
+- **New decoder generation (2027-01-01, historical; audio/route superseded
+  by 2027-01-02): live-tested on 2027-01-01, with limits.** The
   framed-helper build (P0 flush-race fix included) brought up MFi/AirPlay,
   `CarPlayStartSession`, the HMI plugin and live video on the F31. The only
   usable video setting was maxFPS 20 with 2 decoder threads: clean picture
@@ -52,7 +75,8 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
 - **Occasional head-unit reboots.** During audio experiments the head unit
   occasionally rebooted. The risk of a head-unit reboot with the daemon's
   vMOST auto mode remains; use the explicit bridge modes instead.
-- **No audio / volume not solved.** CarPlay sessions have no working audio.
+- **No audio / volume (status 2027-01-01; resolved 2027-01-02).**
+  CarPlay sessions have no working audio.
   The path carries 16-bit stereo LPCM (no AAC/Opus); the current JACK/ALSA
   sink runs at 44.1 kHz. The source rate still has to be captured live. If
   the phone sends 48 kHz, the daemon resamples to 44.1 kHz using linear
@@ -73,7 +97,8 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md).
   The AuxIn source response and the F4 CreateConnection/Evo chain were the
   missing pieces.
-- **AuxIn 24.0C and the F4 chain: root cause found, replacement built.**
+- **AuxIn 24.0C and the F4 chain: root cause found; replacement
+  live-tested on 2027-01-02.**
   On a CM Allocate for source 3 (`A4A_1_Ent_MultiMedia`), stock
   `vmostAuxInUSB` checks that a ready Apple or AndroidA4A device is present,
   sends F4.01.103 CreateConnection and forwards the returned channel stream
@@ -81,8 +106,9 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   The phone in CarPlay mode is not classified as an Apple USB device, and
   D-Bus injection is not provided by CEConn. The replacement source answers
   those AuxIn requests and reproduces the F4 sequence. Its protocol, state
-  machine and a mock-vMOST end-to-end host test pass; the ARM cross-build is
-  done, but there is no live claim yet.
+  machine and a mock-vMOST end-to-end host test pass; the ARM cross-build
+  is done. The replacement has since been live-tested together with CM,
+  F4, JACK, audio and input; see the 2027-01-02 status above.
 - **AudioProcess/DSI focus: fallback, no helper built.** There is no
   offline-proven, live-capable focus trigger; no focus helper was built and
   no head-unit change was made. Identified: AudioProcess-DSI interface
@@ -117,6 +143,7 @@ owner-run retrofit, not a finished product or a supported BMW procedure.
   versions, screen sizes and long sessions are untested.
 
 Current details are in [docs/TEST-STATUS.md](docs/TEST-STATUS.md),
+[research/knowledge/LIVE-CARPLAY-2027-01-02-BEST-RUN.md](research/knowledge/LIVE-CARPLAY-2027-01-02-BEST-RUN.md),
 [research/knowledge/LIVE-CARPLAY-2027-01-01.md](research/knowledge/LIVE-CARPLAY-2027-01-01.md),
 [research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](research/knowledge/LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md),
 [research/knowledge/AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md](research/knowledge/AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md) and

@@ -1,17 +1,25 @@
 # Knowledge pack
 
-Stand 01.01.2027. Dieses Verzeichnis sammelt den gesamten technischen Wissensstand
+Stand 02.01.2027. Dieses Verzeichnis sammelt den gesamten technischen Wissensstand
 in bereinigter Form (ohne Foren-Handles, Personennamen oder private Kontodaten):
 
+- [LIVE-CARPLAY-2027-01-02-BEST-RUN.md](LIVE-CARPLAY-2027-01-02-BEST-RUN.md) -
+  Bester Live-Lauf bislang: Ton, Lautstaerke, bewegtes CarPlay-Bild und
+  iDrive-Eingabe gleichzeitig belegt. 15 fps/2 Threads, ALSA/JACK, RHMI-Proxy
+  plus dauerhafte Controller-Bridge; 858 Frames, Screenshot-Deltas in allen
+  drei Phasen, Pairing gespeichert, kompletter Rueckbau. Offen: Latenz/
+  Fluessigkeit, CM-Tabellenwechsel 0x0100 -> 0xC7, Auto-Connect-Menue.
 - [LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md](LIVE-CARPLAY-2027-01-01-AUDIO-TESTS.md) -
-  Audio-Tests vom Abend: Big-Endian-Korrektur (0x09 war ein Testartefakt),
+  Historische Audio-Tests vom Abend (durch den Lauf 2027-01-02 ueberholt):
+  Big-Endian-Korrektur (0x09 war ein Testartefakt),
   Evo-ResultAck, JACK-Verbindungen J_a4aP.out_000 -> system:playback_2 und
   out_001 -> system:playback_1, aber kein Ton. Die HMI-Verbindungen
   0x0088/0x008C/0x008D sind RSE_USB; echte A4A-IDs sind 0x0100 ff. Der
   CM-Build 0x0100 scheitert am Allocate an AuxIn 24.0C (kein bereites Geraet,
   DLT: "Allocate received before device ready"), Error 0x20. Die Stock-Quelle
   nutzt F4.01.103 CreateConnection mit echten Kanaelen und F4.01.107 Evo; die
-  Ersatzquelle ist implementiert und host-getestet, der Live-Test steht aus.
+  Ersatzquelle ist implementiert und host-getestet; der Live-Test folgte am
+  2027-01-02 (siehe BEST-RUN).
   Dazu Artefakte mit aktivem Audio-Backend und offene Punkte.
 - [AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md](AUDIO-ROUTING-PLATFORM-RESEARCH-2027-01-01.md) -
   Externe und eigene Recherche: CIC-Nachruestungen nutzen AUX/BT-Hardware;

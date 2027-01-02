@@ -1,5 +1,10 @@
 # Live-Test 2027-01-01: Video, Performance und Audio am F31
 
+> **Nachtrag 2027-01-02:** Aktueller Referenzlauf mit Audio, Lautstaerke,
+> bewegter Anzeige und Eingabe ist
+> [LIVE-CARPLAY-2027-01-02-BEST-RUN.md](LIVE-CARPLAY-2027-01-02-BEST-RUN.md).
+> Dieses Dokument bleibt als historischer Video-/Performance-Test erhalten.
+
 > **Korrektur vom 2027-01-01 (Abend):** Die in diesem Dokument beschriebenen
 > F4-`ErrorAck 0x09`-Befunde beruhten auf einem Little-Endian-Fehler unserer
 > Testbridge. Die Service-Payloads sind Big-Endian; korrigierte Aufrufe
