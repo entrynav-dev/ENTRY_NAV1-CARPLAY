@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="382" viewBox="0 0 1200 382" role="img" aria-label="Quick start for the root SSH route">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0D182B"/>
+    <stop offset="1" stop-color="#080D17"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="78%" cy="0%" r="85%">
+    <stop offset="0" stop-color="#1B4A78" stop-opacity="0.55"/>
+    <stop offset="0.6" stop-color="#0B1220" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7FA6C9"/>
+  </marker>
+</defs>
+<rect width="1200" height="382" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="382" rx="24" fill="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="380" rx="23" fill="none" stroke="#1E2E45" stroke-width="1.5"/>
+<text x="44" y="52" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="750" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">Quick start - root SSH route</text>
+<text x="44" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#93A7C0" text-anchor="start" letter-spacing="0" opacity="1">Python 3.9+ on the laptop, root SSH on the head unit, car parked with a charger. Run from the repository root.</text>
+<rect x="44" y="100" width="268" height="200" rx="16" fill="#0F1B2D" stroke="#22344C" stroke-width="1.2" opacity="1"/>
+<circle cx="76" cy="130" r="14" fill="#123452" stroke="#2E6C93" stroke-width="1"/>
+<text x="76" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#9BD9FF" text-anchor="middle" letter-spacing="0" opacity="1">1</text>
+<text x="100" y="136" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="650" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">Prepare</text>
+<text x="64" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">Get the native 130 bundle and</text>
+<text x="64" y="193" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">build the decoder.</text>
+<text x="64" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">export ZIG_BIN=/path/to/zig</text>
+<text x="64" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">./decoder/build-all.sh</text>
+<text x="64" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#70859E" text-anchor="start" letter-spacing="0" opacity="1">builds h264sb + libnvomx.so</text>
+<rect x="328" y="100" width="268" height="200" rx="16" fill="#0F1B2D" stroke="#22344C" stroke-width="1.2" opacity="1"/>
+<circle cx="360" cy="130" r="14" fill="#123452" stroke="#2E6C93" stroke-width="1"/>
+<text x="360" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#9BD9FF" text-anchor="middle" letter-spacing="0" opacity="1">2</text>
+<text x="384" y="136" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="650" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">Check</text>
+<text x="348" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">Patch the daemon offline;</text>
+<text x="348" y="193" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">verify bundle + decoder hashes.</text>
+<text x="348" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">python3 ssh-install/carplay130.py \</text>
+<text x="348" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">  check --bundle &lt;dir&gt; \</text>
+<text x="348" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">  --decoder-dir decoder/build</text>
+<rect x="612" y="100" width="268" height="200" rx="16" fill="#0F1B2D" stroke="#22344C" stroke-width="1.2" opacity="1"/>
+<circle cx="644" cy="130" r="14" fill="#123452" stroke="#2E6C93" stroke-width="1"/>
+<text x="644" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#9BD9FF" text-anchor="middle" letter-spacing="0" opacity="1">3</text>
+<text x="668" y="136" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="650" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">Run</text>
+<text x="632" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">Stage, start, wait for the phone,</text>
+<text x="632" y="193" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">then install the HMI plugin.</text>
+<text x="632" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">python3 ssh-install/carplay130.py \</text>
+<text x="632" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">  all --host 169.254.x.x \</text>
+<text x="632" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">  --maxfps 20 --yes</text>
+<rect x="896" y="100" width="268" height="200" rx="16" fill="#0F1B2D" stroke="#22344C" stroke-width="1.2" opacity="1"/>
+<circle cx="928" cy="130" r="14" fill="#123452" stroke="#2E6C93" stroke-width="1"/>
+<text x="928" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#9BD9FF" text-anchor="middle" letter-spacing="0" opacity="1">4</text>
+<text x="952" y="136" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="650" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">Clean up</text>
+<text x="916" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">Stop the daemon; remove plugin,</text>
+<text x="916" y="193" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.0" font-weight="400" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">firewall rules and /tmp files.</text>
+<text x="916" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">python3 ssh-install/carplay130.py \</text>
+<text x="916" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">  cleanup --host 169.254.x.x \</text>
+<text x="916" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.4" font-weight="400" fill="#4CC2FF" text-anchor="start" letter-spacing="0" opacity="1">  --yes --purge</text>
+<text x="44" y="362" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#FBBF24" text-anchor="start" letter-spacing="0" opacity="1">Staged in /tmp, lost on reboot. This route runs only the video path (--audio-backend null); audio, volume and input need parts not in this repo.</text>
+</svg>

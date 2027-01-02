@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="EntryNav1 CarPlay status: audio, volume, video and iDrive input working on 2027-01-02">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0D182B"/>
+    <stop offset="1" stop-color="#080D17"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="78%" cy="0%" r="85%">
+    <stop offset="0" stop-color="#1B4A78" stop-opacity="0.55"/>
+    <stop offset="0.6" stop-color="#0B1220" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#7FA6C9"/>
+  </marker>
+</defs>
+<rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="340" rx="24" fill="url(#glow)"/>
+<rect x="1" y="1" width="1198" height="338" rx="23" fill="none" stroke="#1E2E45" stroke-width="1.5"/>
+<rect x="56" y="38" width="286" height="30" rx="15" fill="#12233A" stroke="#2A4D70" stroke-width="1.0" opacity="1"/>
+<text x="72" y="58" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8FD3FF" text-anchor="start" letter-spacing="1.0" opacity="1">BMW F31 LCI 2018  |  ENTRYNAV1</text>
+<text x="56" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="750" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">CarPlay on EntryNav1</text>
+<text x="56" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" fill="#93A7C0" text-anchor="start" letter-spacing="0" opacity="1">HU_ENTRYNAV  |  SW 130.026.001  |  800x480  |  root SSH</text>
+<text x="56" y="204" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#C6D3E4" text-anchor="start" letter-spacing="0" opacity="1">Patched 130 daemon + software H.264 decoder behind the stock OMX API.</text>
+<rect x="56" y="236" width="192" height="38" rx="19" fill="#0E1B2D" stroke="#23364E" stroke-width="1.0" opacity="1"/>
+<text x="152.0" y="260.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#C9D6E6" text-anchor="middle" letter-spacing="0" opacity="1">858 frames decoded</text>
+<rect x="258" y="236" width="200" height="38" rx="19" fill="#0E1B2D" stroke="#23364E" stroke-width="1.0" opacity="1"/>
+<text x="358.0" y="260.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#C9D6E6" text-anchor="middle" letter-spacing="0" opacity="1">4/4 core functions live</text>
+<rect x="468" y="236" width="136" height="38" rx="19" fill="#0E1B2D" stroke="#23364E" stroke-width="1.0" opacity="1"/>
+<text x="536.0" y="260.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#C9D6E6" text-anchor="middle" letter-spacing="0" opacity="1">one test car</text>
+<rect x="716" y="44" width="432" height="252" rx="20" fill="#0F1A2B" stroke="#22334B" stroke-width="1.2" opacity="1"/>
+<text x="744" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#34D399" text-anchor="start" letter-spacing="1.4" opacity="1">BEST LIVE RUN</text>
+<text x="1120" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="400" fill="#70859E" text-anchor="end" letter-spacing="0" opacity="1">2027-01-02</text>
+<text x="744" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#E8F0FA" text-anchor="start" letter-spacing="0" opacity="1">All four core functions - together.</text>
+<circle cx="754" cy="143.5" r="8.5" fill="#12352B" stroke="#1F7A5D" stroke-width="1"/>
+<path d="M749.8,143.4 l2.9,2.9 l5.3,-5.9" fill="none" stroke="#4ADE9F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="774" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#DDE8F5" text-anchor="start" letter-spacing="0" opacity="1">Audio audible</text>
+<circle cx="754" cy="170.5" r="8.5" fill="#12352B" stroke="#1F7A5D" stroke-width="1"/>
+<path d="M749.8,170.4 l2.9,2.9 l5.3,-5.9" fill="none" stroke="#4ADE9F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="774" y="175" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#DDE8F5" text-anchor="start" letter-spacing="0" opacity="1">Volume knob responds</text>
+<circle cx="754" cy="197.5" r="8.5" fill="#12352B" stroke="#1F7A5D" stroke-width="1"/>
+<path d="M749.8,197.4 l2.9,2.9 l5.3,-5.9" fill="none" stroke="#4ADE9F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="774" y="202" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#DDE8F5" text-anchor="start" letter-spacing="0" opacity="1">Moving CarPlay picture</text>
+<circle cx="754" cy="224.5" r="8.5" fill="#12352B" stroke="#1F7A5D" stroke-width="1"/>
+<path d="M749.8,224.4 l2.9,2.9 l5.3,-5.9" fill="none" stroke="#4ADE9F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="774" y="229" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#DDE8F5" text-anchor="start" letter-spacing="0" opacity="1">iDrive menu input</text>
+<line x1="744" y1="246" x2="1120" y2="246" stroke="#22344D" stroke-width="1"/>
+<text x="744" y="272" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#FBBF24" text-anchor="start" letter-spacing="0" opacity="1">Still open: smoothness, persistence, installer.</text>
+</svg>
