@@ -22,45 +22,12 @@ MIT.
     with an EntryNav1 socket path added; its header keeps the upstream
     copyright notice (Copyright (C) 2026 DeathWalkeR) and
     `SPDX-License-Identifier: GPL-3.0-only`.
-  - `installer/payload/entry-carplay-supervisor` and
-    `installer/payload/entry-carplay-cleanup` are modified forks of the
-    upstream supervisor/cleanup scripts (GPL-3.0-only), adapted for
-    EntryNav1. `installer/payload/entry-carplay.service` is the matching
-    service unit for that route.
 - The upstream core (`src/`, `deps/`, build system) is **not** vendored.
   Fetch it from the project URL above if you want to rebuild `carplay-en1`.
 - The upstream `hmiapp/` (iDrive menu plugin) is under PolyForm
   Noncommercial 1.0.0 and is **not** included here; no code from it was
   copied. The 130 HMI plugin binary mentioned in the documentation is a
   separate third-party binary and is also not included.
-
-## Installer source
-
-`installer/f31_carplay_installer.py`, `core.py`, `coding.py`, `dlt.py`,
-`flic.py`, `hutr.py`, `obd.py`, `web/` and `windows/askpass.c` were written
-for this project. No third-party Python packages are vendored. The original
-release bundle additionally contained portable Python, Win32-OpenSSH and
-FLIC exploit assets; none of those are in this repository.
-
-The project documentation states that the installer was written for this
-work and that the supervisor, cleanup and HAL parts derive from
-`entry-carplay` (GPL-3.0-only). No separate license file was found for the
-installer Python files; they are published here under the repository's
-GPL-3.0-only license. If you are a rights holder and disagree with that,
-open an issue before reusing the code.
-
-## Web UI assets (installer/web/index.html)
-
-- The embedded 3D car scene is a modified version of "2014 BMW 3 Series
-  (F31)" by DisneyCars (https://sketchfab.com/3d-models/2014-bmw-3-series-f31-71746440f98d48ca9ea41ceeaa3504c7),
-  licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changes:
-  materials, light, badge, plate, armrest and all added parts. The attribution
-  is also preserved in the HTML header comment.
-- The embedded fonts are Roboto (Copyright 2011 The Roboto Project Authors)
-  and Inter (Copyright 2020 The Inter Project Authors), both under the SIL
-  Open Font License 1.1. The license text is in
-  [third_party/OFL-1.1.txt](third_party/OFL-1.1.txt); see
-  [third_party/README.md](third_party/README.md).
 
 ## Software decoder and tools
 
@@ -81,6 +48,10 @@ build against external dependencies that are not included:
 requires complying with the license of the FFmpeg build used (and with
 GPL-3.0-only for the project code). This repository ships sources only.
 
+The offline host tests under `decoder/offline-tests/audio/` are project-local
+code (GPL-3.0-only). They build a mock `libvmostclient` at test time; no mock
+binary is committed.
+
 ## Daemon patch scripts
 
 `daemon-patch/patch_130_daemon.py`,
@@ -89,27 +60,6 @@ GPL-3.0-only for the project code). This repository ships sources only.
 They contain only addresses, expected bytes, replacement bytes and SHA-256
 hashes, not BMW code or binaries. The original 130.026.001 daemon and the
 patched output are not distributed here.
-
-## FLIC stock-path builder
-
-`exploit/flic_poc.py`, `exploit/flic_stock/flic_stock.py`,
-`exploit/flic_stock/build_usb_payload.py`,
-`exploit/flic_stock/bootstrap.sh`, `exploit/flic_stock/root_stage.sh` and
-`exploit/flic_stock/root_stage_car26.sh` are project-local code, published
-under GPL-3.0-only. The stock `vmostAuxInUSB` ELF they analyse is not
-included; users must supply their own copy from their own unit.
-
-The offline host tests under `decoder/offline-tests/audio/` are project-local
-code (GPL-3.0-only). They build a mock `libvmostclient` at test time; no mock
-binary is committed.
-
-Vendored under `exploit/flic_stock/_vendor/`:
-
-- pyelftools 0.33 (public domain; the bundled `construct` parser notices are
-  in `LICENSE-pyelftools.txt`), from https://github.com/eliben/pyelftools.
-- typing_extensions 4.16.0 (PSF-2.0, `LICENSE-typing_extensions.txt`).
-
-No FLIC test harness, evidence or recovery private key is included.
 
 ## Bundle scripts (Apache-2.0)
 

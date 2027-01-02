@@ -141,8 +141,9 @@ with a fake `ssh`. **It has not yet been run end-to-end against a head unit as
 this packaged script.** Treat the first run like the manual test: parked car,
 charger connected, backup/recovery path, and check `status`/logs.
 
-For units without root SSH (HUTR=0), this tool does not apply; see the
-installer and FLIC notes in [../docs/INSTALLER.md](../docs/INSTALLER.md) and
-[../exploit/README.md](../exploit/README.md).
+For units without root SSH (HUTR=0), this tool does not apply. The earlier
+experimental FLIC/USB fallback was removed because it does not work on
+hardware; see
+[../research/reports/CAR26-FLIC-BLOCKER-2026-12-28.md](../research/reports/CAR26-FLIC-BLOCKER-2026-12-28.md).
 
 License: GPL-3.0-only, like the repository.

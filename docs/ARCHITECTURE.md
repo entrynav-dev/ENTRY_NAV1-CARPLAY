@@ -111,7 +111,7 @@ passes `--max-fps` from its `--maxfps` argument.
 | `/tmp/carplay130-sw/helper.log` | Default helper log; override with `CARPLAY_SWDEC_HELPER_LOG`. |
 | `/tmp/entrynav-rhmi.sock` | RHMI Unix socket the daemon listens on in the test setup. |
 | `/var/opt/hmi/data/rw/Plugins/EntryNavCarPlay` | HMI plugin directory. Removed again after tests; not persistent in the working setup. |
-| `/var/local/data/EntryCarPlay` | Install path of the earlier 0.10.0 native-app route. Not used by the decoder chain. |
+| `/var/local/data/EntryCarPlay` | Install path of the earlier native-app route (removed from this repository). Not used by the decoder chain. |
 | `/run/vmost_sockstream` | vmostd socket used by the native `carplay-en1` route. |
 
 Mounts observed on the test unit: `/` is UBIFS (`ubi0:ev_fs`, rw, about

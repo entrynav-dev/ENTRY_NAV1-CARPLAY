@@ -235,5 +235,3 @@ The moved directory remains in `/tmp` until reboot.
 - No audio, no long-session validation, no other phone or SW version.
 - The bundle binaries are not redistributable here; obtaining them is your
   responsibility.
-- The FLIC/HUTR=0 route is separate, experimental and not required when root
-  SSH is available. See [../exploit/README.md](../exploit/README.md).

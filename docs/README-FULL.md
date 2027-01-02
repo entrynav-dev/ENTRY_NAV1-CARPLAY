@@ -24,9 +24,7 @@ Contents: [Current status](#current-live-status-2027-01-02) |
 [Building](#building-the-software-decoder) |
 [Daemon patches](#daemon-patches) |
 [Audio](#audio) |
-[Installer 0.10.0](#installer-source-earlier-route) |
 [Hardware layer](#carplay-en1) |
-[Exploit](#flic--hutr0-stock-path-exploit) |
 [Test status](#test-status) |
 [Licenses](#license-and-notices)
 
@@ -160,11 +158,8 @@ Details and the open latency, CM-table and HMI-menu items:
   flush; missing command mutex. The new P0 flush-race fix keeps inputs
   submitted during a FLUSH for the next generation (`kept_in`), but these
   listed risks remain open and are not claimed as fixed.
-- **Not persistent and not installer-integrated.** The working chain is
-  staged under `/tmp/carplay130-sw` and is lost on reboot. The 0.10.0
-  installer in `installer/` is an earlier route; it has not been validated
-  on a supported 130.026.001 car and does not install the software-decoder
-  chain.
+- **Not persistent.** The working chain is staged under `/tmp/carplay130-sw`
+  and is lost on reboot.
 - **Decoder limits.** Fixed 800x480 I420 output; no runtime resolution or
   format change; no dropped-frame accounting. The shim has no
   hardware-decoder fallback.
@@ -209,14 +204,19 @@ Final offline-validated hashes:
 | [`decoder/`](../decoder/) | Framed software-decode path: `h264sb` helper, `libnvomx.so` OMX shim, `bridgeproto.h`, OMX test clients, vMOST/RHMI tools, JACK meter, watchdog, build scripts and offline audio-bridge tests. |
 | [`ssh-install/`](../ssh-install/) | One-command root-SSH installer/stager (`carplay130.py`): validates bundle/decoder, patches the daemon through the maxFPS stage, stages, starts with a chosen `--maxfps`, waits for the phone, installs the HMI plugin, reports status and cleans up. |
 | [`daemon-patch/`](../daemon-patch/) | Reproducible binary patch chain for the third-party 130.026.001 CarPlay daemon: OMX ABI, input buffer count, 4 MB output buffer and maxFPS range 15..60. No daemon binary included. |
-| [`exploit/`](../exploit/) | Experimental FLIC / HUTR=0 stock-path exploit sources and the installer's USB payload builder. No stock ELF, evidence or tests included; never validated on real hardware. |
 | [`bundle/`](../bundle/) | Four Apache-2.0 deployment scripts from the third-party native CarPlay bundle (reference only; the bundle binaries are not included). |
-| [`installer/`](../installer/) | EntryNav1 CarPlay installer 0.10.0 source (Python, web UI), launchers, service/cleanup/supervisor scripts and the Windows askpass helper source. |
 | [`carplay-en1/`](../carplay-en1/) | EntryNav1 hardware layer (display, touch, iDrive knob) for the upstream `entry-carplay` core, with its Makefile and host test. Upstream core is not vendored. |
-| [`docs/`](.) | Architecture, reproduction guide, software-decoder notes, audio notes, installer notes and test status. |
+| [`docs/`](.) | Architecture, reproduction guide, software-decoder notes, audio notes and test status. |
 | [`research/`](../research/README.md) | Curated knowledge archive from the working project: historical docs, reports, research sources, selected evidence and references, with manifest, sanitization notes and exclusions. |
 | [`NOTICE.md`](../NOTICE.md) | Third-party provenance and what was deliberately excluded. |
 | [`SECURITY.md`](../SECURITY.md) | What must never be published and how to report a leak. |
+
+The earlier 0.10.0 native-app installer and the experimental FLIC/USB exploit
+were removed from the current tree on 2027-01-02. The FLIC route was tested on
+the car and failed (the media player ignores the video pad, so the decoder
+never processes the payload; see
+[`research/reports/CAR26-FLIC-BLOCKER-2026-12-28.md`](../research/reports/CAR26-FLIC-BLOCKER-2026-12-28.md)).
+Older copies remain only in the historical `research/` archive.
 
 ## What is NOT in this repository
 
@@ -390,7 +390,7 @@ writes exactly that layout.
 | `/tmp/carplay130-sw/helper.log` | Default helper log; override with `CARPLAY_SWDEC_HELPER_LOG`. |
 | `/tmp/entrynav-rhmi.sock` | RHMI Unix socket the daemon listens on in the test setup. |
 | `/var/opt/hmi/data/rw/Plugins/EntryNavCarPlay` | HMI plugin directory. Removed again after tests; not persistent in the working setup. |
-| `/var/local/data/EntryCarPlay` | Install path of the earlier 0.10.0 native-app route. Not used by the decoder chain. |
+| `/var/local/data/EntryCarPlay` | Install path of the earlier native-app route (removed from this repository). Not used by the decoder chain. |
 | `/run/vmost_sockstream` | vmostd socket used by the native `carplay-en1` route. |
 
 Mounts observed on the test unit: `/` is UBIFS (`ubi0:ev_fs`, rw, about
@@ -673,8 +673,6 @@ The moved directory remains in `/tmp` until reboot.
 - No audio, no long-session validation, no other phone or SW version.
 - The bundle binaries are not redistributable here; obtaining them is your
   responsibility.
-- The FLIC/HUTR=0 route is separate, experimental and not required when root
-  SSH is available.
 
 ## SSH installer
 
@@ -810,9 +808,10 @@ with a fake `ssh`. **It has not yet been run end-to-end against a head unit as
 this packaged script.** Treat the first run like the manual test: parked car,
 charger connected, backup/recovery path, and check `status`/logs.
 
-For units without root SSH (HUTR=0), this tool does not apply; see the
-installer and FLIC notes in [INSTALLER.md](INSTALLER.md) and
-[`../exploit/README.md`](../exploit/README.md).
+For units without root SSH (HUTR=0), this tool does not apply. The earlier
+experimental FLIC/USB fallback was removed from the repository on 2027-01-02
+because it does not work on hardware; see
+[`../research/reports/CAR26-FLIC-BLOCKER-2026-12-28.md`](../research/reports/CAR26-FLIC-BLOCKER-2026-12-28.md).
 
 ## Building the software decoder
 
@@ -1099,135 +1098,6 @@ safe live parameters.
 5. Decide whether the AudioProcess/DSI focus path is needed at all now that
    sound and the volume knob work with the AuxIn/F4 chain.
 
-## Installer source (earlier route)
-
-```sh
-python3 installer/f31_carplay_installer.py
-```
-
-`installer/` is the sanitized 0.10.0 source. It needs Python 3.9+ and only
-the standard library, but does **not** include the payload binary, Windows
-runtimes, direct-coding keys or credentials. The FLIC builder source is under
-[`exploit/`](../exploit/) but still needs the stock `vmostAuxInUSB` from your
-own unit. Root access must be supplied by the operator. See
-[INSTALLER.md](INSTALLER.md); 0.10.0 was field-tested on an unsupported
-vehicle, did not install CarPlay there, and has no supported-car acceptance
-run. It is not the software-decoder chain.
-
-What the installer did:
-
-- Check the laptop, network adapters and head unit.
-- Bring up a direct Ethernet link to the head unit (armrest adapter DUB-E100
-  or AX88772B, plus OBD2/ENET for coding).
-- Obtain root through SSH (key or root password), a DLT boot race, or the
-  experimental FLIC fallback.
-- Optionally set HUTR `01` in the head-unit coding through direct UDS
-  coding, with backup, readback verification and restore; or guide the user
-  through E-SYS manual coding of a local NCD file.
-- Upload and start the native `en1_carplay` payload as a systemd service with
-  a supervisor and cleanup script, test the service, and roll back on
-  failure.
-
-Status: the field test on 2026-12-27 was on a different vehicle that reported
-`130.008.003` instead of the supported `130.026.001` / `130.016.001` profiles.
-The automatic vehicle check passed only BTLD `00001ABA` and CAFD
-`00000DED`, wrote HUTR `01`, and did **not** install CarPlay. The vehicle was
-left on HUTR `01` with no restore lock. That run is not acceptance evidence
-for a supported car. A supported-car acceptance run, the automatic coding
-path, readback verification, coding restore, the second service test and
-safety rollback, one-port cable swap, OBD2 ECU reset, DLT boot race and FLIC
-path remain unproven on real hardware. The FLIC fallback was only exercised
-in emulation with mocked stages and was never run on a real head unit.
-
-### Included files
-
-| Path | Purpose |
-|---|---|
-| `f31_carplay_installer.py` | Entry point, local HTTP server, browser UI. |
-| `core.py` | Network setup, access, preflight, backup, upload, service handling, rollback. |
-| `coding.py` | Direct HUTR coding over OBD2/ENET, signature checks, backup/restore. |
-| `dlt.py` | DLT injection path to a debug root shell. |
-| `flic.py` | FLIC fallback payload preparation interface. |
-| `hutr.py` | Local CAFD NCD edit for HUTR `00` -> `01` (E-SYS still writes the car). |
-| `obd.py` | OBD2/ENET gateway discovery and read-only F101/F028/OBD reset helpers. |
-| `web/index.html` | Single-file UI with embedded fonts, textures and 3D assets. |
-| `web/STEPS.md` | UI and step wiring notes. |
-| `payload/entry-carplay-supervisor`, `payload/entry-carplay-cleanup`, `payload/entry-carplay.service` | Text service scripts from the earlier route. GPL-3.0-only, derived from `entry-carplay`. |
-| `windows/askpass.c` | Source of the Windows `SSH_ASKPASS` helper. |
-| `Start-*.sh`, `.command`, `.cmd` | Launchers. |
-
-### Intentionally missing
-
-- The compiled `en1_carplay` payload, `payload/manifest.json` and the
-  head-unit SSH host public key. Without the manifest the install step
-  refuses to start; without the payload there is nothing to install. The
-  manifest and binary can be rebuilt from `carplay-en1/` plus upstream
-  `entry-carplay` and the project toolchain, but that is not done here.
-- Direct coding keys. The source expects them in the file named by
-  `F31_CODING_KEYS` or in `coding_keys.json` next to `coding.py`; no keys are
-  included and the automatic coding path is unavailable without them.
-- Passwords and password hashes. The original source embedded the verified
-  head-unit root password and its DES shadow hash for automatic login. Both
-  are removed. The operator must enter the root password in the UI or set
-  `ENTRYNAV_ROOT_PASSWORD`; `ENTRYNAV_ROOT_HASH` is optional and only lets
-  the read-only preflight compare the unit's shadow hash.
-- DLT temporary credentials. `dlt.py` originally embedded a temporary root
-  password and hash used during the DLT injection. Both are removed. The DLT
-  path now requires `ENTRYNAV_DLT_TEMP_PASSWORD` and
-  `ENTRYNAV_DLT_TEMP_HASH`; without them it refuses to start.
-- The stock target ELF for the FLIC builder (`vmostAuxInUSB`). The builder
-  and FLIC sources are in `exploit/` (including vendored pyelftools and
-  typing_extensions); `flic.py` finds
-  `../exploit/flic_stock/build_usb_payload.py`, but a payload build still
-  needs `vmostAuxInUSB` from your own unit. Pass it with
-  `F31_FLIC_BUILDER_ARGS="--main /path/to/vmostAuxInUSB"`.
-- FLIC test harnesses, evidence and the recovery public key from the original
-  package.
-- Bundled Windows runtimes (portable Python embeddable, Win32-OpenSSH ZIP)
-  and the compiled `askpass.exe`. Only `windows/askpass.c` is included.
-- Unit tests, the release bundle builder (`build_bundle.py`), the project
-  knowledge base and the third-party documentation snapshots.
-
-### Running the source
-
-```sh
-cd installer
-python3 f31_carplay_installer.py
-```
-
-The UI listens on `http://127.0.0.1:8765/` by default and opens a browser.
-Useful options: `--version`, `--demo`, `--no-browser`, `--port N`,
-`--data-dir DIR`, `--host ADDR`, `--lan` (binds all interfaces and requires a
-token), `--hu-ip IP`, `--ssh-port N`, `--payload-dir DIR`, `--docs-dir DIR`.
-Keep the default localhost binding unless you understand the risk of exposing
-a root-capable installer on a network. `--demo` runs the UI flow without
-touching a car. Without the payload, manifest, coding keys, operator-supplied
-credentials or the stock `vmostAuxInUSB` ELF, the real install, coding and
-FLIC actions cannot complete. That is expected in this sanitized source tree.
-
-### Environment variables for operator-supplied material
-
-| Variable | Used by | Meaning |
-|---|---|---|
-| `ENTRYNAV_ROOT_PASSWORD` | `core.py` | Optional head-unit root password for unattended login. Never stored in the repository. |
-| `ENTRYNAV_ROOT_HASH` | `core.py` | Optional expected root shadow hash for the preflight check only. |
-| `ENTRYNAV_DLT_TEMP_PASSWORD` | `dlt.py` | Temporary root password the DLT path writes/logs in with. |
-| `ENTRYNAV_DLT_TEMP_HASH` | `dlt.py` | Matching shadow hash for the DLT path. |
-| `F31_CODING_KEYS` | `coding.py` | Path to the JSON file with the RSA coding keys (`l3`, `ncd`). |
-| `F31_FLIC_BUILDER` | `flic.py` | Optional path to a FLIC payload builder. |
-| `F31_FLIC_BUILDER_ARGS` | `flic.py` | Extra builder arguments for bench work. |
-| `F31_FLIC_FILENAME` | `flic.py` | Override the payload filename (default `p.mp4`). |
-
-### Safety and limits
-
-The installer can write vehicle coding, overwrite the CarPlay service path
-and install its own SSH key on the head unit. Only run it on a unit you own
-or are explicitly authorized to service, with the car parked, a charger
-connected, backups made and a tested recovery route. The original README
-required a charging voltage gate, a coding backup and a restore path; those
-guards remain in the source where present, but the sanitized tree cannot be
-validated end to end without the missing material.
-
 ## carplay-en1
 
 EntryNav1 hardware layer for the upstream `entry-carplay` core. The upstream
@@ -1276,87 +1146,6 @@ the backlight was off during the test and the clip was not retested
 afterwards. `EntryCarPlayDW` is an EntryNav2 HMI plugin and not a drop-in
 EntryNav1 fix. Audio routing and the vMOST controller protocol on this
 generation are unverified in this route.
-
-## FLIC / HUTR=0 stock-path exploit
-
-`exploit/` holds the project's FLIC media-parser exploit chain for an
-EntryNav1 unit starting with HUTR=0 (no DLT/hybrid path, no root SSH). It is
-the backend used by the 0.10.0 installer's experimental USB-stick fallback
-(`installer/flic.py`). It is **not** needed for the normal working video
-chain when root SSH is already available. This path has **never been run on
-real hardware**; all results in the project were emulated (qemu-arm-static)
-or mocked. Treat it as research code.
-
-What it exploits:
-
-- Stock GStreamer 0.10.31 `flxdec` (CVE-2016-9634 family) processes the
-  crafted FLIC stream, giving an out-of-bounds write in the media process.
-- The `w1-cmd` builder stores a shell command in writable main-binary memory
-  and routes it through a fixed pointer gadget into an armed
-  `g_uri_unescape_string` PLT slot; a dynamic resolver calls `system()`
-  without needing a libc base.
-- `bootstrap.sh` escalates from the media user through `psmd`'s unchecked
-  `CreateNewUser` D-Bus command construction, or runs the root stage directly
-  if already UID 0.
-- `root_stage.sh` / `root_stage_car26.sh` install the installer's SSH public
-  key, start sshd, enable the USB Ethernet modules and add SSH firewall rules
-  for the recovery network.
-
-Files:
-
-| Path | Purpose |
-|---|---|
-| `flic_poc.py` | Minimal FLIC PoC generator for the decoder out-of-bounds write. |
-| `flic_stock/flic_stock.py` | FLIC payload generator: `abs-write`, `hijack`, resolver/W1 modes. |
-| `flic_stock/build_usb_payload.py` | USB payload builder used by the installer (`auto` = W1 `w1-cmd`). |
-| `flic_stock/bootstrap.sh` | Media-user bootstrap; runs the root stage. |
-| `flic_stock/root_stage.sh` | Root stage for a HUTR=0 plain unit. |
-| `flic_stock/root_stage_car26.sh` | Root stage adapted for a 130.026.001 car with hybrid eth0/DLT. |
-| `flic_stock/_vendor/` | pyelftools 0.33 (public domain / bundled construct license) and typing_extensions 4.16.0 (PSF-2.0), with license texts. |
-
-No stock binaries, extracted firmware, evidence logs, test harnesses or
-recovery private keys are included. The stock `vmostAuxInUSB` ELF, which the
-builder analyses for its W1 mode, is **not** in this repository; extract it
-from your own unit or pass your own copy with `--main`.
-
-Building a payload:
-
-```sh
-python3 exploit/flic_stock/build_usb_payload.py --help
-
-python3 exploit/flic_stock/build_usb_payload.py \
-  --out /tmp/p.mp4 \
-  --pubkey-file /path/to/installer_id_rsa.pub \
-  --main /path/to/your/vmostAuxInUSB \
-  --filename p.mp4
-```
-
-The builder normally looks for `vmostAuxInUSB` beside the script or in the
-project's `extract/` tree; neither is shipped. Without `--main` (and without
-that stock file), payload generation stops with an error. The installer's
-`flic.py` calls this builder and can be given the same argument through
-`F31_FLIC_BUILDER_ARGS="--main /path/to/vmostAuxInUSB"`.
-
-A FLIC payload only works if the unit indexes and plays the media file from
-the USB stick. The project's notes: use a FAT32 stick, name the file
-`p.mp4`, place it at the root and play it from Directory/Folder or Music; the
-file must be larger than 4096 bytes. The trigger is the second play (or the
-automatic replay at end of file). This is untested on hardware.
-
-Status and limits:
-
-- **No hardware validation.** FLIC was exercised only in emulation and with
-  mocked root commands. Real `psmd`/D-Bus policy, OpenSSH, iptables, udev,
-  media indexing, playback, the adapter swap and CarPlay remain unproven.
-- The static target-chain analysis found 465 PLT entries with only a small
-  scratch area; any unresolved PLT slot before the target can abort the
-  media process.
-- The HUTR byte is not read by this path. The USB media route goes through
-  `vmostAuxInUSB` (user `media`); the CD route `vmostMMP` runs as root but
-  is not the owner route.
-- No CarPlay display, audio or input function is part of this payload.
-- A failed exploit can crash head-unit processes; only run it on hardware
-  you own or are explicitly authorized to service, with a recovery plan.
 
 ## Bundle scripts (reference)
 
@@ -1520,8 +1309,6 @@ shows big-endian payloads, address 0xffff and an F4.01 shadow are required.
   firewall rule is installed.
 - **Display formats:** only 800x480 I420; no runtime format change.
 - **Other phones / SW versions / screen sizes / long sessions:** untested.
-- **Installer 0.10.0 and FLIC/HUTR=0 routes:** still unproven on a supported
-  car and never run on real hardware respectively.
 - **Native `carplay-en1` route:** not run end-to-end on a head unit.
 
 ## License and notices
@@ -1539,17 +1326,10 @@ The full text is in [LICENSE](../LICENSE); third-party notices are in
   PolyForm Noncommercial 1.0.0 and is not included.
 - `carplay-en1/src/cp_knob_evo.c` is a modified copy of an upstream file
   (Copyright (C) 2026 DeathWalkeR, GPL-3.0-only).
-- `installer/payload/entry-carplay-{supervisor,cleanup,service}` are modified
-  forks of the upstream scripts (GPL-3.0-only).
-- Installer Python sources and web UI were written for this project, published
-  under GPL-3.0-only. The installer web UI embeds "2014 BMW 3 Series (F31)"
-  by DisneyCars (CC BY 4.0) and Roboto/Inter fonts (SIL OFL 1.1).
 - `decoder/src/*` and `decoder/tools/*` were written for this project. They
   build against FFmpeg 7.1.1 (LGPL-2.1-or-later by default, no
   `--enable-gpl`), Zig (compiler) and mbedTLS/lwIP via the upstream build
   where applicable.
-- `exploit/flic_stock/_vendor` contains pyelftools 0.33 and
-  typing_extensions 4.16.0 with their license texts.
 - `bundle/` scripts are Apache-2.0 (see `third_party/Apache-2.0.txt`).
 - `research/` is a curated, sanitized archive; see
   `research/SANITIZATION.md`, `research/EXCLUSIONS.md` and
@@ -1565,11 +1345,11 @@ trademarks of BMW AG.
 |---|---|
 | 2026-12-23 | Research knowledge base snapshot (ALLES, findings DB). |
 | 2026-12-24 to 2026-12-26 | Hardware/access research, FLIC exploitation in emulation, root SSH paths. |
-| 2026-12-27 | Installer 0.10.0 field test on an unsupported 130.008.003 vehicle (no CarPlay). |
+| 2026-12-27 | Installer 0.10.0 field test on an unsupported 130.008.003 vehicle (no CarPlay); the installer was removed from the current tree on 2027-01-02. |
 | 2026-12-28 | Low-risk test plan, findings DB 2026-12-28. |
 | 2026-12-30/31 | Software decoder bootstrap, offline validation, ssh-install. |
 | 2027-01-01 | First live test of the framed decoder generation; F4 big-endian discovery; audio tests. |
-| 2027-01-02 | Best live run: audio + volume + picture + input; this documentation. |
+| 2027-01-02 | Best live run: audio + volume + picture + input; this documentation; old 0.10.0 installer and FLIC USB exploit removed from the current tree. |
 
 For the complete chronological record see [TEST-STATUS.md](TEST-STATUS.md),
 the reports under [`../research/reports/`](../research/reports/) and the

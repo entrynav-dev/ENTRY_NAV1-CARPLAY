@@ -160,6 +160,4 @@ The host model and tool need that correction.
   firewall rule is installed.
 - **Display formats:** only 800x480 I420; no runtime format change.
 - **Other phones / SW versions / screen sizes / long sessions:** untested.
-- **Installer 0.10.0 and FLIC/HUTR=0 routes:** still unproven on a supported
-  car and never run on real hardware respectively.
 - **Native `carplay-en1` route:** not run end-to-end on a head unit.

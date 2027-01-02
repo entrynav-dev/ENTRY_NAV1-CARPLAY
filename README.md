@@ -76,11 +76,9 @@ this script yet. Step by step: [ssh-install/README.md](ssh-install/README.md).
 | [decoder/](decoder/) | Software H.264 decoder: `h264sb`, `libnvomx.so` shim, framed protocol, tools, build scripts |
 | [daemon-patch/](daemon-patch/) | Three reproducible binary patches for the 130 daemon (OMX ABI, input buffers, 4 MB output, maxFPS) |
 | [ssh-install/](ssh-install/) | One-command root-SSH installer/stager `carplay130.py` |
-| [installer/](installer/) | Earlier native-app installer 0.10.0 (Python, web UI) - not the working decoder route |
 | [carplay-en1/](carplay-en1/) | EntryNav1 display/touch/knob layer for the upstream `entry-carplay` core |
-| [exploit/](exploit/) | Experimental FLIC media exploit for units without root SSH (never run on real hardware) |
 | [bundle/](bundle/) | Four Apache-2.0 deployment scripts from the third-party bundle (reference) |
-| [docs/](docs/) | Architecture, audio, decoder, reproduction, installer, test status, and the [full README](docs/README-FULL.md) |
+| [docs/](docs/) | Architecture, audio, decoder, reproduction, test status, and the [full README](docs/README-FULL.md) |
 | [research/](research/) | Curated knowledge archive: 1,067 files, reports, evidence, references |
 
 ## Evidence
@@ -96,8 +94,6 @@ stay private; see [SECURITY.md](SECURITY.md) and [NOTICE.md](NOTICE.md).
 - **Experimental.** One car, one phone, one week of live tests. No other
   software versions, screen sizes or phones.
 - **Not persistent.** The working chain lives in `/tmp` and is lost on reboot.
-- **Not integrated.** The 0.10.0 installer is an earlier route and does not
-  install this decoder chain.
 - **Not smooth yet.** Fluidity and latency are not where they should be.
 - **No firmware, stock binaries or credentials** are published here. You need
   your own copy of the third-party 130 native CarPlay bundle.
@@ -111,7 +107,6 @@ stay private; see [SECURITY.md](SECURITY.md) and [NOTICE.md](NOTICE.md).
 | [docs/SOFTWARE-DECODER.md](docs/SOFTWARE-DECODER.md) | Protocol, shim behavior, maxFPS patch, build, limits |
 | [docs/AUDIO.md](docs/AUDIO.md) | Audio path, F4/Evo, JACK, focus/volume status |
 | [docs/REPRODUCE.md](docs/REPRODUCE.md) | Manual reproduction of the video path |
-| [docs/INSTALLER.md](docs/INSTALLER.md) | Earlier 0.10.0 installer route |
 | [docs/TEST-STATUS.md](docs/TEST-STATUS.md) | What is verified and what is not |
 | [research/README.md](research/README.md) | Knowledge archive index |
 

@@ -17,11 +17,9 @@ publishing firmware, credentials or vehicle-specific data.
   `research/SANITIZATION.md`.
 - Anything whose license is unclear or incompatible with GPL-3.0-only.
 
-The sanitized installer source reads credentials only from the environment
-(`ENTRYNAV_ROOT_PASSWORD`, `ENTRYNAV_ROOT_HASH`,
-`ENTRYNAV_DLT_TEMP_PASSWORD`, `ENTRYNAV_DLT_TEMP_HASH`) or from the operator
-at runtime. Coding keys are loaded from the operator's own file
-(`F31_CODING_KEYS`). Keep those values out of Git, shell history, issues and
+The published tools read credentials only from the environment or from the
+operator at runtime (`ENTRYNAV_ROOT_PASSWORD` for the SSH installer). Keep
+passwords, hashes, keys and tokens out of Git, shell history, issues and
 logs.
 
 ## Working with the car
@@ -29,7 +27,7 @@ logs.
 The code can write vehicle coding, install services and change network
 configuration. Use it only on hardware you own or are explicitly authorized
 to service. Keep a charger connected, take backups, and have a recovery path
-before running the installer. The software-decoder chain stages files under
+before running the tools. The software-decoder chain stages files under
 `/tmp` and is not persistent; the watchdog is a test cleanup aid, not a
 recovery product.
 
