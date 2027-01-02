@@ -285,8 +285,8 @@ int touch_probe(int seconds)
                 continue;
             break;
         }
-        for (i = 0; i + (ssize_t)sizeof(struct input_event) <= r; ++i)
-            handle(&ev[i / (ssize_t)sizeof(struct input_event)], 1);
+        for (i = 0; (i + 1) * (ssize_t)sizeof(struct input_event) <= r; ++i)
+            handle(&ev[i], 1);
     }
     close(fd);
     return 0;
@@ -319,8 +319,8 @@ static void* touch_thread(void* arg)
                 continue;
             break;
         }
-        for (i = 0; i + (ssize_t)sizeof(struct input_event) <= r; ++i)
-            handle(&ev[i / (ssize_t)sizeof(struct input_event)], 0);
+        for (i = 0; (i + 1) * (ssize_t)sizeof(struct input_event) <= r; ++i)
+            handle(&ev[i], 0);
     }
     return 0;
 }

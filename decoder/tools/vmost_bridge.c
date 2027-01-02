@@ -218,7 +218,10 @@ static void request_exit(const char *why)
         fprintf(stderr, "vmost_bridge: open %s failed: %s\n", g_exit_file, strerror(errno));
         return;
     }
-    (void)write(fd, "MENU\n", 5);
+    {
+        ssize_t wr = write(fd, "MENU\n", 5);
+        (void)wr;
+    }
     close(fd);
 }
 

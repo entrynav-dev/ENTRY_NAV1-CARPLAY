@@ -85,7 +85,7 @@ int main(int argc, char **argv)
     char name[64];
     jack_port_register_fn port_register;
     jack_port_get_buffer_fn port_get_buffer;
-    int (*client_open)(const char *, int, int *, ...);
+    jack_client_t *(*client_open)(const char *, int, int *, ...);
     int (*set_cb)(jack_client_t *, JackProcessCallback, void *);
     const char *(*port_name)(const jack_port_t *);
     int (*connect_fn)(jack_client_t *, const char *, const char *);
@@ -111,7 +111,7 @@ int main(int argc, char **argv)
         *(void **)(&dst) = dlsym(lib, sym); \
         if (!dst) { fprintf(stderr, "missing %s\n", sym); return 3; } \
     } while (0)
-    LOAD(client_open, int (*)(const char *, int, int *, ...), "jack_client_open");
+    LOAD(client_open, jack_client_t *(*)(const char *, int, int *, ...), "jack_client_open");
     LOAD(set_cb, int (*)(jack_client_t *, JackProcessCallback, void *),
          "jack_set_process_callback");
     LOAD(port_register, jack_port_register_fn, "jack_port_register");
@@ -130,7 +130,7 @@ int main(int argc, char **argv)
 
     snprintf(name, sizeof(name), "carplay_meter_%d", (int)getpid());
     client_name = name;
-    client = (jack_client_t *)client_open(client_name, JackNoStartServer, &status, NULL);
+    client = client_open(client_name, JackNoStartServer, &status, NULL);
     if (!client) {
         fprintf(stderr, "jack_client_open failed status=0x%x\n", (unsigned)status);
         return 4;
