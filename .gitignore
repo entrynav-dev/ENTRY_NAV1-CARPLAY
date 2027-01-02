@@ -57,3 +57,9 @@ Thumbs.db
 .venv/
 venv/
 
+
+# EVFS exploit operator material (never commit)
+/l3keys/
+/exploit/stock/*
+!/exploit/stock/README.md
+/tools/lzma1_noeos

@@ -61,6 +61,18 @@ They contain only addresses, expected bytes, replacement bytes and SHA-256
 hashes, not BMW code or binaries. The original 130.026.001 daemon and the
 patched output are not distributed here.
 
+## EVFS exploit and build helper
+
+`exploit/*.py` and `tools/lzma1_noeos.c` were written for this project and are
+published under GPL-3.0-only. They contain no firmware, stock binaries, L3/L4
+keys, credentials or PSdZData. The stock EVFS SWFL, the stock
+`debug_mode_manager` binary, the BTLD `00001ABA` L3 key and the head-unit root
+password are supplied by the operator and must not be committed. `ubi_reader`
+and `python-lzo` are external build-time dependencies and are not vendored.
+The public [BimmerSLO/entrynav1](https://github.com/BimmerSLO/entrynav1)
+project documents the same EVFS patch method and PSdZData key derivation; no
+code from it is included here.
+
 ## Bundle scripts (Apache-2.0)
 
 `bundle/install.sh`, `bundle/carplay-start.sh`, `bundle/uninstall.sh` and

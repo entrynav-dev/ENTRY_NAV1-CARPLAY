@@ -44,12 +44,27 @@ Details: [docs/TEST-STATUS.md](docs/TEST-STATUS.md) and the
 More: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md),
 [docs/SOFTWARE-DECODER.md](docs/SOFTWARE-DECODER.md), [docs/AUDIO.md](docs/AUDIO.md).
 
+## Root access (EVFS exploit, working)
+
+The root route used on this car is the EVFS exploit in
+[exploit/](exploit/README.md): it patches `debug_mode_manager` in the EVFS SWFL,
+flashes the patched image over ENET/UDS using the BTLD `00001ABA` L3 key, then
+finalizes the unit over root SSH (debug switch `04 86` plus the restored stock
+binary). It needs your own PSdZData SWFL, L3 key and root password; none are
+published here.
+
+**USB exploit (sub-exploit) is coming.** A USB-stick route is in preparation and
+will be added later. It is not included yet; the old FLIC USB exploit was
+removed because it does not work on hardware.
+
 ## Quick start (root SSH)
 
 <img src="docs/images/quickstart.svg" alt="Quick start: prepare, check, run, clean up with ssh-install/carplay130.py" width="100%">
 
-You need root SSH on the head unit, the third-party 130 native CarPlay bundle
-and the decoder built from `decoder/`. Then, from the repository root:
+You need root SSH on the head unit (see
+[Root access](#root-access-evfs-exploit-working)), the third-party 130 native
+CarPlay bundle and the decoder built from `decoder/`. Then, from the
+repository root:
 
 ```sh
 read -rsp "Head-unit root password: " ENTRYNAV_ROOT_PASSWORD; echo
@@ -76,6 +91,8 @@ this script yet. Step by step: [ssh-install/README.md](ssh-install/README.md).
 | [decoder/](decoder/) | Software H.264 decoder: `h264sb`, `libnvomx.so` shim, framed protocol, tools, build scripts |
 | [daemon-patch/](daemon-patch/) | Three reproducible binary patches for the 130 daemon (OMX ABI, input buffers, 4 MB output, maxFPS) |
 | [ssh-install/](ssh-install/) | One-command root-SSH installer/stager `carplay130.py` |
+| [exploit/](exploit/README.md) | Working EVFS root exploit: patch/rebuild the EVFS SWFL, flash it over ENET/UDS, finalize root SSH (switch `04 86` + stock binary). A USB sub-exploit is in preparation. |
+| [tools/](tools/README.md) | Build-helper source (`lzma1_noeos`) for the EVFS SWFL builder. |
 | [carplay-en1/](carplay-en1/) | EntryNav1 display/touch/knob layer for the upstream `entry-carplay` core |
 | [bundle/](bundle/) | Four Apache-2.0 deployment scripts from the third-party bundle (reference) |
 | [docs/](docs/) | Architecture, audio, decoder, reproduction, test status, and the [full README](docs/README-FULL.md) |
@@ -95,6 +112,8 @@ stay private; see [SECURITY.md](SECURITY.md) and [NOTICE.md](NOTICE.md).
   software versions, screen sizes or phones.
 - **Not persistent.** The working chain lives in `/tmp` and is lost on reboot.
 - **Not smooth yet.** Fluidity and latency are not where they should be.
+- **USB exploit:** in preparation and not included yet; the old FLIC USB route
+  was removed because it did not work on hardware.
 - **No firmware, stock binaries or credentials** are published here. You need
   your own copy of the third-party 130 native CarPlay bundle.
 
@@ -107,6 +126,7 @@ stay private; see [SECURITY.md](SECURITY.md) and [NOTICE.md](NOTICE.md).
 | [docs/SOFTWARE-DECODER.md](docs/SOFTWARE-DECODER.md) | Protocol, shim behavior, maxFPS patch, build, limits |
 | [docs/AUDIO.md](docs/AUDIO.md) | Audio path, F4/Evo, JACK, focus/volume status |
 | [docs/REPRODUCE.md](docs/REPRODUCE.md) | Manual reproduction of the video path |
+| [exploit/README.md](exploit/README.md) | EVFS root exploit: build, flash and finalize root SSH |
 | [docs/TEST-STATUS.md](docs/TEST-STATUS.md) | What is verified and what is not |
 | [research/README.md](research/README.md) | Knowledge archive index |
 

@@ -21,6 +21,7 @@ Contents: [Current status](#current-live-status-2027-01-02) |
 [Architecture](#architecture) |
 [Reproduction](#reproducing-the-working-chain) |
 [SSH installer](#ssh-installer) |
+[EVFS root exploit](#evfs-root-exploit) |
 [Building](#building-the-software-decoder) |
 [Daemon patches](#daemon-patches) |
 [Audio](#audio) |
@@ -203,10 +204,12 @@ Final offline-validated hashes:
 |---|---|
 | [`decoder/`](../decoder/) | Framed software-decode path: `h264sb` helper, `libnvomx.so` OMX shim, `bridgeproto.h`, OMX test clients, vMOST/RHMI tools, JACK meter, watchdog, build scripts and offline audio-bridge tests. |
 | [`ssh-install/`](../ssh-install/) | One-command root-SSH installer/stager (`carplay130.py`): validates bundle/decoder, patches the daemon through the maxFPS stage, stages, starts with a chosen `--maxfps`, waits for the phone, installs the HMI plugin, reports status and cleans up. |
+| [`exploit/`](../exploit/README.md) | Working EVFS root exploit: patch/rebuild the EVFS SWFL, flash it over ENET/UDS with the BTLD `00001ABA` L3 key, finalize root SSH (switch `04 86` + stock binary). Needs the operator's own PSdZData SWFL, L3 key, stock binary and root password. A USB sub-exploit is in preparation. |
 | [`daemon-patch/`](../daemon-patch/) | Reproducible binary patch chain for the third-party 130.026.001 CarPlay daemon: OMX ABI, input buffer count, 4 MB output buffer and maxFPS range 15..60. No daemon binary included. |
 | [`bundle/`](../bundle/) | Four Apache-2.0 deployment scripts from the third-party native CarPlay bundle (reference only; the bundle binaries are not included). |
 | [`carplay-en1/`](../carplay-en1/) | EntryNav1 hardware layer (display, touch, iDrive knob) for the upstream `entry-carplay` core, with its Makefile and host test. Upstream core is not vendored. |
 | [`docs/`](.) | Architecture, reproduction guide, software-decoder notes, audio notes and test status. |
+| [`tools/`](../tools/README.md) | Build-helper source (`lzma1_noeos`) for the EVFS SWFL builder. |
 | [`research/`](../research/README.md) | Curated knowledge archive from the working project: historical docs, reports, research sources, selected evidence and references, with manifest, sanitization notes and exclusions. |
 | [`NOTICE.md`](../NOTICE.md) | Third-party provenance and what was deliberately excluded. |
 | [`SECURITY.md`](../SECURITY.md) | What must never be published and how to report a leak. |
@@ -216,7 +219,9 @@ were removed from the current tree on 2027-01-02. The FLIC route was tested on
 the car and failed (the media player ignores the video pad, so the decoder
 never processes the payload; see
 [`research/reports/CAR26-FLIC-BLOCKER-2026-12-28.md`](../research/reports/CAR26-FLIC-BLOCKER-2026-12-28.md)).
-Older copies remain only in the historical `research/` archive.
+Older copies remain only in the historical `research/` archive. The working
+EVFS root exploit is under [`exploit/`](../exploit/README.md); a USB
+sub-exploit is in preparation and not included yet.
 
 ## What is NOT in this repository
 
@@ -242,6 +247,11 @@ Also not included, but referenced by the docs: the AuxIn `24.0C`
 replacement source, the `vmost_bridge_be` variant and the RHMI/bridge start
 scripts used in the 2027-01-02 best run. They are described in the research
 notes but not published in the repository yet.
+
+The EVFS exploit needs operator-supplied material that is not published: the
+stock EVFS SWFL `00002465` / 130.026.001, the stock `debug_mode_manager-3.9.0`,
+the BTLD `00001ABA` L3 key and the head-unit root password. `l3keys/` and
+`exploit/stock/` are git-ignored.
 
 ## Knowledge base
 
@@ -673,6 +683,25 @@ The moved directory remains in `/tmp` until reboot.
 - No audio, no long-session validation, no other phone or SW version.
 - The bundle binaries are not redistributable here; obtaining them is your
   responsibility.
+
+## EVFS root exploit
+
+The working root route is [`exploit/`](../exploit/README.md), executed on the
+test car on 2026-12-30: patch `check_debug_mode()` in the EVFS copy of
+`debug_mode_manager-3.9.0`, rebuild EVFS SWFL `00002465` / 130.026.001, flash it
+over ENET/UDS with the BTLD `00001ABA` L3 key and the car's own F15A record,
+then over root SSH write `/var/opt/firewall/switch = 04 86`, restore the stock
+binary and reboot. The resulting state (stock binary + switch `04 86`) is what
+this documentation means by "root SSH available".
+
+The full runbook, prerequisites, builder and safety notes are in
+[`exploit/README.md`](../exploit/README.md). The SWFL builder needs
+`ubi_reader`, `python-lzo` and the `tools/lzma1_noeos` helper; see
+[`tools/README.md`](../tools/README.md).
+
+**USB exploit (sub-exploit) is in preparation.** It is not included yet; the
+earlier FLIC USB route was removed because it failed on hardware. It will be
+documented in `exploit/` when ready.
 
 ## SSH installer
 
@@ -1347,9 +1376,10 @@ trademarks of BMW AG.
 | 2026-12-24 to 2026-12-26 | Hardware/access research, FLIC exploitation in emulation, root SSH paths. |
 | 2026-12-27 | Installer 0.10.0 field test on an unsupported 130.008.003 vehicle (no CarPlay); the installer was removed from the current tree on 2027-01-02. |
 | 2026-12-28 | Low-risk test plan, findings DB 2026-12-28. |
+| 2026-12-30 | EVFS bootstrap flash + finalize on the test car: root SSH, stock `debug_mode_manager` plus switch `04 86`. |
 | 2026-12-30/31 | Software decoder bootstrap, offline validation, ssh-install. |
 | 2027-01-01 | First live test of the framed decoder generation; F4 big-endian discovery; audio tests. |
-| 2027-01-02 | Best live run: audio + volume + picture + input; this documentation; old 0.10.0 installer and FLIC USB exploit removed from the current tree. |
+| 2027-01-02 | Best live run: audio + volume + picture + input; this documentation; old 0.10.0 installer and FLIC USB exploit removed; EVFS root exploit added; USB sub-exploit announced as in preparation. |
 
 For the complete chronological record see [TEST-STATUS.md](TEST-STATUS.md),
 the reports under [`../research/reports/`](../research/reports/) and the

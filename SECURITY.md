@@ -18,18 +18,19 @@ publishing firmware, credentials or vehicle-specific data.
 - Anything whose license is unclear or incompatible with GPL-3.0-only.
 
 The published tools read credentials only from the environment or from the
-operator at runtime (`ENTRYNAV_ROOT_PASSWORD` for the SSH installer). Keep
-passwords, hashes, keys and tokens out of Git, shell history, issues and
-logs.
+operator at runtime (`ENTRYNAV_ROOT_PASSWORD` for the EVFS finalize and SSH
+installer tools). Operator-supplied EVFS material (`l3keys/`, `exploit/stock/`)
+is git-ignored. Keep passwords, hashes, keys and tokens out of Git, shell
+history, issues and logs.
 
 ## Working with the car
 
-The code can write vehicle coding, install services and change network
-configuration. Use it only on hardware you own or are explicitly authorized
-to service. Keep a charger connected, take backups, and have a recovery path
-before running the tools. The software-decoder chain stages files under
-`/tmp` and is not persistent; the watchdog is a test cleanup aid, not a
-recovery product.
+The EVFS exploit flashes firmware; the other tools can write vehicle coding,
+install services and change network configuration. Use them only on hardware
+you own or are explicitly authorized to service. Keep a charger connected, take
+backups, and have a recovery path before flashing or running the tools. The
+software-decoder chain stages files under `/tmp` and is not persistent; the
+watchdog is a test cleanup aid, not a recovery product.
 
 ## Reporting
 
